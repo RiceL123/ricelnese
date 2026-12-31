@@ -1,0 +1,112 @@
+{
+  "id": "endfield-hidden-valley",
+  "date": "2027-04-20",
+  "language": "zh-CN",
+  "source": {
+    "title": "Arknights: Endfield",
+    "titleZh": "明日方舟：终末地",
+    "kind": "game",
+    "url": "https://www.youtube.com/watch?v=tP1wxu0BVPI",
+    "start": 7,
+    "end": 10.6
+  },
+  "context": "An Arknights: Endfield trailer (2026) flies through a green cave towards floating ruins, and an excited voice recognises the place by name.",
+  "hanzi": "藏剑谷！不就是说书人常说的那个嘛！",
+  "pinyin": "Cángjiàn Gǔ! bú jiù shì shuōshūrén cháng shuō de nàge ma!",
+  "translation": "Sword Vault Dale! Isn't that the one the storytellers always talk about!",
+  "chunks": [
+    {
+      "meaning": "Sword Vault Dale (a valley)",
+      "accept": [
+        "valley",
+        "vale",
+        "dale",
+        "sword vault",
+        "gorge",
+        "canyon",
+        "glen",
+        "cangjian",
+        "cang jian",
+        "hidden sword",
+        "hidden swords",
+        "sword"
+      ]
+    },
+    {
+      "meaning": "isn't that the one",
+      "accept": [
+        "is not that",
+        "is not this",
+        "is not it",
+        "that is",
+        "that is one",
+        "it is one",
+        "this is one",
+        "one",
+        "place",
+        "that place",
+        "that thing",
+        "is that not",
+        "was not that",
+        "so that is",
+        "what"
+      ]
+    },
+    {
+      "meaning": "storytellers often talk about",
+      "accept": [
+        "storyteller",
+        "storytellers",
+        "story teller",
+        "story tellers",
+        "storytelling",
+        "story telling",
+        "tellers of tales",
+        "tale tellers",
+        "taletellers",
+        "narrator",
+        "narrators",
+        "bard",
+        "bards",
+        "people who tell stories",
+        "person who tells stories",
+        "man who tells stories",
+        "guy who tells stories",
+        "those who tell stories"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "藏剑谷",
+      "pinyin": "Cángjiàn Gǔ",
+      "gloss": "Sword Vault Dale (a place)"
+    },
+    {
+      "hanzi": "不就是…嘛",
+      "pinyin": "bú jiù shì … ma",
+      "gloss": "isn't it just …"
+    },
+    {
+      "hanzi": "说书人",
+      "pinyin": "shuōshūrén",
+      "gloss": "storyteller"
+    },
+    {
+      "hanzi": "常",
+      "pinyin": "cháng",
+      "gloss": "often"
+    },
+    {
+      "hanzi": "说",
+      "pinyin": "shuō",
+      "gloss": "to say, to talk about"
+    },
+    {
+      "hanzi": "那个",
+      "pinyin": "nàge",
+      "gloss": "that one"
+    }
+  ],
+  "hardest": 2
+}

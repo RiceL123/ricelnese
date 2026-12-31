@@ -1,0 +1,123 @@
+{
+  "id": "all-devouring-whale-gopher",
+  "date": "2027-05-25",
+  "language": "zh-CN",
+  "source": {
+    "title": "The All-devouring Whale: Homecoming",
+    "titleZh": "鲲吞天下之掌门归来",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=zVjwoRMrrko",
+    "start": 107,
+    "end": 110.15
+  },
+  "context": "In The All-devouring Whale: Homecoming (2025), Liu Fengmang's team is collecting glowing points in a contest on a wild island when one of them loses what he has just picked up.",
+  "hanzi": "到手的分数被一只地鼠抢走了。",
+  "pinyin": "dàoshǒu de fēnshù bèi yì zhī dìshǔ qiǎng zǒu le.",
+  "translation": "The points we already had just got snatched by a gopher.",
+  "chunks": [
+    {
+      "meaning": "the points we had",
+      "accept": [
+        "point",
+        "points",
+        "score",
+        "scores",
+        "marks",
+        "mark",
+        "grade",
+        "grades",
+        "credit",
+        "credits"
+      ]
+    },
+    {
+      "meaning": "a gopher",
+      "accept": [
+        "gopher",
+        "gophers",
+        "mole",
+        "moles",
+        "hamster",
+        "ground squirrel",
+        "groundhog",
+        "marmot",
+        "rat",
+        "mouse",
+        "rodent",
+        "prairie dog",
+        "suslik",
+        "woodchuck",
+        "squirrel",
+        "vole",
+        "beaver",
+        "mole rat",
+        "field mouse"
+      ]
+    },
+    {
+      "meaning": "snatched them away",
+      "accept": [
+        "snatch",
+        "snatched",
+        "stole",
+        "stolen",
+        "steal",
+        "steals",
+        "took",
+        "taken",
+        "takes",
+        "take",
+        "grabbed",
+        "grab",
+        "robbed",
+        "rob",
+        "swiped",
+        "nabbed",
+        "snagged",
+        "nicked",
+        "ran off",
+        "run off",
+        "runs off",
+        "made off",
+        "pinched",
+        "lost",
+        "got away with",
+        "seized",
+        "ripped off"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "到手",
+      "pinyin": "dàoshǒu",
+      "gloss": "to be in one's hands, already won"
+    },
+    {
+      "hanzi": "分数",
+      "pinyin": "fēnshù",
+      "gloss": "points, score"
+    },
+    {
+      "hanzi": "被",
+      "pinyin": "bèi",
+      "gloss": "by (passive)"
+    },
+    {
+      "hanzi": "只",
+      "pinyin": "zhī",
+      "gloss": "(measure word for animals)"
+    },
+    {
+      "hanzi": "地鼠",
+      "pinyin": "dìshǔ",
+      "gloss": "gopher, ground squirrel"
+    },
+    {
+      "hanzi": "抢走",
+      "pinyin": "qiǎng zǒu",
+      "gloss": "to snatch away"
+    }
+  ],
+  "hardest": 4
+}

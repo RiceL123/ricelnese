@@ -1,0 +1,108 @@
+{
+  "id": "all-devouring-whale-stall",
+  "date": "2027-06-27",
+  "language": "zh-CN",
+  "source": {
+    "title": "The All-devouring Whale: Homecoming",
+    "titleZh": "鲲吞天下之掌门归来",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=8IuDfZljq6o",
+    "start": 28.95,
+    "end": 33.65
+  },
+  "context": "In The All-devouring Whale: Homecoming (2025), a stall owner who sells spirit pets has had enough of Sister Yue, who keeps complaining about his goods to get a lower price.",
+  "hanzi": "大姐，这不是菜市场买菜呀。",
+  "pinyin": "dàjiě, zhè bú shì càishìchǎng mǎi cài ya.",
+  "translation": "Lady, this isn't buying vegetables at the market.",
+  "chunks": [
+    {
+      "meaning": "lady (big sister)",
+      "accept": [
+        "lady",
+        "ladies",
+        "sister",
+        "sis",
+        "miss",
+        "ma'am",
+        "maam",
+        "madam",
+        "madame",
+        "woman",
+        "big sis",
+        "auntie",
+        "aunty",
+        "girl"
+      ]
+    },
+    {
+      "meaning": "this is not",
+      "accept": [
+        "not",
+        "isnt",
+        "arent",
+        "aint",
+        "is not",
+        "are not",
+        "cannot",
+        "never",
+        "do you think this is",
+        "you think this is",
+        "does this look like"
+      ]
+    },
+    {
+      "meaning": "buying vegetables at a food market",
+      "accept": [
+        "vegetable",
+        "vegetables",
+        "veggies",
+        "veggie",
+        "veg",
+        "greens",
+        "produce",
+        "grocery",
+        "groceries",
+        "food market",
+        "food shopping",
+        "wet market",
+        "farmers market",
+        "farmer market",
+        "fresh market",
+        "market shopping",
+        "green market",
+        "supermarket",
+        "vegetable market",
+        "cabbage",
+        "cabbages"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "大姐",
+      "pinyin": "dàjiě",
+      "gloss": "big sister; how you address a woman a bit older"
+    },
+    {
+      "hanzi": "这",
+      "pinyin": "zhè",
+      "gloss": "this"
+    },
+    {
+      "hanzi": "不是",
+      "pinyin": "bú shì",
+      "gloss": "is not"
+    },
+    {
+      "hanzi": "菜市场",
+      "pinyin": "càishìchǎng",
+      "gloss": "food market"
+    },
+    {
+      "hanzi": "买菜",
+      "pinyin": "mǎi cài",
+      "gloss": "to buy vegetables, to shop for food"
+    }
+  ],
+  "hardest": 3
+}

@@ -1,0 +1,112 @@
+{
+  "id": "all-devouring-whale-witness",
+  "date": "2027-04-28",
+  "language": "zh-CN",
+  "source": {
+    "title": "The All-devouring Whale: Homecoming",
+    "titleZh": "鲲吞天下之掌门归来",
+    "kind": "show",
+    "character": "Liu Fengmang",
+    "url": "https://www.youtube.com/watch?v=u8Xx8a0beqo",
+    "start": 138.2,
+    "end": 142.1
+  },
+  "context": "In The All-devouring Whale: Homecoming (2025), some thugs threaten to report Liu Fengmang for keeping a forbidden catfish pet, and he answers with the catfish at his side.",
+  "hanzi": "把你们都吞了，不就没人知道了？",
+  "pinyin": "bǎ nǐmen dōu tūn le, bú jiù méi rén zhīdào le?",
+  "translation": "If it swallows you all up, then nobody will know, right?",
+  "chunks": [
+    {
+      "meaning": "swallow all of you",
+      "accept": [
+        "swallow",
+        "swallows",
+        "swallowed",
+        "swallowing",
+        "devour",
+        "devours",
+        "devoured",
+        "devouring",
+        "eat",
+        "eats",
+        "eaten",
+        "eating",
+        "ate",
+        "gobble",
+        "gobbles",
+        "gobbled",
+        "gulp",
+        "gulped",
+        "gulps",
+        "consume",
+        "consumes",
+        "consumed",
+        "consuming"
+      ]
+    },
+    {
+      "meaning": "you (all)",
+      "accept": [
+        "you",
+        "yall",
+        "all of you",
+        "everyone here"
+      ]
+    },
+    {
+      "meaning": "nobody will know",
+      "accept": [
+        "nobody",
+        "no one",
+        "noone",
+        "not anyone",
+        "not anybody",
+        "none",
+        "no witnesses",
+        "no witness",
+        "never be known",
+        "never know",
+        "not a soul",
+        "no body"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "把",
+      "pinyin": "bǎ",
+      "gloss": "(puts the object before the verb)"
+    },
+    {
+      "hanzi": "你们",
+      "pinyin": "nǐmen",
+      "gloss": "you (plural)"
+    },
+    {
+      "hanzi": "都",
+      "pinyin": "dōu",
+      "gloss": "all"
+    },
+    {
+      "hanzi": "吞",
+      "pinyin": "tūn",
+      "gloss": "to swallow, to devour"
+    },
+    {
+      "hanzi": "不就…了",
+      "pinyin": "bú jiù … le",
+      "gloss": "then won't it just be…?"
+    },
+    {
+      "hanzi": "没人",
+      "pinyin": "méi rén",
+      "gloss": "nobody"
+    },
+    {
+      "hanzi": "知道",
+      "pinyin": "zhīdào",
+      "gloss": "to know"
+    }
+  ],
+  "hardest": 3
+}

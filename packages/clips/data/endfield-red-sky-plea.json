@@ -1,0 +1,105 @@
+{
+  "id": "endfield-red-sky-plea",
+  "date": "2027-04-11",
+  "language": "zh-CN",
+  "source": {
+    "title": "Arknights: Endfield",
+    "titleZh": "明日方舟：终末地",
+    "kind": "game",
+    "url": "https://www.youtube.com/watch?v=BGYhnsrXhv4",
+    "start": 104.55,
+    "end": 107.3
+  },
+  "context": "In the snowy Arknights: Endfield version trailer 雪淞幽梦 (2026), a voice calls out to Amma for help as a light crosses a dark red sky.",
+  "hanzi": "请你带我们离开这场噩梦！",
+  "pinyin": "qǐng nǐ dài wǒmen líkāi zhè chǎng èmèng!",
+  "translation": "Please lead us out of this nightmare!",
+  "chunks": [
+    {
+      "meaning": "please take us",
+      "accept": [
+        "take us",
+        "lead us",
+        "bring us",
+        "get us",
+        "guide us",
+        "help us",
+        "carry us",
+        "free us",
+        "save us",
+        "rescue us",
+        "show us",
+        "let us",
+        "pull us",
+        "deliver us",
+        "release us",
+        "escort us",
+        "walk us",
+        "us out",
+        "us away"
+      ]
+    },
+    {
+      "meaning": "away from, out of",
+      "accept": [
+        "out",
+        "away",
+        "leave",
+        "leaving",
+        "escape",
+        "escaping",
+        "from",
+        "free",
+        "exit",
+        "flee"
+      ]
+    },
+    {
+      "meaning": "this nightmare",
+      "accept": [
+        "nightmare",
+        "nightmares",
+        "bad dream",
+        "bad dreams",
+        "evil dream",
+        "terrible dream",
+        "horrible dream",
+        "awful dream",
+        "scary dream"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "请",
+      "pinyin": "qǐng",
+      "gloss": "please"
+    },
+    {
+      "hanzi": "带",
+      "pinyin": "dài",
+      "gloss": "to lead, to take along"
+    },
+    {
+      "hanzi": "我们",
+      "pinyin": "wǒmen",
+      "gloss": "us, we"
+    },
+    {
+      "hanzi": "离开",
+      "pinyin": "líkāi",
+      "gloss": "to leave"
+    },
+    {
+      "hanzi": "这场",
+      "pinyin": "zhè chǎng",
+      "gloss": "this (for dreams, shows, events)"
+    },
+    {
+      "hanzi": "噩梦",
+      "pinyin": "èmèng",
+      "gloss": "nightmare"
+    }
+  ],
+  "hardest": 5
+}

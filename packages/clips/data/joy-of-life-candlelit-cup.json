@@ -1,0 +1,116 @@
+{
+  "id": "joy-of-life-candlelit-cup",
+  "date": "2027-06-01",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "Lin Wan'er",
+    "url": "https://www.youtube.com/watch?v=rxs8HFtDEk0",
+    "start": 169.2,
+    "end": 172.82
+  },
+  "context": "In Joy of Life (2019), Lin Wan'er has just emptied a small cup that Fan Xian secretly brought to her room at night.",
+  "hanzi": "这是我有生以来喝过最甜的药。",
+  "pinyin": "zhè shì wǒ yǒushēng yǐlái hēguo zuì tián de yào.",
+  "translation": "This is the sweetest medicine I've ever had in my life.",
+  "chunks": [
+    {
+      "meaning": "sweetest",
+      "accept": [
+        "sweetest",
+        "most sweet",
+        "sweeter than any",
+        "sweeter than all",
+        "sweeter than every",
+        "never had such sweet",
+        "never tasted such sweet",
+        "never drunk such sweet",
+        "never had sweeter",
+        "never tasted sweeter",
+        "never drunk sweeter",
+        "never drank sweeter",
+        "medicine this sweet",
+        "medicine so sweet",
+        "medicine that sweet",
+        "medicine as sweet",
+        "such sweet medicine",
+        "anything this sweet",
+        "drug this sweet",
+        "sweeter medicine"
+      ]
+    },
+    {
+      "meaning": "medicine",
+      "accept": [
+        "medicine",
+        "medicines",
+        "medication",
+        "remedy",
+        "tonic",
+        "drug",
+        "potion",
+        "herbal drink",
+        "herbal brew"
+      ]
+    },
+    {
+      "meaning": "of my whole life",
+      "accept": [
+        "ever",
+        "in my life",
+        "in my whole life",
+        "in my entire life",
+        "in all my life",
+        "my whole life",
+        "my entire life",
+        "all my life",
+        "of my life",
+        "since i was born",
+        "since birth",
+        "never",
+        "in my lifetime",
+        "so far in life"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "这",
+      "pinyin": "zhè",
+      "gloss": "this"
+    },
+    {
+      "hanzi": "有生以来",
+      "pinyin": "yǒushēng yǐlái",
+      "gloss": "ever since I was born, in my whole life"
+    },
+    {
+      "hanzi": "喝",
+      "pinyin": "hē",
+      "gloss": "to drink"
+    },
+    {
+      "hanzi": "过",
+      "pinyin": "guo",
+      "gloss": "(have done before)"
+    },
+    {
+      "hanzi": "最",
+      "pinyin": "zuì",
+      "gloss": "most"
+    },
+    {
+      "hanzi": "甜",
+      "pinyin": "tián",
+      "gloss": "sweet"
+    },
+    {
+      "hanzi": "药",
+      "pinyin": "yào",
+      "gloss": "medicine"
+    }
+  ],
+  "hardest": 1
+}

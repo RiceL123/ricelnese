@@ -1,0 +1,128 @@
+{
+  "id": "all-devouring-whale-treasury",
+  "date": "2027-05-07",
+  "language": "zh-CN",
+  "source": {
+    "title": "The All-devouring Whale: Homecoming",
+    "titleZh": "鲲吞天下之掌门归来",
+    "kind": "show",
+    "character": "Liu Fengmang",
+    "url": "https://www.youtube.com/watch?v=l2cWd5RGzGc",
+    "start": 119.05,
+    "end": 123.1
+  },
+  "context": "In The All-devouring Whale: Homecoming (2025), Liu Fengmang is hiding in a dark treasure house at night while an enemy hunts him, but it has gone strangely quiet.",
+  "hanzi": "可恶，人呢？怎么没追过来？",
+  "pinyin": "kěwù, rén ne? zěnme méi zhuī guòlái?",
+  "translation": "Damn, where is he? Why didn't he come after me?",
+  "chunks": [
+    {
+      "meaning": "where is he?",
+      "accept": [
+        "where is",
+        "wheres",
+        "where did",
+        "whered",
+        "where are",
+        "where has",
+        "where he",
+        "where they",
+        "where the",
+        "where do",
+        "whereabouts",
+        "where am",
+        "where",
+        "vanished",
+        "disappeared",
+        "he gone",
+        "gone to",
+        "they gone"
+      ]
+    },
+    {
+      "meaning": "why not",
+      "accept": [
+        "why",
+        "how come",
+        "what for",
+        "not",
+        "is not",
+        "didnt",
+        "did not",
+        "hasnt",
+        "has not",
+        "havent",
+        "have not",
+        "isnt",
+        "arent",
+        "wasnt",
+        "are not",
+        "no one",
+        "nobody"
+      ]
+    },
+    {
+      "meaning": "come after me",
+      "accept": [
+        "chase",
+        "chased",
+        "chasing",
+        "come after",
+        "came after",
+        "coming after",
+        "follow",
+        "followed",
+        "following",
+        "pursue",
+        "pursued",
+        "pursuing",
+        "catch up",
+        "caught up",
+        "run after",
+        "ran after",
+        "running after",
+        "go after",
+        "going after",
+        "gone after",
+        "after me",
+        "come over",
+        "come here",
+        "hunting me",
+        "on my tail"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "可恶",
+      "pinyin": "kěwù",
+      "gloss": "damn! (literally: hateful)"
+    },
+    {
+      "hanzi": "人呢",
+      "pinyin": "rén ne",
+      "gloss": "where is he? (literally: and the person?)"
+    },
+    {
+      "hanzi": "怎么",
+      "pinyin": "zěnme",
+      "gloss": "how come, why"
+    },
+    {
+      "hanzi": "没",
+      "pinyin": "méi",
+      "gloss": "did not"
+    },
+    {
+      "hanzi": "追",
+      "pinyin": "zhuī",
+      "gloss": "to chase"
+    },
+    {
+      "hanzi": "过来",
+      "pinyin": "guòlái",
+      "gloss": "over here, towards me"
+    }
+  ],
+  "hardest": 0
+}

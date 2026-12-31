@@ -1,0 +1,127 @@
+{
+  "id": "all-devouring-whale-cliff-taunt",
+  "date": "2027-07-08",
+  "language": "zh-CN",
+  "source": {
+    "title": "The All-devouring Whale: Homecoming",
+    "titleZh": "鲲吞天下之掌门归来",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=HML3ope3DmI",
+    "start": 147.7,
+    "end": 152.1
+  },
+  "context": "In The All-devouring Whale: Homecoming (2025), a grey-haired villain mocks an old sect leader after one of her young men has run away from him.",
+  "hanzi": "老太婆，你的弟子怎么是个怂包啊？",
+  "pinyin": "lǎotàipó, nǐ de dìzǐ zěnme shì ge sǒngbāo a?",
+  "translation": "Hey, old woman, how come your disciple is such a wuss?",
+  "chunks": [
+    {
+      "meaning": "old woman",
+      "accept": [
+        "old woman",
+        "old lady",
+        "old hag",
+        "old bag",
+        "old women",
+        "old ladies",
+        "granny",
+        "grandma",
+        "grandmother",
+        "hag",
+        "crone",
+        "old bat",
+        "old witch",
+        "old one",
+        "old biddy",
+        "elderly",
+        "old dame",
+        "nana"
+      ]
+    },
+    {
+      "meaning": "your disciple",
+      "accept": [
+        "disciple",
+        "disciples",
+        "student",
+        "students",
+        "pupil",
+        "pupils",
+        "apprentice",
+        "apprentices",
+        "follower",
+        "followers",
+        "trainee",
+        "protege",
+        "acolyte",
+        "underling"
+      ]
+    },
+    {
+      "meaning": "is a coward",
+      "accept": [
+        "coward",
+        "cowards",
+        "cowardly",
+        "wuss",
+        "wusses",
+        "wussy",
+        "wimp",
+        "wimps",
+        "wimpy",
+        "chicken",
+        "chickens",
+        "scaredy cat",
+        "scaredy cats",
+        "pushover",
+        "sissy",
+        "pussy",
+        "weakling",
+        "weaklings",
+        "spineless",
+        "gutless",
+        "crybaby",
+        "loser",
+        "timid",
+        "scared",
+        "no guts",
+        "softie",
+        "yellow",
+        "fraidy cat",
+        "weak",
+        "afraid",
+        "useless",
+        "pansy",
+        "pathetic"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "老太婆",
+      "pinyin": "lǎotàipó",
+      "gloss": "old woman (rude)"
+    },
+    {
+      "hanzi": "你的",
+      "pinyin": "nǐ de",
+      "gloss": "your"
+    },
+    {
+      "hanzi": "弟子",
+      "pinyin": "dìzǐ",
+      "gloss": "disciple, student of a master"
+    },
+    {
+      "hanzi": "怎么",
+      "pinyin": "zěnme",
+      "gloss": "how come"
+    },
+    {
+      "hanzi": "怂包",
+      "pinyin": "sǒngbāo",
+      "gloss": "coward, wuss (slang)"
+    }
+  ],
+  "hardest": 4
+}

@@ -1,0 +1,133 @@
+{
+  "id": "endfield-starlit-rider",
+  "date": "2027-06-06",
+  "language": "zh-CN",
+  "source": {
+    "title": "Arknights: Endfield",
+    "titleZh": "明日方舟：终末地",
+    "kind": "game",
+    "character": "Argent Flow",
+    "url": "https://www.youtube.com/watch?v=e4LxJVzGUyg",
+    "start": 184.3,
+    "end": 188.95
+  },
+  "context": "At the end of his story film for Arknights: Endfield (2026), Argent Flow stands beside his horse on a starlit lake.",
+  "hanzi": "出发吧，老伙计。赴约的时候到了。",
+  "pinyin": "chūfā ba, lǎo huǒji. fùyuē de shíhou dào le.",
+  "translation": "Let's set off, old friend. It's time to keep our appointment.",
+  "chunks": [
+    {
+      "meaning": "let's set off",
+      "accept": [
+        "let us go",
+        "let us set off",
+        "let us set out",
+        "let us head out",
+        "let us get going",
+        "let us move",
+        "let us depart",
+        "let us leave",
+        "let us ride",
+        "let us start",
+        "let us head off",
+        "let us be off",
+        "let us hit road",
+        "let us begin",
+        "lets go",
+        "set off",
+        "set out",
+        "head out",
+        "depart",
+        "move out",
+        "get going",
+        "time to go",
+        "we go",
+        "off we go",
+        "come on",
+        "ride out",
+        "go"
+      ]
+    },
+    {
+      "meaning": "old friend",
+      "accept": [
+        "old friend",
+        "old pal",
+        "old buddy",
+        "old partner",
+        "old fellow",
+        "old mate",
+        "old chap",
+        "old companion",
+        "old boy",
+        "old man",
+        "old comrade",
+        "old guy",
+        "buddy",
+        "partner",
+        "pal",
+        "friend",
+        "mate"
+      ]
+    },
+    {
+      "meaning": "time for the appointment",
+      "accept": [
+        "appointment",
+        "meeting",
+        "promise",
+        "engagement",
+        "date",
+        "rendezvous",
+        "to meet",
+        "keep our word",
+        "keep my word",
+        "agreed time",
+        "agreement",
+        "see them",
+        "see him",
+        "see her",
+        "tryst",
+        "meet up",
+        "commitment",
+        "meet them",
+        "meet him",
+        "meet her",
+        "meet someone"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "出发",
+      "pinyin": "chūfā",
+      "gloss": "to set off"
+    },
+    {
+      "hanzi": "吧",
+      "pinyin": "ba",
+      "gloss": "let's …"
+    },
+    {
+      "hanzi": "老伙计",
+      "pinyin": "lǎo huǒji",
+      "gloss": "old pal, old partner"
+    },
+    {
+      "hanzi": "赴约",
+      "pinyin": "fùyuē",
+      "gloss": "to go to an agreed meeting"
+    },
+    {
+      "hanzi": "时候",
+      "pinyin": "shíhou",
+      "gloss": "time, moment"
+    },
+    {
+      "hanzi": "到了",
+      "pinyin": "dào le",
+      "gloss": "has arrived, has come"
+    }
+  ],
+  "hardest": 3
+}

@@ -1,0 +1,162 @@
+{
+  "id": "endfield-talking-light-bulb",
+  "date": "2027-03-12",
+  "language": "zh-CN",
+  "source": {
+    "title": "Arknights: Endfield",
+    "titleZh": "明日方舟：终末地",
+    "kind": "game",
+    "character": "Liino",
+    "url": "https://www.youtube.com/watch?v=7_4Jeg8Eh7s",
+    "start": 89.6,
+    "end": 94.93
+  },
+  "context": "In her story film for Arknights: Endfield (2026), the idol Liino turns to a companion who has a light bulb for a head.",
+  "hanzi": "诺拉女士，要是出了纰漏，你愿意承担后果，对吧？",
+  "pinyin": "Nuòlā nǚshì, yàoshi chū le pīlòu, nǐ yuànyì chéngdān hòuguǒ, duì ba?",
+  "translation": "Ms. Nora, if something goes wrong, you're willing to take the consequences, right?",
+  "chunks": [
+    {
+      "meaning": "if something goes wrong",
+      "accept": [
+        "goes wrong",
+        "go wrong",
+        "went wrong",
+        "gone wrong",
+        "going wrong",
+        "mistake",
+        "mistakes",
+        "slip up",
+        "slip ups",
+        "slips up",
+        "error",
+        "errors",
+        "problem",
+        "problems",
+        "issue",
+        "issues",
+        "trouble",
+        "mess up",
+        "messes up",
+        "messed up",
+        "screw up",
+        "screws up",
+        "mishap",
+        "mishaps",
+        "blunder",
+        "oversight",
+        "careless",
+        "flaw",
+        "flaws",
+        "leak",
+        "fails",
+        "accident",
+        "something happens",
+        "anything happens",
+        "loophole",
+        "hiccup",
+        "backfires"
+      ]
+    },
+    {
+      "meaning": "you are willing to",
+      "accept": [
+        "willing",
+        "you will",
+        "you would",
+        "ready to",
+        "prepared to",
+        "happy to",
+        "glad to",
+        "you are going to",
+        "agree to",
+        "you want to",
+        "you do not mind",
+        "you can",
+        "be ok with",
+        "okay with",
+        "you take",
+        "you bear",
+        "you accept",
+        "you are fine",
+        "you are taking",
+        "would you",
+        "will you",
+        "are you",
+        "you be",
+        "take blame",
+        "take fall",
+        "face consequences"
+      ]
+    },
+    {
+      "meaning": "take the consequences",
+      "accept": [
+        "consequence",
+        "consequences",
+        "responsibility",
+        "responsible",
+        "take blame",
+        "take fall",
+        "blame",
+        "accountable",
+        "accountability",
+        "liable",
+        "aftermath",
+        "results",
+        "outcome",
+        "repercussions",
+        "take heat",
+        "pay for it",
+        "pay price",
+        "face music",
+        "own it",
+        "deal with fallout",
+        "fallout"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "女士",
+      "pinyin": "nǚshì",
+      "gloss": "Ms., madam"
+    },
+    {
+      "hanzi": "要是",
+      "pinyin": "yàoshi",
+      "gloss": "if"
+    },
+    {
+      "hanzi": "出",
+      "pinyin": "chū",
+      "gloss": "to come up, to happen"
+    },
+    {
+      "hanzi": "纰漏",
+      "pinyin": "pīlòu",
+      "gloss": "careless mistake, slip-up"
+    },
+    {
+      "hanzi": "愿意",
+      "pinyin": "yuànyì",
+      "gloss": "to be willing"
+    },
+    {
+      "hanzi": "承担",
+      "pinyin": "chéngdān",
+      "gloss": "to bear, to take on"
+    },
+    {
+      "hanzi": "后果",
+      "pinyin": "hòuguǒ",
+      "gloss": "consequences"
+    },
+    {
+      "hanzi": "对吧",
+      "pinyin": "duì ba",
+      "gloss": "right?"
+    }
+  ],
+  "hardest": 3
+}

@@ -1,0 +1,121 @@
+{
+  "id": "scissor-seven-hanging-cell",
+  "date": "2027-02-01",
+  "language": "zh-CN",
+  "source": {
+    "title": "Scissor Seven",
+    "titleZh": "刺客伍六七",
+    "kind": "show",
+    "character": "Seven",
+    "url": "https://www.youtube.com/watch?v=otvtjcGJHPA",
+    "start": 0.45,
+    "end": 3.45
+  },
+  "context": "In a trailer for episode 8 of Scissor Seven season 5 (2024), Seven hangs by his hands from a rope in a dungeon and explains himself.",
+  "hanzi": "我只是想见一下梅花十三。",
+  "pinyin": "wǒ zhǐshì xiǎng jiàn yīxià méihuā shísān.",
+  "translation": "I just want to see Thirteen.",
+  "chunks": [
+    {
+      "meaning": "I just want to",
+      "accept": [
+        "i just want",
+        "i just wanted",
+        "i only want",
+        "i only wanted",
+        "i simply want",
+        "i simply wanted",
+        "i merely want",
+        "i merely wanted",
+        "all i want",
+        "all i wanted",
+        "all i am asking",
+        "only thing i want",
+        "only thing i wanted",
+        "just want to",
+        "only want to",
+        "just wanted to",
+        "only wanted to",
+        "i would just like",
+        "i just wish",
+        "i only wish",
+        "i am just hoping",
+        "i was just hoping",
+        "i just hope",
+        "i am just trying",
+        "i was just trying",
+        "i am only trying",
+        "just wanna",
+        "only wanna",
+        "just looking to",
+        "i'd just like",
+        "i'd only like",
+        "just like to",
+        "only came to",
+        "just came to",
+        "only here to",
+        "just here to"
+      ]
+    },
+    {
+      "meaning": "see or meet",
+      "accept": [
+        "see",
+        "seeing",
+        "meet",
+        "meeting",
+        "visit",
+        "meet up",
+        "meet with",
+        "get to see",
+        "look at"
+      ]
+    },
+    {
+      "meaning": "Thirteen (a name)",
+      "accept": [
+        "thirteen",
+        "13",
+        "shisan",
+        "shi san",
+        "plum blossom",
+        "plum flower",
+        "meihua",
+        "mei hua"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I, me"
+    },
+    {
+      "hanzi": "只是",
+      "pinyin": "zhǐshì",
+      "gloss": "just, only"
+    },
+    {
+      "hanzi": "想",
+      "pinyin": "xiǎng",
+      "gloss": "to want to"
+    },
+    {
+      "hanzi": "见",
+      "pinyin": "jiàn",
+      "gloss": "to see, to meet"
+    },
+    {
+      "hanzi": "一下",
+      "pinyin": "yīxià",
+      "gloss": "briefly, for a moment (softens the verb)"
+    },
+    {
+      "hanzi": "梅花十三",
+      "pinyin": "méihuā shísān",
+      "gloss": "Thirteen, a character's name; literally 'plum blossom thirteen'"
+    }
+  ],
+  "hardest": 5
+}

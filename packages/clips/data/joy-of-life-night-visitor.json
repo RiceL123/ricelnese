@@ -1,0 +1,151 @@
+{
+  "id": "joy-of-life-night-visitor",
+  "date": "2027-01-29",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "Fan Xian",
+    "url": "https://www.youtube.com/watch?v=fnYYFdTF7G0",
+    "start": 171.12,
+    "end": 173.48
+  },
+  "context": "In Joy of Life (2019), young Fan Xian has knocked out a stranger in the dark, and Wu Zhu now tells him who the man is.",
+  "hanzi": "自己人为什么长这么猥琐？",
+  "pinyin": "zìjǐ rén wèishénme zhǎng zhème wěisuǒ?",
+  "translation": "If he's one of us, why does he look so sleazy?",
+  "chunks": [
+    {
+      "meaning": "one of our own people",
+      "accept": [
+        "one of us",
+        "one of our",
+        "one of ours",
+        "on our side",
+        "on our team",
+        "our own",
+        "our people",
+        "our guy",
+        "our man",
+        "own people",
+        "own side",
+        "own person",
+        "own guy",
+        "own man",
+        "ally",
+        "allies",
+        "friend",
+        "friendly",
+        "with us",
+        "same side",
+        "same team",
+        "insider",
+        "part of us",
+        "part of our",
+        "he is ours",
+        "working for us",
+        "not enemy"
+      ]
+    },
+    {
+      "meaning": "why",
+      "accept": [
+        "why",
+        "why is",
+        "whys",
+        "why s",
+        "how come",
+        "how can",
+        "how is it",
+        "how could",
+        "what is with",
+        "what is up with",
+        "for what reason",
+        "what for"
+      ]
+    },
+    {
+      "meaning": "looks so shady",
+      "accept": [
+        "creepy",
+        "creep",
+        "sleazy",
+        "sleaze",
+        "sleazebag",
+        "shady",
+        "sketchy",
+        "seedy",
+        "wretched",
+        "vulgar",
+        "nasty",
+        "dodgy",
+        "suspicious",
+        "pervert",
+        "perverted",
+        "pervy",
+        "lewd",
+        "obscene",
+        "gross",
+        "ugly",
+        "unsavory",
+        "unsavoury",
+        "sordid",
+        "despicable",
+        "slimy",
+        "disgusting",
+        "vile",
+        "repulsive",
+        "skeevy",
+        "scuzzy",
+        "dirty looking",
+        "indecent",
+        "weaselly",
+        "weasely",
+        "crook",
+        "crooked",
+        "villain",
+        "sinister",
+        "untrustworthy",
+        "like bad guy",
+        "shifty",
+        "sus",
+        "trashy",
+        "slimeball",
+        "weirdo",
+        "weird",
+        "lecherous",
+        "scummy",
+        "skanky"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "自己人",
+      "pinyin": "zìjǐ rén",
+      "gloss": "one of us, someone on our own side"
+    },
+    {
+      "hanzi": "为什么",
+      "pinyin": "wèishénme",
+      "gloss": "why"
+    },
+    {
+      "hanzi": "长",
+      "pinyin": "zhǎng",
+      "gloss": "to grow, to look (a certain way)"
+    },
+    {
+      "hanzi": "这么",
+      "pinyin": "zhème",
+      "gloss": "so, this"
+    },
+    {
+      "hanzi": "猥琐",
+      "pinyin": "wěisuǒ",
+      "gloss": "sleazy, creepy-looking"
+    }
+  ],
+  "hardest": 4
+}

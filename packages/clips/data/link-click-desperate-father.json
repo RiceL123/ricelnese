@@ -1,0 +1,95 @@
+{
+  "id": "link-click-desperate-father",
+  "date": "2027-01-30",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=RLcRAjGILU8",
+    "start": 517.2,
+    "end": 520.3
+  },
+  "context": "In Link Click (2021), a policeman tries to pull a desperate father up from the floor of the photo studio, which he hopes will help him.",
+  "hanzi": "你把地跪穿了，他们也变不出什么戏法啊。",
+  "pinyin": "nǐ bǎ dì guì chuān le, tāmen yě biàn bù chū shénme xìfǎ a.",
+  "translation": "Even if you kneel a hole through the floor, they can't conjure up any magic trick.",
+  "chunks": [
+    {
+      "meaning": "you kneel through the floor",
+      "accept": [
+        "kneel",
+        "kneeling",
+        "knelt",
+        "kneeled",
+        "knees",
+        "knee"
+      ]
+    },
+    {
+      "meaning": "they can't do any magic",
+      "accept": [
+        "magic",
+        "trick",
+        "tricks",
+        "miracle",
+        "miracles",
+        "conjure",
+        "magical",
+        "magically",
+        "magician",
+        "magicians",
+        "out of a hat",
+        "out of hat",
+        "out of thin air",
+        "out of nowhere",
+        "spell",
+        "spells",
+        "wizardry"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "把",
+      "pinyin": "bǎ",
+      "gloss": "(puts the object before the verb)"
+    },
+    {
+      "hanzi": "地",
+      "pinyin": "dì",
+      "gloss": "the floor, the ground"
+    },
+    {
+      "hanzi": "跪",
+      "pinyin": "guì",
+      "gloss": "to kneel"
+    },
+    {
+      "hanzi": "穿",
+      "pinyin": "chuān",
+      "gloss": "through (after a verb)"
+    },
+    {
+      "hanzi": "他们",
+      "pinyin": "tāmen",
+      "gloss": "they"
+    },
+    {
+      "hanzi": "变不出",
+      "pinyin": "biàn bù chū",
+      "gloss": "unable to conjure up"
+    },
+    {
+      "hanzi": "什么",
+      "pinyin": "shénme",
+      "gloss": "any, what"
+    },
+    {
+      "hanzi": "戏法",
+      "pinyin": "xìfǎ",
+      "gloss": "magic trick"
+    }
+  ],
+  "hardest": 7
+}

@@ -1,0 +1,147 @@
+{
+  "id": "endfield-tangtang-just-wait",
+  "date": "2027-05-08",
+  "language": "zh-CN",
+  "source": {
+    "title": "Arknights: Endfield",
+    "titleZh": "明日方舟：终末地",
+    "kind": "game",
+    "character": "Tangtang",
+    "url": "https://www.youtube.com/watch?v=4VPix3I4P64",
+    "start": 163.88,
+    "end": 167.15
+  },
+  "context": "In her story film for Arknights: Endfield (2026), Tangtang has just been laughed at for the heroic tale she wrote about herself.",
+  "hanzi": "姑奶奶马上就把它变成真的！给我等着！",
+  "pinyin": "gūnǎinai mǎshàng jiù bǎ tā biànchéng zhēn de! gěi wǒ děngzhe!",
+  "translation": "I'll make it come true right away! Just you wait!",
+  "chunks": [
+    {
+      "meaning": "right away",
+      "accept": [
+        "right away",
+        "right now",
+        "soon",
+        "at once",
+        "immediately",
+        "in no time",
+        "in a moment",
+        "in a minute",
+        "in a second",
+        "about to",
+        "straight away",
+        "shortly",
+        "any moment",
+        "any minute",
+        "instantly",
+        "this instant",
+        "quickly",
+        "going to",
+        "gonna",
+        "now",
+        "will"
+      ]
+    },
+    {
+      "meaning": "make it real",
+      "accept": [
+        "make it real",
+        "make it true",
+        "make it come true",
+        "make this real",
+        "make this true",
+        "make this come true",
+        "make that real",
+        "make that true",
+        "make that come true",
+        "make them real",
+        "make them true",
+        "make them come true",
+        "turn it into reality",
+        "turn it into truth",
+        "turn it into something real",
+        "turn it real",
+        "turn it true",
+        "turn this into reality",
+        "turn that into reality",
+        "turn it into real",
+        "make it a reality",
+        "make it reality",
+        "make it happen",
+        "making it real",
+        "making it true",
+        "making it come true",
+        "become real",
+        "become true",
+        "becomes real",
+        "becomes true",
+        "come true",
+        "comes true",
+        "it real",
+        "it true",
+        "into reality",
+        "into truth",
+        "into real thing",
+        "change it to real",
+        "change it to true"
+      ]
+    },
+    {
+      "meaning": "just you wait",
+      "accept": [
+        "wait",
+        "just wait",
+        "you wait",
+        "wait for me",
+        "wait for it",
+        "waiting",
+        "watch me",
+        "just watch",
+        "you will see"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "姑奶奶",
+      "pinyin": "gūnǎinai",
+      "gloss": "great-aunt; cheeky way for a woman to say \"I\""
+    },
+    {
+      "hanzi": "马上",
+      "pinyin": "mǎshàng",
+      "gloss": "right away"
+    },
+    {
+      "hanzi": "把",
+      "pinyin": "bǎ",
+      "gloss": "puts the object before the verb"
+    },
+    {
+      "hanzi": "它",
+      "pinyin": "tā",
+      "gloss": "it"
+    },
+    {
+      "hanzi": "变成",
+      "pinyin": "biànchéng",
+      "gloss": "to turn into"
+    },
+    {
+      "hanzi": "真的",
+      "pinyin": "zhēn de",
+      "gloss": "real, true"
+    },
+    {
+      "hanzi": "给我",
+      "pinyin": "gěi wǒ",
+      "gloss": "(in commands) do it, I'm telling you"
+    },
+    {
+      "hanzi": "等着",
+      "pinyin": "děngzhe",
+      "gloss": "to be waiting"
+    }
+  ],
+  "hardest": 0
+}

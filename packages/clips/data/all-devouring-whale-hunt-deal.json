@@ -1,0 +1,145 @@
+{
+  "id": "all-devouring-whale-hunt-deal",
+  "date": "2027-03-19",
+  "language": "zh-CN",
+  "source": {
+    "title": "The All-devouring Whale: Homecoming",
+    "titleZh": "鲲吞天下之掌门归来",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=qsimb75p0kM",
+    "start": 5.45,
+    "end": 9.25
+  },
+  "context": "In The All-devouring Whale: Homecoming (2025), a white-haired rival sets the terms for Liu Fengmang's group as they all hunt the same wild beast at night.",
+  "hanzi": "说好了，谁先抓到就是谁的，你们可别来阴的。",
+  "pinyin": "shuō hǎo le, shéi xiān zhuā dào jiù shì shéi de, nǐmen kě bié lái yīn de.",
+  "translation": "Deal: whoever catches it first gets to keep it, and don't you play dirty.",
+  "chunks": [
+    {
+      "meaning": "whoever catches it first",
+      "accept": [
+        "whoever",
+        "who catches",
+        "who gets",
+        "who grabs",
+        "who captures",
+        "who ever",
+        "first one",
+        "first person",
+        "first to",
+        "the first",
+        "first come",
+        "first get",
+        "finders keepers",
+        "catches first",
+        "one who",
+        "anyone who",
+        "person who",
+        "first"
+      ]
+    },
+    {
+      "meaning": "it is theirs",
+      "accept": [
+        "keep",
+        "keeps",
+        "keepers",
+        "gets it",
+        "get it",
+        "gets to",
+        "theirs",
+        "his",
+        "owns",
+        "own",
+        "owner",
+        "belongs",
+        "belong",
+        "has it",
+        "takes it",
+        "wins",
+        "win",
+        "first served",
+        "gets him",
+        "gets her",
+        "possession",
+        "claims it",
+        "claim it",
+        "can have",
+        "will have"
+      ]
+    },
+    {
+      "meaning": "don't play dirty",
+      "accept": [
+        "dirty",
+        "trick",
+        "tricks",
+        "trickery",
+        "tricky",
+        "cheat",
+        "cheating",
+        "cheats",
+        "sneaky",
+        "underhanded",
+        "underhand",
+        "foul",
+        "shady",
+        "play fair",
+        "be fair",
+        "fair and square",
+        "fair play",
+        "funny business",
+        "sly",
+        "cunning",
+        "sneak",
+        "sabotage",
+        "backstab",
+        "backstabbing",
+        "stab",
+        "insidious",
+        "sinister",
+        "shenanigans",
+        "unfair",
+        "nasty",
+        "scheme",
+        "schemes",
+        "scheming",
+        "fight fair",
+        "dishonest"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "说好了",
+      "pinyin": "shuō hǎo le",
+      "gloss": "it's agreed, deal"
+    },
+    {
+      "hanzi": "谁…谁…",
+      "pinyin": "shéi … shéi …",
+      "gloss": "whoever …, that person …"
+    },
+    {
+      "hanzi": "先",
+      "pinyin": "xiān",
+      "gloss": "first"
+    },
+    {
+      "hanzi": "抓到",
+      "pinyin": "zhuā dào",
+      "gloss": "to catch"
+    },
+    {
+      "hanzi": "可别",
+      "pinyin": "kě bié",
+      "gloss": "you'd better not"
+    },
+    {
+      "hanzi": "来阴的",
+      "pinyin": "lái yīn de",
+      "gloss": "to play dirty, to use sneaky tricks"
+    }
+  ],
+  "hardest": 5
+}

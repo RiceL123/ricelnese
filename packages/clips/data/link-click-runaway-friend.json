@@ -1,0 +1,114 @@
+{
+  "id": "link-click-runaway-friend",
+  "date": "2027-05-29",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "character": "Qiao Ling",
+    "url": "https://www.youtube.com/watch?v=uHEaeSwblG0",
+    "start": 1500.1,
+    "end": 1503.95
+  },
+  "context": "In Link Click season 3 (2026), Qiao Ling complains to a visitor about Cheng Xiaoshi, whom she had tried hard to keep at home.",
+  "hanzi": "他倒好，偷偷买了机票就跟陆光飞走了！",
+  "pinyin": "tā dào hǎo, tōutōu mǎi le jīpiào jiù gēn Lù Guāng fēi zǒu le!",
+  "translation": "And what does he do? He secretly buys plane tickets and flies off with Lu Guang!",
+  "chunks": [
+    {
+      "meaning": "secretly",
+      "accept": [
+        "secret",
+        "secretly",
+        "sneakily",
+        "sneaked",
+        "snuck",
+        "sneaks",
+        "sneak",
+        "sneaking",
+        "quietly",
+        "behind my back",
+        "behind our backs",
+        "on sly",
+        "without telling",
+        "without letting",
+        "stealthily",
+        "covertly",
+        "furtively",
+        "not tell me",
+        "not telling",
+        "not even tell"
+      ]
+    },
+    {
+      "meaning": "bought a plane ticket",
+      "accept": [
+        "ticket",
+        "tickets",
+        "flight",
+        "flights",
+        "airfare",
+        "plane",
+        "airplane"
+      ]
+    },
+    {
+      "meaning": "flew off with Lu Guang",
+      "accept": [
+        "with lu guang",
+        "with luguang",
+        "with lu",
+        "lu guang and",
+        "and lu guang",
+        "with him",
+        "together",
+        "took lu guang",
+        "lu guang along"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "他倒好",
+      "pinyin": "tā dào hǎo",
+      "gloss": "and look at him! (sarcastic)"
+    },
+    {
+      "hanzi": "偷偷",
+      "pinyin": "tōutōu",
+      "gloss": "secretly, on the sly"
+    },
+    {
+      "hanzi": "买",
+      "pinyin": "mǎi",
+      "gloss": "to buy"
+    },
+    {
+      "hanzi": "机票",
+      "pinyin": "jīpiào",
+      "gloss": "plane ticket"
+    },
+    {
+      "hanzi": "就",
+      "pinyin": "jiù",
+      "gloss": "then, right away"
+    },
+    {
+      "hanzi": "跟",
+      "pinyin": "gēn",
+      "gloss": "with"
+    },
+    {
+      "hanzi": "陆光",
+      "pinyin": "Lù Guāng",
+      "gloss": "Lu Guang (a name)"
+    },
+    {
+      "hanzi": "飞走",
+      "pinyin": "fēi zǒu",
+      "gloss": "to fly away"
+    }
+  ],
+  "hardest": 0
+}

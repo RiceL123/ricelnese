@@ -1,0 +1,113 @@
+{
+  "id": "link-click-campus-crush",
+  "date": "2027-01-15",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "character": "Xu Shanshan",
+    "url": "https://www.youtube.com/watch?v=RLcRAjGILU8",
+    "start": 1145.95,
+    "end": 1149.2
+  },
+  "context": "In a university flashback from Link Click (2021), Xu Shanshan answers a friend who asks why she and Dong Yi are still not officially a couple.",
+  "hanzi": "这种事儿不是应该男生主动的吗？",
+  "pinyin": "zhè zhǒng shìr bú shì yīnggāi nánshēng zhǔdòng de ma?",
+  "translation": "Isn't the guy supposed to make the first move in this kind of thing?",
+  "chunks": [
+    {
+      "meaning": "the boy",
+      "accept": [
+        "boy",
+        "boys",
+        "guy",
+        "guys",
+        "man",
+        "men",
+        "male",
+        "males",
+        "he",
+        "him",
+        "dude",
+        "dudes",
+        "bf"
+      ]
+    },
+    {
+      "meaning": "should take the initiative",
+      "accept": [
+        "initiative",
+        "first move",
+        "first step",
+        "initiate",
+        "initiates",
+        "initiating",
+        "initiator",
+        "make move",
+        "makes move",
+        "making move",
+        "make moves",
+        "proactive",
+        "be active",
+        "more active",
+        "take lead",
+        "takes lead",
+        "taking lead",
+        "go first",
+        "start it",
+        "start things",
+        "start this",
+        "bring it up",
+        "bring this up",
+        "be ones to",
+        "be one to",
+        "ask first",
+        "step up",
+        "speak first",
+        "confess first",
+        "act first",
+        "say it first",
+        "move first",
+        "be forward",
+        "start first",
+        "do it first",
+        "do this first",
+        "come forward"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "这种",
+      "pinyin": "zhè zhǒng",
+      "gloss": "this kind of"
+    },
+    {
+      "hanzi": "事儿",
+      "pinyin": "shìr",
+      "gloss": "matter, thing"
+    },
+    {
+      "hanzi": "不是…吗",
+      "pinyin": "bú shì … ma",
+      "gloss": "isn't it that …?"
+    },
+    {
+      "hanzi": "应该",
+      "pinyin": "yīnggāi",
+      "gloss": "should"
+    },
+    {
+      "hanzi": "男生",
+      "pinyin": "nánshēng",
+      "gloss": "boy, guy"
+    },
+    {
+      "hanzi": "主动",
+      "pinyin": "zhǔdòng",
+      "gloss": "to take the initiative"
+    }
+  ],
+  "hardest": 5
+}

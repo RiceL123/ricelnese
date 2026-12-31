@@ -1,0 +1,101 @@
+{
+  "id": "all-devouring-whale-gate",
+  "date": "2027-02-27",
+  "language": "zh-CN",
+  "source": {
+    "title": "The All-devouring Whale: Homecoming",
+    "titleZh": "鲲吞天下之掌门归来",
+    "kind": "show",
+    "character": "Liu Fengmang",
+    "url": "https://www.youtube.com/watch?v=JoH_8fgDbLc",
+    "start": 104.45,
+    "end": 107
+  },
+  "context": "In The All-devouring Whale: Homecoming (2025), Liu Fengmang walks up to the gate of his old sect after a year away and thinks of his disciples.",
+  "hanzi": "不知道大家现在在干嘛呢。",
+  "pinyin": "bù zhīdào dàjiā xiànzài zài gànmá ne.",
+  "translation": "I wonder what everyone is doing right now.",
+  "chunks": [
+    {
+      "meaning": "I wonder / I don't know",
+      "accept": [
+        "wonder",
+        "wondering",
+        "dont know",
+        "dunno",
+        "not know",
+        "no idea",
+        "not sure",
+        "unsure",
+        "who knows",
+        "curious",
+        "not have any idea",
+        "not have a clue",
+        "no clue",
+        "unknown"
+      ]
+    },
+    {
+      "meaning": "everyone",
+      "accept": [
+        "everyone",
+        "everybody",
+        "they",
+        "they are",
+        "them",
+        "you all",
+        "all of you",
+        "people",
+        "you guys",
+        "guys",
+        "the others",
+        "others",
+        "folks",
+        "the rest",
+        "all doing",
+        "all up to",
+        "the gang",
+        "all of them",
+        "yall"
+      ]
+    },
+    {
+      "meaning": "is doing now",
+      "accept": [
+        "doing",
+        "up to",
+        "are at",
+        "busy with",
+        "been doing"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "不知道",
+      "pinyin": "bù zhīdào",
+      "gloss": "don't know; I wonder"
+    },
+    {
+      "hanzi": "大家",
+      "pinyin": "dàjiā",
+      "gloss": "everyone"
+    },
+    {
+      "hanzi": "现在",
+      "pinyin": "xiànzài",
+      "gloss": "now"
+    },
+    {
+      "hanzi": "在",
+      "pinyin": "zài",
+      "gloss": "(doing) right now"
+    },
+    {
+      "hanzi": "干嘛",
+      "pinyin": "gànmá",
+      "gloss": "to do what (casual)"
+    }
+  ],
+  "hardest": 4
+}

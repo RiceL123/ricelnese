@@ -1,0 +1,175 @@
+{
+  "id": "joy-of-life-hush-carriage",
+  "date": "2027-03-25",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "Fan Ruoruo",
+    "url": "https://www.youtube.com/watch?v=OFqcBXkTBy4",
+    "start": 24.02,
+    "end": 27.93
+  },
+  "context": "In Joy of Life (2019), Fan Ruoruo and Fan Sizhe sit in their carriage as another carriage pulls up beside them.",
+  "hanzi": "你千万别出声，不能让人发现哥哥不在。",
+  "pinyin": "nǐ qiānwàn bié chū shēng, bù néng ràng rén fāxiàn gēge bú zài.",
+  "translation": "Whatever you do, don't make a sound. We can't let anyone find out our brother isn't here.",
+  "chunks": [
+    {
+      "meaning": "don't make a sound",
+      "accept": [
+        "make sound",
+        "make any sound",
+        "make single sound",
+        "make peep",
+        "make noise",
+        "make any noise",
+        "making sound",
+        "making any sound",
+        "making noise",
+        "sound",
+        "say anything",
+        "say word",
+        "say single word",
+        "speak",
+        "talk",
+        "quiet",
+        "silent",
+        "silence",
+        "hush",
+        "shush",
+        "utter word",
+        "mouth shut",
+        "shut up",
+        "open your mouth"
+      ]
+    },
+    {
+      "meaning": "no one may find out",
+      "accept": [
+        "find out",
+        "finds out",
+        "finding out",
+        "found out",
+        "discover",
+        "discovers",
+        "discovering",
+        "discovered",
+        "notice",
+        "notices",
+        "noticing",
+        "noticed",
+        "realize",
+        "realizes",
+        "realise",
+        "realises",
+        "know",
+        "knows",
+        "knowing",
+        "figure out",
+        "figures out",
+        "learn that",
+        "see that",
+        "catch on",
+        "detect",
+        "let on",
+        "give away",
+        "get out that"
+      ]
+    },
+    {
+      "meaning": "brother isn't here",
+      "accept": [
+        "brother is not",
+        "brother not",
+        "bro is not",
+        "bro not",
+        "brother is gone",
+        "brother is missing",
+        "brother is away",
+        "brother is absent",
+        "brother is out",
+        "brother being gone",
+        "brother being away",
+        "brother was not",
+        "brother has gone",
+        "brother has left",
+        "brother left",
+        "brother is elsewhere",
+        "brother absence",
+        "brother s absence",
+        "brothers absence",
+        "absence of our brother",
+        "without our brother",
+        "gege is not",
+        "brother gone",
+        "brother missing",
+        "brother away",
+        "brother absent",
+        "brother out",
+        "bros not",
+        "bros gone",
+        "bro s not",
+        "bro s gone",
+        "bro gone",
+        "bro missing",
+        "bro is gone",
+        "bro is missing",
+        "brothers not",
+        "brothers gone",
+        "brother s not",
+        "brother s gone",
+        "not here our brother"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "千万",
+      "pinyin": "qiānwàn",
+      "gloss": "whatever you do, by all means"
+    },
+    {
+      "hanzi": "别",
+      "pinyin": "bié",
+      "gloss": "don't"
+    },
+    {
+      "hanzi": "出声",
+      "pinyin": "chū shēng",
+      "gloss": "to make a sound"
+    },
+    {
+      "hanzi": "不能",
+      "pinyin": "bù néng",
+      "gloss": "cannot, must not"
+    },
+    {
+      "hanzi": "让",
+      "pinyin": "ràng",
+      "gloss": "to let"
+    },
+    {
+      "hanzi": "人",
+      "pinyin": "rén",
+      "gloss": "people, anyone"
+    },
+    {
+      "hanzi": "发现",
+      "pinyin": "fāxiàn",
+      "gloss": "to discover, to find out"
+    },
+    {
+      "hanzi": "哥哥",
+      "pinyin": "gēge",
+      "gloss": "older brother"
+    },
+    {
+      "hanzi": "不在",
+      "pinyin": "bú zài",
+      "gloss": "not to be here"
+    }
+  ],
+  "hardest": 0
+}

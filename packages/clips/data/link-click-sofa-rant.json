@@ -1,0 +1,113 @@
+{
+  "id": "link-click-sofa-rant",
+  "date": "2027-04-05",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "character": "Cheng Xiaoshi",
+    "url": "https://www.youtube.com/watch?v=jPc8iGmuSvs",
+    "start": 1054.7,
+    "end": 1057.5
+  },
+  "context": "In Link Click (2021), Cheng Xiaoshi sits on the sofa of the photo studio, fuming about something he has just read on his phone.",
+  "hanzi": "这帮无良小媒体，还有没有点底线？",
+  "pinyin": "zhè bāng wúliáng xiǎo méitǐ, hái yǒu méiyǒu diǎn dǐxiàn?",
+  "translation": "Do these shameless little media outlets have no standards at all?",
+  "chunks": [
+    {
+      "meaning": "these unscrupulous small media",
+      "accept": [
+        "media",
+        "outlet",
+        "outlets",
+        "press",
+        "tabloid",
+        "tabloids",
+        "news",
+        "newspapers",
+        "journalists",
+        "reporters",
+        "publications",
+        "websites",
+        "bloggers",
+        "news sites"
+      ]
+    },
+    {
+      "meaning": "have they any bottom line left",
+      "accept": [
+        "bottom line",
+        "bottom lines",
+        "standards",
+        "standard",
+        "limits",
+        "limit",
+        "principles",
+        "principle",
+        "decency",
+        "shame",
+        "line they",
+        "lines they",
+        "line that they",
+        "moral",
+        "morals",
+        "morality",
+        "scruples",
+        "integrity",
+        "ethics",
+        "ethical",
+        "conscience",
+        "boundaries",
+        "baseline",
+        "low can they",
+        "low will they",
+        "low they",
+        "any lower",
+        "self respect",
+        "minimum",
+        "red line",
+        "red lines"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "这帮",
+      "pinyin": "zhè bāng",
+      "gloss": "this bunch of (scornful)"
+    },
+    {
+      "hanzi": "无良",
+      "pinyin": "wúliáng",
+      "gloss": "unscrupulous, without conscience"
+    },
+    {
+      "hanzi": "小",
+      "pinyin": "xiǎo",
+      "gloss": "small"
+    },
+    {
+      "hanzi": "媒体",
+      "pinyin": "méitǐ",
+      "gloss": "media"
+    },
+    {
+      "hanzi": "还有没有",
+      "pinyin": "hái yǒu méiyǒu",
+      "gloss": "is there still any … (or not)?"
+    },
+    {
+      "hanzi": "点",
+      "pinyin": "diǎn",
+      "gloss": "a bit of"
+    },
+    {
+      "hanzi": "底线",
+      "pinyin": "dǐxiàn",
+      "gloss": "bottom line, moral limit"
+    }
+  ],
+  "hardest": 6
+}

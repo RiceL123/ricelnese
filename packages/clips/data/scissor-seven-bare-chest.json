@@ -1,0 +1,90 @@
+{
+  "id": "scissor-seven-bare-chest",
+  "date": "2027-06-22",
+  "language": "zh-CN",
+  "source": {
+    "title": "Scissor Seven",
+    "titleZh": "刺客伍六七",
+    "kind": "show",
+    "character": "He Dachun",
+    "url": "https://www.youtube.com/watch?v=Cww5EpZ6lwk",
+    "start": 12.05,
+    "end": 13.85
+  },
+  "context": "In a scene of Scissor Seven (first shown in 2018), He Dachun has just held up a fight in a snowy courtyard, and now he stands there bare-chested and explains himself.",
+  "hanzi": "那件衣服很贵的。",
+  "pinyin": "nà jiàn yīfu hěn guì de.",
+  "translation": "That jacket is really expensive.",
+  "chunks": [
+    {
+      "meaning": "that piece of clothing",
+      "accept": [
+        "jacket",
+        "coat",
+        "clothes",
+        "clothing",
+        "garment",
+        "shirt",
+        "outfit",
+        "top",
+        "uniform",
+        "item of clothing",
+        "suit",
+        "coat's",
+        "shirt's",
+        "top's",
+        "suit's",
+        "outfit's"
+      ]
+    },
+    {
+      "meaning": "very expensive",
+      "accept": [
+        "expensive",
+        "pricey",
+        "pricy",
+        "costly",
+        "cost a lot",
+        "costs a lot",
+        "cost me a lot",
+        "cost a fortune",
+        "costs a fortune",
+        "cost me a fortune",
+        "not cheap",
+        "valuable",
+        "high priced",
+        "cost a bomb",
+        "lot of money",
+        "worth a lot"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "那",
+      "pinyin": "nà",
+      "gloss": "that"
+    },
+    {
+      "hanzi": "件",
+      "pinyin": "jiàn",
+      "gloss": "measure word for clothes"
+    },
+    {
+      "hanzi": "衣服",
+      "pinyin": "yīfu",
+      "gloss": "clothes; here his jacket"
+    },
+    {
+      "hanzi": "很",
+      "pinyin": "hěn",
+      "gloss": "very"
+    },
+    {
+      "hanzi": "贵",
+      "pinyin": "guì",
+      "gloss": "expensive"
+    }
+  ],
+  "hardest": 1
+}

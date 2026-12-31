@@ -1,0 +1,149 @@
+{
+  "id": "endfield-little-kitten",
+  "date": "2027-06-29",
+  "language": "zh-CN",
+  "source": {
+    "title": "Arknights: Endfield",
+    "titleZh": "明日方舟：终末地",
+    "kind": "game",
+    "character": "Mi Fu",
+    "url": "https://www.youtube.com/watch?v=4VPix3I4P64",
+    "start": 155.62,
+    "end": 158.9
+  },
+  "context": "In Tangtang's story film for Arknights: Endfield (2026), Mi Fu interrupts Tangtang's grand tale about herself and picks her up.",
+  "hanzi": "小猫崽子，编瞎话不打草稿。",
+  "pinyin": "xiǎo māo zǎizi, biān xiāhuà bù dǎ cǎogǎo.",
+  "translation": "Little kitten, you make up lies without even writing a draft.",
+  "chunks": [
+    {
+      "meaning": "little kitten",
+      "accept": [
+        "kitten",
+        "kittens",
+        "kitty",
+        "kitty cat",
+        "little cat",
+        "small cat",
+        "baby cat",
+        "cat",
+        "cats",
+        "cub",
+        "tiger cub",
+        "pussycat"
+      ]
+    },
+    {
+      "meaning": "makes up lies",
+      "accept": [
+        "lie",
+        "lies",
+        "lying",
+        "lied",
+        "liar",
+        "fib",
+        "fibs",
+        "fibbing",
+        "make up",
+        "makes up",
+        "making up",
+        "made up",
+        "make things up",
+        "makes things up",
+        "making things up",
+        "make stuff up",
+        "makes stuff up",
+        "making stuff up",
+        "tall tale",
+        "tall tales",
+        "nonsense",
+        "fabricate",
+        "fabricates",
+        "fabricating",
+        "invent",
+        "invents",
+        "inventing",
+        "bluff",
+        "bluffing",
+        "bullshit",
+        "untruths",
+        "making it up",
+        "make it up",
+        "makes it up",
+        "false stories",
+        "fake stories"
+      ]
+    },
+    {
+      "meaning": "without even a draft",
+      "accept": [
+        "draft",
+        "drafts",
+        "drafting",
+        "rough copy",
+        "without preparing",
+        "without even preparing",
+        "without any preparation",
+        "without preparation",
+        "without planning",
+        "without any planning",
+        "without thinking",
+        "without even thinking",
+        "without blinking",
+        "through your teeth",
+        "through her teeth",
+        "through his teeth",
+        "on the spot",
+        "on the fly",
+        "off the cuff",
+        "so easily",
+        "not prepare",
+        "not even prepare",
+        "not plan",
+        "not even plan",
+        "not think",
+        "not even think",
+        "unprepared",
+        "unrehearsed",
+        "without rehearsing",
+        "without practice",
+        "without practicing",
+        "without a script",
+        "not even bother",
+        "not bother",
+        "not even blink",
+        "script",
+        "as you go",
+        "without a second thought"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "小猫",
+      "pinyin": "xiǎo māo",
+      "gloss": "kitten, little cat"
+    },
+    {
+      "hanzi": "崽子",
+      "pinyin": "zǎizi",
+      "gloss": "cub, young animal; brat"
+    },
+    {
+      "hanzi": "编",
+      "pinyin": "biān",
+      "gloss": "to make up, to invent"
+    },
+    {
+      "hanzi": "瞎话",
+      "pinyin": "xiāhuà",
+      "gloss": "lie, nonsense"
+    },
+    {
+      "hanzi": "打草稿",
+      "pinyin": "dǎ cǎogǎo",
+      "gloss": "to write a draft"
+    }
+  ],
+  "hardest": 3
+}

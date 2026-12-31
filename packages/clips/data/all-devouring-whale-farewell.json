@@ -1,0 +1,82 @@
+{
+  "id": "all-devouring-whale-farewell",
+  "date": "2027-04-18",
+  "language": "zh-CN",
+  "source": {
+    "title": "The All-devouring Whale: Homecoming",
+    "titleZh": "鲲吞天下之掌门归来",
+    "kind": "show",
+    "character": "Duan Ye",
+    "url": "https://www.youtube.com/watch?v=OyzHOBqUvB0",
+    "start": 215.15,
+    "end": 217.3
+  },
+  "context": "In The All-devouring Whale: Homecoming (2025), Duan Ye turns his back on Gu Ling, who has just begged him to come back to their old sect.",
+  "hanzi": "我已经不是你师兄了。",
+  "pinyin": "wǒ yǐjīng bú shì nǐ shīxiōng le.",
+  "translation": "I'm not your senior brother anymore.",
+  "chunks": [
+    {
+      "meaning": "I am no longer",
+      "accept": [
+        "not",
+        "no longer",
+        "isnt",
+        "aint",
+        "stopped being",
+        "ceased to be",
+        "never again",
+        "used to be",
+        "quit being"
+      ]
+    },
+    {
+      "meaning": "your senior brother (fellow disciple)",
+      "accept": [
+        "brother",
+        "bro",
+        "senior",
+        "elder",
+        "older student",
+        "fellow disciple",
+        "fellow student",
+        "fellow apprentice",
+        "shixiong",
+        "classmate",
+        "upperclassman",
+        "senpai",
+        "big bro",
+        "schoolmate",
+        "disciple"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I"
+    },
+    {
+      "hanzi": "已经…了",
+      "pinyin": "yǐjīng … le",
+      "gloss": "already (a change that has happened)"
+    },
+    {
+      "hanzi": "不是",
+      "pinyin": "bú shì",
+      "gloss": "am not"
+    },
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you, your"
+    },
+    {
+      "hanzi": "师兄",
+      "pinyin": "shīxiōng",
+      "gloss": "older male student of the same master"
+    }
+  ],
+  "hardest": 4
+}

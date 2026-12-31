@@ -1,0 +1,173 @@
+{
+  "id": "joy-of-life-street-quarrel",
+  "date": "2027-06-12",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "Fan Xian",
+    "url": "https://www.youtube.com/watch?v=wYX0MKv0dHE",
+    "start": 91.6,
+    "end": 94.45
+  },
+  "context": "In Joy of Life (2019), a sneering scholar in the street has shown that he already knows exactly who Fan Xian is.",
+  "hanzi": "我是真没想到，阁下如此崇拜我呀。",
+  "pinyin": "wǒ shì zhēn méi xiǎngdào, géxià rúcǐ chóngbài wǒ ya.",
+  "translation": "I really had no idea that you, sir, worshipped me this much.",
+  "chunks": [
+    {
+      "meaning": "I really didn't expect",
+      "accept": [
+        "not expect",
+        "not expected",
+        "not expecting",
+        "never expected",
+        "not think",
+        "not thought",
+        "never thought",
+        "not imagine",
+        "not imagined",
+        "never imagined",
+        "not have imagined",
+        "not have guessed",
+        "never guessed",
+        "would have thought",
+        "would have guessed",
+        "not realize",
+        "not realise",
+        "not realized",
+        "never realized",
+        "never realised",
+        "not know",
+        "never knew",
+        "had no idea",
+        "have no idea",
+        "who knew",
+        "surprised",
+        "unexpected",
+        "unexpectedly",
+        "not have thought",
+        "not have expected",
+        "never would have"
+      ]
+    },
+    {
+      "meaning": "you adore me",
+      "accept": [
+        "worship me",
+        "worships me",
+        "worshipped me",
+        "worshiped me",
+        "worshipping me",
+        "worshiping me",
+        "admire me",
+        "admires me",
+        "admired me",
+        "admiring me",
+        "adore me",
+        "adores me",
+        "adored me",
+        "adoring me",
+        "idolize me",
+        "idolizes me",
+        "idolized me",
+        "idolizing me",
+        "idolise me",
+        "idolises me",
+        "idolised me",
+        "idolising me",
+        "revere me",
+        "reveres me",
+        "revered me",
+        "respect me",
+        "respected me",
+        "admiration for me",
+        "admiration of me",
+        "admirer of mine",
+        "admirer of me",
+        "such admirer",
+        "my admirer",
+        "big admirer",
+        "look up to me",
+        "looked up to me",
+        "looks up to me",
+        "looking up to me",
+        "fan of mine",
+        "fan of me",
+        "big fan",
+        "huge fan",
+        "such fan",
+        "my fan",
+        "in awe of me",
+        "hero worship me",
+        "think so highly of me",
+        "thought so highly of me",
+        "think this highly of me",
+        "think that highly of me",
+        "worshipper of mine"
+      ]
+    },
+    {
+      "meaning": "so much",
+      "accept": [
+        "so much",
+        "this much",
+        "that much",
+        "so highly",
+        "so deeply",
+        "so greatly",
+        "to this extent",
+        "to such extent",
+        "to such degree",
+        "to this degree",
+        "such",
+        "like this",
+        "like that",
+        "very much",
+        "a lot",
+        "this way",
+        "so",
+        "deeply",
+        "greatly",
+        "big fan",
+        "huge fan",
+        "really worship",
+        "really admire"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "真",
+      "pinyin": "zhēn",
+      "gloss": "really"
+    },
+    {
+      "hanzi": "没想到",
+      "pinyin": "méi xiǎngdào",
+      "gloss": "didn't expect"
+    },
+    {
+      "hanzi": "阁下",
+      "pinyin": "géxià",
+      "gloss": "you, sir (formal, old)"
+    },
+    {
+      "hanzi": "如此",
+      "pinyin": "rúcǐ",
+      "gloss": "so, like this (formal)"
+    },
+    {
+      "hanzi": "崇拜",
+      "pinyin": "chóngbài",
+      "gloss": "to worship, to idolize"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "me"
+    }
+  ],
+  "hardest": 2
+}
