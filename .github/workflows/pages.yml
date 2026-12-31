@@ -5,7 +5,7 @@ on:
   push:
     branches: [main]
   schedule:
-    # Just after midnight in Sydney, in summer and in winter, so that the home page's preview shows the new day's clip.
+    # Just after midnight in Sydney, in summer and in winter, so that the feed and the home page's preview get the new day.
     - cron: '7 13 * * *'
     - cron: '7 14 * * *'
   workflow_dispatch:

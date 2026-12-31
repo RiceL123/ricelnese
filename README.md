@@ -55,8 +55,10 @@ Drafts stay on your computer in `apps/admin/drafts`. Transcribing needs `python3
 Each day has its own page, `<site>/YYYY-MM-DD/`, with a picture and the clip for Discord, Twitter and others.
 They are prerendered by SvelteKit for a year ahead at each build, from `apps/web/src/routes/(game)/[date=date]`.
 
+`<site>/feed.xml` is an RSS feed of the last 30 days, without answers. It comes from `apps/web/src/routes/feed.xml`.
+
 The home page's preview explains the site, with a picture from today's clip. `pages.yml` builds the site again each midnight
-in Sydney to change it. GitHub turns that schedule off after 60 days without a commit; turn it on again in the Actions tab.
+in Sydney to change it and to add the day to the feed. GitHub turns that schedule off after 60 days without a commit; turn it on again in the Actions tab.
 
 ## License
 
