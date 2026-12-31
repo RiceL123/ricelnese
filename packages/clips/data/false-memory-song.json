@@ -1,0 +1,132 @@
+{
+  "id": "false-memory-song",
+  "date": "2027-01-05",
+  "language": "zh-CN",
+  "source": {
+    "title": "False Memory",
+    "titleZh": "记忆管理局",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=pUbi1YHADrs",
+    "start": 31.35,
+    "end": 35
+  },
+  "context": "This is from \"It's Okay If You Forget\" (忘记了也没关系), sung by DOUDOU, the opening theme of False Memory (2026).",
+  "hanzi": "时间一滴一滴落下",
+  "pinyin": "shíjiān yì dī yì dī luò xià",
+  "translation": "Time falls drop by drop",
+  "chunks": [
+    {
+      "meaning": "time",
+      "accept": [
+        "time",
+        "times",
+        "moments",
+        "seconds",
+        "minutes",
+        "hours"
+      ]
+    },
+    {
+      "meaning": "drop by drop",
+      "accept": [
+        "drop by drop",
+        "drop after drop",
+        "drop and drop",
+        "one drop at time",
+        "drop at time",
+        "drops at time",
+        "by drops",
+        "in drops",
+        "in droplets",
+        "by drop",
+        "by droplet",
+        "droplet after droplet",
+        "droplet at time",
+        "drip by drip",
+        "drip drip",
+        "drop drop",
+        "bit by bit",
+        "little by little",
+        "one drop one drop",
+        "one drop after another",
+        "drop upon drop",
+        "each drop",
+        "every drop",
+        "drips",
+        "dripping",
+        "drip",
+        "trickles",
+        "trickling",
+        "trickle",
+        "like drops",
+        "like raindrops",
+        "like droplets",
+        "like water drops"
+      ]
+    },
+    {
+      "meaning": "falls down",
+      "accept": [
+        "fall",
+        "falls",
+        "falling",
+        "fell",
+        "fallen",
+        "drops down",
+        "dropping down",
+        "drop down",
+        "drips down",
+        "drip down",
+        "dripping",
+        "drips",
+        "dripped",
+        "trickles",
+        "trickling",
+        "trickle",
+        "trickled",
+        "comes down",
+        "coming down",
+        "goes down",
+        "going down",
+        "descends",
+        "descending",
+        "descend",
+        "raining down",
+        "rains down",
+        "pours down",
+        "flows down",
+        "flowing down",
+        "lands",
+        "landing",
+        "time drops",
+        "time is dropping",
+        "slips away",
+        "slipping away",
+        "time drip"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "时间",
+      "pinyin": "shíjiān",
+      "gloss": "time"
+    },
+    {
+      "hanzi": "一滴一滴",
+      "pinyin": "yì dī yì dī",
+      "gloss": "drop by drop"
+    },
+    {
+      "hanzi": "滴",
+      "pinyin": "dī",
+      "gloss": "a drop; to drip"
+    },
+    {
+      "hanzi": "落下",
+      "pinyin": "luò xià",
+      "gloss": "to fall; to drop down"
+    }
+  ],
+  "hardest": 3
+}

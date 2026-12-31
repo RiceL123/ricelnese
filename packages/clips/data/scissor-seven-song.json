@@ -1,0 +1,133 @@
+{
+  "id": "scissor-seven-song",
+  "date": "2027-01-07",
+  "language": "zh-CN",
+  "source": {
+    "title": "Scissor Seven",
+    "titleZh": "刺客伍六七",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=PvJ6-xpbKA4",
+    "start": 33.08,
+    "end": 38.36
+  },
+  "context": "From \"I Will Never Get Loved\" (怀抱的温柔并不属于我) by Milk Coffee (牛奶咖啡), an ending song of Scissor Seven season 4 (2023), as young Thirteen stands in the snow beside Green Phoenix and his umbrella.",
+  "hanzi": "为什么回忆总是那么美好呢",
+  "pinyin": "wèishénme huíyì zǒngshì nàme měihǎo ne",
+  "translation": "Why are memories always so beautiful?",
+  "chunks": [
+    {
+      "meaning": "why",
+      "accept": [
+        "why",
+        "how come",
+        "what makes",
+        "for what reason",
+        "what is reason",
+        "how is it that",
+        "what is it that makes"
+      ]
+    },
+    {
+      "meaning": "memories",
+      "accept": [
+        "memory",
+        "memories",
+        "recollection",
+        "recollections",
+        "remembering",
+        "reminiscing",
+        "reminiscence",
+        "reminiscences",
+        "remembrance",
+        "remembrances",
+        "looking back",
+        "thinking back",
+        "recalling"
+      ]
+    },
+    {
+      "meaning": "always",
+      "accept": [
+        "always",
+        "constantly",
+        "all time",
+        "every time",
+        "forever",
+        "invariably",
+        "ever",
+        "without fail",
+        "consistently",
+        "perpetually",
+        "at all times"
+      ]
+    },
+    {
+      "meaning": "so beautiful",
+      "accept": [
+        "beautiful",
+        "beautifully",
+        "wonderful",
+        "lovely",
+        "good",
+        "great",
+        "nice",
+        "fine",
+        "happy",
+        "sweet",
+        "pretty",
+        "perfect",
+        "amazing",
+        "fond",
+        "pleasant",
+        "glorious",
+        "precious",
+        "gorgeous",
+        "delightful",
+        "splendid",
+        "marvelous",
+        "marvellous",
+        "fantastic",
+        "rosy",
+        "better",
+        "beauty",
+        "blissful",
+        "idyllic",
+        "joyful",
+        "golden"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "为什么",
+      "pinyin": "wèishénme",
+      "gloss": "why"
+    },
+    {
+      "hanzi": "回忆",
+      "pinyin": "huíyì",
+      "gloss": "memory; to recall"
+    },
+    {
+      "hanzi": "总是",
+      "pinyin": "zǒngshì",
+      "gloss": "always"
+    },
+    {
+      "hanzi": "那么",
+      "pinyin": "nàme",
+      "gloss": "so; that much"
+    },
+    {
+      "hanzi": "美好",
+      "pinyin": "měihǎo",
+      "gloss": "beautiful; wonderful"
+    },
+    {
+      "hanzi": "呢",
+      "pinyin": "ne",
+      "gloss": "softens a question"
+    }
+  ],
+  "hardest": 4
+}

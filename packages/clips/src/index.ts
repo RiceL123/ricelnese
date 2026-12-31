@@ -14,6 +14,10 @@ import c11 from '../data/valorant-sage.json' with { type: 'json' }
 import c12 from '../data/black-myth-wukong.json' with { type: 'json' }
 import c13 from '../data/where-winds-meet.json' with { type: 'json' }
 import c14 from '../data/all-devouring-whale.json' with { type: 'json' }
+import c15 from '../data/false-memory-song.json' with { type: 'json' }
+import c16 from '../data/zhuang-fangyi-song.json' with { type: 'json' }
+import c17 from '../data/scissor-seven-song.json' with { type: 'json' }
+import c18 from '../data/black-myth-wukong-song.json' with { type: 'json' }
 
 /** In date order. */
 export const clips = [
@@ -31,6 +35,10 @@ export const clips = [
   c12,
   c13,
   c14,
+  c15,
+  c16,
+  c17,
+  c18,
 ] as Clip[]
 
 /** The date of the first clip. */

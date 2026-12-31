@@ -1,0 +1,139 @@
+{
+  "id": "zhuang-fangyi-song",
+  "date": "2027-01-06",
+  "language": "zh-CN",
+  "source": {
+    "title": "Arknights: Endfield",
+    "titleZh": "明日方舟：终末地",
+    "kind": "game",
+    "url": "https://www.youtube.com/watch?v=dDLUMmQqxsI",
+    "start": 32.1,
+    "end": 36.05
+  },
+  "context": "From \"Yi\" (宜), the character song of Zhuang Fangyi from Arknights: Endfield, sung by 普阿山 (2026), as green crystal shapes unfold on screen.",
+  "hanzi": "宁静而绵长地呼与吸",
+  "pinyin": "níngjìng ér miáncháng de hū yǔ xī",
+  "translation": "Breathing out and in, quiet and long.",
+  "chunks": [
+    {
+      "meaning": "quiet",
+      "accept": [
+        "quiet",
+        "quietly",
+        "calm",
+        "calmly",
+        "peaceful",
+        "peacefully",
+        "tranquil",
+        "tranquilly",
+        "serene",
+        "serenely",
+        "still",
+        "silent",
+        "silently",
+        "soft",
+        "softly",
+        "gentle",
+        "gently",
+        "quietness",
+        "calmness",
+        "peace",
+        "tranquility",
+        "serenity",
+        "in silence"
+      ]
+    },
+    {
+      "meaning": "long and unbroken",
+      "accept": [
+        "long",
+        "longer",
+        "lengthy",
+        "prolonged",
+        "drawn out",
+        "extended",
+        "continuous",
+        "continuously",
+        "endless",
+        "endlessly",
+        "unending",
+        "unbroken",
+        "never ending",
+        "no end",
+        "without end",
+        "steady",
+        "steadily",
+        "deep",
+        "deeply",
+        "slow",
+        "slowly",
+        "sustained",
+        "lasting",
+        "lingering",
+        "unhurried",
+        "constant",
+        "constantly",
+        "on and on",
+        "at length"
+      ]
+    },
+    {
+      "meaning": "breathing out and in",
+      "accept": [
+        "breathe",
+        "breathes",
+        "breathing",
+        "breath",
+        "breaths",
+        "breathed",
+        "exhale",
+        "exhales",
+        "exhaling",
+        "inhale",
+        "inhales",
+        "inhaling",
+        "inhalation",
+        "exhalation",
+        "respiration"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "宁静",
+      "pinyin": "níngjìng",
+      "gloss": "quiet; peaceful"
+    },
+    {
+      "hanzi": "而",
+      "pinyin": "ér",
+      "gloss": "and; yet (joins two descriptions)"
+    },
+    {
+      "hanzi": "绵长",
+      "pinyin": "miáncháng",
+      "gloss": "long and unbroken"
+    },
+    {
+      "hanzi": "地",
+      "pinyin": "de",
+      "gloss": "-ly (turns a description into how something is done)"
+    },
+    {
+      "hanzi": "呼",
+      "pinyin": "hū",
+      "gloss": "to breathe out"
+    },
+    {
+      "hanzi": "与",
+      "pinyin": "yǔ",
+      "gloss": "and"
+    },
+    {
+      "hanzi": "吸",
+      "pinyin": "xī",
+      "gloss": "to breathe in"
+    }
+  ],
+  "hardest": 2
+}
