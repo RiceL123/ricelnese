@@ -9,7 +9,7 @@
 
 <svelte:head>
   <!-- A full URL: a relative one would break when the home page moves on to today's. -->
-  <link rel="alternate" type="application/rss+xml" title="ricelnese" href={new URL(resolve('/feed.xml'), page.url).href} />
+  <link rel="alternate" type="application/rss+xml" title="ricelnese" href={new URL(resolve('/feed.xml'), page.url.href).href} />
 </svelte:head>
 
 {@render children()}
