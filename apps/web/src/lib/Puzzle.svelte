@@ -1,6 +1,7 @@
 <script lang="ts">
   import { MAX_GUESSES, feedback, giveUp, guess, hints, newGame, status, today, type Clip, type Game, type Hint } from '@ricelnese/core'
-  import { tick } from 'svelte'
+  import { page } from '$app/state'
+  import { tick, untrack } from 'svelte'
   import Result from './Result.svelte'
   import { media } from './media.ts'
   import { getPlayer } from './player.svelte.ts'
@@ -24,7 +25,7 @@
   let failed = $state(false)
   let message = $state('')
   /** A game played again after the real one. It is never saved. */
-  let practice = $state.raw<Game>()
+  let practice = $state.raw(untrack(() => (page.state.practise ? newGame(clip) : undefined)))
 
   // A saved game on another clip is from before this day got its own.
   const saved = $derived(player.plays[date])

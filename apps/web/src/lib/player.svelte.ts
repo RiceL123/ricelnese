@@ -1,4 +1,4 @@
-import { status, streak, today, type Game } from '@ricelnese/core'
+import { status, streak, today, type Game, type Status } from '@ricelnese/core'
 import { createContext } from 'svelte'
 
 export interface Play {
@@ -10,6 +10,8 @@ export interface Play {
   /** Won on the puzzle's own day or before it, so it counts for the streak. */
   onDay?: boolean
 }
+
+export type DayStatus = Status | 'unplayed'
 
 const KEY = 'ricelnese:v1'
 
@@ -46,6 +48,11 @@ export class Player {
 
   tick() {
     this.today = today()
+  }
+
+  statusOf(date: string): DayStatus {
+    const game = this.plays[date]?.game
+    return !game || (!game.guesses.length && !game.gaveUp) ? 'unplayed' : status(game)
   }
 
   save(date: string, play: Play) {
