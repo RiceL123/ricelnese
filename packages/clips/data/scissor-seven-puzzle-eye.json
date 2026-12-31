@@ -1,0 +1,149 @@
+{
+  "id": "scissor-seven-puzzle-eye",
+  "date": "2027-04-03",
+  "language": "zh-CN",
+  "source": {
+    "title": "Scissor Seven",
+    "titleZh": "刺客伍六七",
+    "kind": "show",
+    "character": "Seven",
+    "url": "https://www.youtube.com/watch?v=z3Id-UvJMO4",
+    "start": 9.95,
+    "end": 12.75
+  },
+  "context": "In Scissor Seven season 5 (2024), Seven lies beaten after a fight and then drifts through his memories, which lie around him as puzzle pieces.",
+  "hanzi": "他们都说，过去的我很强。",
+  "pinyin": "tāmen dōu shuō, guòqù de wǒ hěn qiáng.",
+  "translation": "They all say the old me was really strong.",
+  "chunks": [
+    {
+      "meaning": "they all say",
+      "accept": [
+        "they say",
+        "they said",
+        "they all say",
+        "they all said",
+        "they keep saying",
+        "they kept saying",
+        "they always say",
+        "they tell me",
+        "they told me",
+        "they all tell me",
+        "they all told me",
+        "they have all said",
+        "they have said",
+        "they are all saying",
+        "they are saying",
+        "they both say",
+        "they claim",
+        "they all claim",
+        "everyone says",
+        "everyone said",
+        "everybody says",
+        "everybody said",
+        "everyone tells me",
+        "everyone told me",
+        "people say",
+        "people said",
+        "all of them say",
+        "all of them said",
+        "all of them tell me",
+        "i am told",
+        "i have been told",
+        "according to them",
+        "according to everyone"
+      ]
+    },
+    {
+      "meaning": "the me of the past",
+      "accept": [
+        "old me",
+        "past me",
+        "past self",
+        "old self",
+        "former self",
+        "former me",
+        "previous self",
+        "previous me",
+        "me of past",
+        "me in past",
+        "me from past",
+        "me from before",
+        "i used to be",
+        "i used to",
+        "used to be",
+        "i was",
+        "i have been",
+        "in past i",
+        "in my past",
+        "before i",
+        "my past",
+        "back then",
+        "i once was",
+        "once was",
+        "earlier self",
+        "younger me",
+        "me back then",
+        "who i was"
+      ]
+    },
+    {
+      "meaning": "very strong",
+      "accept": [
+        "strong",
+        "stronger",
+        "powerful",
+        "mighty",
+        "tough",
+        "incredible",
+        "amazing",
+        "formidable",
+        "badass",
+        "great fighter",
+        "very skilled",
+        "skilled",
+        "good fighter",
+        "awesome",
+        "impressive"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "他们",
+      "pinyin": "tāmen",
+      "gloss": "they"
+    },
+    {
+      "hanzi": "都",
+      "pinyin": "dōu",
+      "gloss": "all"
+    },
+    {
+      "hanzi": "说",
+      "pinyin": "shuō",
+      "gloss": "to say"
+    },
+    {
+      "hanzi": "过去",
+      "pinyin": "guòqù",
+      "gloss": "the past"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I, me"
+    },
+    {
+      "hanzi": "很",
+      "pinyin": "hěn",
+      "gloss": "very"
+    },
+    {
+      "hanzi": "强",
+      "pinyin": "qiáng",
+      "gloss": "strong, powerful"
+    }
+  ],
+  "hardest": 6
+}

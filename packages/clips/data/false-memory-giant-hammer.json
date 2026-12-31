@@ -1,0 +1,105 @@
+{
+  "id": "false-memory-giant-hammer",
+  "date": "2027-01-13",
+  "language": "zh-CN",
+  "source": {
+    "title": "False Memory",
+    "titleZh": "记忆管理局",
+    "kind": "show",
+    "character": "Qian Jun",
+    "url": "https://www.youtube.com/watch?v=cggnGddanq0",
+    "start": 4.35,
+    "end": 7.35
+  },
+  "context": "In False Memory (2026), Qian Jun shoulders a giant hammer after getting nothing but a name, Guan Chao.",
+  "hanzi": "关潮？我去哪里找这个人？",
+  "pinyin": "Guān Cháo? wǒ qù nǎlǐ zhǎo zhège rén?",
+  "translation": "Guan Chao? Where am I supposed to find this person?",
+  "chunks": [
+    {
+      "meaning": "where do I go",
+      "accept": [
+        "where",
+        "which place",
+        "what place",
+        "whereabouts"
+      ]
+    },
+    {
+      "meaning": "look for, find",
+      "accept": [
+        "find",
+        "look",
+        "looking",
+        "search",
+        "searching",
+        "seek",
+        "track down",
+        "locate",
+        "finding",
+        "hunt",
+        "get hold of"
+      ]
+    },
+    {
+      "meaning": "this person",
+      "accept": [
+        "person",
+        "him",
+        "this guy",
+        "that guy",
+        "this man",
+        "someone",
+        "this one",
+        "guy",
+        "dude",
+        "them",
+        "her",
+        "he",
+        "fellow",
+        "somebody",
+        "that man",
+        "guan chao",
+        "guanchao"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "关潮",
+      "pinyin": "Guān Cháo",
+      "gloss": "Guan Chao (a name)"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I"
+    },
+    {
+      "hanzi": "去",
+      "pinyin": "qù",
+      "gloss": "to go"
+    },
+    {
+      "hanzi": "哪里",
+      "pinyin": "nǎlǐ",
+      "gloss": "where"
+    },
+    {
+      "hanzi": "找",
+      "pinyin": "zhǎo",
+      "gloss": "to look for"
+    },
+    {
+      "hanzi": "这个",
+      "pinyin": "zhège",
+      "gloss": "this"
+    },
+    {
+      "hanzi": "人",
+      "pinyin": "rén",
+      "gloss": "person"
+    }
+  ],
+  "hardest": 3
+}

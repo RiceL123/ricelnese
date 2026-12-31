@@ -1,0 +1,126 @@
+{
+  "id": "false-memory-heavy-box",
+  "date": "2027-01-22",
+  "language": "zh-CN",
+  "source": {
+    "title": "False Memory",
+    "titleZh": "记忆管理局",
+    "kind": "show",
+    "character": "Bai Zhong",
+    "url": "https://www.youtube.com/watch?v=Id-ItsUvLQY",
+    "start": 11.45,
+    "end": 15.97
+  },
+  "context": "In a teaser for False Memory made before its release (2025), Bai Zhong strains to push a giant box stacked high with the show's own drawings.",
+  "hanzi": "这动画……还要做到啥时候啊！",
+  "pinyin": "zhè dònghuà…… hái yào zuò dào shá shíhou a!",
+  "translation": "How much longer is this animation going to take?!",
+  "chunks": [
+    {
+      "meaning": "this animation",
+      "accept": [
+        "animation",
+        "anime",
+        "cartoon",
+        "animated",
+        "donghua",
+        "show",
+        "animating",
+        "series"
+      ]
+    },
+    {
+      "meaning": "until when",
+      "accept": [
+        "when",
+        "how long",
+        "how much longer",
+        "how many more",
+        "until what time",
+        "till what time",
+        "what time",
+        "take forever",
+        "taking forever",
+        "never end",
+        "how far"
+      ]
+    },
+    {
+      "meaning": "still has to be made",
+      "accept": [
+        "done",
+        "finish",
+        "finished",
+        "finishing",
+        "complete",
+        "completed",
+        "ready",
+        "making",
+        "work on",
+        "working on",
+        "worked on",
+        "take",
+        "takes",
+        "taking",
+        "go on",
+        "going on",
+        "keep going",
+        "continue",
+        "over",
+        "produce",
+        "production",
+        "drag on",
+        "need to do",
+        "have to do",
+        "doing",
+        "got to do",
+        "longer",
+        "keep",
+        "to make",
+        "be made",
+        "to end",
+        "ever end",
+        "never end",
+        "will end"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "这",
+      "pinyin": "zhè",
+      "gloss": "this"
+    },
+    {
+      "hanzi": "动画",
+      "pinyin": "dònghuà",
+      "gloss": "animation, cartoon"
+    },
+    {
+      "hanzi": "还要",
+      "pinyin": "hái yào",
+      "gloss": "still have to"
+    },
+    {
+      "hanzi": "做",
+      "pinyin": "zuò",
+      "gloss": "to make, to do"
+    },
+    {
+      "hanzi": "到",
+      "pinyin": "dào",
+      "gloss": "until"
+    },
+    {
+      "hanzi": "啥",
+      "pinyin": "shá",
+      "gloss": "what (casual 什么)"
+    },
+    {
+      "hanzi": "时候",
+      "pinyin": "shíhou",
+      "gloss": "time, moment"
+    }
+  ],
+  "hardest": 5
+}

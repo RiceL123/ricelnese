@@ -1,0 +1,159 @@
+{
+  "id": "valorant-press-table",
+  "date": "2027-04-24",
+  "language": "zh-CN",
+  "source": {
+    "title": "VALORANT",
+    "titleZh": "无畏契约",
+    "kind": "game",
+    "url": "https://www.youtube.com/watch?v=NwQ8uKy7uHs",
+    "start": 201.66,
+    "end": 206.6
+  },
+  "context": "In a teaser for the VALORANT Radiant International Invitational (2026), an interviewer asks the Chinese pro player nobody for a message to his rivals.",
+  "hanzi": "狠话吗？我就希望他们在厦门能玩得开心就行了。",
+  "pinyin": "hěnhuà ma? wǒ jiù xīwàng tāmen zài xiàmén néng wán de kāixīn jiù xíng le.",
+  "translation": "Trash talk? I just hope they have a good time in Xiamen, that's all.",
+  "chunks": [
+    {
+      "meaning": "trash talk?",
+      "accept": [
+        "trash talk",
+        "trash talking",
+        "trashtalk",
+        "tough talk",
+        "tough words",
+        "harsh words",
+        "harsh things",
+        "harsh",
+        "fighting words",
+        "smack talk",
+        "threats",
+        "threat",
+        "threatening",
+        "fierce words",
+        "mean words",
+        "something mean",
+        "big talk",
+        "talk tough",
+        "talk big",
+        "strong words",
+        "ruthless words",
+        "cruel words",
+        "harsh talk",
+        "talk smack",
+        "talk trash",
+        "something harsh",
+        "bold words"
+      ]
+    },
+    {
+      "meaning": "I just hope",
+      "accept": [
+        "i just hope",
+        "i hope",
+        "just hope",
+        "i only hope",
+        "hoping",
+        "i just want",
+        "i want",
+        "i just wish",
+        "i wish",
+        "my only hope",
+        "my only wish",
+        "all i want",
+        "all i hope",
+        "as long as"
+      ]
+    },
+    {
+      "meaning": "they have fun",
+      "accept": [
+        "have fun",
+        "having fun",
+        "had fun",
+        "enjoy",
+        "enjoys",
+        "enjoying",
+        "good time",
+        "great time",
+        "nice time",
+        "happy",
+        "happily",
+        "have a blast",
+        "have blast",
+        "play well and happily",
+        "fun time",
+        "enjoyable",
+        "enjoy themselves",
+        "fun"
+      ]
+    },
+    {
+      "meaning": "in Xiamen",
+      "accept": [
+        "xiamen",
+        "amoy",
+        "shamen"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "狠话",
+      "pinyin": "hěnhuà",
+      "gloss": "harsh words, trash talk"
+    },
+    {
+      "hanzi": "吗",
+      "pinyin": "ma",
+      "gloss": "question particle"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I"
+    },
+    {
+      "hanzi": "就",
+      "pinyin": "jiù",
+      "gloss": "just, only"
+    },
+    {
+      "hanzi": "希望",
+      "pinyin": "xīwàng",
+      "gloss": "to hope"
+    },
+    {
+      "hanzi": "他们",
+      "pinyin": "tāmen",
+      "gloss": "they"
+    },
+    {
+      "hanzi": "在",
+      "pinyin": "zài",
+      "gloss": "in, at"
+    },
+    {
+      "hanzi": "厦门",
+      "pinyin": "xiàmén",
+      "gloss": "Xiamen (a coastal city)"
+    },
+    {
+      "hanzi": "能",
+      "pinyin": "néng",
+      "gloss": "can"
+    },
+    {
+      "hanzi": "玩得开心",
+      "pinyin": "wán de kāixīn",
+      "gloss": "to have fun"
+    },
+    {
+      "hanzi": "就行了",
+      "pinyin": "jiù xíng le",
+      "gloss": "that's enough, that's all"
+    }
+  ],
+  "hardest": 0
+}

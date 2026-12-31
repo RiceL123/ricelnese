@@ -1,0 +1,141 @@
+{
+  "id": "qing-yu-nian-wedding-night",
+  "date": "2027-02-28",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "Fan Xian",
+    "url": "https://www.youtube.com/watch?v=Djed5RtBARo",
+    "start": 41.3,
+    "end": 44.8
+  },
+  "context": "In Joy of Life season 2 (2024), Fan Xian sits under the stars with his bride Lin Wan'er on their wedding night.",
+  "hanzi": "从今往后，你再也不是一个人了。",
+  "pinyin": "cóng jīn wǎng hòu, nǐ zài yě bú shì yí gè rén le.",
+  "translation": "From now on, you're not alone anymore.",
+  "chunks": [
+    {
+      "meaning": "from now on",
+      "accept": [
+        "from now on",
+        "from now",
+        "from today",
+        "from this day",
+        "from tonight",
+        "from here on",
+        "from here on out",
+        "from this moment",
+        "from this point",
+        "from this time",
+        "after today",
+        "after this",
+        "after tonight",
+        "as of today",
+        "as of now",
+        "starting now",
+        "starting today",
+        "starting from today",
+        "starting tonight",
+        "henceforth",
+        "going forward",
+        "in future",
+        "moving forward",
+        "hereafter",
+        "for rest of your life",
+        "now on"
+      ]
+    },
+    {
+      "meaning": "you are never alone again",
+      "accept": [
+        "not alone",
+        "never alone",
+        "never be alone",
+        "not be alone",
+        "not going to be alone",
+        "never going to be alone",
+        "never have to be alone",
+        "not have to be alone",
+        "never again be alone",
+        "no longer alone",
+        "no longer be alone",
+        "no longer by yourself",
+        "not by yourself",
+        "never by yourself",
+        "not be by yourself",
+        "never be by yourself",
+        "not on your own",
+        "never on your own",
+        "not be on your own",
+        "never be on your own",
+        "no longer on your own",
+        "not one person",
+        "no longer one person",
+        "not just one person",
+        "not single person",
+        "no longer single person",
+        "not lonely",
+        "never lonely",
+        "never be lonely",
+        "not be lonely",
+        "no longer lonely",
+        "no longer be lonely",
+        "not just you",
+        "never feel alone",
+        "not feel alone",
+        "not ever be alone",
+        "not ever alone",
+        "not all alone",
+        "never all alone",
+        "never again alone",
+        "not have to do things alone",
+        "not only one person",
+        "not have to face things alone",
+        "not longer alone"
+      ]
+    },
+    {
+      "meaning": "you",
+      "accept": [
+        "you",
+        "your",
+        "yourself"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "从今往后",
+      "pinyin": "cóng jīn wǎng hòu",
+      "gloss": "from now on"
+    },
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    },
+    {
+      "hanzi": "再也不",
+      "pinyin": "zài yě bù",
+      "gloss": "never again, no longer"
+    },
+    {
+      "hanzi": "是",
+      "pinyin": "shì",
+      "gloss": "to be"
+    },
+    {
+      "hanzi": "一个人",
+      "pinyin": "yí gè rén",
+      "gloss": "alone, by oneself (one person)"
+    },
+    {
+      "hanzi": "了",
+      "pinyin": "le",
+      "gloss": "(marks a change)"
+    }
+  ],
+  "hardest": 0
+}

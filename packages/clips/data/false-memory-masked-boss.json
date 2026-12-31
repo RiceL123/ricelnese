@@ -1,0 +1,134 @@
+{
+  "id": "false-memory-masked-boss",
+  "date": "2027-04-09",
+  "language": "zh-CN",
+  "source": {
+    "title": "False Memory",
+    "titleZh": "记忆管理局",
+    "kind": "show",
+    "character": "Vindicator",
+    "url": "https://www.youtube.com/watch?v=3FHyf-MSWQk",
+    "start": 9.5,
+    "end": 12.75
+  },
+  "context": "In False Memory (2026), the red-masked Vindicator loses patience with a room full of identical followers.",
+  "hanzi": "这不是很简单吗？一群笨蛋！",
+  "pinyin": "zhè bú shì hěn jiǎndān ma? yī qún bèndàn!",
+  "translation": "Isn't this simple? You bunch of idiots!",
+  "chunks": [
+    {
+      "meaning": "isn't this simple",
+      "accept": [
+        "simple",
+        "easy",
+        "obvious",
+        "simplest",
+        "easiest",
+        "straightforward",
+        "piece of cake",
+        "not hard",
+        "not difficult",
+        "not complicated",
+        "not that hard",
+        "not so hard",
+        "not that difficult",
+        "not so difficult",
+        "no brainer",
+        "elementary"
+      ]
+    },
+    {
+      "meaning": "a bunch of",
+      "accept": [
+        "bunch",
+        "group",
+        "pack",
+        "gang",
+        "crowd",
+        "lot",
+        "herd",
+        "flock",
+        "load",
+        "you all",
+        "all of you",
+        "you are all",
+        "you guys",
+        "everyone",
+        "crew",
+        "team",
+        "band",
+        "bundle",
+        "horde",
+        "idiots",
+        "fools",
+        "morons",
+        "dummies",
+        "dumbasses",
+        "imbeciles",
+        "dimwits",
+        "blockheads"
+      ]
+    },
+    {
+      "meaning": "idiots",
+      "accept": [
+        "idiot",
+        "idiots",
+        "fool",
+        "fools",
+        "moron",
+        "morons",
+        "stupid",
+        "dummy",
+        "dummies",
+        "dumbass",
+        "dumbasses",
+        "imbeciles",
+        "dimwits",
+        "blockheads",
+        "dumb",
+        "dunces",
+        "simpletons",
+        "dolts",
+        "nitwits",
+        "halfwits",
+        "numbskulls",
+        "stupids",
+        "foolish"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "这",
+      "pinyin": "zhè",
+      "gloss": "this"
+    },
+    {
+      "hanzi": "不是…吗",
+      "pinyin": "bú shì … ma",
+      "gloss": "isn't it …?"
+    },
+    {
+      "hanzi": "很",
+      "pinyin": "hěn",
+      "gloss": "very"
+    },
+    {
+      "hanzi": "简单",
+      "pinyin": "jiǎndān",
+      "gloss": "simple, easy"
+    },
+    {
+      "hanzi": "一群",
+      "pinyin": "yī qún",
+      "gloss": "a group of, a bunch of"
+    },
+    {
+      "hanzi": "笨蛋",
+      "pinyin": "bèndàn",
+      "gloss": "idiot, fool"
+    }
+  ],
+  "hardest": 5
+}

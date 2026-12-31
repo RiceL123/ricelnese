@@ -1,0 +1,158 @@
+{
+  "id": "valorant-locker-room",
+  "date": "2027-04-12",
+  "language": "zh-CN",
+  "source": {
+    "title": "VALORANT",
+    "titleZh": "无畏契约",
+    "kind": "game",
+    "url": "https://www.youtube.com/watch?v=0U8BiOLwOf4",
+    "start": 357.66,
+    "end": 359.95
+  },
+  "context": "In a documentary on Chinese VALORANT esports (2023), EDG player Haodong talks to his teammates backstage at Masters Tokyo about his family watching.",
+  "hanzi": "我爹打完之后比我还激动，你知道吗？",
+  "pinyin": "wǒ diē dǎ wán zhīhòu bǐ wǒ hái jīdòng, nǐ zhīdào ma?",
+  "translation": "My dad was even more excited than me after the match, you know?",
+  "chunks": [
+    {
+      "meaning": "my dad",
+      "accept": [
+        "my dad",
+        "my dads",
+        "my father",
+        "my old man",
+        "my papa",
+        "my pa",
+        "my daddy",
+        "dad",
+        "father"
+      ]
+    },
+    {
+      "meaning": "after the match was over",
+      "accept": [
+        "after match",
+        "after game",
+        "after it ended",
+        "after it was over",
+        "after we finished",
+        "after finishing",
+        "after we played",
+        "after playing",
+        "after i played",
+        "after i finished",
+        "after we won",
+        "when match ended",
+        "when game ended",
+        "when it ended",
+        "when we finished",
+        "when i finished",
+        "once match ended",
+        "once game ended",
+        "once it ended",
+        "once it was over",
+        "once we finished",
+        "once i finished",
+        "afterwards",
+        "afterward",
+        "after that",
+        "when match was over",
+        "when game was over",
+        "when it was over",
+        "after we were done",
+        "after i was done",
+        "when we were done",
+        "once we were done",
+        "after fight",
+        "after fighting",
+        "after it finished",
+        "after it was done",
+        "after they finished",
+        "after our match",
+        "after our game",
+        "after my match",
+        "after my game",
+        "when match finished",
+        "when game finished",
+        "after being done"
+      ]
+    },
+    {
+      "meaning": "even more excited than me",
+      "accept": [
+        "more excited than me",
+        "more excited than i",
+        "more excited than us",
+        "more excited than even me",
+        "more excited than myself",
+        "more thrilled than me",
+        "more thrilled than i",
+        "more hyped than me",
+        "more hyped than i",
+        "more emotional than me",
+        "more emotional than i",
+        "more pumped than me",
+        "more pumped than i",
+        "more worked up than me",
+        "more worked up than i",
+        "more fired up than me",
+        "more fired up than i",
+        "more agitated than me",
+        "more agitated than i",
+        "more enthusiastic than me",
+        "more enthusiastic than i",
+        "more stoked than me",
+        "more stoked than i",
+        "happier than me",
+        "happier than i",
+        "excited even more than me",
+        "excited more than me",
+        "less excited than him",
+        "less excited than he was",
+        "less excited than my dad",
+        "not as excited as him",
+        "not as excited as he was",
+        "not as excited as my dad"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "我爹",
+      "pinyin": "wǒ diē",
+      "gloss": "my dad (casual)"
+    },
+    {
+      "hanzi": "打完",
+      "pinyin": "dǎ wán",
+      "gloss": "to finish playing"
+    },
+    {
+      "hanzi": "之后",
+      "pinyin": "zhīhòu",
+      "gloss": "after"
+    },
+    {
+      "hanzi": "比我",
+      "pinyin": "bǐ wǒ",
+      "gloss": "compared to me, than me"
+    },
+    {
+      "hanzi": "还",
+      "pinyin": "hái",
+      "gloss": "even more"
+    },
+    {
+      "hanzi": "激动",
+      "pinyin": "jīdòng",
+      "gloss": "excited, worked up"
+    },
+    {
+      "hanzi": "你知道吗",
+      "pinyin": "nǐ zhīdào ma",
+      "gloss": "you know?"
+    }
+  ],
+  "hardest": 5
+}

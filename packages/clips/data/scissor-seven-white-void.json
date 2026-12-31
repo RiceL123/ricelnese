@@ -1,0 +1,114 @@
+{
+  "id": "scissor-seven-white-void",
+  "date": "2027-03-08",
+  "language": "zh-CN",
+  "source": {
+    "title": "Scissor Seven",
+    "titleZh": "刺客伍六七",
+    "kind": "show",
+    "character": "Seven",
+    "url": "https://www.youtube.com/watch?v=z3Id-UvJMO4",
+    "start": 20.7,
+    "end": 24.75
+  },
+  "context": "In Scissor Seven season 5 (2024), a beaten Seven dreams that he stands before a giant, half-finished jigsaw picture of his former self.",
+  "hanzi": "但是还有一部分，我拼不出来。",
+  "pinyin": "dànshì hái yǒu yī bùfen, wǒ pīn bu chūlái.",
+  "translation": "But there's still one part I can't put together.",
+  "chunks": [
+    {
+      "meaning": "there is still a part",
+      "accept": [
+        "part",
+        "parts",
+        "piece",
+        "pieces",
+        "section",
+        "portion",
+        "bit",
+        "some of it",
+        "area",
+        "segment"
+      ]
+    },
+    {
+      "meaning": "but still",
+      "accept": [
+        "but",
+        "still",
+        "however",
+        "yet",
+        "though",
+        "although",
+        "remains",
+        "remaining",
+        "left",
+        "there is one",
+        "there is another",
+        "except"
+      ]
+    },
+    {
+      "meaning": "I can't piece it together",
+      "accept": [
+        "not piece",
+        "not put",
+        "not complete",
+        "not finish",
+        "not solve",
+        "not assemble",
+        "not fit",
+        "not figure out",
+        "not make",
+        "not form",
+        "not build",
+        "not work out",
+        "not do",
+        "not able to",
+        "unable to",
+        "not manage",
+        "impossible to",
+        "not get",
+        "not connect",
+        "not match",
+        "not fill",
+        "failed to",
+        "not join",
+        "not puzzle"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "但是",
+      "pinyin": "dànshì",
+      "gloss": "but"
+    },
+    {
+      "hanzi": "还有",
+      "pinyin": "hái yǒu",
+      "gloss": "there is still"
+    },
+    {
+      "hanzi": "一部分",
+      "pinyin": "yī bùfen",
+      "gloss": "a part"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I"
+    },
+    {
+      "hanzi": "拼",
+      "pinyin": "pīn",
+      "gloss": "to piece together"
+    },
+    {
+      "hanzi": "不出来",
+      "pinyin": "bu chūlái",
+      "gloss": "can't manage to (get it done)"
+    }
+  ],
+  "hardest": 4
+}

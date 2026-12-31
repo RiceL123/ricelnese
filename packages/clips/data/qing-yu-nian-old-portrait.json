@@ -1,0 +1,99 @@
+{
+  "id": "qing-yu-nian-old-portrait",
+  "date": "2027-01-09",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "The Qing Emperor",
+    "url": "https://www.youtube.com/watch?v=v6wzrkYeuOU",
+    "start": 11.05,
+    "end": 14.6
+  },
+  "context": "In Joy of Life season 2 (2024), the Qing Emperor tells Fan Xian about his late mother, Ye Qingmei.",
+  "hanzi": "她喜欢所有活着的东西。",
+  "pinyin": "tā xǐhuan suǒyǒu huózhe de dōngxi.",
+  "translation": "She loved everything that was alive.",
+  "chunks": [
+    {
+      "meaning": "she liked",
+      "accept": [
+        "liked",
+        "likes",
+        "like",
+        "loved",
+        "loves",
+        "love",
+        "fond of",
+        "enjoyed",
+        "enjoys",
+        "adored",
+        "adores",
+        "cared for",
+        "cared about",
+        "cares about",
+        "had love for",
+        "into"
+      ]
+    },
+    {
+      "meaning": "all, every",
+      "accept": [
+        "all",
+        "every",
+        "everything",
+        "anything",
+        "any",
+        "whatever",
+        "each"
+      ]
+    },
+    {
+      "meaning": "living things",
+      "accept": [
+        "living",
+        "alive",
+        "live",
+        "lives",
+        "life",
+        "lived",
+        "had life",
+        "breathing"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "她",
+      "pinyin": "tā",
+      "gloss": "she"
+    },
+    {
+      "hanzi": "喜欢",
+      "pinyin": "xǐhuan",
+      "gloss": "to like"
+    },
+    {
+      "hanzi": "所有",
+      "pinyin": "suǒyǒu",
+      "gloss": "all"
+    },
+    {
+      "hanzi": "活着",
+      "pinyin": "huózhe",
+      "gloss": "alive, living"
+    },
+    {
+      "hanzi": "的",
+      "pinyin": "de",
+      "gloss": "(links a description to a noun)"
+    },
+    {
+      "hanzi": "东西",
+      "pinyin": "dōngxi",
+      "gloss": "thing"
+    }
+  ],
+  "hardest": 2
+}

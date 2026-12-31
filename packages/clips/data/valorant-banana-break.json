@@ -1,0 +1,166 @@
+{
+  "id": "valorant-banana-break",
+  "date": "2027-03-31",
+  "language": "zh-CN",
+  "source": {
+    "title": "VALORANT",
+    "titleZh": "无畏契约",
+    "kind": "game",
+    "url": "https://www.youtube.com/watch?v=q59UY-pwDyE",
+    "start": 595.45,
+    "end": 599.24
+  },
+  "context": "In a documentary on Chinese VALORANT esports (2023), Trace Esports player FengF explains why his team plays with so much passion.",
+  "hanzi": "主要是想赢嘛，有想赢的动力，因为我们已经输很久了。",
+  "pinyin": "zhǔyào shì xiǎng yíng ma, yǒu xiǎng yíng de dònglì, yīnwèi wǒmen yǐjīng shū hěn jiǔ le.",
+  "translation": "Mainly we just want to win. We've got the drive to win, because we've been losing for so long.",
+  "chunks": [
+    {
+      "meaning": "we want to win",
+      "accept": [
+        "want to win",
+        "wants to win",
+        "wanted to win",
+        "wanting to win",
+        "wanna win",
+        "desire to win",
+        "hungry to win",
+        "hungry for win",
+        "wish to win",
+        "would like to win",
+        "want win",
+        "want victory",
+        "desire for victory",
+        "want to be winning"
+      ]
+    },
+    {
+      "meaning": "the drive to win",
+      "accept": [
+        "drive",
+        "motivation",
+        "motivated",
+        "motivates",
+        "motive",
+        "driven",
+        "drives us",
+        "momentum",
+        "incentive",
+        "determination",
+        "determined",
+        "motivating",
+        "push to win",
+        "power to win",
+        "energy to win",
+        "fire to win",
+        "impetus",
+        "will to win"
+      ]
+    },
+    {
+      "meaning": "we have been losing",
+      "accept": [
+        "losing",
+        "lost",
+        "lose",
+        "losses",
+        "loss",
+        "losers",
+        "not won",
+        "have not been winning",
+        "without win",
+        "without winning",
+        "defeated",
+        "defeats"
+      ]
+    },
+    {
+      "meaning": "for a long time",
+      "accept": [
+        "for so long",
+        "for long time",
+        "for very long time",
+        "for really long time",
+        "for quite long time",
+        "for quite some time",
+        "for quite while",
+        "for while",
+        "for long while",
+        "for ages",
+        "for forever",
+        "forever",
+        "so long",
+        "very long",
+        "too long",
+        "long time",
+        "long while",
+        "long losing streak",
+        "for so much time",
+        "for some time"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "主要",
+      "pinyin": "zhǔyào",
+      "gloss": "mainly"
+    },
+    {
+      "hanzi": "是",
+      "pinyin": "shì",
+      "gloss": "to be"
+    },
+    {
+      "hanzi": "想",
+      "pinyin": "xiǎng",
+      "gloss": "to want to"
+    },
+    {
+      "hanzi": "赢",
+      "pinyin": "yíng",
+      "gloss": "to win"
+    },
+    {
+      "hanzi": "嘛",
+      "pinyin": "ma",
+      "gloss": "particle: it's obvious, you know"
+    },
+    {
+      "hanzi": "有",
+      "pinyin": "yǒu",
+      "gloss": "to have"
+    },
+    {
+      "hanzi": "动力",
+      "pinyin": "dònglì",
+      "gloss": "drive, motivation"
+    },
+    {
+      "hanzi": "因为",
+      "pinyin": "yīnwèi",
+      "gloss": "because"
+    },
+    {
+      "hanzi": "我们",
+      "pinyin": "wǒmen",
+      "gloss": "we"
+    },
+    {
+      "hanzi": "已经",
+      "pinyin": "yǐjīng",
+      "gloss": "already"
+    },
+    {
+      "hanzi": "输",
+      "pinyin": "shū",
+      "gloss": "to lose"
+    },
+    {
+      "hanzi": "很久",
+      "pinyin": "hěn jiǔ",
+      "gloss": "a long time"
+    }
+  ],
+  "hardest": 6
+}

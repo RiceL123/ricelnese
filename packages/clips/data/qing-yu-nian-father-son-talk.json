@@ -1,0 +1,129 @@
+{
+  "id": "qing-yu-nian-father-son-talk",
+  "date": "2027-02-08",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "Lin Dabao",
+    "url": "https://www.youtube.com/watch?v=NbD2fr78e2k",
+    "start": 36.8,
+    "end": 41.3
+  },
+  "context": "In Joy of Life season 2 (2024), childlike Lin Dabao repeats a life lesson that his father, Chancellor Lin, is teaching him.",
+  "hanzi": "在世上，没有人天生就应该对我好。",
+  "pinyin": "zài shì shàng, méiyǒu rén tiānshēng jiù yīnggāi duì wǒ hǎo.",
+  "translation": "In this world, nobody is born obliged to be good to me.",
+  "chunks": [
+    {
+      "meaning": "nobody",
+      "accept": [
+        "nobody",
+        "no one",
+        "noone",
+        "no person",
+        "no people",
+        "not anyone",
+        "not anybody",
+        "there is not anyone",
+        "there is not anybody",
+        "not one person",
+        "not single person",
+        "none",
+        "people are not",
+        "not everyone",
+        "people do not"
+      ]
+    },
+    {
+      "meaning": "naturally / by birth",
+      "accept": [
+        "born",
+        "birth",
+        "naturally",
+        "by nature",
+        "nature",
+        "inherently",
+        "innately",
+        "automatically",
+        "by default",
+        "natural",
+        "from start",
+        "just because",
+        "inborn",
+        "intrinsically",
+        "innate"
+      ]
+    },
+    {
+      "meaning": "should be good to me",
+      "accept": [
+        "good to me",
+        "nice to me",
+        "kind to me",
+        "treat me well",
+        "treats me well",
+        "treating me well",
+        "treat me good",
+        "treat me nicely",
+        "treat me nice",
+        "treat me kindly",
+        "treat me right",
+        "treat me with kindness",
+        "well to me",
+        "good towards me",
+        "good toward me",
+        "nice towards me",
+        "kind towards me",
+        "kind toward me",
+        "nice toward me",
+        "be good for me",
+        "care about me",
+        "care for me",
+        "look after me",
+        "take care of me",
+        "owes me kindness",
+        "owe me kindness"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "在世上",
+      "pinyin": "zài shì shàng",
+      "gloss": "in the world"
+    },
+    {
+      "hanzi": "没有人",
+      "pinyin": "méiyǒu rén",
+      "gloss": "nobody"
+    },
+    {
+      "hanzi": "天生",
+      "pinyin": "tiānshēng",
+      "gloss": "by birth, naturally"
+    },
+    {
+      "hanzi": "就",
+      "pinyin": "jiù",
+      "gloss": "(already, simply)"
+    },
+    {
+      "hanzi": "应该",
+      "pinyin": "yīnggāi",
+      "gloss": "should, ought to"
+    },
+    {
+      "hanzi": "对…好",
+      "pinyin": "duì … hǎo",
+      "gloss": "to be good to …"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "me"
+    }
+  ],
+  "hardest": 2
+}

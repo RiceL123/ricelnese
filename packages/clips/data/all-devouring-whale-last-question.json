@@ -1,0 +1,143 @@
+{
+  "id": "all-devouring-whale-last-question",
+  "date": "2027-02-22",
+  "language": "zh-CN",
+  "source": {
+    "title": "The All-devouring Whale: Homecoming",
+    "titleZh": "鲲吞天下之掌门归来",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=pGGVwhOEo_8",
+    "start": 6975.2,
+    "end": 6977.6
+  },
+  "context": "In The All-devouring Whale: Homecoming (2025), a stern man at the Bai family's mansion holds out his hand and asks his prisoner, Liu Fengmang, one last question.",
+  "hanzi": "我珍藏的绝版小鲶鱼在哪？",
+  "pinyin": "wǒ zhēncáng de juébǎn xiǎo niányú zài nǎ?",
+  "translation": "Where is my treasured, one-of-a-kind little catfish?",
+  "chunks": [
+    {
+      "meaning": "where is it?",
+      "accept": [
+        "where is",
+        "where are",
+        "where did",
+        "where has",
+        "where have",
+        "where",
+        "wheres",
+        "whereabouts",
+        "what happened to",
+        "what did you do with",
+        "what have you done with"
+      ]
+    },
+    {
+      "meaning": "my treasured",
+      "accept": [
+        "treasured",
+        "treasure",
+        "prized",
+        "prize",
+        "precious",
+        "cherished",
+        "beloved",
+        "collected",
+        "collectible",
+        "collectable",
+        "collection",
+        "collector",
+        "collectors",
+        "hoarded",
+        "dear",
+        "dearly",
+        "kept",
+        "keepsake",
+        "valued",
+        "valuable",
+        "favorite",
+        "favourite",
+        "stored",
+        "saved",
+        "stash",
+        "stashed",
+        "personal"
+      ]
+    },
+    {
+      "meaning": "rare, no longer made",
+      "accept": [
+        "rare",
+        "out of print",
+        "out of production",
+        "limited",
+        "limited edition",
+        "discontinued",
+        "one of kind",
+        "unique",
+        "no longer made",
+        "no longer produced",
+        "no longer available",
+        "not made anymore",
+        "exclusive",
+        "irreplaceable",
+        "extinct",
+        "last of its kind",
+        "only one of its kind",
+        "one and only",
+        "vintage",
+        "special edition",
+        "collectors edition",
+        "collector's edition",
+        "super rare",
+        "ultra rare",
+        "exceptional",
+        "impossible to find",
+        "hard to find",
+        "not exist anymore"
+      ]
+    },
+    {
+      "meaning": "little catfish",
+      "accept": [
+        "catfish",
+        "cat fish",
+        "fish",
+        "fishy",
+        "fishie"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I, my"
+    },
+    {
+      "hanzi": "珍藏",
+      "pinyin": "zhēncáng",
+      "gloss": "to treasure, to keep as a collectible"
+    },
+    {
+      "hanzi": "绝版",
+      "pinyin": "juébǎn",
+      "gloss": "out of print, no longer made"
+    },
+    {
+      "hanzi": "小",
+      "pinyin": "xiǎo",
+      "gloss": "little"
+    },
+    {
+      "hanzi": "鲶鱼",
+      "pinyin": "niányú",
+      "gloss": "catfish"
+    },
+    {
+      "hanzi": "在哪",
+      "pinyin": "zài nǎ",
+      "gloss": "is where"
+    }
+  ],
+  "hardest": 2
+}

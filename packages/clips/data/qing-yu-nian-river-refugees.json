@@ -1,0 +1,106 @@
+{
+  "id": "qing-yu-nian-river-refugees",
+  "date": "2027-03-10",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=2nTLd8q11qU",
+    "start": 30.2,
+    "end": 34.5
+  },
+  "context": "In Joy of Life season 2 (2024), an old refugee on Fan Xian's boat explains what the rich Ming family did for his people.",
+  "hanzi": "要不是明家，我们恐怕都饿死啰。",
+  "pinyin": "yào bú shì Míng jiā, wǒmen kǒngpà dōu è sǐ luo.",
+  "translation": "If it weren't for the Ming family, we'd probably all have starved to death.",
+  "chunks": [
+    {
+      "meaning": "if not for the Ming family",
+      "accept": [
+        "if not for",
+        "if it were not for",
+        "if it was not for",
+        "if it had not been for",
+        "were it not for",
+        "had it not been for",
+        "if not",
+        "without",
+        "but for",
+        "if there was no",
+        "if there were no",
+        "if there had been no",
+        "if ming family had not",
+        "if mings had not",
+        "if ming family did not",
+        "if mings did not",
+        "thanks to",
+        "if ming family was not",
+        "if ming family were not",
+        "if they had not",
+        "if ming had not",
+        "if it is not for",
+        "if ming family were not here",
+        "not because of"
+      ]
+    },
+    {
+      "meaning": "we would all have starved",
+      "accept": [
+        "starved",
+        "starve",
+        "starving",
+        "starvation",
+        "died of hunger",
+        "die of hunger",
+        "dead from hunger",
+        "died from hunger",
+        "dead of hunger",
+        "hungered to death",
+        "hungry to death",
+        "die from hunger",
+        "dying of hunger",
+        "dying from hunger",
+        "hunger would have killed"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "要不是",
+      "pinyin": "yào bú shì",
+      "gloss": "if it weren't for"
+    },
+    {
+      "hanzi": "明家",
+      "pinyin": "Míng jiā",
+      "gloss": "the Ming family"
+    },
+    {
+      "hanzi": "我们",
+      "pinyin": "wǒmen",
+      "gloss": "we"
+    },
+    {
+      "hanzi": "恐怕",
+      "pinyin": "kǒngpà",
+      "gloss": "I'm afraid, probably"
+    },
+    {
+      "hanzi": "都",
+      "pinyin": "dōu",
+      "gloss": "all"
+    },
+    {
+      "hanzi": "饿死",
+      "pinyin": "è sǐ",
+      "gloss": "to starve to death"
+    },
+    {
+      "hanzi": "啰",
+      "pinyin": "luo",
+      "gloss": "(like 了, more colloquial)"
+    }
+  ],
+  "hardest": 3
+}

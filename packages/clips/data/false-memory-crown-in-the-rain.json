@@ -1,0 +1,110 @@
+{
+  "id": "false-memory-crown-in-the-rain",
+  "date": "2027-03-28",
+  "language": "zh-CN",
+  "source": {
+    "title": "False Memory",
+    "titleZh": "记忆管理局",
+    "kind": "show",
+    "character": "Protagonist Halo",
+    "url": "https://www.youtube.com/watch?v=rkwy-gcgTBo",
+    "start": 11.55,
+    "end": 15.6
+  },
+  "context": "In False Memory (2026), Protagonist Halo, a boy in a red cape, stands in the rain under an enormous crown and comforts someone.",
+  "hanzi": "你道歉干吗啊？遗忘是件好事。",
+  "pinyin": "nǐ dàoqiàn gànmá a? yíwàng shì jiàn hǎoshì.",
+  "translation": "What are you apologizing for? Forgetting is a good thing.",
+  "chunks": [
+    {
+      "meaning": "why are you apologizing",
+      "accept": [
+        "apologizing",
+        "apologising",
+        "apologize",
+        "apologise",
+        "apology",
+        "apologies",
+        "sorry",
+        "saying sorry",
+        "say sorry"
+      ]
+    },
+    {
+      "meaning": "forgetting",
+      "accept": [
+        "forgetting",
+        "forget",
+        "oblivion",
+        "forgetfulness",
+        "forgotten",
+        "being forgotten",
+        "to forget",
+        "forgets",
+        "losing memories",
+        "losing your memory"
+      ]
+    },
+    {
+      "meaning": "is a good thing",
+      "accept": [
+        "good thing",
+        "good",
+        "great thing",
+        "nice thing",
+        "blessing",
+        "positive thing",
+        "great",
+        "beneficial",
+        "something good",
+        "fine thing",
+        "not a bad thing",
+        "not bad thing",
+        "not bad"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    },
+    {
+      "hanzi": "道歉",
+      "pinyin": "dàoqiàn",
+      "gloss": "to apologize"
+    },
+    {
+      "hanzi": "干吗",
+      "pinyin": "gànmá",
+      "gloss": "why, what for"
+    },
+    {
+      "hanzi": "啊",
+      "pinyin": "a",
+      "gloss": "(softens the question)"
+    },
+    {
+      "hanzi": "遗忘",
+      "pinyin": "yíwàng",
+      "gloss": "to forget"
+    },
+    {
+      "hanzi": "是",
+      "pinyin": "shì",
+      "gloss": "to be"
+    },
+    {
+      "hanzi": "件",
+      "pinyin": "jiàn",
+      "gloss": "(counts matters)"
+    },
+    {
+      "hanzi": "好事",
+      "pinyin": "hǎoshì",
+      "gloss": "good thing"
+    }
+  ],
+  "hardest": 4
+}

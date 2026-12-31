@@ -1,0 +1,144 @@
+{
+  "id": "false-memory-hurried-hobby",
+  "date": "2027-03-04",
+  "language": "zh-CN",
+  "source": {
+    "title": "False Memory",
+    "titleZh": "记忆管理局",
+    "kind": "show",
+    "character": "Yi",
+    "url": "https://www.youtube.com/watch?v=zp5dJNLgPYw",
+    "start": 11.5,
+    "end": 14.35
+  },
+  "context": "In a character video for False Memory (2026), the pale-haired Yi has just set a time to meet and is already busy with something else.",
+  "hanzi": "我得抓紧时间去钓鱼了。",
+  "pinyin": "wǒ děi zhuājǐn shíjiān qù diàoyú le.",
+  "translation": "I have to hurry up and go fishing now.",
+  "chunks": [
+    {
+      "meaning": "I have to",
+      "accept": [
+        "i have to",
+        "i must",
+        "i need to",
+        "i got to",
+        "i have got to",
+        "i gotta",
+        "i have gotta",
+        "i had better",
+        "i better",
+        "i should",
+        "i need",
+        "have to",
+        "got to",
+        "gotta",
+        "need to",
+        "must",
+        "time for me to",
+        "i ought to",
+        "i am going to have to",
+        "let me",
+        "i will"
+      ]
+    },
+    {
+      "meaning": "hurry, make the most of the time",
+      "accept": [
+        "hurry",
+        "hurrying",
+        "quick",
+        "quickly",
+        "rush",
+        "make time",
+        "making time",
+        "make most of",
+        "make good use",
+        "make use",
+        "use my time",
+        "use time",
+        "seize",
+        "no time to waste",
+        "not waste",
+        "waste no time",
+        "lose no time",
+        "without delay",
+        "right away",
+        "immediately",
+        "asap",
+        "as soon as possible",
+        "get going",
+        "get a move on",
+        "while i can",
+        "while there is time",
+        "while i still can",
+        "find time",
+        "find some time",
+        "squeeze",
+        "fast",
+        "soon",
+        "spend my time",
+        "take advantage",
+        "get moving",
+        "be off",
+        "get off",
+        "hustle",
+        "manage my time",
+        "use every minute",
+        "race against time",
+        "grab time",
+        "grab some time"
+      ]
+    },
+    {
+      "meaning": "go fishing",
+      "accept": [
+        "fishing",
+        "angling",
+        "go fish",
+        "to fish",
+        "catch fish",
+        "catch some fish",
+        "catching fish"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I"
+    },
+    {
+      "hanzi": "得",
+      "pinyin": "děi",
+      "gloss": "have to, must"
+    },
+    {
+      "hanzi": "抓紧",
+      "pinyin": "zhuājǐn",
+      "gloss": "to grasp firmly, to make the most of"
+    },
+    {
+      "hanzi": "时间",
+      "pinyin": "shíjiān",
+      "gloss": "time"
+    },
+    {
+      "hanzi": "去",
+      "pinyin": "qù",
+      "gloss": "to go"
+    },
+    {
+      "hanzi": "钓鱼",
+      "pinyin": "diàoyú",
+      "gloss": "to fish (with a rod)"
+    },
+    {
+      "hanzi": "了",
+      "pinyin": "le",
+      "gloss": "(new situation) now"
+    }
+  ],
+  "hardest": 2
+}

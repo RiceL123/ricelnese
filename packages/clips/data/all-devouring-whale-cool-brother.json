@@ -1,0 +1,148 @@
+{
+  "id": "all-devouring-whale-cool-brother",
+  "date": "2027-03-19",
+  "language": "zh-CN",
+  "source": {
+    "title": "The All-devouring Whale: Homecoming",
+    "titleZh": "鲲吞天下之掌门归来",
+    "kind": "show",
+    "character": "Bai Liansu",
+    "url": "https://www.youtube.com/watch?v=OB4FEKgItEg",
+    "start": 2869.85,
+    "end": 2873
+  },
+  "context": "In The All-devouring Whale: Homecoming (2025), Bai Liansu gives her usually cool brother a look after he has cheered wildly at the end of a contest.",
+  "hanzi": "哥哥，你好失态啊，人设崩了呢。",
+  "pinyin": "gēge, nǐ hǎo shītài a, rénshè bēng le ne.",
+  "translation": "Brother, you've really lost your composure. There goes your image.",
+  "chunks": [
+    {
+      "meaning": "brother",
+      "accept": [
+        "brother",
+        "bro",
+        "big bro",
+        "big brother",
+        "older brother",
+        "elder brother",
+        "gege",
+        "brothers"
+      ]
+    },
+    {
+      "meaning": "you lost your composure",
+      "accept": [
+        "composure",
+        "lost control",
+        "losing control",
+        "lose control",
+        "out of control",
+        "lost your cool",
+        "losing your cool",
+        "lose your cool",
+        "lost it",
+        "losing it",
+        "lost yourself",
+        "undignified",
+        "unbecoming",
+        "unseemly",
+        "improper",
+        "inappropriate",
+        "indecent",
+        "not proper",
+        "not dignified",
+        "no dignity",
+        "lost your dignity",
+        "losing your dignity",
+        "lack dignity",
+        "lost your manners",
+        "bad manners",
+        "no manners",
+        "rude",
+        "ill mannered",
+        "misbehaving",
+        "misbehaved",
+        "behaving badly",
+        "forgot yourself",
+        "forgetting yourself",
+        "embarrassing",
+        "embarrassed yourself",
+        "disgraceful",
+        "shameful",
+        "not yourself",
+        "not like yourself",
+        "not like you",
+        "unlike you",
+        "out of line",
+        "frivolous",
+        "acting out",
+        "acting weird",
+        "acting strange",
+        "acting strangely",
+        "not acting like yourself",
+        "got carried away",
+        "getting carried away",
+        "carried away",
+        "making scene",
+        "made scene",
+        "making fool of yourself",
+        "lost face",
+        "losing face",
+        "improperly",
+        "unrefined",
+        "uncool",
+        "ungraceful",
+        "impolite",
+        "unsightly"
+      ]
+    },
+    {
+      "meaning": "your image has collapsed",
+      "accept": [
+        "image",
+        "persona",
+        "character",
+        "facade",
+        "reputation",
+        "public face",
+        "act",
+        "mask",
+        "cover is blown",
+        "personality",
+        "role",
+        "setting",
+        "brand",
+        "aura",
+        "cool guy"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "哥哥",
+      "pinyin": "gēge",
+      "gloss": "older brother"
+    },
+    {
+      "hanzi": "好",
+      "pinyin": "hǎo",
+      "gloss": "so, very"
+    },
+    {
+      "hanzi": "失态",
+      "pinyin": "shītài",
+      "gloss": "to lose composure, to forget oneself"
+    },
+    {
+      "hanzi": "人设",
+      "pinyin": "rénshè",
+      "gloss": "persona, image (slang)"
+    },
+    {
+      "hanzi": "崩了",
+      "pinyin": "bēng le",
+      "gloss": "has collapsed"
+    }
+  ],
+  "hardest": 3
+}

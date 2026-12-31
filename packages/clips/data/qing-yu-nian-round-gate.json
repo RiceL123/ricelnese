@@ -1,0 +1,97 @@
+{
+  "id": "qing-yu-nian-round-gate",
+  "date": "2027-01-24",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "Wu Zhu",
+    "url": "https://www.youtube.com/watch?v=zACpuZeTTts",
+    "start": 73.95,
+    "end": 76.4
+  },
+  "context": "In Joy of Life season 2 (2024), blindfolded Wu Zhu, whose memory is playing tricks on him, warns Fan Xian at night.",
+  "hanzi": "我连自己都不能相信。",
+  "pinyin": "wǒ lián zìjǐ dōu bù néng xiāngxìn.",
+  "translation": "I can't even trust myself.",
+  "chunks": [
+    {
+      "meaning": "I can't trust",
+      "accept": [
+        "not trust",
+        "not even trust",
+        "not believe",
+        "not even believe",
+        "not be trusted",
+        "not even be trusted",
+        "unable to trust",
+        "unable to believe",
+        "not able to trust",
+        "not able to believe",
+        "no longer trust",
+        "not rely on",
+        "not even rely on",
+        "never trust",
+        "not have faith",
+        "not have trust",
+        "cannot trust",
+        "cannot believe",
+        "not count on",
+        "not to be trusted",
+        "no trust",
+        "incapable of trusting",
+        "not possible to trust",
+        "impossible to trust"
+      ]
+    },
+    {
+      "meaning": "not even myself",
+      "accept": [
+        "even myself",
+        "even my own self",
+        "trust myself",
+        "believe myself",
+        "believe in myself",
+        "trust in myself",
+        "faith in myself",
+        "rely on myself",
+        "count on myself",
+        "by myself",
+        "not even me",
+        "even me",
+        "trust my own self",
+        "my own mind",
+        "my own memory"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I"
+    },
+    {
+      "hanzi": "连…都",
+      "pinyin": "lián … dōu",
+      "gloss": "even …"
+    },
+    {
+      "hanzi": "自己",
+      "pinyin": "zìjǐ",
+      "gloss": "oneself, myself"
+    },
+    {
+      "hanzi": "不能",
+      "pinyin": "bù néng",
+      "gloss": "cannot"
+    },
+    {
+      "hanzi": "相信",
+      "pinyin": "xiāngxìn",
+      "gloss": "to believe, to trust"
+    }
+  ],
+  "hardest": 1
+}
