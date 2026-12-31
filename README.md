@@ -26,7 +26,7 @@ npm test && npm run check
 ## Adding a clip
 
 `npm run admin` opens a page that does it all: load a video by link or file, pick the line from its subtitles,
-crop off burned-in ones, cut, fill in the text, try the grading, and save. Then commit and push `packages/clips`.
+crop off burned-in ones, cut, fill in the text, try the grading, save, and publish.
 
 It needs `ffmpeg`, and gets `yt-dlp` by itself. Drafting the text uses the `claude` command if you have it.
 
@@ -34,6 +34,19 @@ Each clip has a day. New ones go on days still to come, and a day without its ow
 
 To do it by hand, use `scripts/cut.ts`, write `packages/clips/data/<id>.json` (fields in `packages/core/src/types.ts`),
 and run `node packages/clips/write-index.ts`.
+
+## Clips by agents
+
+`apps/admin/mcp.sh` is an MCP server with the same tools, so any agent that supports MCP can add and review clips.
+Claude Code and opencode find it by themselves when started in this folder. For others, add a stdio server with the
+command `bash` and the full path of `mcp.sh`.
+
+1. One agent makes a clip and submits it as a draft. [CLIPS.md](apps/admin/CLIPS.md) has the rules, and agents get it from the `guide` tool.
+2. Another agent, or you in `npm run admin`, approves it, asks for changes or rejects it. Agents give their own names,
+   so tell each one who it is. Nobody can approve a clip under the name that made it.
+3. `publish`, or the button on the admin page, runs the tests, then commits and pushes the approved clips.
+
+Drafts stay on your computer in `apps/admin/drafts`. Transcribing needs `python3` and about 2 GB of disk, and installs itself on first use.
 
 ## Link previews
 

@@ -2,6 +2,7 @@
   import { grade, type Clip } from '@ricelnese/core'
   import { onMount } from 'svelte'
   import type { Draft } from '../server/draft.ts'
+  import type { Draft as Submitted, Verdict } from '../server/drafts.ts'
   import type { Cue, Video } from '../server/video.ts'
   import { call } from './call.ts'
 
@@ -36,6 +37,9 @@
   let busy = $state('')
   let error = $state('')
   let saved = $state('')
+  let message = $state('')
+  let submitted = $state<Submitted[]>([])
+  let notes = $state<Record<string, string>>({})
 
   const cues = $derived((video?.cues ?? []).filter((c) => c.text.toLowerCase().includes(search.trim().toLowerCase())))
   const chinese = $derived(video?.language?.startsWith('zh') ?? false)
@@ -98,6 +102,7 @@
     const list = await call<{ clips: Clip[]; nextDate: string }>('clips', {})
     clips = list.clips
     nextDate = list.nextDate
+    submitted = await call<Submitted[]>('drafts', {})
   }
   onMount(() => run('Loading', async () => {
     await load()
@@ -190,6 +195,17 @@
     saved = ''
   }
 
+  const decide = (id: string, verdict: Verdict) => run('Saving the review', async () => {
+    message = await call<string>('decide', { id, verdict, note: notes[id] ?? '' })
+    delete notes[id]
+    await load()
+    if (!editing) form.date = nextDate
+  })
+  const publish = () => run('Testing and publishing', async () => {
+    message = await call<string>('publish', {})
+    saved = ''
+  })
+
   const save = () => run('Saving', async () => {
     if (stale) throw new Error('The times or the crop changed. Cut the clip again.')
     await call('save', { clip, isNew: !editing, file: cutFile || undefined })
@@ -201,13 +217,43 @@
 </script>
 
 <h1>ricelnese admin</h1>
-<p>Adds clips on this computer. Nothing is public until you push.</p>
+<p>Adds clips on this computer. Nothing is public until you publish.</p>
 <p role="status">{busy ? `${busy}...` : ''}</p>
 {#if error}<p role="alert"><strong>{error}</strong></p>{/if}
 {#if saved}
-  <p>Saved {saved}. To publish it, run this in the repo:</p>
-  <pre>git add packages/clips && git commit -m "Clip: {saved}" && git push</pre>
+  <p>Saved {saved}.</p>
 {/if}
+{#if message}<p>{message}</p>{/if}
+<p><button type="button" onclick={publish} disabled={!!busy}>Publish saved and approved clips</button></p>
+
+<h2>Drafts from agents</h2>
+{#each submitted as { clip: c, by, evidence, state, reviews } (c.id)}
+  <fieldset disabled={!!busy}>
+    <legend>{c.id}, {state}</legend>
+    <!-- svelte-ignore a11y_media_has_caption -->
+    <video src="/drafts/{c.id}.mp4" controls onerror={(e) => {
+      // A draft that changes only the text has no video of its own.
+      const v = e.currentTarget as HTMLVideoElement
+      if (v.src.includes('/drafts/')) v.src = `/${c.id}.mp4`
+    }}></video>
+    <p lang="zh-CN">{c.hanzi}</p>
+    <p>{c.pinyin}<br />{c.translation}</p>
+    <p>{c.context}</p>
+    <p>{c.source.title} ({c.source.titleZh}){c.source.character ? `, ${c.source.character}` : ''}.
+      <a href={c.source.url} target="_blank">Original video</a>, {c.source.start} to {c.source.end} s</p>
+    <ul>{#each c.chunks as chunk (chunk)}<li>{chunk.meaning}: {chunk.accept.join(', ')}</li>{/each}</ul>
+    <p>Made by {by}. {evidence}</p>
+    {#each reviews as review (review)}<p>{review.by}: {review.verdict}. {review.note}</p>{/each}
+    <label>Note, needed unless you approve <textarea rows="2" bind:value={notes[c.id]}></textarea></label>
+    <p>
+      <button type="button" onclick={() => decide(c.id, 'approve')} disabled={state !== 'waiting'}>Approve</button>
+      <button type="button" onclick={() => decide(c.id, 'request changes')}>Ask for changes</button>
+      <button type="button" onclick={() => decide(c.id, 'reject')}>Reject and delete</button>
+    </p>
+  </fieldset>
+{:else}
+  <p>None waiting.</p>
+{/each}
 
 <h2>{editing ? `Editing ${editing}` : 'New clip'}</h2>
 {#if editing}<p><button type="button" onclick={reset}>Make a new clip instead</button></p>{/if}

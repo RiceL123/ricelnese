@@ -5,13 +5,17 @@
   "type": "module",
   "scripts": {
     "dev": "vite --open",
+    "mcp": "bash mcp.sh",
     "check": "svelte-check --fail-on-warnings"
   },
   "dependencies": {
+    "@modelcontextprotocol/server": "^2.6.0",
     "@ricelnese/clips": "*",
-    "@ricelnese/core": "*"
+    "@ricelnese/core": "*",
+    "zod": "^4.6.6"
   },
   "devDependencies": {
+    "@modelcontextprotocol/client": "^2.6.0",
     "@sveltejs/ts-content-mapper": "^0.2.2",
     "@sveltejs/vite-plugin-svelte": "^7.4.0",
     "@types/node": "^26.6.12",

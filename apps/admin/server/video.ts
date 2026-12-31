@@ -1,8 +1,9 @@
 import { execFile, spawn } from 'node:child_process'
-import { createHash } from 'node:crypto'
-import { createWriteStream, existsSync, mkdirSync, readdirSync, renameSync, rmSync, statSync, writeFileSync } from 'node:fs'
+import { createHash, randomUUID } from 'node:crypto'
+import { createWriteStream, existsSync, mkdirSync, readFileSync, readdirSync, renameSync, rmSync, statSync, writeFileSync } from 'node:fs'
 import { pipeline } from 'node:stream/promises'
 import { promisify } from 'node:util'
+import { cut } from '../../../scripts/cut.ts'
 
 const run = promisify(execFile)
 
@@ -23,6 +24,9 @@ export interface Video {
   /** Language of `cues`. */
   language?: string
   cues: Cue[]
+  channel?: string
+  verified?: boolean
+  ageLimit?: number
 }
 
 const ASSETS: Record<string, string> = {
@@ -35,7 +39,7 @@ const ASSETS: Record<string, string> = {
 const MONTH = 30 * 86_400_000
 
 /** Gets yt-dlp itself, again when it is a month old, because YouTube breaks old versions. */
-async function ytDlp(log: (line: string) => void): Promise<string> {
+export async function ytDlp(log: (line: string) => void): Promise<string> {
   const path = `${CACHE}/yt-dlp${process.platform === 'win32' ? '.exe' : ''}`
   if (existsSync(path) && Date.now() - statSync(path).mtimeMs < MONTH) return path
   log('Getting yt-dlp')
@@ -48,8 +52,9 @@ async function ytDlp(log: (line: string) => void): Promise<string> {
     if (!asset) throw new Error(`yt-dlp has no build for ${process.platform}-${process.arch}`)
     const data = Buffer.from(await (await fetch(asset.browser_download_url)).arrayBuffer())
     if (`sha256:${createHash('sha256').update(data).digest('hex')}` !== asset.digest) throw new Error('yt-dlp arrived damaged')
-    writeFileSync(`${path}.new`, data, { mode: 0o755 })
-    renameSync(`${path}.new`, path)
+    // Named after the process, because several servers may run at once.
+    writeFileSync(`${path}.${process.pid}`, data, { mode: 0o755 })
+    renameSync(`${path}.${process.pid}`, path)
   } catch (error) {
     if (!existsSync(path)) throw error
     log(`Using the old yt-dlp: ${(error as Error).message}`)
@@ -64,6 +69,9 @@ interface Track {
 interface Info {
   title: string
   webpage_url: string
+  channel?: string
+  channel_is_verified?: boolean
+  age_limit?: number
   language?: string | null
   subtitles?: Record<string, Track[]>
   automatic_captions?: Record<string, Track[]>
@@ -106,9 +114,10 @@ export async function download(url: string, log: (line: string) => void): Promis
 
   const file = `${createHash('sha256').update(info.webpage_url).digest('hex').slice(0, 16)}.mp4`
   if (!existsSync(`${CACHE}/${file}`)) {
+    const part = `${CACHE}/${process.pid}-${file}`
     // H.264 and AAC, so that every browser can play it here.
     const args = [...common, '-S', 'res:480,vcodec:h264,acodec:aac', '--merge-output-format', 'mp4', '--recode-video', 'mp4',
-      '--newline', '-o', `${CACHE}/${file}`, '--', url]
+      '--newline', '-o', part, '--', url]
     await new Promise<void>((resolve, reject) => {
       const child = spawn(bin, args, { stdio: ['ignore', 'pipe', 'pipe'] })
       let errors = ''
@@ -117,6 +126,7 @@ export async function download(url: string, log: (line: string) => void): Promis
       child.on('error', reject)
       child.on('close', (code) => (code === 0 ? resolve() : reject(new Error(errors.trim() || `yt-dlp stopped with ${code}`))))
     })
+    renameSync(part, `${CACHE}/${file}`)
   }
 
   let cues: Cue[] = []
@@ -127,7 +137,29 @@ export async function download(url: string, log: (line: string) => void): Promis
     if (res?.ok) cues = parseCues(await res.json().catch(() => ({})))
     else log('The subtitles could not be loaded')
   }
-  return { file, title: info.title, url: info.webpage_url, language: track?.language, cues }
+  const video: Video = {
+    file, title: info.title, url: info.webpage_url, language: track?.language, cues,
+    channel: info.channel, verified: info.channel_is_verified ?? false, ageLimit: info.age_limit,
+  }
+  writeFileSync(`${CACHE}/${file}.json`, JSON.stringify(video))
+  return video
+}
+
+/** The subtitles of a video that download() got. */
+export function cuesOf(file: string): Video {
+  cached(file)
+  const path = `${CACHE}/${file}.json`
+  if (!existsSync(path)) throw new Error('This file has no subtitles. It was not loaded from a link.')
+  return JSON.parse(readFileSync(path, 'utf8'))
+}
+
+export async function search(query: string, limit: number) {
+  const { stdout } = await run(await ytDlp(() => {}), ['--flat-playlist', '-J', '--', `ytsearch${limit}:${query}`], { maxBuffer: 1 << 26 })
+  const { entries } = JSON.parse(stdout) as { entries: Record<string, unknown>[] }
+  return entries.map((e) => ({
+    title: e.title, url: `https://www.youtube.com/watch?v=${e.id}`, channel: e.channel,
+    verified: e.channel_is_verified ?? false, seconds: e.duration, views: e.view_count,
+  }))
 }
 
 /** Keeps a file from the user's disk, converted when a browser could not play it. */
@@ -145,6 +177,35 @@ export async function upload(name: string, body: NodeJS.ReadableStream): Promise
     rmSync(raw, { force: true })
   }
   return { file, title: name, url: '', cues: [] }
+}
+
+export interface CutRequest {
+  file: string
+  start: number
+  end: number
+  /** Shares of the picture to cut off, 0 to 1. */
+  crop: { top: number; right: number; bottom: number; left: number }
+}
+
+/** Cuts a clip out of a video in the cache, and returns the name of the new file there. */
+export async function cutVideo({ file, start, end, crop: c }: CutRequest): Promise<string> {
+  const video = cached(file)
+  if (![start, end, c.top, c.right, c.bottom, c.left].every((n) => Number.isFinite(n) && n >= 0)) throw new Error('A number is missing.')
+  if (end - start < 0.3 || end - start > 30) throw new Error('The clip must be between 0.3 and 30 seconds.')
+  if (c.top + c.bottom > 0.9 || c.left + c.right > 0.9) throw new Error('The crop leaves nothing of the picture.')
+  const out = `cut-${randomUUID()}.mp4`
+  await cut(video, `${CACHE}/${out}`, start, end, `iw*${1 - c.left - c.right}:ih*${1 - c.top - c.bottom}:iw*${c.left}:ih*${c.top}`)
+  writeFileSync(`${CACHE}/${out}.json`, JSON.stringify({ of: file, start, end }))
+  return out
+}
+
+/** Which part of which video a cut is. */
+export function originOf(cutFile: string): { video: Video; start: number; end: number } {
+  cached(cutFile)
+  const path = `${CACHE}/${cutFile}.json`
+  const cut = existsSync(path) ? JSON.parse(readFileSync(path, 'utf8')) : {}
+  if (!cut.of) throw new Error('That file did not come from cut.')
+  return { video: cuesOf(cut.of), start: cut.start, end: cut.end }
 }
 
 /** The path of a file in the cache, or an error for any other name. */
