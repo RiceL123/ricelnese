@@ -1,0 +1,135 @@
+{
+  "id": "to-be-hero-x-cafe-lunch",
+  "date": "2027-01-11",
+  "language": "zh-CN",
+  "source": {
+    "title": "To Be Hero X",
+    "titleZh": "凸变英雄X",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=WP8O5OZgZ6w",
+    "start": 40.7,
+    "end": 42.47
+  },
+  "context": "In a To Be Hero X (2025) character trailer, office workers gossiping about the top hero X over lunch suddenly notice something odd at the next table.",
+  "hanzi": "刚才旁边是不是还坐了个人啊？",
+  "pinyin": "gāngcái pángbiān shì bu shì hái zuò le ge rén a?",
+  "translation": "Wasn't there someone sitting next to us just now?",
+  "chunks": [
+    {
+      "meaning": "just now",
+      "accept": [
+        "just now",
+        "a moment ago",
+        "moment ago",
+        "a minute ago",
+        "minute ago",
+        "a second ago",
+        "second ago",
+        "seconds ago",
+        "moments ago",
+        "just then",
+        "earlier",
+        "before",
+        "just sitting",
+        "just here",
+        "just there",
+        "just had",
+        "just sit",
+        "just sat",
+        "just seated",
+        "just have",
+        "just a guy",
+        "just someone",
+        "just somebody",
+        "just a person",
+        "was just",
+        "were just",
+        "recently",
+        "a while ago",
+        "just in",
+        "just next",
+        "just beside"
+      ]
+    },
+    {
+      "meaning": "someone was sitting",
+      "accept": [
+        "someone",
+        "somebody",
+        "a person",
+        "person",
+        "anyone",
+        "anybody",
+        "a guy",
+        "guy",
+        "a man",
+        "man",
+        "people",
+        "one sitting",
+        "dude"
+      ]
+    },
+    {
+      "meaning": "next to us",
+      "accept": [
+        "next to",
+        "beside",
+        "nearby",
+        "by us",
+        "by our side",
+        "at side",
+        "on side",
+        "to side",
+        "near us",
+        "near",
+        "alongside",
+        "close to us",
+        "next table",
+        "next seat",
+        "sitting there",
+        "seated there",
+        "was there",
+        "sat there",
+        "sitting here",
+        "seated here",
+        "sat here",
+        "over there",
+        "adjacent",
+        "with us"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "刚才",
+      "pinyin": "gāngcái",
+      "gloss": "just now"
+    },
+    {
+      "hanzi": "旁边",
+      "pinyin": "pángbiān",
+      "gloss": "beside, next to"
+    },
+    {
+      "hanzi": "是不是",
+      "pinyin": "shì bu shì",
+      "gloss": "is it or not, wasn't there"
+    },
+    {
+      "hanzi": "还",
+      "pinyin": "hái",
+      "gloss": "still, also"
+    },
+    {
+      "hanzi": "坐",
+      "pinyin": "zuò",
+      "gloss": "to sit"
+    },
+    {
+      "hanzi": "人",
+      "pinyin": "rén",
+      "gloss": "person"
+    }
+  ],
+  "hardest": 0
+}

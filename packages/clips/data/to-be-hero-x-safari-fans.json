@@ -1,0 +1,131 @@
+{
+  "id": "to-be-hero-x-safari-fans",
+  "date": "2027-01-21",
+  "language": "zh-CN",
+  "source": {
+    "title": "To Be Hero X",
+    "titleZh": "凸变英雄X",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=bjIZovDtRDE",
+    "start": 35.02,
+    "end": 37.95
+  },
+  "context": "In a To Be Hero X (2025) character trailer, two wildlife park workers watch a grinning young hero film a promo with his plush toys.",
+  "hanzi": "这是哪门子的英雄？除了卖萌有啥本事啊？",
+  "pinyin": "zhè shì nǎ ménzi de yīngxióng? chúle màiméng yǒu shá běnshi a?",
+  "translation": "What kind of hero is this? What can he do besides act cute?",
+  "chunks": [
+    {
+      "meaning": "what kind of hero",
+      "accept": [
+        "what kind of hero",
+        "what sort of hero",
+        "what type of hero",
+        "what kind of a hero",
+        "some kind of hero",
+        "what hero",
+        "call this hero",
+        "call him hero",
+        "call himself hero",
+        "calls himself hero",
+        "calling himself hero",
+        "how is this hero",
+        "how is that hero",
+        "how is he hero",
+        "how is this guy hero",
+        "this is hero",
+        "this guy is hero",
+        "he is hero",
+        "is this hero",
+        "is he hero",
+        "which hero",
+        "what kinda hero",
+        "hell of hero",
+        "is this even hero",
+        "supposed to be hero",
+        "even hero",
+        "some hero"
+      ]
+    },
+    {
+      "meaning": "besides, what can he do",
+      "accept": [
+        "besides",
+        "other than",
+        "apart from",
+        "aside from",
+        "except",
+        "beyond",
+        "outside of",
+        "but act cute",
+        "but acting cute",
+        "but be cute",
+        "but look cute",
+        "but being cute",
+        "but looking cute",
+        "all he can do",
+        "all he does",
+        "only thing he can do",
+        "only thing he does",
+        "just acts",
+        "only knows how",
+        "only good at",
+        "anything but",
+        "nothing but",
+        "can only",
+        "only acts",
+        "just looks",
+        "just being cute",
+        "is looking cute all",
+        "is being cute all",
+        "is acting cute all"
+      ]
+    },
+    {
+      "meaning": "acting cute",
+      "accept": [
+        "cute",
+        "cutesy",
+        "cuteness",
+        "adorable",
+        "adorableness",
+        "aegyo",
+        "charming",
+        "sweet"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "哪门子",
+      "pinyin": "nǎ ménzi",
+      "gloss": "what kind of (scornful)"
+    },
+    {
+      "hanzi": "英雄",
+      "pinyin": "yīngxióng",
+      "gloss": "hero"
+    },
+    {
+      "hanzi": "除了",
+      "pinyin": "chúle",
+      "gloss": "besides, except"
+    },
+    {
+      "hanzi": "卖萌",
+      "pinyin": "màiméng",
+      "gloss": "to act cute"
+    },
+    {
+      "hanzi": "啥",
+      "pinyin": "shá",
+      "gloss": "what (casual 什么)"
+    },
+    {
+      "hanzi": "本事",
+      "pinyin": "běnshi",
+      "gloss": "skill, ability"
+    }
+  ],
+  "hardest": 0
+}

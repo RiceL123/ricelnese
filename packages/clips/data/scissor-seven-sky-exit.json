@@ -1,0 +1,80 @@
+{
+  "id": "scissor-seven-sky-exit",
+  "date": "2027-03-13",
+  "language": "zh-CN",
+  "source": {
+    "title": "Scissor Seven",
+    "titleZh": "刺客伍六七",
+    "kind": "show",
+    "character": "Seven",
+    "url": "https://www.youtube.com/watch?v=oEKHsMnZ05g",
+    "start": 35,
+    "end": 36.45
+  },
+  "context": "Seven from Scissor Seven season 5 (2024) has just leapt at the door at the end of a trapped corridor and finds himself flying through open sky.",
+  "hanzi": "怎么又出来了？",
+  "pinyin": "zěnme yòu chūlai le?",
+  "translation": "How come I'm outside again?",
+  "chunks": [
+    {
+      "meaning": "how come",
+      "accept": [
+        "how",
+        "why",
+        "what",
+        "how come",
+        "huh",
+        "how'd",
+        "why'd",
+        "howd",
+        "whyd"
+      ]
+    },
+    {
+      "meaning": "again",
+      "accept": [
+        "again",
+        "back",
+        "once more",
+        "another time",
+        "yet again",
+        "one more time"
+      ]
+    },
+    {
+      "meaning": "came out",
+      "accept": [
+        "out",
+        "outside",
+        "outdoors",
+        "exit",
+        "exited",
+        "left",
+        "emerged"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "怎么",
+      "pinyin": "zěnme",
+      "gloss": "how come, why"
+    },
+    {
+      "hanzi": "又",
+      "pinyin": "yòu",
+      "gloss": "again"
+    },
+    {
+      "hanzi": "出来",
+      "pinyin": "chūlai",
+      "gloss": "to come out"
+    },
+    {
+      "hanzi": "了",
+      "pinyin": "le",
+      "gloss": "(change, completed action)"
+    }
+  ],
+  "hardest": 1
+}

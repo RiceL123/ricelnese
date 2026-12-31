@@ -1,0 +1,137 @@
+{
+  "id": "valorant-london-guide",
+  "date": "2027-04-30",
+  "language": "zh-CN",
+  "source": {
+    "title": "VALORANT",
+    "titleZh": "无畏契约",
+    "kind": "game",
+    "url": "https://www.youtube.com/watch?v=lRLirAeAGaU",
+    "start": 14.25,
+    "end": 17.3
+  },
+  "context": "A narrator reads from a travel guide for the Chinese VALORANT players heading to the Masters London tournament (2026).",
+  "hanzi": "伦敦天气多变，不要忘记带伞。",
+  "pinyin": "lúndūn tiānqì duōbiàn, búyào wàngjì dài sǎn.",
+  "translation": "London's weather is changeable, so don't forget to bring an umbrella.",
+  "chunks": [
+    {
+      "meaning": "London",
+      "accept": [
+        "london",
+        "londons",
+        "london s"
+      ]
+    },
+    {
+      "meaning": "the weather changes a lot",
+      "accept": [
+        "changeable",
+        "weather changes",
+        "weather is always changing",
+        "weather is constantly changing",
+        "weather keeps changing",
+        "weather can change",
+        "weather often changes",
+        "weather frequently changes",
+        "weather constantly changes",
+        "weather always changes",
+        "weather varies",
+        "weather is variable",
+        "weather is very variable",
+        "weather is unpredictable",
+        "unpredictable",
+        "unstable",
+        "fickle",
+        "weather is ever changing",
+        "ever changing",
+        "constantly changing",
+        "always changing",
+        "weather changing",
+        "changing weather",
+        "changes a lot",
+        "changes often",
+        "changes frequently",
+        "changes all time",
+        "changes quickly",
+        "change a lot",
+        "change quickly",
+        "change at any time",
+        "change suddenly",
+        "shifts a lot",
+        "weather shifts",
+        "variable weather",
+        "inconsistent",
+        "weather is temperamental",
+        "erratic",
+        "volatile",
+        "varies",
+        "often changes",
+        "can change",
+        "all over place",
+        "always different",
+        "keeps changing"
+      ]
+    },
+    {
+      "meaning": "do not forget",
+      "accept": [
+        "do not forget",
+        "dont forget",
+        "not forget",
+        "never forget",
+        "remember",
+        "make sure",
+        "be sure",
+        "do not leave without"
+      ]
+    },
+    {
+      "meaning": "to bring an umbrella",
+      "accept": [
+        "umbrella",
+        "umbrellas",
+        "brolly",
+        "parasol"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "伦敦",
+      "pinyin": "lúndūn",
+      "gloss": "London"
+    },
+    {
+      "hanzi": "天气",
+      "pinyin": "tiānqì",
+      "gloss": "weather"
+    },
+    {
+      "hanzi": "多变",
+      "pinyin": "duōbiàn",
+      "gloss": "changeable, often changing"
+    },
+    {
+      "hanzi": "不要",
+      "pinyin": "búyào",
+      "gloss": "don't"
+    },
+    {
+      "hanzi": "忘记",
+      "pinyin": "wàngjì",
+      "gloss": "to forget"
+    },
+    {
+      "hanzi": "带",
+      "pinyin": "dài",
+      "gloss": "to bring, to take along"
+    },
+    {
+      "hanzi": "伞",
+      "pinyin": "sǎn",
+      "gloss": "umbrella"
+    }
+  ],
+  "hardest": 2
+}

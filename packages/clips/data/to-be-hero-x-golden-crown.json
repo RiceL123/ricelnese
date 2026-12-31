@@ -1,0 +1,112 @@
+{
+  "id": "to-be-hero-x-golden-crown",
+  "date": "2027-03-14",
+  "language": "zh-CN",
+  "source": {
+    "title": "To Be Hero X",
+    "titleZh": "凸变英雄X",
+    "kind": "show",
+    "character": "Queen",
+    "url": "https://www.youtube.com/watch?v=DyPNjbkRT0I",
+    "start": 36.65,
+    "end": 38.45
+  },
+  "context": "In a To Be Hero X (2025) character trailer, the hero Queen turns her back and walks into the arena alone.",
+  "hanzi": "我不会再相信任何人。",
+  "pinyin": "wǒ bú huì zài xiāngxìn rènhé rén.",
+  "translation": "I won't trust anyone ever again.",
+  "chunks": [
+    {
+      "meaning": "won't any more",
+      "accept": [
+        "not trust",
+        "not believe",
+        "never trust",
+        "never believe",
+        "never again",
+        "not ever",
+        "never going to",
+        "not going to",
+        "no longer",
+        "no more",
+        "not any more",
+        "not anymore",
+        "not again",
+        "not put",
+        "stop trusting",
+        "stopped trusting",
+        "stop believing",
+        "done trusting",
+        "through with trusting",
+        "trust no one",
+        "trust nobody",
+        "believe no one",
+        "believe nobody",
+        "believe in no one",
+        "believe in nobody",
+        "never trusting",
+        "never believing",
+        "not trusting",
+        "not believing",
+        "not have faith"
+      ]
+    },
+    {
+      "meaning": "trust",
+      "accept": [
+        "trust",
+        "trusting",
+        "believe",
+        "believing",
+        "faith",
+        "have confidence in"
+      ]
+    },
+    {
+      "meaning": "anyone",
+      "accept": [
+        "anyone",
+        "anybody",
+        "no one",
+        "nobody",
+        "any one",
+        "any person",
+        "any people",
+        "any human",
+        "a soul",
+        "people",
+        "other people",
+        "others",
+        "another person"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "不会",
+      "pinyin": "bú huì",
+      "gloss": "will not"
+    },
+    {
+      "hanzi": "再",
+      "pinyin": "zài",
+      "gloss": "again, any more"
+    },
+    {
+      "hanzi": "相信",
+      "pinyin": "xiāngxìn",
+      "gloss": "to trust, to believe"
+    },
+    {
+      "hanzi": "任何",
+      "pinyin": "rènhé",
+      "gloss": "any"
+    },
+    {
+      "hanzi": "人",
+      "pinyin": "rén",
+      "gloss": "person"
+    }
+  ],
+  "hardest": 3
+}

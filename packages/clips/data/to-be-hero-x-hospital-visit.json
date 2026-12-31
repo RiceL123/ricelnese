@@ -1,0 +1,111 @@
+{
+  "id": "to-be-hero-x-hospital-visit",
+  "date": "2027-02-01",
+  "language": "zh-CN",
+  "source": {
+    "title": "To Be Hero X",
+    "titleZh": "凸变英雄X",
+    "kind": "show",
+    "character": "Ahu",
+    "url": "https://www.youtube.com/watch?v=HASEKzUW87U",
+    "start": 78.5,
+    "end": 81.66
+  },
+  "context": "In a To Be Hero X (2025) character trailer, the dog hero Ahu has come to visit a girl in hospital, but has just tripped and fallen in front of her.",
+  "hanzi": "糟糕，刚买的蛋糕打翻了。",
+  "pinyin": "zāogāo, gāng mǎi de dàngāo dǎfān le.",
+  "translation": "Oh no, the cake I just bought got knocked over.",
+  "chunks": [
+    {
+      "meaning": "the cake",
+      "accept": [
+        "cake",
+        "cakes"
+      ]
+    },
+    {
+      "meaning": "just bought",
+      "accept": [
+        "just bought",
+        "just got",
+        "just purchased",
+        "just picked up",
+        "newly bought",
+        "new",
+        "freshly bought",
+        "recently bought",
+        "only just bought",
+        "bought just now",
+        "just paid for",
+        "bought it just",
+        "bought earlier",
+        "had just bought",
+        "just buy",
+        "fresh"
+      ]
+    },
+    {
+      "meaning": "got knocked over",
+      "accept": [
+        "knocked over",
+        "knocked it over",
+        "knocked cake over",
+        "knock over",
+        "knocked down",
+        "tipped over",
+        "tipped it over",
+        "spilled",
+        "spilt",
+        "spilled over",
+        "dropped",
+        "drop",
+        "fell",
+        "fallen",
+        "fell over",
+        "fell down",
+        "toppled",
+        "overturned",
+        "flipped",
+        "flipped over",
+        "turned over",
+        "tipped",
+        "on floor",
+        "on ground",
+        "ruined",
+        "upside down",
+        "splattered",
+        "smashed",
+        "knocked",
+        "fall over"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "糟糕",
+      "pinyin": "zāogāo",
+      "gloss": "oh no, terrible"
+    },
+    {
+      "hanzi": "刚",
+      "pinyin": "gāng",
+      "gloss": "just now"
+    },
+    {
+      "hanzi": "买",
+      "pinyin": "mǎi",
+      "gloss": "to buy"
+    },
+    {
+      "hanzi": "蛋糕",
+      "pinyin": "dàngāo",
+      "gloss": "cake"
+    },
+    {
+      "hanzi": "打翻",
+      "pinyin": "dǎfān",
+      "gloss": "to knock over, to spill"
+    }
+  ],
+  "hardest": 4
+}

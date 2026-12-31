@@ -1,0 +1,169 @@
+{
+  "id": "scissor-seven-corridor",
+  "date": "2027-01-18",
+  "language": "zh-CN",
+  "source": {
+    "title": "Scissor Seven",
+    "titleZh": "刺客伍六七",
+    "kind": "show",
+    "character": "Seven",
+    "url": "https://www.youtube.com/watch?v=oEKHsMnZ05g",
+    "start": 8.75,
+    "end": 14.55
+  },
+  "context": "Seven from Scissor Seven season 5 (2024), wearing orange goggles, sizes up a long white corridor that leads to a door marked \"Do not open\".",
+  "hanzi": "哼，又是那些什么红外线啊，暗器啊，机关啊，难不倒我的。",
+  "pinyin": "hēng, yòu shì nàxiē shénme hóngwàixiàn a, ànqì a, jīguān a, nán bu dǎo wǒ de.",
+  "translation": "Hmph, it's just those infrared lasers, hidden weapons and traps again. They can't stop me.",
+  "chunks": [
+    {
+      "meaning": "those same things again",
+      "accept": [
+        "again",
+        "more",
+        "same",
+        "another",
+        "yet more",
+        "still",
+        "always",
+        "as usual",
+        "once more",
+        "all over again",
+        "all this",
+        "all these",
+        "all those",
+        "these",
+        "those",
+        "just",
+        "back to",
+        "here we go"
+      ]
+    },
+    {
+      "meaning": "infrared lasers, hidden weapons, traps",
+      "accept": [
+        "infrared",
+        "infra red",
+        "laser",
+        "lasers",
+        "red light",
+        "red lights",
+        "light beams",
+        "beams",
+        "hidden weapon",
+        "hidden weapons",
+        "secret weapon",
+        "secret weapons",
+        "concealed weapon",
+        "concealed weapons",
+        "dart",
+        "darts",
+        "trap",
+        "traps",
+        "booby trap",
+        "booby traps",
+        "mechanism",
+        "mechanisms",
+        "contraption",
+        "contraptions",
+        "gadgets"
+      ]
+    },
+    {
+      "meaning": "can't stop me",
+      "accept": [
+        "not stop me",
+        "not beat me",
+        "not defeat me",
+        "not stump me",
+        "not hard for me",
+        "not difficult for me",
+        "not faze me",
+        "not a problem",
+        "not problem",
+        "no problem",
+        "not a challenge",
+        "not challenge",
+        "no challenge",
+        "not get me",
+        "not hold me back",
+        "not keep me",
+        "not block me",
+        "not trouble me",
+        "not bother me",
+        "not hinder me",
+        "not too hard",
+        "not too difficult",
+        "not going to stop me",
+        "not going to beat me",
+        "not going to stump me",
+        "not enough to stop me",
+        "will never stop me",
+        "easy for me",
+        "piece of cake",
+        "nothing i can not handle",
+        "i can handle",
+        "up for challenge",
+        "up for the challenge",
+        "no match for me",
+        "not be able to stop me",
+        "not hard",
+        "not difficult",
+        "not slow me down",
+        "no big deal",
+        "not big deal",
+        "got this",
+        "is easy",
+        "are easy",
+        "too easy",
+        "nothing to me",
+        "no sweat",
+        "not scare me",
+        "no trouble for me"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "又是",
+      "pinyin": "yòu shì",
+      "gloss": "it's … again"
+    },
+    {
+      "hanzi": "那些",
+      "pinyin": "nàxiē",
+      "gloss": "those"
+    },
+    {
+      "hanzi": "什么…啊",
+      "pinyin": "shénme … a",
+      "gloss": "things like …, whatever"
+    },
+    {
+      "hanzi": "红外线",
+      "pinyin": "hóngwàixiàn",
+      "gloss": "infrared (beams)"
+    },
+    {
+      "hanzi": "暗器",
+      "pinyin": "ànqì",
+      "gloss": "hidden weapon"
+    },
+    {
+      "hanzi": "机关",
+      "pinyin": "jīguān",
+      "gloss": "trap, mechanism"
+    },
+    {
+      "hanzi": "难不倒",
+      "pinyin": "nán bu dǎo",
+      "gloss": "can't stump, can't defeat"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I, me"
+    }
+  ],
+  "hardest": 6
+}
