@@ -5,7 +5,7 @@ import worker from '../src/index.ts'
 import type { Env } from '../src/messages.ts'
 
 const TODAY = '2026-12-31'
-const clip = clipFor(clips, START, TODAY)!
+const clip = clipFor(clips, TODAY)!
 const SITE = 'https://site.test/'
 
 const keys = (await crypto.subtle.generateKey('Ed25519', true, ['sign', 'verify'])) as CryptoKeyPair
@@ -167,7 +167,7 @@ test('shares a grid without spoilers', async () => {
   expect(shared.data.flags & 64).toBe(0)
   expect(shared.data.allowed_mentions).toEqual({ parse: [] })
   expect(shared.data.content).toBe(
-    `<@7>\nricelnese ${TODAY} 2/5\n${'⬛'.repeat(n)}\n${'🟩'.repeat(n)}\n${SITE}#${TODAY}`,
+    `<@7>\nricelnese ${TODAY} 2/5\n${'⬛'.repeat(n)}\n${'🟩'.repeat(n)}\n${SITE}${TODAY}/`,
   )
 })
 
@@ -177,8 +177,8 @@ test('a blank guess costs nothing', async () => {
 })
 
 test("stays within Discord's limits for every clip", async () => {
-  for (const [i] of clips.entries()) {
-    const date = `2026-12-${22 + i}`
+  for (const { date } of clips) {
+    vi.setSystemTime(new Date(`${date}T01:00:00Z`))
     for (const reply of await play(date, Array(MAX_GUESSES).fill('q'.repeat(150)))) {
       expect(reply.data.content.length).toBeLessThan(2000)
       expect(reply.data.components[0].components[0].custom_id.length).toBeLessThanOrEqual(100)

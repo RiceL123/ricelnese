@@ -37,7 +37,7 @@ export interface Message {
 export const dates = (env: Env) => playableDates(START, today(env.TIME_ZONE))
 
 export function clipOn(env: Env, date: string): Clip | undefined {
-  return dates(env).includes(date) ? clipFor(clips, START, date) : undefined
+  return dates(env).includes(date) ? clipFor(clips, date) : undefined
 }
 
 /*
@@ -81,7 +81,7 @@ export function dailyPost(env: Env, date: string): Message {
         type: ComponentType.Button,
         style: ButtonStyle.Link,
         label: 'Play on the website',
-        url: `${env.SITE_URL}#${date}`,
+        url: `${env.SITE_URL}${date}/`,
       }),
     ],
   }
@@ -120,7 +120,7 @@ function hintLine(hint: Hint, slowUrl: string): string {
 }
 
 function resultLines(clip: Clip): string[] {
-  const { title, titleZh, character, url, start } = clip.source
+  const { title, titleZh, url, start } = clip.source
   const link = new URL(url)
   link.searchParams.set('t', String(Math.floor(start)))
   return [
@@ -130,7 +130,8 @@ function resultLines(clip: Clip): string[] {
     '',
     ...clip.words.map((w) => `${w.hanzi} (${w.pinyin}): ${w.gloss}`),
     '',
-    `From ${title} (${titleZh})${character ? `, ${character}` : ''}: <${link}>`,
+    `From ${title} (${titleZh}): <${link}>`,
+    clip.context,
   ]
 }
 
@@ -159,7 +160,7 @@ export function gameMessage(clip: Clip, date: string, game: Game, earlier: strin
   return { content: lines.join('\n').slice(0, 2000), components: [row(button)] }
 }
 
-export const shareText = (env: Env, date: string, game: Game) => share(date, game, `${env.SITE_URL}#${date}`)
+export const shareText = (env: Env, date: string, game: Game) => share(date, game, `${env.SITE_URL}${date}/`)
 
 export function slowPage(env: Env, date: string, clip: Clip): string {
   return `<!doctype html>

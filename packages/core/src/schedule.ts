@@ -11,10 +11,16 @@ export function addDays(date: string, days: number): string {
   return new Date((toDay(date) + days) * DAY).toISOString().slice(0, 10)
 }
 
-/** Clips run one a day from `start`, in order, and begin again after the last. */
-export function clipFor<T>(clips: readonly T[], start: string, date: string): T | undefined {
-  const n = toDay(date) - toDay(start)
-  return n >= 0 ? clips[n % clips.length] : undefined
+/**
+ * The clip for a day; `clips` are in date order. A day with no clip of its own repeats an earlier one, oldest first.
+ * That looks only at clips dated before the day, so adding a later clip never changes a day already played.
+ */
+export function clipFor<T extends { date: string }>(clips: readonly T[], date: string): T | undefined {
+  const past = clips.filter((c) => c.date <= date)
+  const last = past.at(-1)
+  if (!last) return undefined
+  const gap = toDay(date) - toDay(last.date)
+  return gap === 0 ? last : past[(gap - 1) % past.length]
 }
 
 /** Every playable date, newest first. */

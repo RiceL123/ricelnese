@@ -12,6 +12,7 @@
   "scripts": {
     "dev": "npm run dev -w @ricelnese/web",
     "build": "npm run build -w @ricelnese/web",
+    "admin": "npm run dev -w @ricelnese/admin",
     "play": "node apps/cli/src/main.ts",
     "test": "vitest run",
     "check": "npm run check --workspaces --if-present"

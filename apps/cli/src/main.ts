@@ -46,9 +46,9 @@ if (values.help) {
 }
 
 const date = positionals[0] ?? today()
-const found = playableDates(START, today()).includes(date) ? clipFor(clips, START, date) : undefined
+const found = playableDates(START, today()).includes(date) ? clipFor(clips, date) : undefined
 const clip = found ?? fail(`There is no clip for ${date}. Days run from ${START} to ${today()}.`)
-const page = `${SITE}#${date}`
+const page = `${SITE}${date}/`
 
 if (values.print) {
   console.log(`ricelnese ${date}\n${page}\n${SITE}clips/${clip.id}.mp4`)
@@ -115,7 +115,7 @@ stop()
 if (status(game) === 'playing') {
   console.log('\nBye.')
 } else {
-  const { title, titleZh, character, url } = clip.source
+  const { title, titleZh, url } = clip.source
   console.log(`
 ${status(game) === 'won' ? 'Correct.' : 'Out of guesses.'}
 
@@ -125,7 +125,8 @@ ${clip.translation}
 
 ${clip.words.map((w) => `${w.hanzi} (${w.pinyin}): ${w.gloss}`).join('\n')}
 
-From ${title} (${titleZh})${character ? `, ${character}` : ''}
+From ${title} (${titleZh})
+${clip.context}
 ${url}
 
 ${share(date, game, page)}`)

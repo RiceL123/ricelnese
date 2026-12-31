@@ -1,5 +1,6 @@
 {
   "id": "qing-yu-nian",
+  "date": "2026-12-26",
   "language": "zh-CN",
   "source": {
     "title": "Joy of Life",
@@ -10,6 +11,7 @@
     "start": 223.65,
     "end": 227.75
   },
+  "context": "Fan Xian from Joy of Life (2019) is treating a sick young lady, who worries that eating meat will make her throw up.",
   "hanzi": "吐着吐着就习惯了。",
   "pinyin": "tù zhe tù zhe jiù xíguàn le.",
   "translation": "Keep throwing up and you'll get used to it.",

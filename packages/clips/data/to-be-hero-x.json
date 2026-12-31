@@ -1,5 +1,6 @@
 {
   "id": "to-be-hero-x",
+  "date": "2026-12-31",
   "language": "zh-CN",
   "source": {
     "title": "To Be Hero X",
@@ -9,6 +10,7 @@
     "start": 124.7,
     "end": 127.3
   },
+  "context": "In To Be Hero X (2025), Lin Ling has just pitched an advert about how even a nobody can become a hero, and his boss has had enough.",
   "hanzi": "你都几岁了，还在做英雄梦？",
   "pinyin": "nǐ dōu jǐ suì le, hái zài zuò yīngxióng mèng?",
   "translation": "How old are you now? Still dreaming of being a hero?",

@@ -40,7 +40,7 @@ test('ends cleanly when the input does', () => {
 test('--print shows the links and exits', () => {
   const { stdout, status } = run(['--print'])
   expect(status).toBe(0)
-  expect(stdout).toContain(`#${today()}`)
+  expect(stdout).toContain(`/${today()}/`)
   expect(stdout).toContain('.mp4')
 })
 

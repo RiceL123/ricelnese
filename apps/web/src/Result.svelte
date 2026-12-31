@@ -30,7 +30,7 @@
   }
 
   async function copy() {
-    const text = share(date, play.game, `${location.origin}${import.meta.env.BASE_URL}#${date}`)
+    const text = share(date, play.game, `${location.origin}${import.meta.env.BASE_URL}${date}/`)
     try {
       await navigator.clipboard.writeText(text)
       copied = 'Copied.'
@@ -66,8 +66,9 @@
   </h4>
   <p>
     From <a href={sourceUrl} target="_blank" rel="noreferrer">{clip.source.title}</a>
-    (<span lang="zh-CN">{clip.source.titleZh}</span>){#if clip.source.character}, said by {clip.source.character}{/if}.
+    (<span lang="zh-CN">{clip.source.titleZh}</span>).
   </p>
+  <p>{clip.context}</p>
 {:else}
   <fieldset>
     <legend>Bonus: where is it from? You have one guess.</legend>

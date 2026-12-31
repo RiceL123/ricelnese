@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>ricelnese admin</title>
+    <style>
+      body { max-width: 48rem; margin: 2rem auto; padding: 0 1rem; font: 1.125rem/1.6 sans-serif; }
+      h1, h2 { line-height: 1.2; }
+      video { display: block; max-width: 100%; max-height: 60vh; }
+      button, input, select, textarea { font: inherit; max-width: 100%; box-sizing: border-box; }
+      label { display: block; margin: 0.5rem 0; }
+      label.inline { display: inline-block; margin-right: 1rem; }
+      input.wide, textarea { display: block; width: 100%; }
+      input[type='number'] { width: 7rem; }
+      fieldset { margin: 1rem 0; }
+      .stage { position: relative; width: fit-content; }
+      .stage div { position: absolute; background: rgb(0 0 0 / 0.75); pointer-events: none; }
+      .scroll { max-height: 16rem; overflow: auto; }
+      .scroll button { display: block; width: 100%; text-align: left; }
+    </style>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

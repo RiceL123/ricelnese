@@ -13,6 +13,8 @@ export interface Word {
 export interface Clip {
   /** Also the media file name: `<id>.mp4`. */
   id: string
+  /** The day it runs, YYYY-MM-DD. No two clips share one. */
+  date: string
   language: string
   source: {
     title: string
@@ -24,6 +26,8 @@ export interface Clip {
     start: number
     end: number
   }
+  /** One sentence on who is speaking, in what, and what is going on. Shown with the source, so it can name both. */
+  context: string
   hanzi: string
   pinyin: string
   translation: string

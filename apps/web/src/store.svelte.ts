@@ -1,4 +1,4 @@
-import { START, clips } from '@ricelnese/clips'
+import { clips } from '@ricelnese/clips'
 import { clipFor, status, type Game } from '@ricelnese/core'
 
 export interface Play {
@@ -13,7 +13,7 @@ const KEY = 'ricelnese:v1'
 
 /** False for damaged data, and for a game on a clip that is no longer that date's. */
 function isValid(date: string, play: Play | undefined): boolean {
-  const clip = clipFor(clips, START, date)
+  const clip = clipFor(clips, date)
   const game = play?.game
   return (
     clip !== undefined &&

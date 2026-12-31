@@ -2,8 +2,9 @@ import { expect, test } from 'vitest'
 import { clipFor, feedback, grade, guess, hints, newGame, playableDates, share, status, streak, type Clip } from '../src/index.ts'
 
 const clip: Clip = {
-  id: 'x', language: 'zh-CN',
+  id: 'x', date: '2026-12-31', language: 'zh-CN',
   source: { title: 'X', titleZh: 'X', kind: 'show', url: '', start: 0, end: 1 },
+  context: 'Someone is still here.',
   hanzi: '你怎么还没走？', pinyin: 'nǐ zěnme hái méi zǒu?', translation: "Why haven't you left yet?",
   chunks: [
     { meaning: 'why', accept: ['why', 'how come'] },
@@ -38,9 +39,14 @@ test('win and share', () => {
 })
 
 test('schedule', () => {
-  expect(clipFor(['a', 'b'], '2026-12-31', '2026-12-30')).toBeUndefined()
-  expect(clipFor(['a', 'b'], '2026-12-31', '2027-01-01')).toBe('b')
-  expect(clipFor(['a', 'b'], '2026-12-31', '2027-01-02')).toBe('a')
+  const [a, b, c] = [{ date: '2026-12-30' }, { date: '2026-12-31' }, { date: '2027-01-03' }]
+  const on = (date: string) => clipFor([a, b, c], date)
+  expect(on('2026-12-29')).toBeUndefined()
+  expect(on('2026-12-31')).toBe(b)
+  expect([on('2027-01-01'), on('2027-01-02')]).toEqual([a, b])
+  expect(on('2027-01-03')).toBe(c)
+  expect(on('2027-01-06')).toBe(c)
+  expect(clipFor([a, b], '2027-01-02')).toBe(on('2027-01-02'))
   expect(playableDates('2026-12-30', '2027-01-01')).toEqual(['2027-01-01', '2026-12-31', '2026-12-30'])
 })
 

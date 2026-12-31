@@ -1,5 +1,6 @@
 {
   "id": "scissor-seven",
+  "date": "2026-12-25",
   "language": "zh-CN",
   "source": {
     "title": "Scissor Seven",
@@ -10,6 +11,7 @@
     "start": 40.6,
     "end": 45.5
   },
+  "context": "Seven from Scissor Seven (2018), a hairdresser and very low-ranked assassin, has just told a guard his name, his ranking and his haircut prices.",
   "hanzi": "对哦，刺客跟保镖是不一样的哦。",
   "pinyin": "duì o, cìkè gēn bǎobiāo shì bù yīyàng de o.",
   "translation": "Oh right, assassins are different from bodyguards.",

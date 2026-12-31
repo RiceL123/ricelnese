@@ -1,29 +1,19 @@
 <script lang="ts">
   import { START, clips } from '@ricelnese/clips'
   import { MAX_GUESSES, clipFor, playableDates, status, streak, today } from '@ricelnese/core'
-  import { tick } from 'svelte'
   import Puzzle from './Puzzle.svelte'
   import { store, wonOnDay } from './store.svelte.ts'
 
+  const BASE = import.meta.env.BASE_URL
+  // A day's page is <base>YYYY-MM-DD/. Anything else is today.
+  const wanted = location.pathname.slice(BASE.length).replace(/\/$/, '')
+
   let now = $state(today())
-  let date = $state(dateFromHash())
-  let heading = $state<HTMLElement>()
+  const date = playableDates(START, today()).includes(wanted) ? wanted : today()
 
   const dates = $derived(playableDates(START, now))
-  const clip = $derived(clipFor(clips, START, date))
+  const clip = clipFor(clips, date)
   const days = $derived(streak(wonOnDay(), now))
-
-  function dateFromHash(): string {
-    const hash = location.hash.slice(1)
-    return playableDates(START, now).includes(hash) ? hash : now
-  }
-
-  async function navigate() {
-    now = today()
-    date = dateFromHash()
-    await tick()
-    heading?.focus()
-  }
 
   // Midnight only updates `now`. The open puzzle stays, with a link to the new one.
   const refresh = () => (now = today())
@@ -41,11 +31,10 @@
 
   /** The title, once the bonus round has revealed it. */
   function title(date: string): string {
-    return store.plays[date]?.bonus ? ` (${clipFor(clips, START, date)!.source.title})` : ''
+    return store.plays[date]?.bonus ? ` (${clipFor(clips, date)!.source.title})` : ''
   }
 </script>
 
-<svelte:window onhashchange={navigate} />
 <svelte:document onvisibilitychange={refresh} />
 
 <header>
@@ -55,14 +44,12 @@
 </header>
 
 <main>
-  <h2 bind:this={heading} tabindex="-1">Clip for {date}</h2>
+  <h2>Clip for {date}</h2>
   <p role="status">
-    {#if date !== now}<a href="#{now}">Play today's clip</a>{/if}
+    {#if date !== now}<a href={BASE}>Play today's clip</a>{/if}
   </p>
   {#if clip}
-    {#key date}
-      <Puzzle {date} {clip} />
-    {/key}
+    <Puzzle {date} {clip} />
   {:else}
     <p>There is no clip for this date. The first one is on {START}.</p>
   {/if}
@@ -73,7 +60,7 @@
   <ul>
     {#each dates as d (d)}
       <li>
-        <a href="#{d}" aria-current={d === date ? 'page' : undefined}>{d}</a>: {progress(d)}{title(d)}
+        <a href="{BASE}{d}/" aria-current={d === date ? 'page' : undefined}>{d}</a>: {progress(d)}{title(d)}
       </li>
     {/each}
   </ul>
