@@ -1,0 +1,138 @@
+{
+  "id": "false-memory-courier-fee",
+  "date": "2027-01-10",
+  "language": "zh-CN",
+  "source": {
+    "title": "False Memory",
+    "titleZh": "记忆管理局",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=PPmIjSpxJjE",
+    "start": 36.25,
+    "end": 39.7
+  },
+  "context": "In False Memory (2026), a silver-haired girl has just made a delivery on an industrial rooftop while a giant BUG Being looms behind her.",
+  "hanzi": "作为报酬，把这个大家伙借我用一下吧。",
+  "pinyin": "zuòwéi bàochou, bǎ zhège dà jiāhuo jiè wǒ yòng yīxià ba.",
+  "translation": "As payment, lend me this big guy for a bit.",
+  "chunks": [
+    {
+      "meaning": "as payment",
+      "accept": [
+        "payment",
+        "reward",
+        "pay",
+        "compensation",
+        "fee",
+        "return",
+        "exchange",
+        "repay",
+        "repayment",
+        "paid",
+        "remuneration",
+        "recompense",
+        "paying",
+        "thanks",
+        "wage",
+        "wages",
+        "compensate",
+        "price",
+        "charge"
+      ]
+    },
+    {
+      "meaning": "lend it to me",
+      "accept": [
+        "lend",
+        "borrow",
+        "lending",
+        "borrowing",
+        "loan",
+        "let me use",
+        "use",
+        "let me have",
+        "give me"
+      ]
+    },
+    {
+      "meaning": "this big guy",
+      "accept": [
+        "big guy",
+        "big fellow",
+        "big thing",
+        "big one",
+        "big boy",
+        "big fella",
+        "big dude",
+        "big creature",
+        "big monster",
+        "giant",
+        "huge thing",
+        "huge guy",
+        "large thing",
+        "large guy",
+        "large fellow",
+        "large one",
+        "big beast",
+        "big lug",
+        "giant thing",
+        "big buddy",
+        "big object",
+        "big item",
+        "huge one",
+        "big man",
+        "huge monster",
+        "huge creature",
+        "big chap",
+        "big bloke"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "作为",
+      "pinyin": "zuòwéi",
+      "gloss": "as"
+    },
+    {
+      "hanzi": "报酬",
+      "pinyin": "bàochou",
+      "gloss": "payment, reward"
+    },
+    {
+      "hanzi": "把",
+      "pinyin": "bǎ",
+      "gloss": "(marks the object)"
+    },
+    {
+      "hanzi": "这个",
+      "pinyin": "zhège",
+      "gloss": "this"
+    },
+    {
+      "hanzi": "大家伙",
+      "pinyin": "dà jiāhuo",
+      "gloss": "big guy, big thing"
+    },
+    {
+      "hanzi": "借",
+      "pinyin": "jiè",
+      "gloss": "to lend, to borrow"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "me"
+    },
+    {
+      "hanzi": "用",
+      "pinyin": "yòng",
+      "gloss": "to use"
+    },
+    {
+      "hanzi": "一下",
+      "pinyin": "yīxià",
+      "gloss": "for a moment, briefly"
+    }
+  ],
+  "hardest": 1
+}

@@ -1,0 +1,134 @@
+{
+  "id": "false-memory-in-the-ruins",
+  "date": "2027-01-17",
+  "language": "zh-CN",
+  "source": {
+    "title": "False Memory",
+    "titleZh": "记忆管理局",
+    "kind": "show",
+    "character": "Guan Chao",
+    "url": "https://www.youtube.com/watch?v=giJbgrpmdLM",
+    "start": 109.75,
+    "end": 112.5
+  },
+  "context": "In False Memory (2026), an exhausted Guan Chao sits slumped in the ruins of a city, thinking about the reality he had tried to run away from.",
+  "hanzi": "既然这样，留在这儿也不错。",
+  "pinyin": "jìrán zhèyàng, liú zài zhèr yě bùcuò.",
+  "translation": "In that case, staying here isn't bad either.",
+  "chunks": [
+    {
+      "meaning": "in that case",
+      "accept": [
+        "in that case",
+        "in this case",
+        "in which case",
+        "since",
+        "if so",
+        "if that is",
+        "if it is",
+        "if this is",
+        "then",
+        "so",
+        "given that",
+        "given this",
+        "that being",
+        "this being",
+        "being so",
+        "being case",
+        "now that",
+        "because",
+        "well",
+        "under circumstances",
+        "as things are",
+        "seeing as",
+        "if like this",
+        "if like that"
+      ]
+    },
+    {
+      "meaning": "staying here",
+      "accept": [
+        "stay here",
+        "staying here",
+        "stay",
+        "staying",
+        "remain here",
+        "remaining here",
+        "remain",
+        "remaining",
+        "being here",
+        "live here",
+        "living here",
+        "keep here",
+        "stick around",
+        "sticking around"
+      ]
+    },
+    {
+      "meaning": "is not bad",
+      "accept": [
+        "not bad",
+        "not so bad",
+        "not too bad",
+        "not that bad",
+        "not be bad",
+        "not be so bad",
+        "not be too bad",
+        "not be that bad",
+        "not half bad",
+        "fine",
+        "good",
+        "nice",
+        "okay",
+        "ok",
+        "alright",
+        "all right",
+        "pretty good",
+        "great",
+        "not terrible",
+        "not mind",
+        "well enough",
+        "does not sound bad",
+        "not such bad"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "既然",
+      "pinyin": "jìrán",
+      "gloss": "since, now that"
+    },
+    {
+      "hanzi": "这样",
+      "pinyin": "zhèyàng",
+      "gloss": "like this, so"
+    },
+    {
+      "hanzi": "留",
+      "pinyin": "liú",
+      "gloss": "to stay, to remain"
+    },
+    {
+      "hanzi": "在",
+      "pinyin": "zài",
+      "gloss": "at, in"
+    },
+    {
+      "hanzi": "这儿",
+      "pinyin": "zhèr",
+      "gloss": "here"
+    },
+    {
+      "hanzi": "也",
+      "pinyin": "yě",
+      "gloss": "also, either"
+    },
+    {
+      "hanzi": "不错",
+      "pinyin": "bùcuò",
+      "gloss": "not bad, pretty good"
+    }
+  ],
+  "hardest": 0
+}

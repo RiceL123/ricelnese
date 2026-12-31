@@ -1,0 +1,86 @@
+{
+  "id": "joy-of-life-carriage-impostor",
+  "date": "2027-01-19",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "Fan Sizhe",
+    "url": "https://www.youtube.com/watch?v=OFqcBXkTBy4",
+    "start": 210.97,
+    "end": 214.45
+  },
+  "context": "In Joy of Life (2019), Fan Sizhe hides in a carriage pretending to be his brother, and tries to get rid of the lady in the next carriage.",
+  "hanzi": "有什么话，咱们还是下次再说吧。",
+  "pinyin": "yǒu shénme huà, zánmen háishi xiàcì zài shuō ba.",
+  "translation": "Whatever you have to say, let's talk about it next time.",
+  "chunks": [
+    {
+      "meaning": "talk (about whatever it is)",
+      "accept": [
+        "talk",
+        "talking",
+        "say",
+        "speak",
+        "discuss",
+        "discussing",
+        "chat",
+        "tell me",
+        "conversation",
+        "discussion",
+        "go over it",
+        "words"
+      ]
+    },
+    {
+      "meaning": "next time",
+      "accept": [
+        "next time",
+        "another time",
+        "some other time",
+        "other time",
+        "later",
+        "another day",
+        "some other day",
+        "next meeting",
+        "when we next meet",
+        "next we meet",
+        "next occasion"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "有什么话",
+      "pinyin": "yǒu shénme huà",
+      "gloss": "whatever there is to say"
+    },
+    {
+      "hanzi": "咱们",
+      "pinyin": "zánmen",
+      "gloss": "we, us (you and me)"
+    },
+    {
+      "hanzi": "还是…吧",
+      "pinyin": "háishi … ba",
+      "gloss": "it would be better to …"
+    },
+    {
+      "hanzi": "下次",
+      "pinyin": "xiàcì",
+      "gloss": "next time"
+    },
+    {
+      "hanzi": "再",
+      "pinyin": "zài",
+      "gloss": "then (and not before)"
+    },
+    {
+      "hanzi": "说",
+      "pinyin": "shuō",
+      "gloss": "to say, to talk about"
+    }
+  ],
+  "hardest": 2
+}

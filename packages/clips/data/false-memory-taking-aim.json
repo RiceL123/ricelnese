@@ -1,0 +1,115 @@
+{
+  "id": "false-memory-taking-aim",
+  "date": "2027-01-20",
+  "language": "zh-CN",
+  "source": {
+    "title": "False Memory",
+    "titleZh": "记忆管理局",
+    "kind": "show",
+    "character": "Bai Zhong",
+    "url": "https://www.youtube.com/watch?v=PPmIjSpxJjE",
+    "start": 163.55,
+    "end": 165.85
+  },
+  "context": "In False Memory (2026), Bai Zhong takes aim at a gigantic BUG Being with her hands and catches herself in the middle of the fight.",
+  "hanzi": "我到底在期待些什么呢？",
+  "pinyin": "wǒ dàodǐ zài qīdài xiē shénme ne?",
+  "translation": "What on earth am I even expecting?",
+  "chunks": [
+    {
+      "meaning": "what (on earth)",
+      "accept": [
+        "what",
+        "whatever"
+      ]
+    },
+    {
+      "meaning": "am I expecting",
+      "accept": [
+        "i expecting",
+        "i even expecting",
+        "i really expecting",
+        "i actually expecting",
+        "i expect",
+        "i even expect",
+        "i hoping",
+        "i even hoping",
+        "i really hoping",
+        "i actually hoping",
+        "i hope",
+        "i waiting",
+        "i even waiting",
+        "i looking forward",
+        "i even looking forward",
+        "i really looking forward",
+        "i actually looking forward",
+        "i anticipating",
+        "i even anticipating",
+        "i really anticipating",
+        "i actually anticipating",
+        "i am expecting",
+        "i am even expecting",
+        "i am hoping",
+        "i am even hoping",
+        "i am looking forward",
+        "i am waiting",
+        "i am anticipating",
+        "i was expecting",
+        "i was hoping",
+        "i was looking forward",
+        "i was waiting",
+        "i been expecting",
+        "i been hoping",
+        "i been waiting",
+        "i been looking forward",
+        "my expectations",
+        "i counting on",
+        "i exactly expecting",
+        "i exactly hoping",
+        "i exactly looking forward",
+        "i exactly waiting",
+        "my expectation",
+        "i truly expecting",
+        "i in end expecting"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I"
+    },
+    {
+      "hanzi": "到底",
+      "pinyin": "dàodǐ",
+      "gloss": "on earth, after all (in questions)"
+    },
+    {
+      "hanzi": "在",
+      "pinyin": "zài",
+      "gloss": "(in the middle of doing)"
+    },
+    {
+      "hanzi": "期待",
+      "pinyin": "qīdài",
+      "gloss": "to expect, to look forward to"
+    },
+    {
+      "hanzi": "些",
+      "pinyin": "xiē",
+      "gloss": "some"
+    },
+    {
+      "hanzi": "什么",
+      "pinyin": "shénme",
+      "gloss": "what"
+    },
+    {
+      "hanzi": "呢",
+      "pinyin": "ne",
+      "gloss": "(softens the question)"
+    }
+  ],
+  "hardest": 1
+}

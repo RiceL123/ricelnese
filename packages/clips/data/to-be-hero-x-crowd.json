@@ -1,0 +1,109 @@
+{
+  "id": "to-be-hero-x-crowd",
+  "date": "2027-01-11",
+  "language": "zh-CN",
+  "source": {
+    "title": "To Be Hero X",
+    "titleZh": "凸变英雄X",
+    "kind": "show",
+    "character": "Lin Ling",
+    "url": "https://www.youtube.com/watch?v=b9Cse2SWJ6U",
+    "start": 434.95,
+    "end": 438.68
+  },
+  "context": "In To Be Hero X (2025), Lin Ling has just been made up to look like the star hero Nice, and a crowd of fans is waiting outside his car.",
+  "hanzi": "等……等等，我还没做好准备啊！",
+  "pinyin": "děng… děngděng, wǒ hái méi zuòhǎo zhǔnbèi a!",
+  "translation": "W-wait, I'm not ready yet!",
+  "chunks": [
+    {
+      "meaning": "wait",
+      "accept": [
+        "wait",
+        "waiting",
+        "hold on",
+        "hang on",
+        "hold up",
+        "one moment",
+        "one second",
+        "one sec",
+        "just moment",
+        "just second",
+        "just sec",
+        "just minute",
+        "one minute",
+        "give me second",
+        "give me moment",
+        "give me minute",
+        "stop"
+      ]
+    },
+    {
+      "meaning": "I'm not ready yet",
+      "accept": [
+        "not ready",
+        "not prepared",
+        "not yet ready",
+        "not yet prepared",
+        "unprepared",
+        "not even ready",
+        "not even prepared",
+        "not fully ready",
+        "not fully prepared",
+        "not quite ready",
+        "not really ready",
+        "not mentally prepared",
+        "not mentally ready",
+        "not finished preparing",
+        "not finished getting ready",
+        "not done preparing",
+        "not done getting ready",
+        "not made preparations",
+        "not made my preparations",
+        "not got ready",
+        "not gotten ready",
+        "not get ready",
+        "not finished my preparations",
+        "still need to prepare",
+        "still need to get ready",
+        "still getting ready",
+        "still preparing",
+        "not all set",
+        "not set yet"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "等等",
+      "pinyin": "děngděng",
+      "gloss": "wait a moment"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I, me"
+    },
+    {
+      "hanzi": "还没",
+      "pinyin": "hái méi",
+      "gloss": "not yet"
+    },
+    {
+      "hanzi": "做好",
+      "pinyin": "zuòhǎo",
+      "gloss": "to finish doing (properly)"
+    },
+    {
+      "hanzi": "准备",
+      "pinyin": "zhǔnbèi",
+      "gloss": "preparation, to prepare"
+    },
+    {
+      "hanzi": "啊",
+      "pinyin": "a",
+      "gloss": "(adds feeling)"
+    }
+  ],
+  "hardest": 4
+}

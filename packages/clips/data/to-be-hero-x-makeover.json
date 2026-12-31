@@ -1,0 +1,103 @@
+{
+  "id": "to-be-hero-x-makeover",
+  "date": "2027-01-15",
+  "language": "zh-CN",
+  "source": {
+    "title": "To Be Hero X",
+    "titleZh": "凸变英雄X",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=b9Cse2SWJ6U",
+    "start": 397.65,
+    "end": 400.08
+  },
+  "context": "In To Be Hero X (2025), the star hero Nice is gone, and his management team has found Lin Ling, who happens to look a lot like him.",
+  "hanzi": "从今天起，你就是奈斯了。",
+  "pinyin": "cóng jīntiān qǐ, nǐ jiùshì Nàisī le.",
+  "translation": "From today on, you are Nice.",
+  "chunks": [
+    {
+      "meaning": "from today on",
+      "accept": [
+        "from today",
+        "from now",
+        "starting today",
+        "starting from today",
+        "starting now",
+        "starting from now",
+        "as of today",
+        "as of now",
+        "beginning today",
+        "beginning now",
+        "beginning from today",
+        "since today",
+        "from this day",
+        "starting this day",
+        "today onwards",
+        "today onward",
+        "today on",
+        "now on",
+        "today forward",
+        "today you"
+      ]
+    },
+    {
+      "meaning": "you are Nice",
+      "accept": [
+        "you are nice",
+        "you will be nice",
+        "you are going to be nice",
+        "you become nice",
+        "you will become nice",
+        "you have become nice",
+        "you are now nice",
+        "you are new nice",
+        "you will be new nice",
+        "you shall be nice",
+        "you be nice",
+        "you are to be nice",
+        "you are naisi",
+        "you will be naisi",
+        "you are nais",
+        "you are nai si",
+        "you are hero nice",
+        "you will be hero nice",
+        "you are officially nice",
+        "your name is nice",
+        "you get to be nice",
+        "you are gonna be nice",
+        "you must be nice",
+        "you have to be nice",
+        "you are just nice",
+        "you are nice now"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "从…起",
+      "pinyin": "cóng … qǐ",
+      "gloss": "starting from …"
+    },
+    {
+      "hanzi": "今天",
+      "pinyin": "jīntiān",
+      "gloss": "today"
+    },
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    },
+    {
+      "hanzi": "就是…了",
+      "pinyin": "jiùshì … le",
+      "gloss": "are (now), simply are"
+    },
+    {
+      "hanzi": "奈斯",
+      "pinyin": "Nàisī",
+      "gloss": "Nice (the hero's name, from the English word)"
+    }
+  ],
+  "hardest": 0
+}

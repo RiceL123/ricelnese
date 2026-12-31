@@ -1,0 +1,123 @@
+{
+  "id": "joy-of-life-swing-boy",
+  "date": "2027-01-21",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "Fan Xian",
+    "url": "https://www.youtube.com/watch?v=X_xd_ty8ajk",
+    "start": 55.6,
+    "end": 57.95
+  },
+  "context": "In Joy of Life (2019), Fan Xian has just snatched a snack from a boy on a swing and eaten half of it, and now he questions him.",
+  "hanzi": "你先告诉我，这糖葫芦谁给你的？",
+  "pinyin": "nǐ xiān gàosu wǒ, zhè tánghúlu shéi gěi nǐ de?",
+  "translation": "First tell me, who gave you this candied hawthorn?",
+  "chunks": [
+    {
+      "meaning": "tell me (first)",
+      "accept": [
+        "tell me",
+        "tell us",
+        "let me know",
+        "say to me",
+        "inform me",
+        "you tell",
+        "say first",
+        "answer me",
+        "first say",
+        "tell first"
+      ]
+    },
+    {
+      "meaning": "candied hawthorn (tanghulu)",
+      "accept": [
+        "tanghulu",
+        "tang hulu",
+        "tang hu lu",
+        "hawthorn",
+        "hawthorns",
+        "haw",
+        "haws",
+        "candied",
+        "candy",
+        "sugar",
+        "sugared",
+        "sugar coated",
+        "sweet",
+        "sweets",
+        "skewer",
+        "skewers",
+        "lollipop",
+        "fruit stick",
+        "fruit",
+        "treat",
+        "snack"
+      ]
+    },
+    {
+      "meaning": "who gave it to you",
+      "accept": [
+        "who gave",
+        "who gives",
+        "who was it that gave",
+        "who has given",
+        "who did you get",
+        "who you got",
+        "gave you",
+        "gave it to you",
+        "given to you",
+        "given you",
+        "giving you",
+        "gave this to you",
+        "gave that to you",
+        "gave to you",
+        "who handed",
+        "whom did you get",
+        "where did you get",
+        "where you got",
+        "who bought"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "先",
+      "pinyin": "xiān",
+      "gloss": "first"
+    },
+    {
+      "hanzi": "告诉",
+      "pinyin": "gàosu",
+      "gloss": "to tell"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "me"
+    },
+    {
+      "hanzi": "这",
+      "pinyin": "zhè",
+      "gloss": "this"
+    },
+    {
+      "hanzi": "糖葫芦",
+      "pinyin": "tánghúlu",
+      "gloss": "candied hawthorn berries on a stick"
+    },
+    {
+      "hanzi": "谁",
+      "pinyin": "shéi",
+      "gloss": "who"
+    },
+    {
+      "hanzi": "给",
+      "pinyin": "gěi",
+      "gloss": "to give"
+    }
+  ],
+  "hardest": 4
+}

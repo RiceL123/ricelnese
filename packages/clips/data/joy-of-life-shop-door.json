@@ -1,0 +1,100 @@
+{
+  "id": "joy-of-life-shop-door",
+  "date": "2027-01-09",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "Wu Zhu",
+    "url": "https://www.youtube.com/watch?v=fnYYFdTF7G0",
+    "start": 112.3,
+    "end": 115.6
+  },
+  "context": "In Joy of Life (2019), the boy Fan Xian bangs on a door at night for help, and the blindfolded Wu Zhu answers from inside.",
+  "hanzi": "铺子关了，买什么明天再来。",
+  "pinyin": "pùzi guān le, mǎi shénme míngtiān zài lái.",
+  "translation": "The shop is closed. Whatever you want to buy, come back tomorrow.",
+  "chunks": [
+    {
+      "meaning": "the shop is closed",
+      "accept": [
+        "closed",
+        "shut",
+        "shop is close",
+        "store is close",
+        "not open",
+        "closing",
+        "closed up",
+        "shut down",
+        "done for day",
+        "closed for day",
+        "no longer open"
+      ]
+    },
+    {
+      "meaning": "to buy something",
+      "accept": [
+        "buy",
+        "buying",
+        "purchase",
+        "purchasing",
+        "purchases",
+        "shop for",
+        "shopping",
+        "get something",
+        "you want",
+        "you need",
+        "you are after",
+        "you are looking for",
+        "whatever it is"
+      ]
+    },
+    {
+      "meaning": "come back tomorrow",
+      "accept": [
+        "tomorrow",
+        "next day",
+        "another day"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "铺子",
+      "pinyin": "pùzi",
+      "gloss": "shop, small store"
+    },
+    {
+      "hanzi": "关",
+      "pinyin": "guān",
+      "gloss": "to close"
+    },
+    {
+      "hanzi": "买",
+      "pinyin": "mǎi",
+      "gloss": "to buy"
+    },
+    {
+      "hanzi": "什么",
+      "pinyin": "shénme",
+      "gloss": "what, whatever"
+    },
+    {
+      "hanzi": "明天",
+      "pinyin": "míngtiān",
+      "gloss": "tomorrow"
+    },
+    {
+      "hanzi": "再",
+      "pinyin": "zài",
+      "gloss": "again, then (later)"
+    },
+    {
+      "hanzi": "来",
+      "pinyin": "lái",
+      "gloss": "to come"
+    }
+  ],
+  "hardest": 0
+}

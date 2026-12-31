@@ -1,0 +1,163 @@
+{
+  "id": "false-memory-way-home",
+  "date": "2027-01-14",
+  "language": "zh-CN",
+  "source": {
+    "title": "False Memory",
+    "titleZh": "记忆管理局",
+    "kind": "show",
+    "character": "Guan Chao",
+    "url": "https://www.youtube.com/watch?v=8f8iXCwaRXo",
+    "start": 214.42,
+    "end": 218.2
+  },
+  "context": "In False Memory (2026), Guan Chao has been pulled into a strange yellow world and is pleading with the two people he meets there.",
+  "hanzi": "我还有很多重要的事要做，你们一定知道怎么回去吧？",
+  "pinyin": "wǒ hái yǒu hěn duō zhòngyào de shì yào zuò, nǐmen yīdìng zhīdào zěnme huíqù ba?",
+  "translation": "I still have lots of important things to do. You must know how to get back, right?",
+  "chunks": [
+    {
+      "meaning": "I have many important things to do",
+      "accept": [
+        "important things",
+        "important stuff",
+        "important matters",
+        "important business",
+        "important work",
+        "important tasks",
+        "important thing",
+        "important to do",
+        "important affairs",
+        "important errands",
+        "important i need",
+        "things are important",
+        "significant things",
+        "crucial things",
+        "things that are important",
+        "essential things",
+        "vital things",
+        "big things to do"
+      ]
+    },
+    {
+      "meaning": "you must know",
+      "accept": [
+        "you must know",
+        "you definitely know",
+        "you surely know",
+        "you know",
+        "you must all know",
+        "you certainly know",
+        "you all know",
+        "you guys know",
+        "you guys must know",
+        "you all must know",
+        "you both know",
+        "you two know",
+        "you guys definitely know",
+        "you have to know",
+        "you must surely know",
+        "you guys surely know",
+        "you would know",
+        "you should know",
+        "you two must know",
+        "you both must know",
+        "you must definitely know",
+        "you all definitely know",
+        "you have got to know",
+        "you gotta know",
+        "you guys have to know",
+        "you guys gotta know",
+        "you guys should know",
+        "you probably know",
+        "you do know",
+        "you people know",
+        "you people must know"
+      ]
+    },
+    {
+      "meaning": "how to go back",
+      "accept": [
+        "get back",
+        "go back",
+        "getting back",
+        "going back",
+        "return",
+        "returning",
+        "back",
+        "go home",
+        "get home",
+        "way home",
+        "head home"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I"
+    },
+    {
+      "hanzi": "还有",
+      "pinyin": "hái yǒu",
+      "gloss": "still have"
+    },
+    {
+      "hanzi": "很多",
+      "pinyin": "hěn duō",
+      "gloss": "many, a lot"
+    },
+    {
+      "hanzi": "重要",
+      "pinyin": "zhòngyào",
+      "gloss": "important"
+    },
+    {
+      "hanzi": "事",
+      "pinyin": "shì",
+      "gloss": "matter, thing"
+    },
+    {
+      "hanzi": "要",
+      "pinyin": "yào",
+      "gloss": "need to"
+    },
+    {
+      "hanzi": "做",
+      "pinyin": "zuò",
+      "gloss": "to do"
+    },
+    {
+      "hanzi": "你们",
+      "pinyin": "nǐmen",
+      "gloss": "you (plural)"
+    },
+    {
+      "hanzi": "一定",
+      "pinyin": "yīdìng",
+      "gloss": "surely, certainly"
+    },
+    {
+      "hanzi": "知道",
+      "pinyin": "zhīdào",
+      "gloss": "to know"
+    },
+    {
+      "hanzi": "怎么",
+      "pinyin": "zěnme",
+      "gloss": "how"
+    },
+    {
+      "hanzi": "回去",
+      "pinyin": "huíqù",
+      "gloss": "to go back"
+    },
+    {
+      "hanzi": "吧",
+      "pinyin": "ba",
+      "gloss": "(asks for agreement) right?"
+    }
+  ],
+  "hardest": 8
+}

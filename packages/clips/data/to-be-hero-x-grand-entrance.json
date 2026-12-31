@@ -1,0 +1,182 @@
+{
+  "id": "to-be-hero-x-grand-entrance",
+  "date": "2027-01-18",
+  "language": "zh-CN",
+  "source": {
+    "title": "To Be Hero X",
+    "titleZh": "凸变英雄X",
+    "kind": "show",
+    "character": "Lin Ling",
+    "url": "https://www.youtube.com/watch?v=b9Cse2SWJ6U",
+    "start": 575.3,
+    "end": 579.2
+  },
+  "context": "In To Be Hero X (2025), Lin Ling, posing as the hero Nice, has just made a flashy entrance and held out his hand to Nice's girlfriend.",
+  "hanzi": "她怎么没反应啊？是不是刚才动作太浮夸了？",
+  "pinyin": "tā zěnme méi fǎnyìng a? shì bu shì gāngcái dòngzuò tài fúkuā le?",
+  "translation": "Why isn't she reacting? Were my moves just now too over the top?",
+  "chunks": [
+    {
+      "meaning": "why no reaction",
+      "accept": [
+        "not she reacting",
+        "not she react",
+        "not she responding",
+        "not she respond",
+        "not she showing any reaction",
+        "not she have any reaction",
+        "not she moving",
+        "not she say anything",
+        "not she saying anything",
+        "not reacting",
+        "not react",
+        "not reacted",
+        "no reaction",
+        "no response",
+        "not responding",
+        "not respond",
+        "not responded",
+        "not reply",
+        "not replying",
+        "not have reaction",
+        "not have any reaction",
+        "not having reaction",
+        "not showing any reaction",
+        "not show any reaction",
+        "not giving any reaction",
+        "not give any reaction",
+        "without reaction",
+        "without reacting",
+        "unresponsive",
+        "any reaction",
+        "any response",
+        "not moving",
+        "not doing anything",
+        "zero reaction"
+      ]
+    },
+    {
+      "meaning": "my moves just now",
+      "accept": [
+        "move",
+        "moves",
+        "movement",
+        "movements",
+        "motion",
+        "motions",
+        "action",
+        "actions",
+        "gesture",
+        "gestures",
+        "entrance",
+        "pose",
+        "poses",
+        "posing",
+        "what i did",
+        "what i just did",
+        "that",
+        "performance",
+        "acting",
+        "i was",
+        "was i",
+        "i am",
+        "am i",
+        "did i",
+        "i went",
+        "i did",
+        "i overdid",
+        "i overdo",
+        "i overacted",
+        "i exaggerated",
+        "i be"
+      ]
+    },
+    {
+      "meaning": "too over the top",
+      "accept": [
+        "over top",
+        "too much",
+        "exaggerated",
+        "too exaggerated",
+        "exaggerating",
+        "exaggerate",
+        "too flashy",
+        "too dramatic",
+        "overdramatic",
+        "over dramatic",
+        "too showy",
+        "too extravagant",
+        "extravagant",
+        "overdid",
+        "overdo",
+        "overdoing",
+        "overdone",
+        "too extra",
+        "too flamboyant",
+        "too theatrical",
+        "overacted",
+        "overacting",
+        "overact",
+        "too grand",
+        "too big",
+        "too fancy",
+        "go too far",
+        "went too far",
+        "gone too far",
+        "going too far",
+        "too pompous",
+        "too ostentatious",
+        "too bold",
+        "too wild",
+        "too crazy",
+        "too cheesy",
+        "too corny",
+        "excessive",
+        "too excessive"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "她",
+      "pinyin": "tā",
+      "gloss": "she, her"
+    },
+    {
+      "hanzi": "怎么",
+      "pinyin": "zěnme",
+      "gloss": "how come, why"
+    },
+    {
+      "hanzi": "反应",
+      "pinyin": "fǎnyìng",
+      "gloss": "reaction, to react"
+    },
+    {
+      "hanzi": "是不是",
+      "pinyin": "shì bu shì",
+      "gloss": "is it (or not) that …"
+    },
+    {
+      "hanzi": "刚才",
+      "pinyin": "gāngcái",
+      "gloss": "just now"
+    },
+    {
+      "hanzi": "动作",
+      "pinyin": "dòngzuò",
+      "gloss": "movement, move"
+    },
+    {
+      "hanzi": "太…了",
+      "pinyin": "tài … le",
+      "gloss": "too …"
+    },
+    {
+      "hanzi": "浮夸",
+      "pinyin": "fúkuā",
+      "gloss": "showy, over the top"
+    }
+  ],
+  "hardest": 7
+}

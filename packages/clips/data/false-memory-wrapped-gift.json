@@ -1,0 +1,125 @@
+{
+  "id": "false-memory-wrapped-gift",
+  "date": "2027-01-22",
+  "language": "zh-CN",
+  "source": {
+    "title": "False Memory",
+    "titleZh": "记忆管理局",
+    "kind": "show",
+    "character": "Guan Chao",
+    "url": "https://www.youtube.com/watch?v=PPmIjSpxJjE",
+    "start": 87.62,
+    "end": 89.58
+  },
+  "context": "In False Memory (2026), Guan Chao has just unwrapped a mysterious package he was told is precious, and he is not impressed.",
+  "hanzi": "怎么长得跟木棍一样？",
+  "pinyin": "zěnme zhǎng de gēn mùgùn yīyàng?",
+  "translation": "Why does it look just like a wooden stick?",
+  "chunks": [
+    {
+      "meaning": "why / how come",
+      "accept": [
+        "why",
+        "whys",
+        "why s",
+        "hows",
+        "how s",
+        "how come",
+        "how is it",
+        "how does",
+        "how is this",
+        "how can",
+        "how could",
+        "what is with",
+        "what is this",
+        "what",
+        "how did",
+        "how do",
+        "what is up with"
+      ]
+    },
+    {
+      "meaning": "it looks like",
+      "accept": [
+        "look like",
+        "looks like",
+        "looking like",
+        "looks just like",
+        "look just like",
+        "looks exactly like",
+        "look exactly like",
+        "looks same as",
+        "look same as",
+        "looks as if",
+        "resemble",
+        "resembles",
+        "looks identical",
+        "look identical",
+        "looks kind of like",
+        "looks more like",
+        "look more like",
+        "looks a lot like",
+        "looks so much like",
+        "look so much like",
+        "looks so like",
+        "similar to",
+        "same as",
+        "is it just like",
+        "shaped like",
+        "seem like",
+        "seems like",
+        "look so similar",
+        "looks so similar",
+        "appear like",
+        "appears like",
+        "appearance of"
+      ]
+    },
+    {
+      "meaning": "a wooden stick",
+      "accept": [
+        "stick",
+        "wooden stick",
+        "wood stick",
+        "sticks",
+        "wooden rod",
+        "wooden club",
+        "wooden staff",
+        "wooden pole",
+        "wooden bat",
+        "piece of wood",
+        "club",
+        "rod",
+        "staff",
+        "branch",
+        "twig",
+        "log",
+        "wooden baton",
+        "cudgel"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "怎么",
+      "pinyin": "zěnme",
+      "gloss": "how come, why"
+    },
+    {
+      "hanzi": "长得",
+      "pinyin": "zhǎng de",
+      "gloss": "to look (in appearance)"
+    },
+    {
+      "hanzi": "跟…一样",
+      "pinyin": "gēn … yīyàng",
+      "gloss": "the same as ..."
+    },
+    {
+      "hanzi": "木棍",
+      "pinyin": "mùgùn",
+      "gloss": "wooden stick"
+    }
+  ],
+  "hardest": 3
+}

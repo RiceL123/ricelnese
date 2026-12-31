@@ -1,0 +1,112 @@
+{
+  "id": "all-devouring-whale-pond",
+  "date": "2027-01-12",
+  "language": "zh-CN",
+  "source": {
+    "title": "The All-devouring Whale: Homecoming",
+    "titleZh": "鲲吞天下之掌门归来",
+    "kind": "show",
+    "character": "Bai Liansu",
+    "url": "https://www.youtube.com/watch?v=vVMRvv-8dWo",
+    "start": 1580.7,
+    "end": 1584.1
+  },
+  "context": "In episode 1 of The All-devouring Whale: Homecoming (2025), Bai Liansu stands by her giant white snake at night and spots a man in the pond.",
+  "hanzi": "是你啊，命还真硬。",
+  "pinyin": "shì nǐ a, mìng hái zhēn yìng.",
+  "translation": "Oh, it's you. You're really hard to kill.",
+  "chunks": [
+    {
+      "meaning": "it's you",
+      "accept": [
+        "it is you",
+        "so it is you",
+        "is that you",
+        "is it you",
+        "that is you",
+        "this is you",
+        "you again",
+        "it was you",
+        "oh you",
+        "ah you",
+        "you are it",
+        "its you"
+      ]
+    },
+    {
+      "meaning": "hard to kill, a tough life",
+      "accept": [
+        "hard to kill",
+        "tough to kill",
+        "difficult to kill",
+        "not easy to kill",
+        "not die",
+        "not dead",
+        "still alive",
+        "alive",
+        "survived",
+        "survive",
+        "survivor",
+        "tough",
+        "hard life",
+        "life is hard",
+        "life is really hard",
+        "life is truly hard",
+        "life is so hard",
+        "life is pretty hard",
+        "tenacious",
+        "resilient",
+        "hardy",
+        "die hard",
+        "diehard",
+        "refuse to die",
+        "not kill you",
+        "hard to get rid of",
+        "cling to life",
+        "clinging to life",
+        "lucky to be alive",
+        "nine lives",
+        "unkillable",
+        "sturdy",
+        "stubborn",
+        "strong life",
+        "life is strong",
+        "life is really strong",
+        "life force",
+        "vitality",
+        "will to live",
+        "die easily",
+        "dying easily",
+        "durable"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "是你",
+      "pinyin": "shì nǐ",
+      "gloss": "it's you"
+    },
+    {
+      "hanzi": "啊",
+      "pinyin": "a",
+      "gloss": "ah (particle)"
+    },
+    {
+      "hanzi": "命",
+      "pinyin": "mìng",
+      "gloss": "life, fate"
+    },
+    {
+      "hanzi": "还真",
+      "pinyin": "hái zhēn",
+      "gloss": "really (more than expected)"
+    },
+    {
+      "hanzi": "硬",
+      "pinyin": "yìng",
+      "gloss": "hard, tough"
+    }
+  ],
+  "hardest": 4
+}

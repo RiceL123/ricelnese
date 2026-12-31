@@ -1,0 +1,123 @@
+{
+  "id": "joy-of-life-courtyard-chase",
+  "date": "2027-01-16",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "Fan Sizhe",
+    "url": "https://www.youtube.com/watch?v=YuOAepgy688",
+    "start": 22.15,
+    "end": 24.9
+  },
+  "context": "In Joy of Life (2019), young master Fan Sizhe is out of breath after chasing a man of the household around the courtyard with no luck.",
+  "hanzi": "你说你个管账的，跑得比兔子还快。",
+  "pinyin": "nǐ shuō nǐ gè guǎnzhàng de, pǎo de bǐ tùzi hái kuài.",
+  "translation": "You're just a bookkeeper, and yet you run faster than a rabbit!",
+  "chunks": [
+    {
+      "meaning": "a bookkeeper",
+      "accept": [
+        "bookkeeper",
+        "book keeper",
+        "bookkeeping",
+        "book keeping",
+        "accountant",
+        "accounting",
+        "accounts",
+        "account keeper",
+        "account manager",
+        "keeps books",
+        "keep books",
+        "keeping books",
+        "manage books",
+        "manages books",
+        "managing books",
+        "does books",
+        "do books",
+        "who does finances",
+        "treasurer",
+        "finance guy",
+        "money manager",
+        "manage money",
+        "manages money",
+        "manages finances"
+      ]
+    },
+    {
+      "meaning": "runs faster than",
+      "accept": [
+        "faster than",
+        "quicker than",
+        "run faster",
+        "runs faster",
+        "running faster",
+        "outrun",
+        "outruns",
+        "outrunning",
+        "more quickly than",
+        "swifter than",
+        "speedier than",
+        "even faster",
+        "more fast than",
+        "run fast",
+        "runs fast"
+      ]
+    },
+    {
+      "meaning": "a rabbit",
+      "accept": [
+        "rabbit",
+        "rabbits",
+        "bunny",
+        "bunnies",
+        "hare",
+        "hares"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "你说",
+      "pinyin": "nǐ shuō",
+      "gloss": "\"I mean, just look\" (literally: you say)"
+    },
+    {
+      "hanzi": "管账的",
+      "pinyin": "guǎnzhàng de",
+      "gloss": "bookkeeper, the one who does the accounts"
+    },
+    {
+      "hanzi": "跑",
+      "pinyin": "pǎo",
+      "gloss": "to run"
+    },
+    {
+      "hanzi": "得",
+      "pinyin": "de",
+      "gloss": "links a verb to how it is done"
+    },
+    {
+      "hanzi": "比",
+      "pinyin": "bǐ",
+      "gloss": "than, compared with"
+    },
+    {
+      "hanzi": "兔子",
+      "pinyin": "tùzi",
+      "gloss": "rabbit"
+    },
+    {
+      "hanzi": "还",
+      "pinyin": "hái",
+      "gloss": "even (more)"
+    },
+    {
+      "hanzi": "快",
+      "pinyin": "kuài",
+      "gloss": "fast"
+    }
+  ],
+  "hardest": 1
+}
