@@ -1,0 +1,94 @@
+{
+  "id": "to-be-hero-x-angry-boss",
+  "date": "2027-01-15",
+  "language": "zh-CN",
+  "source": {
+    "title": "To Be Hero X",
+    "titleZh": "凸变英雄X",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=b9Cse2SWJ6U",
+    "start": 173.45,
+    "end": 177.35
+  },
+  "context": "In To Be Hero X (2025), an advertising boss gets off the phone with an unhappy client and turns to his employee Lin Ling, who sent the client a pitch.",
+  "hanzi": "你给我打包滚蛋！",
+  "pinyin": "nǐ gěi wǒ dǎbāo gǔndàn!",
+  "translation": "Pack your things and get lost!",
+  "chunks": [
+    {
+      "meaning": "pack up your things",
+      "accept": [
+        "pack",
+        "packing",
+        "packed",
+        "pack up",
+        "your bags",
+        "your stuff",
+        "your things",
+        "your belongings",
+        "your desk",
+        "gather your",
+        "grab your",
+        "collect your",
+        "take your"
+      ]
+    },
+    {
+      "meaning": "get lost",
+      "accept": [
+        "get out",
+        "get lost",
+        "get hell out",
+        "get heck out",
+        "get fuck out",
+        "scram",
+        "beat it",
+        "leave",
+        "go away",
+        "out of here",
+        "out of my",
+        "buzz off",
+        "piss off",
+        "fuck off",
+        "bugger off",
+        "sod off",
+        "clear off",
+        "clear out",
+        "go to hell",
+        "fired",
+        "screw off",
+        "be gone",
+        "begone",
+        "shove off",
+        "hit road",
+        "get going",
+        "get packing",
+        "send you packing",
+        "off with you"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    },
+    {
+      "hanzi": "给我",
+      "pinyin": "gěi wǒ",
+      "gloss": "(makes an order harsher; literally: for me)"
+    },
+    {
+      "hanzi": "打包",
+      "pinyin": "dǎbāo",
+      "gloss": "to pack up (also: takeaway)"
+    },
+    {
+      "hanzi": "滚蛋",
+      "pinyin": "gǔndàn",
+      "gloss": "get lost, scram (rude)"
+    }
+  ],
+  "hardest": 3
+}

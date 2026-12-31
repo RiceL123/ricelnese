@@ -1,0 +1,120 @@
+{
+  "id": "link-click-low-presence",
+  "date": "2027-01-24",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "character": "Cheng Xiaoshi",
+    "url": "https://www.youtube.com/watch?v=jPc8iGmuSvs",
+    "start": 728,
+    "end": 730.7
+  },
+  "context": "In Link Click (2021), Cheng Xiaoshi, peeking around a corner while searching a photo for clues, answers Lu Guang, who has just told him he barely stands out.",
+  "hanzi": "你这抱歉怎么听着就那么别扭呢？",
+  "pinyin": "nǐ zhè bàoqiàn zěnme tīngzhe jiù nàme bièniu ne?",
+  "translation": "Why does that apology of yours sound so awkward?",
+  "chunks": [
+    {
+      "meaning": "this apology of yours",
+      "accept": [
+        "apology",
+        "apologies",
+        "apologize",
+        "apologise",
+        "apologizing",
+        "apologising",
+        "apologized",
+        "sorry"
+      ]
+    },
+    {
+      "meaning": "why does it sound",
+      "accept": [
+        "sound",
+        "sounds",
+        "sounded",
+        "sounding",
+        "hear",
+        "hearing",
+        "heard",
+        "listen",
+        "listening",
+        "come across",
+        "comes across",
+        "ring",
+        "rings",
+        "feel",
+        "feels",
+        "come off",
+        "comes off",
+        "seem",
+        "seems"
+      ]
+    },
+    {
+      "meaning": "so awkward, off",
+      "accept": [
+        "awkward",
+        "weird",
+        "strange",
+        "off",
+        "uncomfortable",
+        "odd",
+        "wrong",
+        "unnatural",
+        "not right",
+        "not sound right",
+        "not feel right",
+        "not sincere",
+        "insincere",
+        "forced",
+        "funny",
+        "fake",
+        "stiff",
+        "backhanded",
+        "not sound sincere",
+        "not natural",
+        "uneasy",
+        "annoying",
+        "unpleasant",
+        "grating",
+        "not sound like"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "抱歉",
+      "pinyin": "bàoqiàn",
+      "gloss": "sorry, apology"
+    },
+    {
+      "hanzi": "怎么",
+      "pinyin": "zěnme",
+      "gloss": "how come, why"
+    },
+    {
+      "hanzi": "听着",
+      "pinyin": "tīngzhe",
+      "gloss": "to sound, when heard"
+    },
+    {
+      "hanzi": "那么",
+      "pinyin": "nàme",
+      "gloss": "so, that"
+    },
+    {
+      "hanzi": "别扭",
+      "pinyin": "bièniu",
+      "gloss": "awkward, off"
+    },
+    {
+      "hanzi": "你这",
+      "pinyin": "nǐ zhè",
+      "gloss": "this … of yours"
+    }
+  ],
+  "hardest": 4
+}

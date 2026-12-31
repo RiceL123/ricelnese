@@ -1,0 +1,110 @@
+{
+  "id": "all-devouring-whale-excuse",
+  "date": "2027-01-25",
+  "language": "zh-CN",
+  "source": {
+    "title": "The All-devouring Whale: Homecoming",
+    "titleZh": "鲲吞天下之掌门归来",
+    "kind": "show",
+    "character": "Liu Fengmang",
+    "url": "https://www.youtube.com/watch?v=vVMRvv-8dWo",
+    "start": 1309.8,
+    "end": 1312.4
+  },
+  "context": "In episode 1 of The All-devouring Whale: Homecoming (2025), Liu Fengmang nervously explains himself to the furious Miss Bai, who has had him brought to her room.",
+  "hanzi": "其实，这全是一场误会。",
+  "pinyin": "qíshí, zhè quán shì yī cháng wùhuì.",
+  "translation": "Actually, this is all a misunderstanding.",
+  "chunks": [
+    {
+      "meaning": "actually",
+      "accept": [
+        "actually",
+        "in fact",
+        "in reality",
+        "in truth",
+        "truth is",
+        "truthfully",
+        "honestly",
+        "to be honest",
+        "really",
+        "as matter of fact",
+        "fact is",
+        "thing is",
+        "to tell truth"
+      ]
+    },
+    {
+      "meaning": "all of this",
+      "accept": [
+        "all",
+        "entire",
+        "entirely",
+        "whole",
+        "wholly",
+        "completely",
+        "complete",
+        "totally",
+        "total",
+        "just",
+        "nothing but",
+        "everything",
+        "purely",
+        "simply",
+        "only",
+        "one big",
+        "big",
+        "full"
+      ]
+    },
+    {
+      "meaning": "a misunderstanding",
+      "accept": [
+        "misunderstanding",
+        "misunderstandings",
+        "misunderstood",
+        "misunderstand",
+        "mix up",
+        "mixup",
+        "miscommunication",
+        "got wrong idea",
+        "have wrong idea",
+        "wrong idea",
+        "confusion"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "其实",
+      "pinyin": "qíshí",
+      "gloss": "actually, in fact"
+    },
+    {
+      "hanzi": "这",
+      "pinyin": "zhè",
+      "gloss": "this"
+    },
+    {
+      "hanzi": "全",
+      "pinyin": "quán",
+      "gloss": "all, entirely"
+    },
+    {
+      "hanzi": "是",
+      "pinyin": "shì",
+      "gloss": "to be"
+    },
+    {
+      "hanzi": "一场",
+      "pinyin": "yī cháng",
+      "gloss": "a (measure word for events)"
+    },
+    {
+      "hanzi": "误会",
+      "pinyin": "wùhuì",
+      "gloss": "misunderstanding"
+    }
+  ],
+  "hardest": 5
+}

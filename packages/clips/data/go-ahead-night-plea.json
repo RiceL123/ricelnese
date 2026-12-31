@@ -1,0 +1,144 @@
+{
+  "id": "go-ahead-night-plea",
+  "date": "2027-02-01",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "He Ziqiu",
+    "url": "https://www.youtube.com/watch?v=v-0mPQx0wC8",
+    "start": 103.05,
+    "end": 109.2
+  },
+  "context": "In Go Ahead (2020), He Ziqiu is back after nine years abroad and pleads with Li Jianjian in the street at night.",
+  "hanzi": "你可以生气，你甚至可以不理我，但是你别不要我啊。",
+  "pinyin": "nǐ kěyǐ shēngqì, nǐ shènzhì kěyǐ bù lǐ wǒ, dànshì nǐ bié bú yào wǒ a.",
+  "translation": "You can be angry, you can even ignore me, but don't abandon me.",
+  "chunks": [
+    {
+      "meaning": "you can be angry",
+      "accept": [
+        "angry",
+        "mad",
+        "upset",
+        "pissed",
+        "pissed off",
+        "furious",
+        "anger",
+        "annoyed",
+        "get cross",
+        "be cross",
+        "rage"
+      ]
+    },
+    {
+      "meaning": "you can even ignore me",
+      "accept": [
+        "ignore",
+        "ignoring",
+        "not talk to me",
+        "not speak to me",
+        "not talking to me",
+        "not speaking to me",
+        "stop talking to me",
+        "stop speaking to me",
+        "refuse to talk to me",
+        "refuse to speak to me",
+        "silent treatment",
+        "cold shoulder",
+        "not answer me",
+        "not acknowledge me",
+        "not respond to me",
+        "not reply to me",
+        "not pay attention to me",
+        "pay me no attention",
+        "pay no attention to me",
+        "not even talk to me",
+        "not even speak to me",
+        "shut me out",
+        "blank me"
+      ]
+    },
+    {
+      "meaning": "but don't abandon me",
+      "accept": [
+        "not abandon",
+        "not leave me",
+        "not reject me",
+        "not give up on me",
+        "not throw me away",
+        "not cast me aside",
+        "not cast me away",
+        "not cast me out",
+        "not discard me",
+        "not dump me",
+        "not desert me",
+        "not ditch me",
+        "not toss me aside",
+        "not disown me",
+        "not get rid of me",
+        "not stop wanting me",
+        "not push me away",
+        "not turn your back on me",
+        "not not want me",
+        "not refuse to have me",
+        "not forsake me",
+        "not cut me off",
+        "not cut me out",
+        "never abandon",
+        "never leave me",
+        "not just abandon me",
+        "not just leave me",
+        "not unwant me",
+        "not let me go",
+        "can not abandon",
+        "please keep me",
+        "not be without me"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "可以",
+      "pinyin": "kěyǐ",
+      "gloss": "can, may"
+    },
+    {
+      "hanzi": "生气",
+      "pinyin": "shēngqì",
+      "gloss": "to be angry"
+    },
+    {
+      "hanzi": "甚至",
+      "pinyin": "shènzhì",
+      "gloss": "even, going so far as to"
+    },
+    {
+      "hanzi": "不理",
+      "pinyin": "bù lǐ",
+      "gloss": "to ignore, not talk to"
+    },
+    {
+      "hanzi": "但是",
+      "pinyin": "dànshì",
+      "gloss": "but"
+    },
+    {
+      "hanzi": "别",
+      "pinyin": "bié",
+      "gloss": "don't"
+    },
+    {
+      "hanzi": "不要",
+      "pinyin": "bú yào",
+      "gloss": "to not want, to abandon"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I, me"
+    }
+  ],
+  "hardest": 2
+}

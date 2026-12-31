@@ -1,0 +1,171 @@
+{
+  "id": "link-click-handshake",
+  "date": "2027-01-09",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "character": "Cheng Xiaoshi",
+    "url": "https://www.youtube.com/watch?v=V1CcNKIqESo",
+    "start": 51.35,
+    "end": 54.55
+  },
+  "context": "In the Bridon Arc of Link Click (2024), Cheng Xiaoshi shakes the hand of a stranger at the airport who has just saved him from a beating.",
+  "hanzi": "出门在外，果然还是得靠同胞啊。",
+  "pinyin": "chūmén zàiwài, guǒrán háishi děi kào tóngbāo a.",
+  "translation": "When you're far from home, you really do have to rely on your own countrymen.",
+  "chunks": [
+    {
+      "meaning": "when away from home",
+      "accept": [
+        "away from home",
+        "far from home",
+        "away",
+        "abroad",
+        "overseas",
+        "travel",
+        "traveling",
+        "travelling",
+        "traveler",
+        "traveller",
+        "travels",
+        "on the road",
+        "on a trip",
+        "on trips",
+        "out and about",
+        "out there",
+        "outside",
+        "go out",
+        "going out",
+        "are out",
+        "am out",
+        "leave home",
+        "leaving home",
+        "left home",
+        "leave the house",
+        "foreign land",
+        "foreign country",
+        "foreign place",
+        "foreign lands",
+        "foreign countries",
+        "another country",
+        "other countries",
+        "not at home",
+        "not home",
+        "out in world",
+        "out of country",
+        "out of town",
+        "out here"
+      ]
+    },
+    {
+      "meaning": "have to rely on",
+      "accept": [
+        "rely",
+        "relying",
+        "relied",
+        "depend",
+        "depending",
+        "count on",
+        "counting on",
+        "trust",
+        "turn to",
+        "lean on",
+        "look to",
+        "need",
+        "needs",
+        "fall back on",
+        "can only ask",
+        "stick with",
+        "stick together",
+        "help",
+        "helps",
+        "best to have",
+        "there for you",
+        "have your back",
+        "got your back",
+        "have each others backs",
+        "look out for",
+        "look after",
+        "take care of"
+      ]
+    },
+    {
+      "meaning": "fellow countrymen",
+      "accept": [
+        "countrymen",
+        "countryman",
+        "country men",
+        "compatriot",
+        "compatriots",
+        "fellow chinese",
+        "chinese people",
+        "other chinese",
+        "chinese person",
+        "own people",
+        "our people",
+        "your people",
+        "my people",
+        "people from home",
+        "people from back home",
+        "someone from home",
+        "folks from home",
+        "from your country",
+        "from my country",
+        "from our country",
+        "from same country",
+        "from your own country",
+        "from my own country",
+        "from our own country",
+        "from own country",
+        "own kind",
+        "own country",
+        "fellow citizens",
+        "fellow citizen",
+        "fellow nationals",
+        "fellow national",
+        "fellow man",
+        "fellow men",
+        "landsmen",
+        "brethren",
+        "homeland",
+        "home country",
+        "same nationality"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "出门在外",
+      "pinyin": "chūmén zàiwài",
+      "gloss": "to be away from home"
+    },
+    {
+      "hanzi": "果然",
+      "pinyin": "guǒrán",
+      "gloss": "sure enough, just as expected"
+    },
+    {
+      "hanzi": "还是",
+      "pinyin": "háishi",
+      "gloss": "after all, still"
+    },
+    {
+      "hanzi": "得",
+      "pinyin": "děi",
+      "gloss": "to have to"
+    },
+    {
+      "hanzi": "靠",
+      "pinyin": "kào",
+      "gloss": "to rely on"
+    },
+    {
+      "hanzi": "同胞",
+      "pinyin": "tóngbāo",
+      "gloss": "fellow countryman"
+    }
+  ],
+  "hardest": 5
+}

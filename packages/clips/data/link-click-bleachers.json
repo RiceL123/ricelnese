@@ -1,0 +1,124 @@
+{
+  "id": "link-click-bleachers",
+  "date": "2027-01-14",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "character": "Cheng Xiaoshi",
+    "url": "https://www.youtube.com/watch?v=7NrisQMqJW8",
+    "start": 101.15,
+    "end": 103.95
+  },
+  "context": "In Link Click (2021), Cheng Xiaoshi has jumped into a photo of an old school basketball game and nervously checks in with his partner Lu Guang.",
+  "hanzi": "我刚才是不是影响了历史轨迹啊？",
+  "pinyin": "wǒ gāngcái shì bu shì yǐngxiǎng le lìshǐ guǐjì a?",
+  "translation": "Did I just affect the course of history?",
+  "chunks": [
+    {
+      "meaning": "did I just now",
+      "accept": [
+        "did i",
+        "have i",
+        "i just",
+        "had i",
+        "was i",
+        "am i",
+        "did not i",
+        "have not i",
+        "i did not",
+        "i have not",
+        "i might have",
+        "i may have",
+        "i think i",
+        "just now"
+      ]
+    },
+    {
+      "meaning": "affect, change",
+      "accept": [
+        "affect",
+        "affected",
+        "affecting",
+        "change",
+        "changed",
+        "changing",
+        "alter",
+        "altered",
+        "altering",
+        "influence",
+        "influenced",
+        "influencing",
+        "impact",
+        "impacted",
+        "impacting",
+        "mess up",
+        "messed up",
+        "mess with",
+        "messed with",
+        "messing with",
+        "interfere",
+        "interfered",
+        "disrupt",
+        "disrupted",
+        "disturb",
+        "disturbed",
+        "had an effect",
+        "have an effect",
+        "have an impact",
+        "had an impact",
+        "made an impact",
+        "shift",
+        "shifted",
+        "ruin",
+        "ruined",
+        "screw up",
+        "screwed up"
+      ]
+    },
+    {
+      "meaning": "the course of history",
+      "accept": [
+        "history",
+        "historical",
+        "timeline",
+        "time line",
+        "past"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "刚才",
+      "pinyin": "gāngcái",
+      "gloss": "just now"
+    },
+    {
+      "hanzi": "是不是",
+      "pinyin": "shì bu shì",
+      "gloss": "is it or not, did …?"
+    },
+    {
+      "hanzi": "影响",
+      "pinyin": "yǐngxiǎng",
+      "gloss": "to affect, to influence"
+    },
+    {
+      "hanzi": "历史",
+      "pinyin": "lìshǐ",
+      "gloss": "history"
+    },
+    {
+      "hanzi": "轨迹",
+      "pinyin": "guǐjì",
+      "gloss": "track, course"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I, me"
+    }
+  ],
+  "hardest": 4
+}

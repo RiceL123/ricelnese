@@ -1,0 +1,171 @@
+{
+  "id": "link-click-phone-home",
+  "date": "2027-01-29",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "character": "Xia Fei",
+    "url": "https://www.youtube.com/watch?v=BGXb_eBR5Ao",
+    "start": 49.8,
+    "end": 53.84
+  },
+  "context": "In the Bridon Arc of Link Click (2024), Xia Fei, a student abroad, comes in from the rain while talking to his mother on the phone.",
+  "hanzi": "真的没骗你，我怎么可能悄悄打工呢？",
+  "pinyin": "zhēn de méi piàn nǐ, wǒ zěnme kěnéng qiāoqiāo dǎgōng ne?",
+  "translation": "Really, I'm not lying to you. How could I be secretly working a job?",
+  "chunks": [
+    {
+      "meaning": "I'm not lying to you",
+      "accept": [
+        "not lying",
+        "not lie",
+        "not lied",
+        "never lie",
+        "never lied",
+        "would never lie",
+        "no lie",
+        "not kidding",
+        "not deceiving",
+        "not deceive",
+        "not deceived",
+        "not tricking",
+        "not trick",
+        "not tricked",
+        "not fooling",
+        "not fool",
+        "not cheating",
+        "not cheat",
+        "telling truth",
+        "telling you truth",
+        "tell you truth",
+        "being honest",
+        "am honest",
+        "honestly",
+        "not joking",
+        "not misleading",
+        "not mislead",
+        "not trying to trick",
+        "not trying to fool",
+        "not trying to deceive",
+        "swear",
+        "it is true",
+        "for real"
+      ]
+    },
+    {
+      "meaning": "how could I / I wouldn't",
+      "accept": [
+        "how could i",
+        "how can i",
+        "how would i",
+        "how could it be",
+        "how is it possible",
+        "how would it be possible",
+        "how could you think",
+        "why would i",
+        "why should i",
+        "is it possible",
+        "there is no way",
+        "no way",
+        "as if i",
+        "would i ever",
+        "would i really",
+        "could i really",
+        "could i possibly",
+        "would not",
+        "could not",
+        "can not",
+        "cannot",
+        "never",
+        "not possible",
+        "impossible",
+        "not possibly",
+        "what makes you think",
+        "i am not",
+        "i do not",
+        "not be"
+      ]
+    },
+    {
+      "meaning": "secretly",
+      "accept": [
+        "secretly",
+        "secret",
+        "in secret",
+        "sneak",
+        "sneaking",
+        "sneakily",
+        "sneaky",
+        "snuck",
+        "quietly",
+        "on sly",
+        "on quiet",
+        "on down low",
+        "behind your back",
+        "without telling you",
+        "without telling",
+        "without letting you know",
+        "without you knowing",
+        "without your knowledge",
+        "not telling you",
+        "hiding",
+        "hide",
+        "hidden",
+        "covertly"
+      ]
+    },
+    {
+      "meaning": "work a job",
+      "accept": [
+        "work",
+        "working",
+        "worked",
+        "job",
+        "jobs",
+        "part time",
+        "employed",
+        "gig",
+        "gigs",
+        "side hustle",
+        "moonlight",
+        "moonlighting",
+        "employment"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "真的",
+      "pinyin": "zhēn de",
+      "gloss": "really"
+    },
+    {
+      "hanzi": "没",
+      "pinyin": "méi",
+      "gloss": "did not, have not"
+    },
+    {
+      "hanzi": "骗",
+      "pinyin": "piàn",
+      "gloss": "to lie to, to trick"
+    },
+    {
+      "hanzi": "怎么可能",
+      "pinyin": "zěnme kěnéng",
+      "gloss": "how could it be possible"
+    },
+    {
+      "hanzi": "悄悄",
+      "pinyin": "qiāoqiāo",
+      "gloss": "quietly, secretly"
+    },
+    {
+      "hanzi": "打工",
+      "pinyin": "dǎgōng",
+      "gloss": "to work a (part-time) job"
+    }
+  ],
+  "hardest": 4
+}

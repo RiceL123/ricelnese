@@ -1,0 +1,142 @@
+{
+  "id": "link-click-old-platform",
+  "date": "2027-01-19",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=kvYirhYZVUs",
+    "start": 733.9,
+    "end": 736.02
+  },
+  "context": "In Link Click season 3 (2026), a boy in a green cap says goodbye to his new friend on an old railway platform.",
+  "hanzi": "老时间，老地点，不见不散。",
+  "pinyin": "lǎo shíjiān, lǎo dìdiǎn, bú jiàn bú sàn.",
+  "translation": "Same time, same place. Be there or be square.",
+  "chunks": [
+    {
+      "meaning": "the usual time",
+      "accept": [
+        "same time",
+        "usual time",
+        "old time",
+        "regular time",
+        "normal time",
+        "same old time",
+        "usual hour",
+        "same hour",
+        "same usual time",
+        "time as always",
+        "time as usual",
+        "time as before",
+        "time as last time",
+        "same day and time",
+        "same place and time",
+        "usual place and time",
+        "same spot and time",
+        "usual spot and time"
+      ]
+    },
+    {
+      "meaning": "the usual place",
+      "accept": [
+        "same place",
+        "usual place",
+        "old place",
+        "regular place",
+        "normal place",
+        "same spot",
+        "usual spot",
+        "old spot",
+        "regular spot",
+        "same location",
+        "usual location",
+        "old location",
+        "same old place",
+        "same old spot",
+        "place as always",
+        "place as usual",
+        "same time and place",
+        "usual time and place",
+        "same time and spot",
+        "usual time and spot",
+        "same time and location",
+        "usual time and location",
+        "same usual place"
+      ]
+    },
+    {
+      "meaning": "I'll be waiting, don't fail to come",
+      "accept": [
+        "be there",
+        "being there",
+        "be square",
+        "see you",
+        "see ya",
+        "seeing you",
+        "meet you",
+        "meet up",
+        "meet there",
+        "let us meet",
+        "we will meet",
+        "we meet",
+        "will not leave",
+        "not leave",
+        "not leaving",
+        "not go until",
+        "do not leave until",
+        "until we meet",
+        "until we see",
+        "until you come",
+        "until you show up",
+        "until you arrive",
+        "without seeing",
+        "without meeting",
+        "will wait",
+        "wait for me",
+        "wait for you",
+        "waiting for you",
+        "i will be waiting",
+        "be waiting",
+        "not miss it",
+        "no matter what",
+        "do not be late",
+        "rain or shine",
+        "not stand me up",
+        "no standing me up",
+        "without fail",
+        "show up",
+        "no excuses",
+        "not bail",
+        "not flake",
+        "no flaking",
+        "come or else",
+        "you better come"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "老",
+      "pinyin": "lǎo",
+      "gloss": "old, here: the usual"
+    },
+    {
+      "hanzi": "时间",
+      "pinyin": "shíjiān",
+      "gloss": "time"
+    },
+    {
+      "hanzi": "地点",
+      "pinyin": "dìdiǎn",
+      "gloss": "place, location"
+    },
+    {
+      "hanzi": "不见不散",
+      "pinyin": "bú jiàn bú sàn",
+      "gloss": "set phrase: not leaving until we've met; be there"
+    }
+  ],
+  "hardest": 3
+}

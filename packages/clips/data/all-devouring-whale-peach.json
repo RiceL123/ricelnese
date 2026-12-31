@@ -1,0 +1,125 @@
+{
+  "id": "all-devouring-whale-peach",
+  "date": "2027-01-31",
+  "language": "zh-CN",
+  "source": {
+    "title": "The All-devouring Whale: Homecoming",
+    "titleZh": "鲲吞天下之掌门归来",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=pGGVwhOEo_8",
+    "start": 344.3,
+    "end": 346.7
+  },
+  "context": "In a soft, painted memory from The All-devouring Whale: Homecoming (2025), a small child stands at a table between two grown-ups with a snack in hand.",
+  "hanzi": "娘做的桃花包最好吃了。",
+  "pinyin": "niáng zuò de táohuā bāo zuì hǎochī le.",
+  "translation": "Mother's peach blossom buns are the most delicious.",
+  "chunks": [
+    {
+      "meaning": "made by Mother",
+      "accept": [
+        "mom",
+        "mum",
+        "mother",
+        "mommy",
+        "mummy",
+        "mama",
+        "ma",
+        "moms",
+        "mums",
+        "mothers",
+        "mamas",
+        "mom's",
+        "mum's",
+        "mother's",
+        "mama's",
+        "mommy's",
+        "mummy's"
+      ]
+    },
+    {
+      "meaning": "peach blossom buns",
+      "accept": [
+        "bun",
+        "buns",
+        "bao",
+        "baos",
+        "baozi",
+        "dumpling",
+        "dumplings",
+        "bread",
+        "breads",
+        "pastry",
+        "pastries",
+        "steamed bun",
+        "steamed buns",
+        "peach cake",
+        "peach cakes"
+      ]
+    },
+    {
+      "meaning": "taste the best",
+      "accept": [
+        "best",
+        "most delicious",
+        "tastiest",
+        "yummiest",
+        "most tasty",
+        "most yummy",
+        "nothing tastes better",
+        "nothing beats",
+        "taste better than",
+        "tastes better than",
+        "better than any",
+        "so delicious",
+        "so good",
+        "so tasty",
+        "so yummy",
+        "really delicious",
+        "really good",
+        "super delicious",
+        "super tasty",
+        "number one",
+        "favorite",
+        "favourite",
+        "unbeatable",
+        "very delicious",
+        "extremely delicious",
+        "most scrumptious"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "娘",
+      "pinyin": "niáng",
+      "gloss": "mother (old-fashioned)"
+    },
+    {
+      "hanzi": "做",
+      "pinyin": "zuò",
+      "gloss": "to make"
+    },
+    {
+      "hanzi": "桃花",
+      "pinyin": "táohuā",
+      "gloss": "peach blossom"
+    },
+    {
+      "hanzi": "包",
+      "pinyin": "bāo",
+      "gloss": "bun"
+    },
+    {
+      "hanzi": "最",
+      "pinyin": "zuì",
+      "gloss": "most"
+    },
+    {
+      "hanzi": "好吃",
+      "pinyin": "hǎochī",
+      "gloss": "tasty"
+    }
+  ],
+  "hardest": 2
+}

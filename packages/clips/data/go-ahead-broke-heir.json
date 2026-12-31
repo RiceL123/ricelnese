@@ -1,0 +1,144 @@
+{
+  "id": "go-ahead-broke-heir",
+  "date": "2027-01-20",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "Li Jianjian",
+    "url": "https://www.youtube.com/watch?v=1iPX--ZmOQQ",
+    "start": 20.35,
+    "end": 23.7
+  },
+  "context": "In Go Ahead (2020), Li Jianjian sighs to Ling Xiao about He Ziqiu, who refuses his rich father's money while his café makes no profit.",
+  "hanzi": "一个富二代，还得勒紧裤腰带过日子。",
+  "pinyin": "yí gè fù'èrdài, hái děi lēijǐn kùyāodài guò rìzi.",
+  "translation": "A rich kid, and he still has to tighten his belt to get by.",
+  "chunks": [
+    {
+      "meaning": "a rich kid",
+      "accept": [
+        "rich kid",
+        "rich kids",
+        "rich boy",
+        "rich guy",
+        "rich man",
+        "rich heir",
+        "heir",
+        "rich second generation",
+        "second generation rich",
+        "second gen rich",
+        "rich second gen",
+        "second generation",
+        "rich son",
+        "son of rich",
+        "son of wealthy",
+        "wealthy kid",
+        "wealthy son",
+        "wealthy heir",
+        "from rich family",
+        "from wealthy family",
+        "born rich",
+        "born wealthy",
+        "born into money",
+        "born into wealth",
+        "trust fund",
+        "rich dad",
+        "rich father",
+        "rich parents",
+        "wealthy parents",
+        "wealthy father",
+        "fuerdai",
+        "silver spoon",
+        "rich brat",
+        "rich person",
+        "rich child",
+        "child of rich",
+        "inherited wealth",
+        "nepo baby",
+        "old money",
+        "rich family",
+        "wealthy family"
+      ]
+    },
+    {
+      "meaning": "has to tighten his belt to live",
+      "accept": [
+        "tighten his belt",
+        "tighten their belt",
+        "tighten their belts",
+        "tighten your belt",
+        "tighten belt",
+        "tighten belts",
+        "tighten my belt",
+        "tighten our belts",
+        "tightening his belt",
+        "tightening their belts",
+        "tightening belt",
+        "tighten his waistband",
+        "tighten waistband",
+        "pinch pennies",
+        "pinching pennies",
+        "pinch every penny",
+        "live frugally",
+        "living frugally",
+        "live on tight budget",
+        "living on tight budget",
+        "on tight budget",
+        "on budget",
+        "scrimp",
+        "scrimping",
+        "scrape by",
+        "scraping by",
+        "make ends meet",
+        "cut back",
+        "cut down on spending",
+        "save money",
+        "penny pinch",
+        "live poorly",
+        "live like poor",
+        "live tightly",
+        "live thriftily",
+        "be frugal",
+        "count every penny",
+        "count pennies",
+        "watch his spending",
+        "live cheaply"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "一个",
+      "pinyin": "yí gè",
+      "gloss": "a, one"
+    },
+    {
+      "hanzi": "富二代",
+      "pinyin": "fù'èrdài",
+      "gloss": "rich kid (second generation of a wealthy family)"
+    },
+    {
+      "hanzi": "还得",
+      "pinyin": "hái děi",
+      "gloss": "still has to"
+    },
+    {
+      "hanzi": "勒紧",
+      "pinyin": "lēijǐn",
+      "gloss": "to pull tight"
+    },
+    {
+      "hanzi": "裤腰带",
+      "pinyin": "kùyāodài",
+      "gloss": "trouser belt"
+    },
+    {
+      "hanzi": "过日子",
+      "pinyin": "guò rìzi",
+      "gloss": "to live, to get by"
+    }
+  ],
+  "hardest": 3
+}

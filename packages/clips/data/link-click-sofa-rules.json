@@ -1,0 +1,104 @@
+{
+  "id": "link-click-sofa-rules",
+  "date": "2027-02-06",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "character": "Cheng Xiaoshi",
+    "url": "https://www.youtube.com/watch?v=tRraQuod4NY",
+    "start": 7.4,
+    "end": 11.95
+  },
+  "context": "In Link Click (2021), Cheng Xiaoshi leans back on the sofa beside Lu Guang and lazily recites the last of their rules before a jump into a photo.",
+  "hanzi": "第三，无论过去，不问将来。",
+  "pinyin": "dì sān, wúlùn guòqù, bú wèn jiānglái.",
+  "translation": "Third: whatever the past, don't ask about the future.",
+  "chunks": [
+    {
+      "meaning": "third",
+      "accept": [
+        "third",
+        "thirdly",
+        "three",
+        "3",
+        "3rd",
+        "number three",
+        "rule three"
+      ]
+    },
+    {
+      "meaning": "no matter the past",
+      "accept": [
+        "past",
+        "what happened before",
+        "what came before",
+        "what has happened",
+        "what has been"
+      ]
+    },
+    {
+      "meaning": "don't ask about the future",
+      "accept": [
+        "not ask about future",
+        "not ask of future",
+        "not ask future",
+        "not ask what future",
+        "not ask about what future",
+        "not question future",
+        "no asking about future",
+        "never ask about future",
+        "not inquire about future",
+        "not enquire about future",
+        "not asking about future",
+        "no questions about future",
+        "no question about future",
+        "not worry about future",
+        "not care about future",
+        "not mind future",
+        "not ask about past or future",
+        "not ask about past and future",
+        "not ask about what is to come",
+        "not ask what is to come",
+        "not ask what comes next",
+        "not ask what will happen",
+        "not ask what happens next",
+        "nor future",
+        "or future",
+        "not wonder about future",
+        "not ask questions about future",
+        "without asking about future",
+        "not to ask about future"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "第三",
+      "pinyin": "dì sān",
+      "gloss": "third"
+    },
+    {
+      "hanzi": "无论",
+      "pinyin": "wúlùn",
+      "gloss": "no matter, regardless of"
+    },
+    {
+      "hanzi": "过去",
+      "pinyin": "guòqù",
+      "gloss": "the past"
+    },
+    {
+      "hanzi": "不问",
+      "pinyin": "bú wèn",
+      "gloss": "to not ask about"
+    },
+    {
+      "hanzi": "将来",
+      "pinyin": "jiānglái",
+      "gloss": "the future"
+    }
+  ],
+  "hardest": 1
+}

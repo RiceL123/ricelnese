@@ -1,0 +1,142 @@
+{
+  "id": "go-ahead-27-seconds",
+  "date": "2027-01-13",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "Ling Xiao",
+    "url": "https://www.youtube.com/watch?v=w7Ni7ZMGE4U",
+    "start": 11.5,
+    "end": 16.7
+  },
+  "context": "In Go Ahead (2020), Ling Xiao leans against the bedroom wall with his arms crossed as Li Jianjian finally comes to check on him.",
+  "hanzi": "男朋友生气，你二十七秒才进来。",
+  "pinyin": "nánpéngyou shēngqì, nǐ èrshíqī miǎo cái jìnlái.",
+  "translation": "Your boyfriend is angry, and it took you twenty-seven seconds to come in.",
+  "chunks": [
+    {
+      "meaning": "your boyfriend is angry",
+      "accept": [
+        "boyfriend is angry",
+        "boyfriend is mad",
+        "boyfriend is upset",
+        "boyfriend is annoyed",
+        "boyfriend was angry",
+        "boyfriend was mad",
+        "boyfriend was upset",
+        "boyfriend gets angry",
+        "boyfriend gets mad",
+        "boyfriend gets upset",
+        "boyfriend got angry",
+        "boyfriend got mad",
+        "boyfriend got upset",
+        "boyfriend being angry",
+        "boyfriend being mad",
+        "boyfriend angry",
+        "boyfriend mad",
+        "boyfriend upset",
+        "angry boyfriend",
+        "mad boyfriend",
+        "upset boyfriend",
+        "boyfriend is pissed",
+        "boyfriend is furious",
+        "boyfriend is sulking",
+        "boyfriend has been angry",
+        "boyfriend is in bad mood",
+        "made your boyfriend angry",
+        "made your boyfriend mad"
+      ]
+    },
+    {
+      "meaning": "twenty-seven seconds",
+      "accept": [
+        "twenty seven seconds",
+        "27 seconds",
+        "27 secs",
+        "27 sec",
+        "27s",
+        "27 whole seconds",
+        "27 full seconds",
+        "twenty seven whole seconds",
+        "twenty seven full seconds",
+        "27 second",
+        "twenty seven second"
+      ]
+    },
+    {
+      "meaning": "before you came in (too slow)",
+      "accept": [
+        "come in",
+        "came in",
+        "coming in",
+        "come inside",
+        "came inside",
+        "coming inside",
+        "come in here",
+        "come into",
+        "came into",
+        "coming into",
+        "enter",
+        "entered",
+        "entering",
+        "get in",
+        "get in here",
+        "got in",
+        "getting in",
+        "walk in",
+        "walked in",
+        "walking in",
+        "come through",
+        "come over",
+        "came over",
+        "show up",
+        "showed up",
+        "get inside",
+        "got inside",
+        "come to me",
+        "come see me",
+        "come check"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "男朋友",
+      "pinyin": "nánpéngyou",
+      "gloss": "boyfriend"
+    },
+    {
+      "hanzi": "生气",
+      "pinyin": "shēngqì",
+      "gloss": "angry, to get angry"
+    },
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    },
+    {
+      "hanzi": "二十七",
+      "pinyin": "èrshíqī",
+      "gloss": "twenty-seven"
+    },
+    {
+      "hanzi": "秒",
+      "pinyin": "miǎo",
+      "gloss": "second (of time)"
+    },
+    {
+      "hanzi": "才",
+      "pinyin": "cái",
+      "gloss": "only then, not until (later than expected)"
+    },
+    {
+      "hanzi": "进来",
+      "pinyin": "jìnlái",
+      "gloss": "to come in"
+    }
+  ],
+  "hardest": 5
+}

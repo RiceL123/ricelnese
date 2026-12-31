@@ -1,0 +1,153 @@
+{
+  "id": "link-click-vivian",
+  "date": "2027-02-03",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "character": "Vivian",
+    "url": "https://www.youtube.com/watch?v=2ZSeCCnHmiA",
+    "start": 1.6,
+    "end": 4.94
+  },
+  "context": "In the Bridon Arc of Link Click (2024), Vivian leans in to greet Cheng Xiaoshi, who has just woken up tied to a chair.",
+  "hanzi": "怎么？换了身衣服就不认识了？",
+  "pinyin": "zěnme? huàn le shēn yīfu jiù bù rènshi le?",
+  "translation": "What? I change my clothes and you don't recognize me anymore?",
+  "chunks": [
+    {
+      "meaning": "I changed clothes",
+      "accept": [
+        "change clothes",
+        "changed clothes",
+        "changing clothes",
+        "change my clothes",
+        "changed my clothes",
+        "changing my clothes",
+        "change of clothes",
+        "change outfit",
+        "change outfits",
+        "change my outfit",
+        "changed outfits",
+        "changed outfit",
+        "changed my outfit",
+        "changing outfits",
+        "changing my outfit",
+        "change of outfit",
+        "different clothes",
+        "different outfit",
+        "new clothes",
+        "new outfit",
+        "new set of clothes",
+        "switched clothes",
+        "switched outfits",
+        "switch clothes",
+        "switch outfits",
+        "switched my clothes",
+        "switched my outfit",
+        "other clothes",
+        "another outfit",
+        "another set of clothes",
+        "change into",
+        "changed into",
+        "swap clothes",
+        "swapped clothes",
+        "swapped outfits",
+        "put on something else",
+        "wearing something else",
+        "wear something else",
+        "wear something different",
+        "wearing something different",
+        "dressed differently",
+        "dress differently",
+        "got changed",
+        "get changed"
+      ]
+    },
+    {
+      "meaning": "you don't recognize me now",
+      "accept": [
+        "not recognize",
+        "not recognise",
+        "not recognizing",
+        "not recognising",
+        "not recognized",
+        "not recognised",
+        "no longer recognize",
+        "no longer recognise",
+        "unable to recognize",
+        "unable to recognise",
+        "stopped recognizing",
+        "stop recognizing",
+        "fail to recognize",
+        "failed to recognize",
+        "cannot recognize",
+        "cannot recognise",
+        "can not recognize",
+        "can not recognise",
+        "not even recognize",
+        "not even recognise",
+        "never recognize",
+        "not know me",
+        "not know who i am",
+        "not know it is me",
+        "not know it was me",
+        "no longer know me",
+        "no longer know who i am",
+        "not even know me",
+        "cannot tell it is me",
+        "not tell it is me",
+        "not remember me",
+        "not know her",
+        "not know him",
+        "not know them",
+        "unrecognizable",
+        "unrecognisable",
+        "forgot me",
+        "forget me",
+        "forgotten me",
+        "forgot who i am",
+        "forget who i am"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "怎么",
+      "pinyin": "zěnme",
+      "gloss": "what's this? how come?"
+    },
+    {
+      "hanzi": "换",
+      "pinyin": "huàn",
+      "gloss": "to change, to swap"
+    },
+    {
+      "hanzi": "身",
+      "pinyin": "shēn",
+      "gloss": "measure word for outfits"
+    },
+    {
+      "hanzi": "衣服",
+      "pinyin": "yīfu",
+      "gloss": "clothes"
+    },
+    {
+      "hanzi": "就",
+      "pinyin": "jiù",
+      "gloss": "just because of that, then"
+    },
+    {
+      "hanzi": "认识",
+      "pinyin": "rènshi",
+      "gloss": "to know, to recognize"
+    },
+    {
+      "hanzi": "不…了",
+      "pinyin": "bù … le",
+      "gloss": "not anymore"
+    }
+  ],
+  "hardest": 2
+}

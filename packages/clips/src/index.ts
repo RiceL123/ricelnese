@@ -18,20 +18,35 @@ import c15 from '../data/false-memory-song.json' with { type: 'json' }
 import c16 from '../data/zhuang-fangyi-song.json' with { type: 'json' }
 import c17 from '../data/scissor-seven-song.json' with { type: 'json' }
 import c18 from '../data/black-myth-wukong-song.json' with { type: 'json' }
-import c19 from '../data/joy-of-life-shop-door.json' with { type: 'json' }
-import c20 from '../data/false-memory-courier-fee.json' with { type: 'json' }
-import c21 from '../data/to-be-hero-x-crowd.json' with { type: 'json' }
-import c22 from '../data/all-devouring-whale-pond.json' with { type: 'json' }
-import c23 from '../data/joy-of-life-secret-novel.json' with { type: 'json' }
-import c24 from '../data/false-memory-way-home.json' with { type: 'json' }
-import c25 from '../data/to-be-hero-x-makeover.json' with { type: 'json' }
-import c26 from '../data/joy-of-life-courtyard-chase.json' with { type: 'json' }
-import c27 from '../data/false-memory-in-the-ruins.json' with { type: 'json' }
-import c28 from '../data/to-be-hero-x-grand-entrance.json' with { type: 'json' }
-import c29 from '../data/joy-of-life-carriage-impostor.json' with { type: 'json' }
-import c30 from '../data/false-memory-taking-aim.json' with { type: 'json' }
-import c31 from '../data/joy-of-life-swing-boy.json' with { type: 'json' }
-import c32 from '../data/false-memory-wrapped-gift.json' with { type: 'json' }
+import c19 from '../data/link-click-handshake.json' with { type: 'json' }
+import c20 from '../data/to-be-hero-x-crowd.json' with { type: 'json' }
+import c21 from '../data/joy-of-life-shop-door.json' with { type: 'json' }
+import c22 from '../data/false-memory-courier-fee.json' with { type: 'json' }
+import c23 from '../data/go-ahead-27-seconds.json' with { type: 'json' }
+import c24 from '../data/link-click-bleachers.json' with { type: 'json' }
+import c25 from '../data/to-be-hero-x-angry-boss.json' with { type: 'json' }
+import c26 from '../data/joy-of-life-secret-novel.json' with { type: 'json' }
+import c27 from '../data/false-memory-way-home.json' with { type: 'json' }
+import c28 from '../data/all-devouring-whale-pond.json' with { type: 'json' }
+import c29 from '../data/link-click-old-platform.json' with { type: 'json' }
+import c30 from '../data/go-ahead-broke-heir.json' with { type: 'json' }
+import c31 from '../data/to-be-hero-x-makeover.json' with { type: 'json' }
+import c32 from '../data/joy-of-life-courtyard-chase.json' with { type: 'json' }
+import c33 from '../data/false-memory-in-the-ruins.json' with { type: 'json' }
+import c34 from '../data/link-click-low-presence.json' with { type: 'json' }
+import c35 from '../data/all-devouring-whale-excuse.json' with { type: 'json' }
+import c36 from '../data/go-ahead-riverside-run.json' with { type: 'json' }
+import c37 from '../data/to-be-hero-x-new-face.json' with { type: 'json' }
+import c38 from '../data/joy-of-life-carriage-impostor.json' with { type: 'json' }
+import c39 from '../data/link-click-phone-home.json' with { type: 'json' }
+import c40 from '../data/false-memory-taking-aim.json' with { type: 'json' }
+import c41 from '../data/all-devouring-whale-peach.json' with { type: 'json' }
+import c42 from '../data/go-ahead-night-plea.json' with { type: 'json' }
+import c43 from '../data/to-be-hero-x-grand-entrance.json' with { type: 'json' }
+import c44 from '../data/link-click-vivian.json' with { type: 'json' }
+import c45 from '../data/joy-of-life-swing-boy.json' with { type: 'json' }
+import c46 from '../data/false-memory-wrapped-gift.json' with { type: 'json' }
+import c47 from '../data/link-click-sofa-rules.json' with { type: 'json' }
 
 /** In date order. */
 export const clips = [
@@ -67,6 +82,21 @@ export const clips = [
   c30,
   c31,
   c32,
+  c33,
+  c34,
+  c35,
+  c36,
+  c37,
+  c38,
+  c39,
+  c40,
+  c41,
+  c42,
+  c43,
+  c44,
+  c45,
+  c46,
+  c47,
 ] as Clip[]
 
 /** The date of the first clip. */

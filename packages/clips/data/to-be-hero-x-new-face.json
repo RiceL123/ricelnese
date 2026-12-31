@@ -1,0 +1,113 @@
+{
+  "id": "to-be-hero-x-new-face",
+  "date": "2027-01-27",
+  "language": "zh-CN",
+  "source": {
+    "title": "To Be Hero X",
+    "titleZh": "凸变英雄X",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=b9Cse2SWJ6U",
+    "start": 485.65,
+    "end": 487.45
+  },
+  "context": "In To Be Hero X (2025), Lin Ling is amazed that people's trust has changed his eyes, hair and voice, and his new manager answers him.",
+  "hanzi": "别高兴得太早。",
+  "pinyin": "bié gāoxìng de tài zǎo.",
+  "translation": "Don't celebrate too soon.",
+  "chunks": [
+    {
+      "meaning": "don't be happy",
+      "accept": [
+        "not celebrate",
+        "not be happy",
+        "not be so happy",
+        "not be too happy",
+        "not get happy",
+        "not get too happy",
+        "not get excited",
+        "not get too excited",
+        "not get so excited",
+        "not be excited",
+        "not be too excited",
+        "not be so excited",
+        "not rejoice",
+        "not cheer",
+        "not be glad",
+        "not be pleased",
+        "not get your hopes up",
+        "not get cocky",
+        "not get ahead",
+        "not start celebrating",
+        "not be celebrating",
+        "no celebrating",
+        "stop celebrating",
+        "not get carried away",
+        "not feel happy",
+        "not count your chickens",
+        "not be overjoyed",
+        "not gloat",
+        "not become happy",
+        "not feel too happy",
+        "early to celebrate",
+        "soon to celebrate",
+        "early to be happy",
+        "soon to be happy",
+        "early to get excited",
+        "soon to get excited",
+        "early to be celebrating",
+        "soon to be celebrating"
+      ]
+    },
+    {
+      "meaning": "too early",
+      "accept": [
+        "too early",
+        "too soon",
+        "so soon",
+        "so early",
+        "so quickly",
+        "too quickly",
+        "too fast",
+        "so fast",
+        "just yet",
+        "yet",
+        "prematurely",
+        "premature",
+        "early",
+        "ahead of yourself",
+        "before they hatch",
+        "before they are hatched",
+        "get your hopes up",
+        "get carried away"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "别",
+      "pinyin": "bié",
+      "gloss": "don't"
+    },
+    {
+      "hanzi": "高兴",
+      "pinyin": "gāoxìng",
+      "gloss": "happy, glad"
+    },
+    {
+      "hanzi": "得",
+      "pinyin": "de",
+      "gloss": "(links a verb to how it is done)"
+    },
+    {
+      "hanzi": "太",
+      "pinyin": "tài",
+      "gloss": "too"
+    },
+    {
+      "hanzi": "早",
+      "pinyin": "zǎo",
+      "gloss": "early"
+    }
+  ],
+  "hardest": 2
+}
