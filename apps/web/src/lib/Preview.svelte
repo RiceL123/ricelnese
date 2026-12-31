@@ -3,25 +3,30 @@
 
   interface Props {
     title: string
+    description?: string
     image: string
     video?: { src: string; width: number; height: number }
   }
-  let { title, image, video }: Props = $props()
+  let {
+    title,
+    description = 'Watch a short clip, hear one line of Mandarin, and type what it means. A new one every day.',
+    image,
+    video,
+  }: Props = $props()
 
-  const ABOUT = 'Watch a short clip, hear one line of Mandarin, and type what it means. A new one every day.'
   const absolute = (path: string) => new URL(path, page.url.href).href
 </script>
 
 <!-- What Discord, Twitter and others build a link's preview from. It must not name the show. -->
 <svelte:head>
   <title>{title}</title>
-  <meta name="description" content={ABOUT} />
+  <meta name="description" content={description} />
   <link rel="canonical" href={page.url.href} />
   <meta name="twitter:card" content="summary_large_image" />
   <meta property="og:site_name" content="ricelnese" />
   <meta property="og:type" content={video ? 'video.other' : 'website'} />
   <meta property="og:title" content={title} />
-  <meta property="og:description" content={ABOUT} />
+  <meta property="og:description" content={description} />
   <meta property="og:url" content={page.url.href} />
   <meta property="og:image" content={absolute(image)} />
   <meta property="og:image:width" content="1200" />
