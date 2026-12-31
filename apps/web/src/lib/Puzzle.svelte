@@ -19,15 +19,18 @@
 
   let video = $state<HTMLVideoElement>()
   let result = $state<Result>()
+  let input = $state<HTMLInputElement>()
   let slow = $state(false)
   let failed = $state(false)
   let message = $state('')
+  /** A game played again after the real one. It is never saved. */
+  let practice = $state.raw<Game>()
 
   // A saved game on another clip is from before this day got its own.
   const saved = $derived(player.plays[date])
   const isCurrent = $derived(saved?.game.clipId === clip.id && saved.game.guesses.every((g) => g.hits.length === clip.chunks.length))
   const play = $derived(saved && isCurrent ? saved : { game: newGame(clip) })
-  const game = $derived(play.game)
+  const game = $derived(practice ?? play.game)
   const lastGuess = $derived(game.guesses.at(-1)?.text ?? '')
   // What is being typed. It starts from the last guess, so a miss can be edited.
   let text = $derived(lastGuess)
@@ -59,7 +62,7 @@
       return
     }
     if (status(next) === 'playing') {
-      player.save(date, { ...play, game: next })
+      keep(next)
       const hint = hints(clip, next.guesses.length).at(-1)!
       message = `${feedback(clip, next.guesses.at(-1)!.hits)}. New hint: ${HINT_NAMES[hint.kind]}.`
       replay()
@@ -68,8 +71,29 @@
     }
   }
 
+  function keep(next: Game) {
+    if (practice) practice = next
+    else player.save(date, { ...play, game: next, onDay: status(next) === 'won' && today() <= date })
+  }
+
+  async function practise() {
+    practice = newGame(clip)
+    text = message = ''
+    slow = false
+    await tick()
+    input?.focus()
+    replay()
+  }
+
+  async function backToResult() {
+    practice = undefined
+    message = ''
+    await tick()
+    result?.focus()
+  }
+
   async function finish(done: Game) {
-    player.save(date, { ...play, game: done, onDay: status(done) === 'won' && today() <= date })
+    keep(done)
     message = ''
     await tick()
     result?.focus()
@@ -116,10 +140,16 @@
 
 <!-- Which guesses were made is only known in the browser. -->
 {#if player.today}
+  {#if practice}
+    <p>
+      This is practice, so your result and streak stay as they are.
+      <button type="button" onclick={backToResult}>Back to your result</button>
+    </p>
+  {/if}
   {#if !over}
     <form onsubmit={submit}>
       <label for="guess">What does the line mean?</label>
-      <input id="guess" bind:value={text} required autocomplete="off" enterkeyhint="go" />
+      <input id="guess" bind:this={input} bind:value={text} required autocomplete="off" enterkeyhint="go" />
       <button>Guess</button>
       <button type="button" onclick={stop}>Give up</button>
     </form>
@@ -139,7 +169,8 @@
   {/if}
 
   {#if over}
-    <Result bind:this={result} {date} {clip} {titles} {play} />
+    <Result bind:this={result} {date} {clip} {titles} {play} {practice} />
+    <p><button type="button" onclick={practise}>Practise again</button></p>
     {@render hintList('Hints you had', given)}
     {@render hintList('Hints you did not have', notGiven)}
   {/if}

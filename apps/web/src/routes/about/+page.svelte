@@ -66,6 +66,7 @@
   <li>After a miss the clip plays again, and your guess stays in the box so you can change it.</li>
   <li>If you are stuck, you can give up and see the answer. It counts as a loss.</li>
   <li>At the end you see the answer, and get one guess at where the clip is from. That is only a bonus.</li>
+  <li>When a game is over you can practise the same clip again as often as you like. Only the first game counts.</li>
   <li>Your streak counts days in a row that you won on the day itself. Playing old days does not change it.</li>
   <li>Games are saved in this browser only, so another device starts from zero.</li>
 </ul>
