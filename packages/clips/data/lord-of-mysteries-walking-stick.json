@@ -1,0 +1,86 @@
+{
+  "id": "lord-of-mysteries-walking-stick",
+  "date": "2027-02-10",
+  "language": "zh-CN",
+  "source": {
+    "title": "Lord of Mysteries",
+    "titleZh": "诡秘之主",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=39A59AkhwSg",
+    "start": 44.85,
+    "end": 46.95
+  },
+  "context": "In an official chibi short of Lord of Mysteries (2025), shabby-looking Klein keeps asking about one walking stick after another, and the shop assistant loses her patience.",
+  "hanzi": "你买得起吗你就问！",
+  "pinyin": "nǐ mǎi de qǐ ma nǐ jiù wèn!",
+  "translation": "Can you even afford it, that you're asking?",
+  "chunks": [
+    {
+      "meaning": "can you afford it",
+      "accept": [
+        "afford",
+        "can you buy",
+        "can you even buy",
+        "could you buy",
+        "could you even buy",
+        "able to buy",
+        "able to pay",
+        "can you pay",
+        "can you even pay",
+        "have money",
+        "have enough money",
+        "have the money",
+        "got money",
+        "got the money",
+        "enough cash",
+        "have cash",
+        "in your budget",
+        "in your price range",
+        "rich enough"
+      ]
+    },
+    {
+      "meaning": "you're asking",
+      "accept": [
+        "ask",
+        "asking",
+        "asks",
+        "asked",
+        "question",
+        "questions",
+        "inquire",
+        "inquiring",
+        "enquire",
+        "enquiring"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    },
+    {
+      "hanzi": "买得起",
+      "pinyin": "mǎi de qǐ",
+      "gloss": "to be able to afford"
+    },
+    {
+      "hanzi": "吗",
+      "pinyin": "ma",
+      "gloss": "(question)"
+    },
+    {
+      "hanzi": "就",
+      "pinyin": "jiù",
+      "gloss": "just, right away (here: going ahead and …)"
+    },
+    {
+      "hanzi": "问",
+      "pinyin": "wèn",
+      "gloss": "to ask"
+    }
+  ],
+  "hardest": 1
+}

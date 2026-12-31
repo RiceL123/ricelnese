@@ -1,0 +1,181 @@
+{
+  "id": "endfield-sword-raft",
+  "date": "2027-01-17",
+  "language": "zh-CN",
+  "source": {
+    "title": "Arknights: Endfield",
+    "titleZh": "明日方舟：终末地",
+    "kind": "game",
+    "url": "https://www.youtube.com/watch?v=6A6zcU0txM8",
+    "start": 78.6,
+    "end": 81.5
+  },
+  "context": "In a 2026 story trailer for Arknights: Endfield, Chen Qianyu sits on a bamboo raft with her blade while a voice wonders about her path.",
+  "hanzi": "有了剑，我就能当大侠了？",
+  "pinyin": "yǒu le jiàn, wǒ jiù néng dāng dàxiá le?",
+  "translation": "Once I have a sword, I can be a great hero?",
+  "chunks": [
+    {
+      "meaning": "having a sword",
+      "accept": [
+        "have sword",
+        "have a sword",
+        "have swords",
+        "have my sword",
+        "have my own sword",
+        "have this sword",
+        "had sword",
+        "had my sword",
+        "had this sword",
+        "having sword",
+        "having this sword",
+        "having my sword",
+        "has sword",
+        "got sword",
+        "got my sword",
+        "got this sword",
+        "get sword",
+        "get my sword",
+        "get this sword",
+        "getting sword",
+        "with sword",
+        "with my sword",
+        "with this sword",
+        "with my own sword",
+        "with swords",
+        "with blade",
+        "have blade",
+        "get blade",
+        "got blade",
+        "having blade",
+        "had blade",
+        "own sword",
+        "sword in hand",
+        "sword makes me",
+        "sword is all i need",
+        "now that there is sword",
+        "holding sword",
+        "wield sword"
+      ]
+    },
+    {
+      "meaning": "I can be",
+      "accept": [
+        "i can be",
+        "i can become",
+        "i can now be",
+        "i can now become",
+        "can i be",
+        "can i become",
+        "can i now be",
+        "can i now become",
+        "i could be",
+        "i could become",
+        "could i be",
+        "could i become",
+        "i will be",
+        "i will become",
+        "will i be",
+        "will i become",
+        "i will be able to be",
+        "i will be able to become",
+        "i would be",
+        "i would become",
+        "i am able to be",
+        "i am able to become",
+        "i get to be",
+        "i get to become",
+        "am i",
+        "i am",
+        "i can act as",
+        "i can turn into",
+        "makes me",
+        "make me",
+        "lets me be",
+        "lets me become",
+        "let me be",
+        "let me become",
+        "i may be",
+        "i might be",
+        "for me to be",
+        "for me to become",
+        "i can already be",
+        "i can finally be",
+        "i can finally become",
+        "i can then be",
+        "i can then become",
+        "i can just be",
+        "i can just become"
+      ]
+    },
+    {
+      "meaning": "a great hero, a martial hero",
+      "accept": [
+        "hero",
+        "heroes",
+        "heroine",
+        "heroic",
+        "wuxia",
+        "xia",
+        "daxia",
+        "knight",
+        "knight errant",
+        "swordsman",
+        "swordswoman",
+        "swordmaster",
+        "sword master",
+        "great warrior",
+        "martial artist",
+        "martial arts master",
+        "kung fu master",
+        "vigilante",
+        "chivalrous",
+        "champion",
+        "warrior"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "有了",
+      "pinyin": "yǒu le",
+      "gloss": "once there is, having got"
+    },
+    {
+      "hanzi": "剑",
+      "pinyin": "jiàn",
+      "gloss": "sword"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I, me"
+    },
+    {
+      "hanzi": "就",
+      "pinyin": "jiù",
+      "gloss": "then (as a result)"
+    },
+    {
+      "hanzi": "能",
+      "pinyin": "néng",
+      "gloss": "can, be able to"
+    },
+    {
+      "hanzi": "当",
+      "pinyin": "dāng",
+      "gloss": "to be, to serve as"
+    },
+    {
+      "hanzi": "大侠",
+      "pinyin": "dàxiá",
+      "gloss": "great martial hero"
+    },
+    {
+      "hanzi": "了",
+      "pinyin": "le",
+      "gloss": "(marks a new situation)"
+    }
+  ],
+  "hardest": 6
+}

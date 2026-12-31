@@ -1,0 +1,161 @@
+{
+  "id": "lord-of-mysteries-overtime",
+  "date": "2027-02-02",
+  "language": "zh-CN",
+  "source": {
+    "title": "Lord of Mysteries",
+    "titleZh": "诡秘之主",
+    "kind": "show",
+    "character": "Zhou Mingrui",
+    "url": "https://www.youtube.com/watch?v=GK0eOTF2s4c",
+    "start": 20.45,
+    "end": 23.3
+  },
+  "context": "In an official chibi short of Lord of Mysteries (2025), office worker Zhou Mingrui walks home at midnight after yet more overtime, before he ever becomes Klein Moretti.",
+  "hanzi": "我可能遇上了人生的转折点。",
+  "pinyin": "wǒ kěnéng yùshàng le rénshēng de zhuǎnzhédiǎn.",
+  "translation": "I might have hit the turning point of my life.",
+  "chunks": [
+    {
+      "meaning": "I might have / probably",
+      "accept": [
+        "might",
+        "may",
+        "maybe",
+        "perhaps",
+        "possibly",
+        "probably",
+        "could be",
+        "could have",
+        "could well",
+        "likely",
+        "i think",
+        "i guess",
+        "seems",
+        "looks like",
+        "seem to",
+        "chance"
+      ]
+    },
+    {
+      "meaning": "met or reached",
+      "accept": [
+        "met",
+        "meet",
+        "meeting",
+        "encounter",
+        "encountered",
+        "encountering",
+        "run into",
+        "ran into",
+        "come across",
+        "came across",
+        "reached",
+        "reaching",
+        "reach",
+        "hit",
+        "come to",
+        "came to",
+        "arrived at",
+        "arriving at",
+        "arrive at",
+        "found",
+        "find",
+        "facing",
+        "faced",
+        "face",
+        "stumbled",
+        "at turning point",
+        "at my life turning point",
+        "experiencing",
+        "experienced",
+        "this is",
+        "this might be",
+        "this may be",
+        "this could be",
+        "this is probably",
+        "be at",
+        "am at",
+        "here is",
+        "got to",
+        "gotten to",
+        "come upon",
+        "came upon",
+        "having",
+        "had",
+        "there is",
+        "going through"
+      ]
+    },
+    {
+      "meaning": "a turning point",
+      "accept": [
+        "turning point",
+        "turning points",
+        "crossroads",
+        "crossroad",
+        "pivotal moment",
+        "pivotal point",
+        "pivot point",
+        "watershed",
+        "tipping point",
+        "life changing",
+        "point of change",
+        "change my life",
+        "changes my life",
+        "big change",
+        "major change",
+        "life change",
+        "turn around",
+        "turnaround",
+        "turn in life",
+        "turn in my life",
+        "transition",
+        "moment that changes"
+      ]
+    },
+    {
+      "meaning": "in life",
+      "accept": [
+        "life",
+        "lifes",
+        "life s",
+        "life is",
+        "lifetime"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I, me"
+    },
+    {
+      "hanzi": "可能",
+      "pinyin": "kěnéng",
+      "gloss": "maybe, might"
+    },
+    {
+      "hanzi": "遇上",
+      "pinyin": "yùshàng",
+      "gloss": "to run into, to meet"
+    },
+    {
+      "hanzi": "了",
+      "pinyin": "le",
+      "gloss": "(completed action)"
+    },
+    {
+      "hanzi": "人生",
+      "pinyin": "rénshēng",
+      "gloss": "life"
+    },
+    {
+      "hanzi": "转折点",
+      "pinyin": "zhuǎnzhédiǎn",
+      "gloss": "turning point"
+    }
+  ],
+  "hardest": 5
+}

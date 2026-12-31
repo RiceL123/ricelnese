@@ -1,0 +1,118 @@
+{
+  "id": "endfield-morning-greeting",
+  "date": "2027-03-29",
+  "language": "zh-CN",
+  "source": {
+    "title": "Arknights: Endfield",
+    "titleZh": "明日方舟：终末地",
+    "kind": "game",
+    "character": "Chen Qianyu",
+    "url": "https://www.youtube.com/watch?v=xS7SEyhrTz4",
+    "start": 0.8,
+    "end": 3.95
+  },
+  "context": "Chen Qianyu, a cheerful fighter in Arknights: Endfield (2026), runs up to the player, who is in charge of everyone.",
+  "hanzi": "你好呀，管理员！要陪我练练剑吗？",
+  "pinyin": "nǐ hǎo ya, guǎnlǐyuán! yào péi wǒ liànlian jiàn ma?",
+  "translation": "Hello, Endministrator! Want to practice swords with me?",
+  "chunks": [
+    {
+      "meaning": "hello",
+      "accept": [
+        "hello",
+        "hi",
+        "hey",
+        "hiya",
+        "greetings",
+        "good morning",
+        "good day",
+        "howdy",
+        "heya",
+        "how are you",
+        "how are you doing",
+        "yo",
+        "morning"
+      ]
+    },
+    {
+      "meaning": "do you want to, with me",
+      "accept": [
+        "with me",
+        "keep me company",
+        "accompany me",
+        "join me",
+        "be my partner",
+        "be my sparring partner",
+        "my sparring partner",
+        "my training partner",
+        "my practice partner",
+        "help me",
+        "spar me",
+        "together",
+        "come train",
+        "come practice",
+        "come practise"
+      ]
+    },
+    {
+      "meaning": "practice the sword",
+      "accept": [
+        "practice",
+        "practise",
+        "practicing",
+        "practising",
+        "train",
+        "training",
+        "spar",
+        "sparring",
+        "sword",
+        "swords",
+        "swordplay",
+        "swordsmanship",
+        "fencing",
+        "fence",
+        "blade",
+        "blades",
+        "drill"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "你好呀",
+      "pinyin": "nǐ hǎo ya",
+      "gloss": "hello (cheerful)"
+    },
+    {
+      "hanzi": "管理员",
+      "pinyin": "guǎnlǐyuán",
+      "gloss": "administrator (the player's title: Endministrator)"
+    },
+    {
+      "hanzi": "要…吗",
+      "pinyin": "yào … ma",
+      "gloss": "do you want to …?"
+    },
+    {
+      "hanzi": "陪",
+      "pinyin": "péi",
+      "gloss": "to keep someone company"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I, me"
+    },
+    {
+      "hanzi": "练练",
+      "pinyin": "liànlian",
+      "gloss": "to practice a bit"
+    },
+    {
+      "hanzi": "剑",
+      "pinyin": "jiàn",
+      "gloss": "sword"
+    }
+  ],
+  "hardest": 3
+}

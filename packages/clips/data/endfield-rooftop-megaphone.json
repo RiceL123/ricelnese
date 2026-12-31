@@ -1,0 +1,87 @@
+{
+  "id": "endfield-rooftop-megaphone",
+  "date": "2027-01-23",
+  "language": "zh-CN",
+  "source": {
+    "title": "Arknights: Endfield",
+    "titleZh": "明日方舟：终末地",
+    "kind": "game",
+    "character": "Yvonne",
+    "url": "https://www.youtube.com/watch?v=yS28MmRk6HA",
+    "start": 88.1,
+    "end": 92
+  },
+  "context": "In Arknights: Endfield (2026), Yvonne stands on a rooftop with a megaphone and calls out to everyone in Valley IV.",
+  "hanzi": "把你们的笑容，借给我吧！",
+  "pinyin": "bǎ nǐmen de xiàoróng, jiègěi wǒ ba!",
+  "translation": "Lend me your smiles!",
+  "chunks": [
+    {
+      "meaning": "lend to me",
+      "accept": [
+        "lend",
+        "lending",
+        "loan",
+        "borrow",
+        "borrowing",
+        "lend me",
+        "let me use",
+        "let me have",
+        "give me"
+      ]
+    },
+    {
+      "meaning": "your smiles",
+      "accept": [
+        "your smile",
+        "your smiles",
+        "your smiling",
+        "your smiley",
+        "your grins",
+        "your grin",
+        "your laughter",
+        "your happy faces",
+        "smiles of yours",
+        "all of your smiles",
+        "all your smiles",
+        "everyone smiles",
+        "everyone smile",
+        "you guys smiles",
+        "you all smiles"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "把",
+      "pinyin": "bǎ",
+      "gloss": "(puts the object before the verb)"
+    },
+    {
+      "hanzi": "你们的",
+      "pinyin": "nǐmen de",
+      "gloss": "your (plural)"
+    },
+    {
+      "hanzi": "笑容",
+      "pinyin": "xiàoróng",
+      "gloss": "smile"
+    },
+    {
+      "hanzi": "借给",
+      "pinyin": "jiègěi",
+      "gloss": "to lend to"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "me"
+    },
+    {
+      "hanzi": "吧",
+      "pinyin": "ba",
+      "gloss": "(makes a request softer)"
+    }
+  ],
+  "hardest": 2
+}

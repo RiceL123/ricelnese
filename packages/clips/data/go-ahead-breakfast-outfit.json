@@ -1,0 +1,130 @@
+{
+  "id": "go-ahead-breakfast-outfit",
+  "date": "2027-02-05",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "Li Haichao",
+    "url": "https://www.youtube.com/watch?v=_Ahf8DxMxcs",
+    "start": 220.68,
+    "end": 223
+  },
+  "context": "At breakfast in Go Ahead (2020), Li Haichao eyes his daughter Jianjian, who has a skull T-shirt and a headband on for her first day of school.",
+  "hanzi": "你这一身衣服哪来的啊？",
+  "pinyin": "nǐ zhè yì shēn yīfu nǎ lái de a?",
+  "translation": "Where did you get that outfit?",
+  "chunks": [
+    {
+      "meaning": "where did it come from",
+      "accept": [
+        "where did you get",
+        "where you get",
+        "where you got",
+        "where did you buy",
+        "where you buy",
+        "where you bought",
+        "where did you find",
+        "where you found",
+        "where did you pick",
+        "where did you even get",
+        "where have you got",
+        "where have you gotten",
+        "where do you get",
+        "where did it come",
+        "where did this",
+        "where did that",
+        "where did these",
+        "where did those",
+        "where did your",
+        "where does this",
+        "where does that",
+        "where does your",
+        "where do these",
+        "where do those",
+        "where do your",
+        "come from",
+        "came from",
+        "coming from",
+        "where is this",
+        "where is that",
+        "where is it from",
+        "where is your outfit from",
+        "where are these",
+        "where are those",
+        "where are your clothes from",
+        "where are clothes from",
+        "where from",
+        "from where",
+        "is from",
+        "are from",
+        "it from",
+        "them from",
+        "how did you get",
+        "who gave you",
+        "where on earth did you get",
+        "where in world did you get",
+        "where hell did you get",
+        "whered you get",
+        "where d you get",
+        "whered you buy",
+        "whered this",
+        "whered that",
+        "whered these",
+        "whered those"
+      ]
+    },
+    {
+      "meaning": "this outfit of yours",
+      "accept": [
+        "outfit",
+        "outfits",
+        "clothes",
+        "clothing",
+        "cloths",
+        "get up",
+        "getup",
+        "attire",
+        "costume",
+        "garment",
+        "garments",
+        "set of clothes",
+        "what you are wearing",
+        "wearing",
+        "dressed",
+        "apparel",
+        "clothings",
+        "dress"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    },
+    {
+      "hanzi": "这",
+      "pinyin": "zhè",
+      "gloss": "this"
+    },
+    {
+      "hanzi": "一身",
+      "pinyin": "yì shēn",
+      "gloss": "a whole outfit of (counts a set of clothes)"
+    },
+    {
+      "hanzi": "衣服",
+      "pinyin": "yīfu",
+      "gloss": "clothes"
+    },
+    {
+      "hanzi": "哪来的",
+      "pinyin": "nǎ lái de",
+      "gloss": "from where, where did it come from"
+    }
+  ],
+  "hardest": 2
+}

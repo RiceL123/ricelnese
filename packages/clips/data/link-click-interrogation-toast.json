@@ -1,0 +1,107 @@
+{
+  "id": "link-click-interrogation-toast",
+  "date": "2027-03-23",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=06l6GopAVow",
+    "start": 98.2,
+    "end": 101.35
+  },
+  "context": "In an interrogation room in Link Click season 2 (2023), a masked suspect with pink pigtails is delighted with Cheng Xiaoshi’s answer.",
+  "hanzi": "为了庆祝这一时刻，我要喝可乐！",
+  "pinyin": "wèile qìngzhù zhè yī shíkè, wǒ yào hē kělè!",
+  "translation": "To celebrate this moment, I want to drink a cola!",
+  "chunks": [
+    {
+      "meaning": "to celebrate",
+      "accept": [
+        "celebrate",
+        "celebrating",
+        "celebration",
+        "in honor of",
+        "in honour of",
+        "to honor",
+        "to honour",
+        "commemorate",
+        "to mark",
+        "mark this",
+        "mark the",
+        "for this occasion",
+        "for this moment",
+        "for this special"
+      ]
+    },
+    {
+      "meaning": "this moment",
+      "accept": [
+        "this",
+        "moment",
+        "occasion",
+        "that",
+        "it",
+        "time",
+        "now"
+      ]
+    },
+    {
+      "meaning": "I want to drink cola",
+      "accept": [
+        "cola",
+        "coke",
+        "coca cola",
+        "cocacola",
+        "coca",
+        "pepsi",
+        "soda",
+        "cokes",
+        "colas"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "为了",
+      "pinyin": "wèile",
+      "gloss": "in order to, for"
+    },
+    {
+      "hanzi": "庆祝",
+      "pinyin": "qìngzhù",
+      "gloss": "to celebrate"
+    },
+    {
+      "hanzi": "这一",
+      "pinyin": "zhè yī",
+      "gloss": "this (one)"
+    },
+    {
+      "hanzi": "时刻",
+      "pinyin": "shíkè",
+      "gloss": "moment"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I, me"
+    },
+    {
+      "hanzi": "要",
+      "pinyin": "yào",
+      "gloss": "to want"
+    },
+    {
+      "hanzi": "喝",
+      "pinyin": "hē",
+      "gloss": "to drink"
+    },
+    {
+      "hanzi": "可乐",
+      "pinyin": "kělè",
+      "gloss": "cola"
+    }
+  ],
+  "hardest": 3
+}

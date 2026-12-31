@@ -1,0 +1,93 @@
+{
+  "id": "lord-of-mysteries-pricey-lunch",
+  "date": "2027-01-26",
+  "language": "zh-CN",
+  "source": {
+    "title": "Lord of Mysteries",
+    "titleZh": "诡秘之主",
+    "kind": "show",
+    "character": "Klein Moretti",
+    "url": "https://www.youtube.com/watch?v=G5fLWO98axs",
+    "start": 30.35,
+    "end": 33.1
+  },
+  "context": "In an official chibi short of Lord of Mysteries (2025), Old Neil holds out a fancy boxed meal after shooting practice, and Klein has just noticed how expensive it looks.",
+  "hanzi": "谢谢，我还不饿。",
+  "pinyin": "xièxie, wǒ hái bú è.",
+  "translation": "Thanks, I'm not hungry yet.",
+  "chunks": [
+    {
+      "meaning": "thanks",
+      "accept": [
+        "thanks",
+        "thank you",
+        "thank",
+        "thx",
+        "ty",
+        "cheers",
+        "much appreciated",
+        "appreciate it",
+        "appreciated",
+        "grateful"
+      ]
+    },
+    {
+      "meaning": "I'm not hungry yet",
+      "accept": [
+        "not hungry",
+        "not that hungry",
+        "not so hungry",
+        "not yet hungry",
+        "not really hungry",
+        "not very hungry",
+        "not too hungry",
+        "not even hungry",
+        "not all that hungry",
+        "not feeling hungry",
+        "not currently hungry",
+        "not actually hungry",
+        "not particularly hungry",
+        "not quite hungry",
+        "not hungry yet",
+        "not starving",
+        "not feel hungry",
+        "not peckish",
+        "still full",
+        "not get hungry",
+        "not gotten hungry",
+        "not got hungry",
+        "no appetite",
+        "not need to eat",
+        "not need food"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "谢谢",
+      "pinyin": "xièxie",
+      "gloss": "thanks"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I, me"
+    },
+    {
+      "hanzi": "还",
+      "pinyin": "hái",
+      "gloss": "still, yet"
+    },
+    {
+      "hanzi": "不",
+      "pinyin": "bù",
+      "gloss": "not"
+    },
+    {
+      "hanzi": "饿",
+      "pinyin": "è",
+      "gloss": "hungry"
+    }
+  ],
+  "hardest": 2
+}

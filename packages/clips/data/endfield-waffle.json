@@ -1,0 +1,115 @@
+{
+  "id": "endfield-waffle",
+  "date": "2027-03-09",
+  "language": "zh-CN",
+  "source": {
+    "title": "Arknights: Endfield",
+    "titleZh": "明日方舟：终末地",
+    "kind": "game",
+    "character": "Kay",
+    "url": "https://www.youtube.com/watch?v=LxlrslTwedE",
+    "start": 4.5,
+    "end": 7.25
+  },
+  "context": "Kay, a cheerful operator in Arknights: Endfield (2026), rests in a forest and stares hungrily at the waffle in her hands.",
+  "hanzi": "不行，这是最后一块。",
+  "pinyin": "bù xíng, zhè shì zuìhòu yí kuài.",
+  "translation": "No, this is the last piece.",
+  "chunks": [
+    {
+      "meaning": "no, that won't do",
+      "accept": [
+        "no",
+        "nope",
+        "no way",
+        "not ok",
+        "not okay",
+        "not good",
+        "not allowed",
+        "can not",
+        "must not",
+        "should not",
+        "may not",
+        "will not do",
+        "will not work",
+        "does not work",
+        "not possible",
+        "impossible",
+        "nah",
+        "stop",
+        "do not",
+        "it is not on",
+        "not happening",
+        "not going to happen",
+        "unacceptable",
+        "not acceptable",
+        "not fine",
+        "not right"
+      ]
+    },
+    {
+      "meaning": "this is the last",
+      "accept": [
+        "last",
+        "final",
+        "only one left",
+        "only piece left",
+        "only one piece left",
+        "only slice left",
+        "one left",
+        "one piece left",
+        "only one remaining",
+        "one remaining",
+        "none left after"
+      ]
+    },
+    {
+      "meaning": "a piece",
+      "accept": [
+        "piece",
+        "pieces",
+        "one",
+        "slice",
+        "bit",
+        "waffle",
+        "waffles",
+        "bite",
+        "chunk",
+        "block",
+        "cookie",
+        "biscuit",
+        "cake",
+        "portion",
+        "snack"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "不行",
+      "pinyin": "bù xíng",
+      "gloss": "no, that won't do"
+    },
+    {
+      "hanzi": "这",
+      "pinyin": "zhè",
+      "gloss": "this"
+    },
+    {
+      "hanzi": "是",
+      "pinyin": "shì",
+      "gloss": "to be"
+    },
+    {
+      "hanzi": "最后",
+      "pinyin": "zuìhòu",
+      "gloss": "last, final"
+    },
+    {
+      "hanzi": "一块",
+      "pinyin": "yí kuài",
+      "gloss": "one piece (kuài: measure word for pieces)"
+    }
+  ],
+  "hardest": 3
+}

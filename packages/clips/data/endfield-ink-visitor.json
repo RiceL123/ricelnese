@@ -1,0 +1,150 @@
+{
+  "id": "endfield-ink-visitor",
+  "date": "2027-02-09",
+  "language": "zh-CN",
+  "source": {
+    "title": "Arknights: Endfield",
+    "titleZh": "明日方舟：终末地",
+    "kind": "game",
+    "character": "Si",
+    "url": "https://www.youtube.com/watch?v=FMQqh5ILayQ",
+    "start": 91.95,
+    "end": 95.65
+  },
+  "context": "In the Sanctuary of Ink trailer for Arknights: Endfield (2026), the painter Si greets an old acquaintance rather coolly.",
+  "hanzi": "哼，惹了麻烦，才想起来找我？",
+  "pinyin": "hng, rě le máfan, cái xiǎng qǐlái zhǎo wǒ?",
+  "translation": "Hmph, so you only think of coming to me once you've got into trouble?",
+  "chunks": [
+    {
+      "meaning": "got into trouble",
+      "accept": [
+        "trouble",
+        "troubles",
+        "troubled",
+        "problem",
+        "problems",
+        "mess",
+        "mess up",
+        "messed up",
+        "messed things up",
+        "bother",
+        "hot water",
+        "screwed up"
+      ]
+    },
+    {
+      "meaning": "only then do you remember",
+      "accept": [
+        "only",
+        "only then",
+        "only now",
+        "just now",
+        "not until",
+        "now you",
+        "now that",
+        "so now",
+        "finally",
+        "suddenly",
+        "think of",
+        "thought of",
+        "thinking of",
+        "think to",
+        "thought to",
+        "remember",
+        "remembered",
+        "remembering",
+        "occurred to you",
+        "occur to you",
+        "come to mind",
+        "comes to mind",
+        "came to mind",
+        "cross your mind",
+        "think about",
+        "thought about"
+      ]
+    },
+    {
+      "meaning": "to come to me",
+      "accept": [
+        "find me",
+        "finding me",
+        "found me",
+        "look for me",
+        "looking for me",
+        "looked for me",
+        "come to me",
+        "coming to me",
+        "came to me",
+        "see me",
+        "seeing me",
+        "seek me",
+        "seeking me",
+        "seek me out",
+        "ask me",
+        "asking me",
+        "turn to me",
+        "turning to me",
+        "turned to me",
+        "contact me",
+        "call me",
+        "call on me",
+        "calling me",
+        "reach out to me",
+        "think of me",
+        "thought of me",
+        "remember me",
+        "remembered me",
+        "remembering me",
+        "thinking of me",
+        "get me",
+        "my help",
+        "visit me",
+        "get hold of me",
+        "look me up",
+        "think about me",
+        "thought about me",
+        "come for me",
+        "come find me"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "哼",
+      "pinyin": "hng",
+      "gloss": "hmph"
+    },
+    {
+      "hanzi": "惹",
+      "pinyin": "rě",
+      "gloss": "to stir up, provoke"
+    },
+    {
+      "hanzi": "麻烦",
+      "pinyin": "máfan",
+      "gloss": "trouble"
+    },
+    {
+      "hanzi": "才",
+      "pinyin": "cái",
+      "gloss": "only then"
+    },
+    {
+      "hanzi": "想起来",
+      "pinyin": "xiǎng qǐlái",
+      "gloss": "to remember, think of"
+    },
+    {
+      "hanzi": "找",
+      "pinyin": "zhǎo",
+      "gloss": "to look for"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "me"
+    }
+  ],
+  "hardest": 1
+}

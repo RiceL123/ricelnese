@@ -1,0 +1,126 @@
+{
+  "id": "lord-of-mysteries-night-visit",
+  "date": "2027-01-18",
+  "language": "zh-CN",
+  "source": {
+    "title": "Lord of Mysteries",
+    "titleZh": "诡秘之主",
+    "kind": "show",
+    "character": "Klein Moretti",
+    "url": "https://www.youtube.com/watch?v=HAsr8b3VetY",
+    "start": 25,
+    "end": 27.35
+  },
+  "context": "In a chibi short of Lord of Mysteries (2025), Klein is about to enjoy a late snack when the ghostly face of his captain, Dunn Smith, shows up at the window.",
+  "hanzi": "拜托，不要在梦里吓人了好不好？",
+  "pinyin": "bàituō, búyào zài mèng lǐ xiàrén le hǎo bù hǎo?",
+  "translation": "Come on, can you please stop scaring people in their dreams?",
+  "chunks": [
+    {
+      "meaning": "please stop",
+      "accept": [
+        "please",
+        "stop",
+        "not",
+        "quit",
+        "do not",
+        "no more",
+        "can you not",
+        "could you not",
+        "enough with",
+        "enough of",
+        "knock it off",
+        "cut it out",
+        "never",
+        "dont",
+        "pls",
+        "plz"
+      ]
+    },
+    {
+      "meaning": "scaring people",
+      "accept": [
+        "scare",
+        "scaring",
+        "frighten",
+        "frightening",
+        "spook",
+        "spooking",
+        "startle",
+        "startling",
+        "terrify",
+        "terrifying",
+        "terrorize",
+        "terrorizing",
+        "creep people out",
+        "creeping people out",
+        "creep me out",
+        "creeping me out",
+        "freak people out",
+        "freaking people out",
+        "freak me out",
+        "freaking me out",
+        "give people a fright",
+        "jump scare",
+        "jump scaring",
+        "people scared",
+        "me scared",
+        "people frightened",
+        "scary",
+        "haunt",
+        "haunting",
+        "give people nightmares"
+      ]
+    },
+    {
+      "meaning": "in dreams",
+      "accept": [
+        "dream",
+        "dreams",
+        "dreaming",
+        "nightmare",
+        "nightmares",
+        "asleep",
+        "in sleep",
+        "in their sleep",
+        "in my sleep",
+        "in people s sleep",
+        "while sleeping",
+        "when sleeping"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "拜托",
+      "pinyin": "bàituō",
+      "gloss": "please, come on (pleading)"
+    },
+    {
+      "hanzi": "不要…了",
+      "pinyin": "búyào … le",
+      "gloss": "stop doing …"
+    },
+    {
+      "hanzi": "在…里",
+      "pinyin": "zài … lǐ",
+      "gloss": "in …"
+    },
+    {
+      "hanzi": "梦",
+      "pinyin": "mèng",
+      "gloss": "dream"
+    },
+    {
+      "hanzi": "吓人",
+      "pinyin": "xiàrén",
+      "gloss": "to scare people"
+    },
+    {
+      "hanzi": "好不好",
+      "pinyin": "hǎo bù hǎo",
+      "gloss": "okay? (softens a request)"
+    }
+  ],
+  "hardest": 4
+}

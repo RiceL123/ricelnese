@@ -1,0 +1,98 @@
+{
+  "id": "link-click-little-sister",
+  "date": "2027-03-03",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "character": "Li Tianchen",
+    "url": "https://www.youtube.com/watch?v=Eb82As5Tei8",
+    "start": 40.2,
+    "end": 42.6
+  },
+  "context": "In a memory in Link Click season 2 (2023), the boy Li Tianchen holds up a finger and gives his little sister a serious lesson about life.",
+  "hanzi": "你越是软弱，别人就是越欺负你。",
+  "pinyin": "nǐ yuè shì ruǎnruò, biérén jiù shì yuè qīfu nǐ.",
+  "translation": "The weaker you are, the more others will bully you.",
+  "chunks": [
+    {
+      "meaning": "the weaker you are",
+      "accept": [
+        "weak",
+        "weaker",
+        "weakness",
+        "weakly",
+        "softer",
+        "soft",
+        "timid",
+        "feeble",
+        "meek",
+        "spineless",
+        "not strong",
+        "less strong",
+        "cowardly",
+        "powerless",
+        "fragile",
+        "vulnerable",
+        "pushover",
+        "softly"
+      ]
+    },
+    {
+      "meaning": "the more others bully you",
+      "accept": [
+        "bully",
+        "bullies",
+        "bullied",
+        "bullying",
+        "pick on",
+        "picks on",
+        "picked on",
+        "picking on",
+        "push you around",
+        "pushed around",
+        "pushing you around",
+        "mistreat",
+        "mistreated",
+        "take advantage",
+        "taken advantage",
+        "walk all over",
+        "walk over",
+        "abuse you",
+        "mess with you",
+        "torment",
+        "harass",
+        "harassed"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "越…越…",
+      "pinyin": "yuè … yuè …",
+      "gloss": "the more … the more …"
+    },
+    {
+      "hanzi": "软弱",
+      "pinyin": "ruǎnruò",
+      "gloss": "weak, soft"
+    },
+    {
+      "hanzi": "别人",
+      "pinyin": "biérén",
+      "gloss": "other people"
+    },
+    {
+      "hanzi": "就是",
+      "pinyin": "jiù shì",
+      "gloss": "just, exactly"
+    },
+    {
+      "hanzi": "欺负",
+      "pinyin": "qīfu",
+      "gloss": "to bully"
+    }
+  ],
+  "hardest": 1
+}

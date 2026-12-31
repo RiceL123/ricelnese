@@ -1,0 +1,152 @@
+{
+  "id": "endfield-rain-messenger",
+  "date": "2027-03-19",
+  "language": "zh-CN",
+  "source": {
+    "title": "Arknights: Endfield",
+    "titleZh": "明日方舟：终末地",
+    "kind": "game",
+    "character": "Gilberta",
+    "url": "https://www.youtube.com/watch?v=ax1HbPPaWvU",
+    "start": 136.45,
+    "end": 140.9
+  },
+  "context": "Gilberta, a messenger in Arknights: Endfield (2026), has found a sad child sitting alone in the rain.",
+  "hanzi": "此时，就需要一点点小小的奇迹。",
+  "pinyin": "cǐshí, jiù xūyào yìdiǎndiǎn xiǎoxiǎo de qíjì.",
+  "translation": "At times like this, you need just a tiny little miracle.",
+  "chunks": [
+    {
+      "meaning": "at this moment, at such a time",
+      "accept": [
+        "this time",
+        "this moment",
+        "at times like",
+        "at times like this",
+        "times like this",
+        "times like these",
+        "time like this",
+        "moment like this",
+        "moments like this",
+        "moments like these",
+        "at such times",
+        "at such time",
+        "such times",
+        "such moment",
+        "such moments",
+        "now",
+        "right now",
+        "at this point",
+        "this point",
+        "that time",
+        "that moment",
+        "then",
+        "that is when",
+        "this is when",
+        "that is where",
+        "this is where",
+        "these times",
+        "those times",
+        "these moments",
+        "those moments",
+        "in this case",
+        "in these cases",
+        "in this situation",
+        "in situations like this",
+        "situation like this",
+        "when this happens",
+        "when that happens",
+        "currently",
+        "at present"
+      ]
+    },
+    {
+      "meaning": "is needed",
+      "accept": [
+        "need",
+        "needs",
+        "needed",
+        "necessary",
+        "required",
+        "require",
+        "requires",
+        "takes",
+        "calls for",
+        "call for",
+        "must have",
+        "have to have",
+        "must be",
+        "called for",
+        "could use",
+        "in order",
+        "needing",
+        "want",
+        "wants"
+      ]
+    },
+    {
+      "meaning": "a tiny little bit of",
+      "accept": [
+        "little",
+        "tiny",
+        "small",
+        "bit",
+        "smallest",
+        "tiniest",
+        "minor",
+        "mini",
+        "teeny",
+        "wee",
+        "slight",
+        "touch of",
+        "dash of",
+        "miniature",
+        "some"
+      ]
+    },
+    {
+      "meaning": "miracle",
+      "accept": [
+        "miracle",
+        "miracles",
+        "miraculous",
+        "wonder",
+        "wonders",
+        "magic"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "此时",
+      "pinyin": "cǐshí",
+      "gloss": "at this moment (literary)"
+    },
+    {
+      "hanzi": "就",
+      "pinyin": "jiù",
+      "gloss": "then, that is when"
+    },
+    {
+      "hanzi": "需要",
+      "pinyin": "xūyào",
+      "gloss": "to need"
+    },
+    {
+      "hanzi": "一点点",
+      "pinyin": "yìdiǎndiǎn",
+      "gloss": "a tiny bit"
+    },
+    {
+      "hanzi": "小小的",
+      "pinyin": "xiǎoxiǎo de",
+      "gloss": "tiny, little"
+    },
+    {
+      "hanzi": "奇迹",
+      "pinyin": "qíjì",
+      "gloss": "miracle"
+    }
+  ],
+  "hardest": 5
+}

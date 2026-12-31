@@ -1,0 +1,156 @@
+{
+  "id": "go-ahead-corridor-praise",
+  "date": "2027-03-12",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "Ling Xiao",
+    "url": "https://www.youtube.com/watch?v=_Ahf8DxMxcs",
+    "start": 1192.2,
+    "end": 1195.75
+  },
+  "context": "In Go Ahead (2020), Ling Xiao defends Li Jianjian while the three of them stand outside a school office after a fight.",
+  "hanzi": "她能想到用广播找我，已经有很大进步了。",
+  "pinyin": "tā néng xiǎngdào yòng guǎngbō zhǎo wǒ, yǐjīng yǒu hěn dà jìnbù le.",
+  "translation": "She thought of using the PA system to find me. That's already big progress.",
+  "chunks": [
+    {
+      "meaning": "she thought of",
+      "accept": [
+        "thought of",
+        "thought to",
+        "think of",
+        "think to",
+        "thinking of",
+        "thinking to",
+        "thinks of",
+        "thinks to",
+        "had idea",
+        "having idea",
+        "came up with",
+        "come up with",
+        "coming up with",
+        "knew to",
+        "knew how",
+        "know to",
+        "knowing to",
+        "figured out",
+        "figure out",
+        "figuring out",
+        "smart enough",
+        "occurred to",
+        "had sense",
+        "remembered to",
+        "managed to",
+        "was able to",
+        "able to",
+        "could use",
+        "can use",
+        "even used",
+        "she used",
+        "using",
+        "to use",
+        "use of",
+        "she could",
+        "knows to",
+        "thought about",
+        "think about",
+        "thinking about"
+      ]
+    },
+    {
+      "meaning": "using the PA to find me",
+      "accept": [
+        "broadcast",
+        "broadcasts",
+        "broadcasting",
+        "broadcaster",
+        "pa system",
+        "pa",
+        "p a",
+        "loudspeaker",
+        "loudspeakers",
+        "loud speaker",
+        "speaker",
+        "speakers",
+        "speaker system",
+        "announcement",
+        "announcements",
+        "intercom",
+        "tannoy",
+        "radio",
+        "public address",
+        "announce",
+        "announcing",
+        "page me",
+        "paging me",
+        "paged me",
+        "over air"
+      ]
+    },
+    {
+      "meaning": "that's already big progress",
+      "accept": [
+        "progress",
+        "progressed",
+        "improvement",
+        "improvements",
+        "improved",
+        "improving",
+        "step forward",
+        "come long way",
+        "came long way",
+        "big step",
+        "huge step",
+        "better than before",
+        "much better",
+        "advancement",
+        "advance",
+        "step up",
+        "gotten better",
+        "got better",
+        "leap forward"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "想到",
+      "pinyin": "xiǎngdào",
+      "gloss": "to think of, to have the idea"
+    },
+    {
+      "hanzi": "用",
+      "pinyin": "yòng",
+      "gloss": "to use"
+    },
+    {
+      "hanzi": "广播",
+      "pinyin": "guǎngbō",
+      "gloss": "broadcast, PA system"
+    },
+    {
+      "hanzi": "找",
+      "pinyin": "zhǎo",
+      "gloss": "to look for"
+    },
+    {
+      "hanzi": "已经",
+      "pinyin": "yǐjīng",
+      "gloss": "already"
+    },
+    {
+      "hanzi": "很大",
+      "pinyin": "hěn dà",
+      "gloss": "very big"
+    },
+    {
+      "hanzi": "进步",
+      "pinyin": "jìnbù",
+      "gloss": "progress"
+    }
+  ],
+  "hardest": 2
+}

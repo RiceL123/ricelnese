@@ -1,0 +1,113 @@
+{
+  "id": "endfield-prototype-check",
+  "date": "2027-02-27",
+  "language": "zh-CN",
+  "source": {
+    "title": "Arknights: Endfield",
+    "titleZh": "明日方舟：终末地",
+    "kind": "game",
+    "character": "Yvonne",
+    "url": "https://www.youtube.com/watch?v=yS28MmRk6HA",
+    "start": 42.5,
+    "end": 45.25
+  },
+  "context": "In Arknights: Endfield (2026), Yvonne's prototype vehicle has just failed to start, and she works out why.",
+  "hanzi": "哎呀，差点忘了最重要的东西！",
+  "pinyin": "āiyā, chàdiǎn wàng le zuì zhòngyào de dōngxi!",
+  "translation": "Oops, I almost forgot the most important thing!",
+  "chunks": [
+    {
+      "meaning": "almost",
+      "accept": [
+        "almost",
+        "nearly",
+        "just about",
+        "close to",
+        "so close to",
+        "came close",
+        "about to",
+        "was about to",
+        "practically",
+        "on verge of",
+        "barely remembered",
+        "just remembered"
+      ]
+    },
+    {
+      "meaning": "forgot",
+      "accept": [
+        "forgot",
+        "forget",
+        "forgotten",
+        "forgetting",
+        "slipped my mind",
+        "left out",
+        "leave out",
+        "not remember",
+        "overlooked",
+        "overlook",
+        "missed",
+        "miss",
+        "left behind",
+        "barely remembered",
+        "just remembered"
+      ]
+    },
+    {
+      "meaning": "the most important thing",
+      "accept": [
+        "most important",
+        "most crucial",
+        "most essential",
+        "most vital",
+        "most critical",
+        "most significant",
+        "important thing of all",
+        "important part of all",
+        "most necessary",
+        "key thing",
+        "key part",
+        "main thing",
+        "biggest thing",
+        "number one thing",
+        "what matters most",
+        "matters most",
+        "crucial thing of all",
+        "most key"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "哎呀",
+      "pinyin": "āiyā",
+      "gloss": "oops, oh no"
+    },
+    {
+      "hanzi": "差点",
+      "pinyin": "chàdiǎn",
+      "gloss": "almost, nearly"
+    },
+    {
+      "hanzi": "忘了",
+      "pinyin": "wàng le",
+      "gloss": "forgot"
+    },
+    {
+      "hanzi": "最",
+      "pinyin": "zuì",
+      "gloss": "most"
+    },
+    {
+      "hanzi": "重要",
+      "pinyin": "zhòngyào",
+      "gloss": "important"
+    },
+    {
+      "hanzi": "东西",
+      "pinyin": "dōngxi",
+      "gloss": "thing"
+    }
+  ],
+  "hardest": 1
+}

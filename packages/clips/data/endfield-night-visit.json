@@ -1,0 +1,146 @@
+{
+  "id": "endfield-night-visit",
+  "date": "2027-02-01",
+  "language": "zh-CN",
+  "source": {
+    "title": "Arknights: Endfield",
+    "titleZh": "明日方舟：终末地",
+    "kind": "game",
+    "url": "https://www.youtube.com/watch?v=bMpi4nrzZk8",
+    "start": 4,
+    "end": 6.45
+  },
+  "context": "In Camille's story trailer for Arknights: Endfield (2026), shady men in suits talk by candlelight below a painting of the moon.",
+  "hanzi": "你们不会想让我自己去吧？",
+  "pinyin": "nǐmen bú huì xiǎng ràng wǒ zìjǐ qù ba?",
+  "translation": "You don't want me to go by myself, do you?",
+  "chunks": [
+    {
+      "meaning": "you surely don't want (question)",
+      "accept": [
+        "you do not want",
+        "you guys do not want",
+        "you do not all want",
+        "you all do not want",
+        "do not you want",
+        "you are not",
+        "you guys are not",
+        "you all are not",
+        "are not you",
+        "are you",
+        "are you guys",
+        "do you want",
+        "do you guys want",
+        "do you all want",
+        "do you expect",
+        "do you really want",
+        "do you really expect",
+        "you do not expect",
+        "you guys do not expect",
+        "you would not want",
+        "you would not",
+        "you will not",
+        "would not you",
+        "surely you",
+        "you can not",
+        "you can not be",
+        "do not tell me",
+        "do not say",
+        "you do not mean",
+        "you do not intend",
+        "you do not plan",
+        "you do not think",
+        "you want me",
+        "you guys want me",
+        "you all want me",
+        "you expect me",
+        "you would want",
+        "would you",
+        "will you",
+        "you could not",
+        "you did not want",
+        "you must not want",
+        "you do not really want",
+        "you do not actually want",
+        "do you intend",
+        "do you plan",
+        "you do not seriously"
+      ]
+    },
+    {
+      "meaning": "let me / make me go",
+      "accept": [
+        "me to go",
+        "me go",
+        "me going",
+        "i go",
+        "i will go",
+        "i am going",
+        "i would go",
+        "i to go",
+        "sending me",
+        "send me",
+        "me to do it",
+        "me there",
+        "me off",
+        "me to head",
+        "me to leave",
+        "me to get there",
+        "make me go",
+        "let me go",
+        "having me go",
+        "i have to go",
+        "i should go",
+        "i can go"
+      ]
+    },
+    {
+      "meaning": "alone, by myself",
+      "accept": [
+        "alone",
+        "by myself",
+        "on my own",
+        "myself",
+        "solo",
+        "by my self",
+        "all by myself",
+        "without you",
+        "unaccompanied",
+        "on my lonesome"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "你们",
+      "pinyin": "nǐmen",
+      "gloss": "you (plural)"
+    },
+    {
+      "hanzi": "不会…吧",
+      "pinyin": "bú huì … ba",
+      "gloss": "surely not …, right?"
+    },
+    {
+      "hanzi": "想",
+      "pinyin": "xiǎng",
+      "gloss": "to want"
+    },
+    {
+      "hanzi": "让",
+      "pinyin": "ràng",
+      "gloss": "to let, to make (someone do)"
+    },
+    {
+      "hanzi": "我自己",
+      "pinyin": "wǒ zìjǐ",
+      "gloss": "I myself, by myself"
+    },
+    {
+      "hanzi": "去",
+      "pinyin": "qù",
+      "gloss": "to go"
+    }
+  ],
+  "hardest": 1
+}

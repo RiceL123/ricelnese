@@ -1,0 +1,135 @@
+{
+  "id": "lord-of-mysteries-moving-out",
+  "date": "2027-01-12",
+  "language": "zh-CN",
+  "source": {
+    "title": "Lord of Mysteries",
+    "titleZh": "诡秘之主",
+    "kind": "show",
+    "character": "Benson Moretti",
+    "url": "https://www.youtube.com/watch?v=vB4a4MUNZhE",
+    "start": 26.95,
+    "end": 30.5
+  },
+  "context": "In a chibi short of Lord of Mysteries (2025), Klein's little sister Melissa fears that their stingy old landlord will charge them a fortune for moving out early, and big brother Benson answers.",
+  "hanzi": "不用担心，梅丽莎，包在我身上。",
+  "pinyin": "búyòng dānxīn, Méilìshā, bāo zài wǒ shēnshang.",
+  "translation": "Don't worry, Melissa. Leave it to me.",
+  "chunks": [
+    {
+      "meaning": "don't worry",
+      "accept": [
+        "not worry",
+        "dont worry",
+        "dont be worried",
+        "not be worried",
+        "not to worry",
+        "no worries",
+        "no need to worry",
+        "never worry",
+        "stop worrying",
+        "not need to worry",
+        "no need to be worried",
+        "no need for worry",
+        "not have to worry",
+        "nothing to worry about",
+        "without worry",
+        "not be concerned",
+        "not stress",
+        "not fret",
+        "not be anxious",
+        "not sweat it",
+        "relax",
+        "rest assured",
+        "worry not",
+        "fear not",
+        "not be afraid",
+        "not panic",
+        "no worry",
+        "dw"
+      ]
+    },
+    {
+      "meaning": "leave it to me",
+      "accept": [
+        "leave it to me",
+        "leave that to me",
+        "leave this to me",
+        "leave everything to me",
+        "leave it all to me",
+        "leave it with me",
+        "leave it up to me",
+        "leave it in my hands",
+        "it is on me",
+        "this is on me",
+        "that is on me",
+        "all on me",
+        "count on me",
+        "rely on me",
+        "depend on me",
+        "trust me",
+        "i got this",
+        "i have got this",
+        "i got it",
+        "i have got it",
+        "i got you",
+        "i have this",
+        "i have got you",
+        "i will handle",
+        "i can handle",
+        "let me handle",
+        "i will take care",
+        "i can take care",
+        "let me take care",
+        "i will deal with",
+        "let me deal with",
+        "i will sort",
+        "i will fix",
+        "i will do it",
+        "i will manage",
+        "i am on it",
+        "in my hands",
+        "up to me",
+        "my responsibility",
+        "i will take responsibility",
+        "i will be responsible",
+        "ill handle",
+        "ill take care",
+        "ill deal with",
+        "ill sort",
+        "ill fix",
+        "ill do it",
+        "ill manage",
+        "guarantee"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "不用",
+      "pinyin": "búyòng",
+      "gloss": "no need to"
+    },
+    {
+      "hanzi": "担心",
+      "pinyin": "dānxīn",
+      "gloss": "to worry"
+    },
+    {
+      "hanzi": "梅丽莎",
+      "pinyin": "Méilìshā",
+      "gloss": "Melissa (name)"
+    },
+    {
+      "hanzi": "包在…身上",
+      "pinyin": "bāo zài … shēnshang",
+      "gloss": "leave it to …, … guarantees it"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I, me"
+    }
+  ],
+  "hardest": 3
+}

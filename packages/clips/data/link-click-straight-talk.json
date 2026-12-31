@@ -1,0 +1,139 @@
+{
+  "id": "link-click-straight-talk",
+  "date": "2027-02-06",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "character": "Cheng Xiaoshi",
+    "url": "https://www.youtube.com/watch?v=VLSSYag_JgE",
+    "start": 108.95,
+    "end": 113.6
+  },
+  "context": "In a hospital room in Link Click season 2 (2023), Cheng Xiaoshi complains to a policeman whose hints went right over his head.",
+  "hanzi": "哎哟，陈警官，以后咱聊天能不能打开天窗说亮话？",
+  "pinyin": "āiyō, chén jǐngguān, yǐhòu zán liáotiān néng bu néng dǎkāi tiānchuāng shuō liànghuà?",
+  "translation": "Oh man, Officer Chen, from now on when we talk, can we just speak plainly?",
+  "chunks": [
+    {
+      "meaning": "from now on",
+      "accept": [
+        "from now on",
+        "in future",
+        "next time",
+        "later",
+        "going forward",
+        "from here on",
+        "moving forward",
+        "after this",
+        "from today",
+        "henceforth",
+        "now on",
+        "afterwards",
+        "from this point",
+        "another time",
+        "other times"
+      ]
+    },
+    {
+      "meaning": "when we talk",
+      "accept": [
+        "talk",
+        "talking",
+        "chat",
+        "chatting",
+        "chats",
+        "conversation",
+        "conversations",
+        "conversing",
+        "speak",
+        "speaking",
+        "talks",
+        "we say",
+        "say things",
+        "communicate",
+        "tell me",
+        "discuss"
+      ]
+    },
+    {
+      "meaning": "can we be direct",
+      "accept": [
+        "frankly",
+        "frank",
+        "plainly",
+        "plain",
+        "directly",
+        "direct",
+        "straight",
+        "straightforward",
+        "straightforwardly",
+        "openly",
+        "open",
+        "honestly",
+        "honest",
+        "clearly",
+        "clear",
+        "candid",
+        "candidly",
+        "to point",
+        "up front",
+        "upfront",
+        "bluntly",
+        "blunt",
+        "beat around bush",
+        "beating around bush",
+        "beat about bush",
+        "cards on table",
+        "no hints",
+        "without hints",
+        "not hint",
+        "hinting",
+        "drop hints",
+        "dropping hints",
+        "in riddles",
+        "what you mean",
+        "what we mean",
+        "call spade",
+        "explicitly",
+        "explicit",
+        "cut to chase",
+        "transparent"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "警官",
+      "pinyin": "jǐngguān",
+      "gloss": "police officer"
+    },
+    {
+      "hanzi": "以后",
+      "pinyin": "yǐhòu",
+      "gloss": "from now on, later"
+    },
+    {
+      "hanzi": "咱",
+      "pinyin": "zán",
+      "gloss": "we, us (casual, northern)"
+    },
+    {
+      "hanzi": "聊天",
+      "pinyin": "liáotiān",
+      "gloss": "to chat"
+    },
+    {
+      "hanzi": "能不能",
+      "pinyin": "néng bu néng",
+      "gloss": "can we or not"
+    },
+    {
+      "hanzi": "打开天窗说亮话",
+      "pinyin": "dǎkāi tiānchuāng shuō liànghuà",
+      "gloss": "open the skylight and say bright words: speak frankly"
+    }
+  ],
+  "hardest": 5
+}

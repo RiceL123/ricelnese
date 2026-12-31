@@ -1,0 +1,124 @@
+{
+  "id": "lord-of-mysteries-sunny-forecast",
+  "date": "2027-03-30",
+  "language": "zh-CN",
+  "source": {
+    "title": "Lord of Mysteries",
+    "titleZh": "诡秘之主",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=tlqHy_PBEy4",
+    "start": 62.3,
+    "end": 66.8
+  },
+  "context": "In an official chibi short of Lord of Mysteries (2025), a gentleman laughs as he walks out of the Divination Club into bright sunshine, sure that Klein's gloomy fortune was nonsense.",
+  "hanzi": "我就知道年轻人不靠谱。",
+  "pinyin": "wǒ jiù zhīdào niánqīngrén bú kàopǔ.",
+  "translation": "I knew it: young people can't be relied on.",
+  "chunks": [
+    {
+      "meaning": "I knew it",
+      "accept": [
+        "i knew",
+        "i know",
+        "i just knew",
+        "i just know",
+        "just knew",
+        "always knew",
+        "knew it",
+        "knew that",
+        "as i thought",
+        "as i expected",
+        "like i thought",
+        "i figured",
+        "should have known",
+        "told you",
+        "have known"
+      ]
+    },
+    {
+      "meaning": "young people",
+      "accept": [
+        "young people",
+        "young person",
+        "young man",
+        "young men",
+        "young folk",
+        "young folks",
+        "young ones",
+        "young one",
+        "youngster",
+        "youngsters",
+        "youth",
+        "youths",
+        "young",
+        "youngins",
+        "kids",
+        "kid",
+        "younger generation",
+        "younger people",
+        "teenagers"
+      ]
+    },
+    {
+      "meaning": "are unreliable",
+      "accept": [
+        "unreliable",
+        "not reliable",
+        "not be reliable",
+        "not that reliable",
+        "not be relied",
+        "not rely",
+        "never rely",
+        "not trustworthy",
+        "untrustworthy",
+        "not be trusted",
+        "not trust",
+        "never trust",
+        "not dependable",
+        "undependable",
+        "not depend",
+        "not be depended",
+        "not be counted",
+        "not count on",
+        "not credible",
+        "not legit",
+        "flaky",
+        "no good",
+        "not to be trusted",
+        "not to be relied",
+        "can never be trusted",
+        "irresponsible",
+        "not responsible",
+        "sketchy"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I, me"
+    },
+    {
+      "hanzi": "就知道",
+      "pinyin": "jiù zhīdào",
+      "gloss": "just knew (it)"
+    },
+    {
+      "hanzi": "年轻人",
+      "pinyin": "niánqīngrén",
+      "gloss": "young people"
+    },
+    {
+      "hanzi": "不",
+      "pinyin": "bù",
+      "gloss": "not"
+    },
+    {
+      "hanzi": "靠谱",
+      "pinyin": "kàopǔ",
+      "gloss": "reliable (colloquial)"
+    }
+  ],
+  "hardest": 4
+}

@@ -1,0 +1,155 @@
+{
+  "id": "lord-of-mysteries-angry-crew",
+  "date": "2027-03-10",
+  "language": "zh-CN",
+  "source": {
+    "title": "Lord of Mysteries",
+    "titleZh": "诡秘之主",
+    "kind": "show",
+    "character": "Alger Wilson",
+    "url": "https://www.youtube.com/watch?v=aBPOFBu8Pz0",
+    "start": 30.1,
+    "end": 34.65
+  },
+  "context": "In an official chibi short of Lord of Mysteries (2025), captain Alger Wilson faces a crew that has not been paid for months, and stays oddly calm.",
+  "hanzi": "放心，给我一天时间，薪资我全数补上。",
+  "pinyin": "fàngxīn, gěi wǒ yì tiān shíjiān, xīnzī wǒ quánshù bǔ shàng.",
+  "translation": "Don't worry. Give me one day, and I'll make up all the wages in full.",
+  "chunks": [
+    {
+      "meaning": "don't worry",
+      "accept": [
+        "not worry",
+        "no worries",
+        "no need to worry",
+        "not need to worry",
+        "not have to worry",
+        "not be worried",
+        "worry not",
+        "relax",
+        "rest assured",
+        "rest easy",
+        "be at ease",
+        "at ease",
+        "not fret",
+        "trust me",
+        "calm down",
+        "never fear",
+        "not to worry",
+        "take it easy",
+        "easy",
+        "be assured",
+        "have no fear",
+        "it is ok",
+        "it is okay",
+        "it is fine",
+        "it will be fine",
+        "it will be ok"
+      ]
+    },
+    {
+      "meaning": "give me one day",
+      "accept": [
+        "one day",
+        "1 day",
+        "a day",
+        "day",
+        "days",
+        "day s",
+        "day is",
+        "24 hours",
+        "twenty four hours",
+        "until tomorrow",
+        "till tomorrow",
+        "by tomorrow"
+      ]
+    },
+    {
+      "meaning": "the wages",
+      "accept": [
+        "wage",
+        "wages",
+        "salary",
+        "salaries",
+        "pay",
+        "payment",
+        "payments",
+        "paid",
+        "paycheck",
+        "paychecks",
+        "money",
+        "payroll",
+        "owed",
+        "earnings",
+        "what i owe"
+      ]
+    },
+    {
+      "meaning": "I'll make up all of it",
+      "accept": [
+        "in full",
+        "full",
+        "fully",
+        "all",
+        "entire",
+        "entirely",
+        "whole",
+        "every penny",
+        "everything",
+        "completely",
+        "total",
+        "complete",
+        "make up",
+        "make it up",
+        "catch up",
+        "make good",
+        "cover",
+        "fill in",
+        "pay back",
+        "pay it back",
+        "pay you back",
+        "back pay",
+        "settle",
+        "every last"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "放心",
+      "pinyin": "fàngxīn",
+      "gloss": "don't worry, rest easy"
+    },
+    {
+      "hanzi": "给",
+      "pinyin": "gěi",
+      "gloss": "to give"
+    },
+    {
+      "hanzi": "一天",
+      "pinyin": "yì tiān",
+      "gloss": "one day"
+    },
+    {
+      "hanzi": "时间",
+      "pinyin": "shíjiān",
+      "gloss": "time"
+    },
+    {
+      "hanzi": "薪资",
+      "pinyin": "xīnzī",
+      "gloss": "wages, salary"
+    },
+    {
+      "hanzi": "全数",
+      "pinyin": "quánshù",
+      "gloss": "in full, the whole amount"
+    },
+    {
+      "hanzi": "补上",
+      "pinyin": "bǔ shàng",
+      "gloss": "to make up (what is missing)"
+    }
+  ],
+  "hardest": 5
+}

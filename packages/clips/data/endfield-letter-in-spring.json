@@ -1,0 +1,125 @@
+{
+  "id": "endfield-letter-in-spring",
+  "date": "2027-02-17",
+  "language": "zh-CN",
+  "source": {
+    "title": "Arknights: Endfield",
+    "titleZh": "明日方舟：终末地",
+    "kind": "game",
+    "url": "https://www.youtube.com/watch?v=qRKiCFzC35o",
+    "start": 78.35,
+    "end": 83.6
+  },
+  "context": "In the At the Wake of Spring trailer for Arknights: Endfield (2026), a voice speaks while the Endministrator looks at a sheet of paper.",
+  "hanzi": "同为领导者，我希望你能理解我做出的选择。",
+  "pinyin": "tóng wéi lǐngdǎozhě, wǒ xīwàng nǐ néng lǐjiě wǒ zuòchū de xuǎnzé.",
+  "translation": "As a fellow leader, I hope you can understand the choice I've made.",
+  "chunks": [
+    {
+      "meaning": "both being leaders",
+      "accept": [
+        "leader",
+        "leaders",
+        "leading",
+        "leadership",
+        "lead",
+        "in charge",
+        "commander",
+        "commanders",
+        "chief",
+        "chiefs",
+        "boss",
+        "bosses"
+      ]
+    },
+    {
+      "meaning": "I hope you can understand",
+      "accept": [
+        "hope you can understand",
+        "hope you understand",
+        "hope that you can understand",
+        "hope that you understand",
+        "hope you will understand",
+        "hope that you will understand",
+        "hope you could understand",
+        "hope you would understand",
+        "hope you are able to understand",
+        "want you to understand",
+        "wish you could understand",
+        "wish you can understand",
+        "wish you would understand",
+        "wish you understood",
+        "hoping you can understand",
+        "hoping you understand",
+        "hoping you will understand",
+        "hope you get",
+        "hope you can get",
+        "hope you see",
+        "hope you can see",
+        "hope you can appreciate",
+        "hope you can respect",
+        "hope you may understand",
+        "trust you understand",
+        "hope for your understanding",
+        "hope you know",
+        "hope you can comprehend",
+        "hope you comprehend",
+        "hope you might understand",
+        "like you to understand"
+      ]
+    },
+    {
+      "meaning": "the choice I made",
+      "accept": [
+        "choice",
+        "choices",
+        "decision",
+        "decisions",
+        "chose",
+        "choose",
+        "chosen",
+        "decided",
+        "why i did",
+        "what i did"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "同为",
+      "pinyin": "tóng wéi",
+      "gloss": "both being, as a fellow …"
+    },
+    {
+      "hanzi": "领导者",
+      "pinyin": "lǐngdǎozhě",
+      "gloss": "leader"
+    },
+    {
+      "hanzi": "希望",
+      "pinyin": "xīwàng",
+      "gloss": "to hope"
+    },
+    {
+      "hanzi": "能",
+      "pinyin": "néng",
+      "gloss": "can"
+    },
+    {
+      "hanzi": "理解",
+      "pinyin": "lǐjiě",
+      "gloss": "to understand"
+    },
+    {
+      "hanzi": "做出",
+      "pinyin": "zuòchū",
+      "gloss": "to make (a choice)"
+    },
+    {
+      "hanzi": "选择",
+      "pinyin": "xuǎnzé",
+      "gloss": "choice"
+    }
+  ],
+  "hardest": 0
+}

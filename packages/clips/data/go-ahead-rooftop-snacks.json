@@ -1,0 +1,167 @@
+{
+  "id": "go-ahead-rooftop-snacks",
+  "date": "2027-02-21",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "Li Jianjian",
+    "url": "https://www.youtube.com/watch?v=2ms5yehnHXQ",
+    "start": 185.5,
+    "end": 188.95
+  },
+  "context": "Li Jianjian from Go Ahead (2020) is out on the rooftop at night with her two brothers, waiting for shooting stars.",
+  "hanzi": "我最近晚上吃太多宵夜了，我都长胖了。",
+  "pinyin": "wǒ zuìjìn wǎnshang chī tài duō xiāoyè le, wǒ dōu zhǎng pàng le.",
+  "translation": "I've been eating too many late-night snacks lately. I've even put on weight.",
+  "chunks": [
+    {
+      "meaning": "I've been eating too much",
+      "accept": [
+        "too much",
+        "too many",
+        "so much",
+        "so many",
+        "a lot of",
+        "lots of",
+        "overeating",
+        "over eating",
+        "overate",
+        "overeaten",
+        "been eating",
+        "eating excessive",
+        "ate excessive",
+        "excessive",
+        "overdoing",
+        "overdone",
+        "over indulging",
+        "overindulging",
+        "overindulged"
+      ]
+    },
+    {
+      "meaning": "late-night snacks",
+      "accept": [
+        "night snack",
+        "night snacks",
+        "nighttime snack",
+        "nighttime snacks",
+        "night time snack",
+        "night time snacks",
+        "midnight snack",
+        "midnight snacks",
+        "midnight snacking",
+        "night snacking",
+        "nighttime snacking",
+        "evening snack",
+        "evening snacks",
+        "snacking at night",
+        "snacks at night",
+        "snack at night",
+        "snacking late",
+        "snacks late",
+        "supper",
+        "suppers",
+        "at night",
+        "late at night",
+        "in evening",
+        "in evenings",
+        "every night",
+        "food at night",
+        "midnight food",
+        "night food",
+        "midnight meals",
+        "night meals",
+        "night eating",
+        "before bed"
+      ]
+    },
+    {
+      "meaning": "I've put on weight",
+      "accept": [
+        "gained weight",
+        "gaining weight",
+        "gain weight",
+        "put on weight",
+        "putting on weight",
+        "put weight on",
+        "put on more weight",
+        "gained more weight",
+        "gaining more weight",
+        "put on some weight",
+        "gained some weight",
+        "got fat",
+        "gotten fat",
+        "getting fat",
+        "got fatter",
+        "gotten fatter",
+        "getting fatter",
+        "am fat",
+        "fat again",
+        "fatter",
+        "become fat",
+        "became fat",
+        "becoming fat",
+        "grown fat",
+        "grew fat",
+        "growing fat",
+        "weight again",
+        "gained a few pounds",
+        "put on a few pounds",
+        "gained pounds",
+        "chubby",
+        "chubbier",
+        "got bigger",
+        "getting bigger",
+        "im fat",
+        "fat now",
+        "now fat",
+        "weight gain",
+        "putting on pounds",
+        "packed on pounds",
+        "packing on pounds",
+        "heavier",
+        "chunky"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "最近",
+      "pinyin": "zuìjìn",
+      "gloss": "recently, lately"
+    },
+    {
+      "hanzi": "晚上",
+      "pinyin": "wǎnshang",
+      "gloss": "evening, night"
+    },
+    {
+      "hanzi": "吃",
+      "pinyin": "chī",
+      "gloss": "to eat"
+    },
+    {
+      "hanzi": "太多",
+      "pinyin": "tài duō",
+      "gloss": "too much, too many"
+    },
+    {
+      "hanzi": "宵夜",
+      "pinyin": "xiāoyè",
+      "gloss": "late-night snack"
+    },
+    {
+      "hanzi": "都",
+      "pinyin": "dōu",
+      "gloss": "even, already (stresses how far it went)"
+    },
+    {
+      "hanzi": "长胖",
+      "pinyin": "zhǎng pàng",
+      "gloss": "to get fatter, to put on weight"
+    }
+  ],
+  "hardest": 4
+}
