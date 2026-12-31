@@ -9,12 +9,10 @@
   interface Props {
     date: string
     clip: Clip
-    /** The answers to choose from in the bonus round. */
-    titles: string[]
     /** Of the video, so that the page does not jump when it loads. */
     size: { width: number; height: number }
   }
-  let { date, clip, titles, size }: Props = $props()
+  let { date, clip, size }: Props = $props()
 
   const player = getPlayer()
 
@@ -30,8 +28,7 @@
   // A saved game on another clip is from before this day got its own.
   const saved = $derived(player.plays[date])
   const isCurrent = $derived(saved?.game.clipId === clip.id && saved.game.guesses.every((g) => g.hits.length === clip.chunks.length))
-  const play = $derived(saved && isCurrent ? saved : { game: newGame(clip) })
-  const game = $derived(practice ?? play.game)
+  const game = $derived(practice ?? (saved && isCurrent ? saved.game : newGame(clip)))
   const lastGuess = $derived(game.guesses.at(-1)?.text ?? '')
   // What is being typed. It starts from the last guess, so a miss can be edited.
   let text = $derived(lastGuess)
@@ -74,7 +71,8 @@
 
   function keep(next: Game) {
     if (practice) practice = next
-    else player.save(date, { ...play, game: next, onDay: status(next) === 'won' && today() <= date })
+    else if (status(next) === 'playing') player.save(date, { game: next })
+    else player.save(date, { game: next, title: clip.source.title, onDay: status(next) === 'won' && today() <= date })
   }
 
   async function practise() {
@@ -170,7 +168,7 @@
   {/if}
 
   {#if over}
-    <Result bind:this={result} {date} {clip} {titles} {play} {practice} />
+    <Result bind:this={result} {date} {clip} {game} isPractice={!!practice} />
     <p><button type="button" onclick={practise}>Practise again</button></p>
     {@render hintList('Hints you had', given)}
     {@render hintList('Hints you did not have', notGiven)}

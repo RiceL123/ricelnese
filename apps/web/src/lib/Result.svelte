@@ -1,24 +1,17 @@
 <script lang="ts">
   import { page } from '$app/state'
   import { MAX_GUESSES, share, status, type Clip, type Game } from '@ricelnese/core'
-  import { tick } from 'svelte'
-  import { getPlayer, type Play } from './player.svelte.ts'
 
   interface Props {
     date: string
     clip: Clip
-    titles: string[]
-    play: Play
-    /** Set when this is the result of a practice game. The bonus and sharing are for the real one. */
-    practice?: Game
+    game: Game
+    /** Only the real game can be shared. */
+    isPractice: boolean
   }
-  let { date, clip, titles, play, practice }: Props = $props()
-
-  const player = getPlayer()
-  const game = $derived(practice ?? play.game)
+  let { date, clip, game, isPractice }: Props = $props()
 
   let heading: HTMLElement
-  let source = $state<HTMLElement>()
   let copied = $state('')
   let fallback = $state('')
 
@@ -36,14 +29,8 @@
     heading.focus()
   }
 
-  async function answer(title: string) {
-    player.save(date, { ...play, bonus: title, title: clip.source.title })
-    await tick()
-    source?.focus()
-  }
-
   async function copy() {
-    const text = share(date, play.game, page.url.origin + page.url.pathname)
+    const text = share(date, game, page.url.origin + page.url.pathname)
     try {
       await navigator.clipboard.writeText(text)
       copied = 'Copied.'
@@ -73,27 +60,12 @@
   {/each}
 </ul>
 
+<h4>Where it is from</h4>
+<p>{clip.source.title} (<span lang="zh-CN">{clip.source.titleZh}</span>)</p>
+<p>{clip.context}</p>
 <p><a href={sourceUrl} target="_blank" rel="noreferrer">Watch the original video{site}, from {time}</a></p>
 
-{#if !practice}
-  {#if play.bonus}
-    <h4 bind:this={source} tabindex="-1">
-      Bonus: {play.bonus === clip.source.title ? 'correct' : `not ${play.bonus}`}
-    </h4>
-    <p>
-      From {clip.source.title}
-      (<span lang="zh-CN">{clip.source.titleZh}</span>).
-    </p>
-    <p>{clip.context}</p>
-  {:else}
-    <fieldset>
-      <legend>Bonus: where is it from? You have one guess.</legend>
-      {#each titles as title (title)}
-        <button type="button" onclick={() => answer(title)}>{title}</button>
-      {/each}
-    </fieldset>
-  {/if}
-
+{#if !isPractice}
   <p><button type="button" onclick={copy}>Copy result</button> <span role="status">{copied}</span></p>
   {#if fallback}
     <textarea readonly rows="8" aria-label="Result to copy" onfocus={(e) => e.currentTarget.select()}>{fallback}</textarea>

@@ -3,9 +3,7 @@ import { createContext } from 'svelte'
 
 export interface Play {
   game: Game
-  /** The title picked in the bonus round. */
-  bonus?: string
-  /** The right title, once the bonus round has shown it. */
+  /** What the clip is from, once the game is over. */
   title?: string
   /** Won on the puzzle's own day or before it, so it counts for the streak. */
   onDay?: boolean

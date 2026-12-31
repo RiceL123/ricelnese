@@ -65,7 +65,7 @@
   <li>After each guess you see which parts of the meaning you have. A guess wins when it has all of them at once.</li>
   <li>After a miss the clip plays again, and your guess stays in the box so you can change it.</li>
   <li>If you are stuck, you can give up and see the answer. It counts as a loss.</li>
-  <li>At the end you see the answer, and get one guess at where the clip is from. That is only a bonus.</li>
+  <li>At the end you see the answer and where the clip is from.</li>
   <li>When a game is over you can practise the same clip again as often as you like. Only the first game counts.</li>
   <li>"Random day" picks from the days shown in the list, so you can practise only the ones you lost, for example.</li>
   <li>Your streak counts days in a row that you won on the day itself. Playing old days does not change it.</li>
