@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { MAX_GUESSES, feedback, guess, hints, newGame, status, today, type Clip } from '@ricelnese/core'
+  import { MAX_GUESSES, feedback, giveUp, guess, hints, newGame, status, today, type Clip, type Game, type Hint } from '@ricelnese/core'
   import { tick } from 'svelte'
   import Result from './Result.svelte'
   import { media } from './media.ts'
@@ -31,9 +31,10 @@
   const game = $derived(play.game)
   const over = $derived(status(game) !== 'playing')
   const left = $derived(MAX_GUESSES - game.guesses.length)
-  const unlocked = $derived(hints(clip, over ? MAX_GUESSES : game.guesses.length))
-  const slowHint = $derived(unlocked.find((h) => h.kind === 'slow'))
-  const textHints = $derived(unlocked.filter((h) => h.kind !== 'slow'))
+  const allHints = $derived(hints(clip, MAX_GUESSES))
+  const given = $derived(hints(clip, game.guesses.length - (status(game) === 'won' ? 1 : 0)))
+  const notGiven = $derived(allHints.slice(given.length))
+  const slowHint = $derived((over ? allHints : given).find((h) => h.kind === 'slow'))
 
   const HINT_NAMES = { slow: 'slow playback', pinyin: 'pinyin', hanzi: 'characters', gloss: 'hardest word' }
 
@@ -55,19 +56,40 @@
       message = 'Type at least one English word.'
       return
     }
-    const outcome = status(next)
-    player.save(date, { ...play, game: next, onDay: outcome === 'won' && today() <= date })
     text = ''
-    if (outcome === 'playing') {
+    if (status(next) === 'playing') {
+      player.save(date, { ...play, game: next })
       const hint = hints(clip, next.guesses.length).at(-1)!
       message = `${feedback(clip, next.guesses.at(-1)!.hits)}. New hint: ${HINT_NAMES[hint.kind]}.`
     } else {
-      message = ''
-      await tick()
-      result?.focus()
+      await finish(next)
     }
   }
+
+  async function finish(done: Game) {
+    player.save(date, { ...play, game: done, onDay: status(done) === 'won' && today() <= date })
+    message = ''
+    await tick()
+    result?.focus()
+  }
+
+  function stop() {
+    if (confirm('Give up and see the answer?')) finish(giveUp(game))
+  }
 </script>
+
+{#snippet hintList(title: string, some: Hint[])}
+  {#if some.length}
+    <h3>{title}</h3>
+    <ul>
+      {#each some as hint (hint.kind)}
+        <li>
+          {HINT_NAMES[hint.kind]}{#if hint.kind !== 'slow'}: <span lang={hint.kind === 'pinyin' ? 'zh-Latn' : 'zh-CN'}>{hint.text}</span>{/if}
+        </li>
+      {/each}
+    </ul>
+  {/if}
+{/snippet}
 
 <!-- svelte-ignore a11y_media_has_caption (captions would give the answer away) -->
 <video
@@ -97,21 +119,13 @@
       <label for="guess">What does the line mean?</label>
       <input id="guess" bind:value={text} required autocomplete="off" enterkeyhint="go" />
       <button>Guess</button>
+      <button type="button" onclick={stop}>Give up</button>
     </form>
     <p>Guesses left: {left}</p>
   {/if}
   <p role="status">{message}</p>
 
-  {#if !over && textHints.length}
-    <h3>Hints</h3>
-    <ul>
-      {#each textHints as hint (hint.kind)}
-        <li>
-          {HINT_NAMES[hint.kind]}: <span lang={hint.kind === 'pinyin' ? 'zh-Latn' : 'zh-CN'}>{hint.text}</span>
-        </li>
-      {/each}
-    </ul>
-  {/if}
+  {#if !over}{@render hintList('Hints', given)}{/if}
 
   {#if game.guesses.length}
     <h3>Your guesses</h3>
@@ -124,5 +138,7 @@
 
   {#if over}
     <Result bind:this={result} {date} {clip} {titles} {play} />
+    {@render hintList('Hints you had', given)}
+    {@render hintList('Hints you did not have', notGiven)}
   {/if}
 {/if}

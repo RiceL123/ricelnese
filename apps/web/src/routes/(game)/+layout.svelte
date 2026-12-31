@@ -19,9 +19,9 @@
 
   function progress(date: string): string {
     const play = player.plays[date]
-    if (!play?.game.guesses.length) return 'unplayed'
+    if (!play || (!play.game.guesses.length && !play.game.gaveUp)) return 'unplayed'
     const s = status(play.game)
-    return `${s === 'won' ? `won ${play.game.guesses.length}/${MAX_GUESSES}` : s}${play.title ? ` (${play.title})` : ''}`
+    return `${s === 'won' ? `won ${play.game.guesses.length}/${MAX_GUESSES}` : play.game.gaveUp ? 'gave up' : s}${play.title ? ` (${play.title})` : ''}`
   }
 </script>
 

@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest'
-import { clipFor, feedback, grade, guess, hints, newGame, playableDates, share, status, streak, type Clip } from '../src/index.ts'
+import { clipFor, feedback, giveUp, grade, guess, hints, newGame, playableDates, share, status, streak, type Clip } from '../src/index.ts'
 
 const clip: Clip = {
   id: 'x', date: '2026-12-31', language: 'zh-CN',
@@ -54,4 +54,14 @@ test('streak', () => {
   expect(streak(['2026-12-30', '2026-12-31'], '2027-01-01')).toBe(2)
   expect(streak(['2026-12-30'], '2027-01-01')).toBe(0)
   expect(streak(['2026-12-31', '2027-01-01'], '2027-01-01')).toBe(2)
+})
+
+test('giving up loses, and changes nothing once the game is over', () => {
+  const lost = giveUp(guess(clip, newGame(clip), 'you'))
+  expect(status(lost)).toBe('lost')
+  expect(guess(clip, lost, clip.translation)).toBe(lost)
+  expect(giveUp(lost)).toBe(lost)
+  expect(share('2026-12-31', lost, 'u')).toContain('X/5')
+  const won = guess(clip, newGame(clip), clip.translation)
+  expect(giveUp(won)).toBe(won)
 })

@@ -47,7 +47,7 @@
 </script>
 
 <h3 bind:this={heading} tabindex="-1">
-  {status(play.game) === 'won' ? `You got it in ${play.game.guesses.length} of ${MAX_GUESSES}` : 'Out of guesses'}
+  {status(play.game) === 'won' ? `You got it in ${play.game.guesses.length} of ${MAX_GUESSES}` : play.game.gaveUp ? 'You gave up' : 'Out of guesses'}
 </h3>
 <dl>
   <dt>Line</dt>

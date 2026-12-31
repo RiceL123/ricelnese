@@ -18,6 +18,7 @@ export interface Guess {
 export interface Game {
   clipId: string
   guesses: Guess[]
+  gaveUp?: boolean
 }
 
 export type Status = 'playing' | 'won' | 'lost'
@@ -28,13 +29,18 @@ export function newGame(clip: Clip): Game {
 
 export function status(game: Game): Status {
   if (game.guesses.at(-1)?.hits.every(Boolean)) return 'won'
-  return game.guesses.length >= MAX_GUESSES ? 'lost' : 'playing'
+  return game.gaveUp || game.guesses.length >= MAX_GUESSES ? 'lost' : 'playing'
 }
 
 /** Returns the same game when it is over or the guess is blank. */
 export function guess(clip: Clip, game: Game, text: string): Game {
   if (status(game) !== 'playing' || normalize(text).length === 0) return game
   return { ...game, guesses: [...game.guesses, { text: text.trim(), hits: grade(clip, text) }] }
+}
+
+/** Ends the game as lost. Returns the same game when it is already over. */
+export function giveUp(game: Game): Game {
+  return status(game) === 'playing' ? { ...game, gaveUp: true } : game
 }
 
 /** One more hint for each miss. */
