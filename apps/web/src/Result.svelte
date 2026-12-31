@@ -18,6 +18,10 @@
     url.searchParams.set('t', String(Math.floor(clip.source.start)))
     return url.href
   })
+  const site = $derived(/(^|\.)(youtube\.com|youtu\.be)$/.test(new URL(clip.source.url).hostname) ? ' on YouTube' : '')
+  const time = $derived(
+    `${Math.floor(clip.source.start / 60)}:${String(Math.floor(clip.source.start % 60)).padStart(2, '0')}`,
+  )
 
   export function focus() {
     heading.focus()
@@ -60,12 +64,14 @@
   {/each}
 </ul>
 
+<p><a href={sourceUrl} target="_blank" rel="noreferrer">Watch the original video{site}, from {time}</a></p>
+
 {#if play.bonus}
   <h4 bind:this={source} tabindex="-1">
     Bonus: {play.bonus === clip.source.title ? 'correct' : `not ${play.bonus}`}
   </h4>
   <p>
-    From <a href={sourceUrl} target="_blank" rel="noreferrer">{clip.source.title}</a>
+    From {clip.source.title}
     (<span lang="zh-CN">{clip.source.titleZh}</span>).
   </p>
   <p>{clip.context}</p>
