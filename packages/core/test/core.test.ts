@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest'
-import { clipFor, feedback, giveUp, grade, guess, hints, newGame, playableDates, share, status, streak, type Clip } from '../src/index.ts'
+import { clipFor, feedback, giveUp, grade, guess, hints, isPlayable, newGame, playableDates, share, status, streak, type Clip } from '../src/index.ts'
 
 const clip: Clip = {
   id: 'x', date: '2026-12-31', language: 'zh-CN',
@@ -48,6 +48,9 @@ test('schedule', () => {
   expect(on('2027-01-06')).toBe(c)
   expect(clipFor([a, b], '2027-01-02')).toBe(on('2027-01-02'))
   expect(playableDates('2026-12-30', '2027-01-01')).toEqual(['2027-01-01', '2026-12-31', '2026-12-30'])
+  const dates = ['2026-12-29', '2026-12-30', '2026-12-32', '2027-01-01', '2027-01-02', '2026-12-31T00', '', 'x']
+  expect(dates.filter((date) => isPlayable(date, '2026-12-30', '2027-01-01'))).toEqual(['2026-12-30', '2027-01-01'])
+  expect(isPlayable('2027-02-31', '2026-12-30', '2027-12-31')).toBe(false)
 })
 
 test('streak', () => {

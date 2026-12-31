@@ -28,3 +28,9 @@ export function playableDates(start: string, now: string): string[] {
   const n = toDay(now) - toDay(start) + 1
   return Array.from({ length: Math.max(0, n) }, (_, i) => addDays(now, -i))
 }
+
+/** Whether `playableDates` has the date, without making the list. */
+export function isPlayable(date: string, start: string, now: string): boolean {
+  const day = toDay(date)
+  return day >= toDay(start) && day <= toDay(now) && addDays(date, 0) === date
+}

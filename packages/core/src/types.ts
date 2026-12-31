@@ -19,7 +19,7 @@ export interface Clip {
   source: {
     title: string
     titleZh: string
-    kind: 'show' | 'game'
+    kind: 'show' | 'game' | 'movie'
     character?: string
     url: string
     /** Seconds into the video at `url`. */

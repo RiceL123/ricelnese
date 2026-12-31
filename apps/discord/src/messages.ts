@@ -4,6 +4,7 @@ import {
   clipFor,
   feedback,
   hints,
+  isPlayable,
   playableDates,
   share,
   status,
@@ -37,7 +38,7 @@ export interface Message {
 export const dates = (env: Env) => playableDates(START, today(env.TIME_ZONE))
 
 export function clipOn(env: Env, date: string): Clip | undefined {
-  return dates(env).includes(date) ? clipFor(clips, date) : undefined
+  return isPlayable(date, START, today(env.TIME_ZONE)) ? clipFor(clips, date) : undefined
 }
 
 /*

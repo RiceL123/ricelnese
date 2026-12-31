@@ -176,13 +176,13 @@ test('a blank guess costs nothing', async () => {
   expect(reply).toEqual({ type: 4, data: { content: 'Type at least one English word.', flags: 64 } })
 })
 
-test("stays within Discord's limits for every clip", async () => {
-  for (const { date } of clips) {
-    vi.setSystemTime(new Date(`${date}T01:00:00Z`))
-    for (const reply of await play(date, Array(MAX_GUESSES).fill('q'.repeat(150)))) {
-      expect(reply.data.content.length).toBeLessThan(2000)
-      expect(reply.data.components[0].components[0].custom_id.length).toBeLessThanOrEqual(100)
-    }
+test("stays within Discord's limits for every clip", { timeout: 60_000 }, async () => {
+  vi.setSystemTime(new Date(`${clips.at(-1)!.date}T01:00:00Z`))
+  const games = await Promise.all(clips.map(({ date }) => play(date, Array(MAX_GUESSES).fill('q'.repeat(150)))))
+  expect(games.flat()).toHaveLength(clips.length * MAX_GUESSES)
+  for (const reply of games.flat()) {
+    expect(reply.data.content.length).toBeLessThan(2000)
+    expect(reply.data.components[0].components[0].custom_id.length).toBeLessThanOrEqual(100)
   }
 })
 

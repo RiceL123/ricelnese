@@ -154,7 +154,7 @@ function createServer() {
       id: z.string().describe('Lowercase words with dashes, such as scissor-seven-song'),
       title: text.describe('In English, spelled as in list_clips if it is there'),
       titleZh: text,
-      kind: z.enum(['show', 'game']),
+      kind: z.enum(['show', 'game', 'movie']),
       character: text.optional().describe('Who says it, only if certain'),
       context: text, hanzi: text, pinyin: text, translation: text, chunks,
       words: z.array(z.object({ hanzi: text, pinyin: text, gloss: text })).min(1),
