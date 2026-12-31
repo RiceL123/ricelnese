@@ -1,0 +1,122 @@
+{
+  "id": "scissor-seven-red-embers",
+  "date": "2027-04-01",
+  "language": "zh-CN",
+  "source": {
+    "title": "Scissor Seven",
+    "titleZh": "刺客伍六七",
+    "kind": "show",
+    "character": "Seven",
+    "url": "https://www.youtube.com/watch?v=ylrfVUcWqII",
+    "start": 10.15,
+    "end": 13.45
+  },
+  "context": "In a scene of Scissor Seven (first shown in 2018), a wounded Seven is in pain beside Thirteen, the assassin who stabbed him, and asks her a favour.",
+  "hanzi": "你陪我聊聊天，分散一下注意力吧。",
+  "pinyin": "nǐ péi wǒ liáoliaotiān, fēnsàn yīxià zhùyìlì ba.",
+  "translation": "Chat with me for a bit to take my mind off it.",
+  "chunks": [
+    {
+      "meaning": "chat with me",
+      "accept": [
+        "chat with me",
+        "talk to me",
+        "talk with me",
+        "talking to me",
+        "talking with me",
+        "chatting with me",
+        "chat to me",
+        "speak with me",
+        "speak to me",
+        "have a chat",
+        "have a talk",
+        "have a conversation",
+        "make conversation",
+        "small talk",
+        "keep me company",
+        "let us chat",
+        "let us talk",
+        "we chat",
+        "we talk",
+        "converse with me",
+        "chat a bit",
+        "chat for a bit",
+        "chat a little",
+        "talk a bit",
+        "talk for a bit"
+      ]
+    },
+    {
+      "meaning": "to distract me",
+      "accept": [
+        "distract",
+        "distracts",
+        "distracting",
+        "distraction",
+        "distracted",
+        "divert",
+        "diverts",
+        "diverting",
+        "take my mind off",
+        "takes my mind off",
+        "taking my mind off",
+        "keep my mind off",
+        "get my mind off",
+        "take our minds off",
+        "shift my attention",
+        "shift my focus",
+        "shift attention",
+        "draw my attention away",
+        "take my attention off",
+        "take my attention away",
+        "not think about it",
+        "not focus on it",
+        "forget about it",
+        "forget the pain",
+        "think about something else",
+        "focus on something else",
+        "scatter my attention",
+        "split my attention",
+        "disperse my attention"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "陪",
+      "pinyin": "péi",
+      "gloss": "to keep someone company"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "me"
+    },
+    {
+      "hanzi": "聊天",
+      "pinyin": "liáotiān",
+      "gloss": "to chat"
+    },
+    {
+      "hanzi": "分散",
+      "pinyin": "fēnsàn",
+      "gloss": "to scatter, to divert"
+    },
+    {
+      "hanzi": "一下",
+      "pinyin": "yīxià",
+      "gloss": "a bit"
+    },
+    {
+      "hanzi": "注意力",
+      "pinyin": "zhùyìlì",
+      "gloss": "attention"
+    },
+    {
+      "hanzi": "吧",
+      "pinyin": "ba",
+      "gloss": "softens a suggestion"
+    }
+  ],
+  "hardest": 3
+}

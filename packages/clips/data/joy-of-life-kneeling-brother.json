@@ -1,0 +1,121 @@
+{
+  "id": "joy-of-life-kneeling-brother",
+  "date": "2027-04-11",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "Fan Sizhe",
+    "url": "https://www.youtube.com/watch?v=YuOAepgy688",
+    "start": 232.03,
+    "end": 234.1
+  },
+  "context": "In Joy of Life (2019), Fan Sizhe kneels in the courtyard while his elder sister Fan Ruoruo holds out her hand for the ruler.",
+  "hanzi": "姐，你不是说饶我吗？",
+  "pinyin": "jiě, nǐ bú shì shuō ráo wǒ ma?",
+  "translation": "Sis, didn't you say you'd let me off?",
+  "chunks": [
+    {
+      "meaning": "sister",
+      "accept": [
+        "sister",
+        "sis",
+        "big sis",
+        "older sister",
+        "elder sister",
+        "jie",
+        "jiejie"
+      ]
+    },
+    {
+      "meaning": "didn't you say",
+      "accept": [
+        "not you say",
+        "you not say",
+        "you said",
+        "not you just say",
+        "you did say",
+        "you just said",
+        "you told me",
+        "not you tell",
+        "you not tell",
+        "you promised",
+        "not you promise",
+        "you not promise",
+        "thought you said",
+        "thought you were",
+        "thought you would",
+        "you were going",
+        "were not you going",
+        "were you not going",
+        "you would",
+        "said you"
+      ]
+    },
+    {
+      "meaning": "you would let me off",
+      "accept": [
+        "let me off",
+        "letting me off",
+        "forgive me",
+        "forgiving me",
+        "forgave me",
+        "forgiven me",
+        "forgiven",
+        "forgive",
+        "spare me",
+        "sparing me",
+        "spared me",
+        "pardon me",
+        "pardoning me",
+        "pardoned me",
+        "pardon",
+        "let me go",
+        "letting me go",
+        "let it go",
+        "let it slide",
+        "go easy on me",
+        "have mercy on me",
+        "show me mercy",
+        "show mercy",
+        "excuse me",
+        "off hook",
+        "not punish me",
+        "not to punish me",
+        "let me off hook",
+        "not going to punish",
+        "let this go",
+        "let this slide"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "姐",
+      "pinyin": "jiě",
+      "gloss": "older sister"
+    },
+    {
+      "hanzi": "不是…吗",
+      "pinyin": "bú shì … ma",
+      "gloss": "isn't it that …? (reminding someone)"
+    },
+    {
+      "hanzi": "说",
+      "pinyin": "shuō",
+      "gloss": "to say"
+    },
+    {
+      "hanzi": "饶",
+      "pinyin": "ráo",
+      "gloss": "to spare, to let off, to forgive"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "me"
+    }
+  ],
+  "hardest": 3
+}

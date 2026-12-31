@@ -1,0 +1,95 @@
+{
+  "id": "to-be-hero-x-nice-place",
+  "date": "2027-06-09",
+  "language": "zh-CN",
+  "source": {
+    "title": "To Be Hero X",
+    "titleZh": "凸变英雄X",
+    "kind": "show",
+    "character": "Lin Ling",
+    "url": "https://www.youtube.com/watch?v=b9Cse2SWJ6U",
+    "start": 1326.7,
+    "end": 1328.85
+  },
+  "context": "In To Be Hero X (2025), Lin Ling, living as the hero Nice, looks around Nice's huge home for the first time and comments on the decor.",
+  "hanzi": "这雕像可真够恶趣味的。",
+  "pinyin": "zhè diāoxiàng kě zhēn gòu èqùwèi de.",
+  "translation": "This statue is in really bad taste.",
+  "chunks": [
+    {
+      "meaning": "this statue",
+      "accept": [
+        "statue",
+        "statues",
+        "sculpture",
+        "sculptures",
+        "carving",
+        "figure",
+        "monument"
+      ]
+    },
+    {
+      "meaning": "really bad taste",
+      "accept": [
+        "bad taste",
+        "poor taste",
+        "terrible taste",
+        "awful taste",
+        "horrible taste",
+        "tasteless",
+        "tacky",
+        "tackiest",
+        "gaudy",
+        "kitsch",
+        "kitschy",
+        "cheesy",
+        "weird taste",
+        "strange taste",
+        "twisted taste",
+        "questionable taste",
+        "no taste",
+        "creepy",
+        "vulgar",
+        "distasteful",
+        "ugly",
+        "hideous",
+        "taste is bad",
+        "taste is terrible",
+        "taste is awful",
+        "lacks taste",
+        "corny",
+        "cringe",
+        "cringey",
+        "cringy",
+        "twisted",
+        "sick taste",
+        "crass",
+        "perverse",
+        "perverted"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "雕像",
+      "pinyin": "diāoxiàng",
+      "gloss": "statue"
+    },
+    {
+      "hanzi": "可真",
+      "pinyin": "kě zhēn",
+      "gloss": "really, truly"
+    },
+    {
+      "hanzi": "够…的",
+      "pinyin": "gòu … de",
+      "gloss": "pretty …, quite …"
+    },
+    {
+      "hanzi": "恶趣味",
+      "pinyin": "èqùwèi",
+      "gloss": "bad taste, tacky or twisted taste"
+    }
+  ],
+  "hardest": 3
+}

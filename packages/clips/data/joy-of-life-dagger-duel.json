@@ -1,0 +1,165 @@
+{
+  "id": "joy-of-life-dagger-duel",
+  "date": "2027-03-20",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "Fan Xian",
+    "url": "https://www.youtube.com/watch?v=82HmJE8rKjA",
+    "start": 138,
+    "end": 142.95
+  },
+  "context": "In Joy of Life (2019), Fan Xian has won a dagger fight with Teng Zijing, who wonders why he is still on his feet.",
+  "hanzi": "不瞒你说，我从小被毒大的，普通的毒对我来说不起作用。",
+  "pinyin": "bù mán nǐ shuō, wǒ cóngxiǎo bèi dú dà de, pǔtōng de dú duì wǒ lái shuō bù qǐ zuòyòng.",
+  "translation": "To be honest, I grew up being poisoned. Ordinary poison doesn't work on me.",
+  "chunks": [
+    {
+      "meaning": "since childhood",
+      "accept": [
+        "grew up",
+        "grow up",
+        "growing up",
+        "raised",
+        "brought up",
+        "since i was",
+        "since childhood",
+        "since my childhood",
+        "since young",
+        "from young",
+        "from childhood",
+        "from early age",
+        "as child",
+        "as kid",
+        "when i was",
+        "all my life",
+        "my whole life",
+        "my entire life",
+        "since birth",
+        "from birth",
+        "childhood",
+        "since small",
+        "from small"
+      ]
+    },
+    {
+      "meaning": "I was poisoned",
+      "accept": [
+        "poisoned",
+        "being poisoned",
+        "been poisoned",
+        "was poisoned",
+        "on poison",
+        "with poison",
+        "by poison",
+        "on poisons",
+        "with poisons",
+        "by poisons",
+        "around poison",
+        "around poisons",
+        "eating poison",
+        "taking poison",
+        "fed poison",
+        "given poison",
+        "exposed to poison",
+        "exposed to poisons",
+        "poisoning"
+      ]
+    },
+    {
+      "meaning": "ordinary poison has no effect on me",
+      "accept": [
+        "ordinary poison",
+        "ordinary poisons",
+        "normal poison",
+        "normal poisons",
+        "common poison",
+        "common poisons",
+        "regular poison",
+        "regular poisons",
+        "usual poison",
+        "usual poisons",
+        "average poison",
+        "typical poison",
+        "standard poison",
+        "plain poison",
+        "simple poison",
+        "everyday poison",
+        "basic poison",
+        "ordinary toxins",
+        "run of mill poison"
+      ]
+    },
+    {
+      "meaning": "doesn't work on me",
+      "accept": [
+        "not work",
+        "not working",
+        "no effect",
+        "not affect",
+        "not have effect",
+        "not have any effect",
+        "not effective",
+        "ineffective",
+        "useless",
+        "immune",
+        "not do anything",
+        "not hurt",
+        "not harm",
+        "do nothing",
+        "does nothing",
+        "will not work",
+        "no use",
+        "no good",
+        "cannot hurt",
+        "cannot harm",
+        "cannot touch",
+        "not bother",
+        "nothing to me",
+        "have no impact",
+        "has no impact",
+        "resistant"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "不瞒你说",
+      "pinyin": "bù mán nǐ shuō",
+      "gloss": "to tell you the truth"
+    },
+    {
+      "hanzi": "从小",
+      "pinyin": "cóngxiǎo",
+      "gloss": "since childhood"
+    },
+    {
+      "hanzi": "被",
+      "pinyin": "bèi",
+      "gloss": "(passive) by, to be …-ed"
+    },
+    {
+      "hanzi": "毒",
+      "pinyin": "dú",
+      "gloss": "poison; to poison"
+    },
+    {
+      "hanzi": "普通",
+      "pinyin": "pǔtōng",
+      "gloss": "ordinary"
+    },
+    {
+      "hanzi": "对我来说",
+      "pinyin": "duì wǒ lái shuō",
+      "gloss": "for me"
+    },
+    {
+      "hanzi": "起作用",
+      "pinyin": "qǐ zuòyòng",
+      "gloss": "to take effect, to work"
+    }
+  ],
+  "hardest": 0
+}

@@ -1,0 +1,141 @@
+{
+  "id": "lord-of-mysteries-old-neil",
+  "date": "2027-03-04",
+  "language": "zh-CN",
+  "source": {
+    "title": "Lord of Mysteries",
+    "titleZh": "诡秘之主",
+    "kind": "show",
+    "character": "Old Neil",
+    "url": "https://www.youtube.com/watch?v=G5fLWO98axs",
+    "start": 72.65,
+    "end": 76.1
+  },
+  "context": "In an official chibi short of Lord of Mysteries (2025), Old Neil has been teaching young Klein every trick for claiming expenses, and ends the lesson with a rule to live by.",
+  "hanzi": "小便宜可以占，大的可不能贪啊。",
+  "pinyin": "xiǎo piányi kěyǐ zhàn, dà de kě bùnéng tān a.",
+  "translation": "You can take small advantages, but you mustn't get greedy for big ones.",
+  "chunks": [
+    {
+      "meaning": "small advantages",
+      "accept": [
+        "small",
+        "little",
+        "minor",
+        "petty",
+        "tiny",
+        "smaller"
+      ]
+    },
+    {
+      "meaning": "are fine to take",
+      "accept": [
+        "can take",
+        "can have",
+        "can get",
+        "can grab",
+        "can be taken",
+        "can gain",
+        "can pocket",
+        "can enjoy",
+        "can accept",
+        "can use",
+        "can go for",
+        "can claim",
+        "can profit",
+        "can benefit",
+        "can exploit",
+        "can steal",
+        "can do",
+        "may take",
+        "ok",
+        "okay",
+        "fine",
+        "alright",
+        "all right",
+        "allowed",
+        "acceptable",
+        "permissible",
+        "no problem",
+        "go ahead",
+        "take small",
+        "take little",
+        "take advantage",
+        "take minor"
+      ]
+    },
+    {
+      "meaning": "but do not be greedy for big ones",
+      "accept": [
+        "not be greedy",
+        "cannot be greedy",
+        "never be greedy",
+        "not be too greedy",
+        "cannot be too greedy",
+        "not get greedy",
+        "cannot get greedy",
+        "never get greedy",
+        "not get too greedy",
+        "not greedy",
+        "not covet",
+        "cannot covet",
+        "not take big",
+        "cannot take big",
+        "never take big",
+        "not go after big",
+        "never go after big",
+        "not go for big",
+        "cannot go for big",
+        "not take large",
+        "cannot take large",
+        "not get big",
+        "cannot get big",
+        "not want big",
+        "not big",
+        "not large",
+        "no big",
+        "no greed",
+        "big ones are not",
+        "avoid big"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "小便宜",
+      "pinyin": "xiǎo piányi",
+      "gloss": "small gain, petty advantage"
+    },
+    {
+      "hanzi": "可以",
+      "pinyin": "kěyǐ",
+      "gloss": "can, may"
+    },
+    {
+      "hanzi": "占",
+      "pinyin": "zhàn",
+      "gloss": "to take (an advantage)"
+    },
+    {
+      "hanzi": "大的",
+      "pinyin": "dà de",
+      "gloss": "the big ones"
+    },
+    {
+      "hanzi": "可",
+      "pinyin": "kě",
+      "gloss": "really (adds stress)"
+    },
+    {
+      "hanzi": "不能",
+      "pinyin": "bùnéng",
+      "gloss": "must not, cannot"
+    },
+    {
+      "hanzi": "贪",
+      "pinyin": "tān",
+      "gloss": "to be greedy for"
+    }
+  ],
+  "hardest": 6
+}

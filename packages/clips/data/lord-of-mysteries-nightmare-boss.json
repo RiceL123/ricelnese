@@ -1,0 +1,145 @@
+{
+  "id": "lord-of-mysteries-nightmare-boss",
+  "date": "2027-03-29",
+  "language": "zh-CN",
+  "source": {
+    "title": "Lord of Mysteries",
+    "titleZh": "诡秘之主",
+    "kind": "show",
+    "character": "Klein Moretti",
+    "url": "https://www.youtube.com/watch?v=HAsr8b3VetY",
+    "start": 111,
+    "end": 116.05
+  },
+  "context": "In an official chibi short of Lord of Mysteries (2025), Klein's boss Dunn Smith keeps practising his nightmare powers on him and now pops up everywhere Klein turns, until Klein howls in protest.",
+  "hanzi": "队长，你也不能尽逮着我一个人薅啊！",
+  "pinyin": "duìzhǎng, nǐ yě bùnéng jìn dǎizhe wǒ yí ge rén hāo a!",
+  "translation": "Captain, you can't just keep squeezing me and nobody else!",
+  "chunks": [
+    {
+      "meaning": "captain",
+      "accept": [
+        "captain",
+        "cap",
+        "team leader",
+        "leader",
+        "boss",
+        "chief",
+        "squad leader",
+        "sir"
+      ]
+    },
+    {
+      "meaning": "you cannot",
+      "accept": [
+        "not",
+        "cannot",
+        "stop",
+        "quit",
+        "unfair",
+        "not fair",
+        "why",
+        "enough",
+        "no fair"
+      ]
+    },
+    {
+      "meaning": "only me",
+      "accept": [
+        "only",
+        "just",
+        "always",
+        "alone",
+        "all the time",
+        "keep",
+        "nobody else",
+        "no one else",
+        "one person",
+        "by myself",
+        "single me out",
+        "singling me out",
+        "single out",
+        "every time",
+        "solely",
+        "the only one",
+        "constantly",
+        "not the only",
+        "someone else",
+        "others"
+      ]
+    },
+    {
+      "meaning": "exploit me",
+      "accept": [
+        "exploit",
+        "exploiting",
+        "fleece",
+        "fleecing",
+        "squeeze",
+        "squeezing",
+        "pick on",
+        "picking on",
+        "take advantage",
+        "taking advantage",
+        "use me",
+        "using me",
+        "used me",
+        "milk",
+        "milking",
+        "single me out",
+        "singling me out",
+        "target",
+        "targeting",
+        "rip me off",
+        "ripping me off",
+        "bully",
+        "bullying",
+        "torment",
+        "tormenting",
+        "go after me",
+        "going after me",
+        "drain",
+        "wring",
+        "harass"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "队长",
+      "pinyin": "duìzhǎng",
+      "gloss": "captain, team leader"
+    },
+    {
+      "hanzi": "也",
+      "pinyin": "yě",
+      "gloss": "still, after all (softens a complaint)"
+    },
+    {
+      "hanzi": "不能",
+      "pinyin": "bùnéng",
+      "gloss": "cannot"
+    },
+    {
+      "hanzi": "尽",
+      "pinyin": "jìn",
+      "gloss": "only, always"
+    },
+    {
+      "hanzi": "逮着",
+      "pinyin": "dǎizhe",
+      "gloss": "holding on to, picking on"
+    },
+    {
+      "hanzi": "我一个人",
+      "pinyin": "wǒ yí ge rén",
+      "gloss": "me alone"
+    },
+    {
+      "hanzi": "薅",
+      "pinyin": "hāo",
+      "gloss": "to pluck, to fleece, to exploit"
+    }
+  ],
+  "hardest": 6
+}

@@ -1,0 +1,121 @@
+{
+  "id": "lord-of-mysteries-tightrope",
+  "date": "2027-03-12",
+  "language": "zh-CN",
+  "source": {
+    "title": "Lord of Mysteries",
+    "titleZh": "诡秘之主",
+    "kind": "show",
+    "character": "Klein Moretti",
+    "url": "https://www.youtube.com/watch?v=EMERiTYlOx0",
+    "start": 73.35,
+    "end": 78.2
+  },
+  "context": "In an official chibi short of Lord of Mysteries (2025), Klein Moretti stares up at something high above the street with his colleague Leonard and wonders aloud about his own new powers.",
+  "hanzi": "你说，小丑的平衡能力和猫比，哪个更强？",
+  "pinyin": "nǐ shuō, xiǎochǒu de pínghéng nénglì hé māo bǐ, nǎge gèng qiáng?",
+  "translation": "Tell me, whose sense of balance is better, a clown's or a cat's?",
+  "chunks": [
+    {
+      "meaning": "a clown",
+      "accept": [
+        "clown",
+        "clowns",
+        "joker",
+        "jester",
+        "harlequin"
+      ]
+    },
+    {
+      "meaning": "balancing ability",
+      "accept": [
+        "balance",
+        "balancing",
+        "balanced",
+        "equilibrium",
+        "balances",
+        "acrobatics"
+      ]
+    },
+    {
+      "meaning": "compared with a cat",
+      "accept": [
+        "cat",
+        "cats",
+        "kitty",
+        "kitten",
+        "feline"
+      ]
+    },
+    {
+      "meaning": "which is better",
+      "accept": [
+        "better",
+        "stronger",
+        "which",
+        "who",
+        "whose",
+        "superior",
+        "more powerful",
+        "best",
+        "strongest",
+        "greater",
+        "beat",
+        "beats",
+        "as good as",
+        "win",
+        "wins",
+        "higher",
+        "worse"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "你说",
+      "pinyin": "nǐ shuō",
+      "gloss": "tell me, what do you think"
+    },
+    {
+      "hanzi": "小丑",
+      "pinyin": "xiǎochǒu",
+      "gloss": "clown"
+    },
+    {
+      "hanzi": "平衡",
+      "pinyin": "pínghéng",
+      "gloss": "balance"
+    },
+    {
+      "hanzi": "能力",
+      "pinyin": "nénglì",
+      "gloss": "ability"
+    },
+    {
+      "hanzi": "和…比",
+      "pinyin": "hé … bǐ",
+      "gloss": "compared with …"
+    },
+    {
+      "hanzi": "猫",
+      "pinyin": "māo",
+      "gloss": "cat"
+    },
+    {
+      "hanzi": "哪个",
+      "pinyin": "nǎge",
+      "gloss": "which one"
+    },
+    {
+      "hanzi": "更",
+      "pinyin": "gèng",
+      "gloss": "more, even more"
+    },
+    {
+      "hanzi": "强",
+      "pinyin": "qiáng",
+      "gloss": "strong"
+    }
+  ],
+  "hardest": 2
+}

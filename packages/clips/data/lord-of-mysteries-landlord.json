@@ -1,0 +1,121 @@
+{
+  "id": "lord-of-mysteries-landlord",
+  "date": "2027-06-07",
+  "language": "zh-CN",
+  "source": {
+    "title": "Lord of Mysteries",
+    "titleZh": "诡秘之主",
+    "kind": "show",
+    "character": "Benson Moretti",
+    "url": "https://www.youtube.com/watch?v=vB4a4MUNZhE",
+    "start": 95,
+    "end": 98.8
+  },
+  "context": "In an official chibi short of Lord of Mysteries (2025), Benson Moretti has just sweet-talked the stingy landlord into ending the lease early, and tells his amazed brother and sister why it was so easy.",
+  "hanzi": "毕竟房东先生的智商还不如卷毛狒狒。",
+  "pinyin": "bìjìng fángdōng xiānsheng de zhìshāng hái bùrú juǎnmáo fèifèi.",
+  "translation": "After all, our landlord's IQ is lower than a curly-haired baboon's.",
+  "chunks": [
+    {
+      "meaning": "the landlord",
+      "accept": [
+        "landlord",
+        "landlords",
+        "land lord",
+        "house owner",
+        "home owner",
+        "homeowner",
+        "property owner",
+        "owner",
+        "mr landlord"
+      ]
+    },
+    {
+      "meaning": "is less intelligent than",
+      "accept": [
+        "iq",
+        "intelligence",
+        "intellect",
+        "smart",
+        "smarter",
+        "dumber",
+        "dumb",
+        "stupider",
+        "stupid",
+        "more stupid",
+        "less intelligent",
+        "not as intelligent",
+        "not intelligent",
+        "intelligent",
+        "brain",
+        "brains",
+        "brainpower",
+        "wits",
+        "clever",
+        "cleverer",
+        "brighter",
+        "bright",
+        "mental capacity"
+      ]
+    },
+    {
+      "meaning": "not even as good as a baboon",
+      "accept": [
+        "baboon",
+        "baboons",
+        "monkey",
+        "monkeys",
+        "ape",
+        "apes",
+        "chimp",
+        "chimpanzee",
+        "gorilla",
+        "mandrill",
+        "primate"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "毕竟",
+      "pinyin": "bìjìng",
+      "gloss": "after all"
+    },
+    {
+      "hanzi": "房东",
+      "pinyin": "fángdōng",
+      "gloss": "landlord"
+    },
+    {
+      "hanzi": "先生",
+      "pinyin": "xiānsheng",
+      "gloss": "Mr., sir"
+    },
+    {
+      "hanzi": "智商",
+      "pinyin": "zhìshāng",
+      "gloss": "IQ, intelligence"
+    },
+    {
+      "hanzi": "还",
+      "pinyin": "hái",
+      "gloss": "even, still"
+    },
+    {
+      "hanzi": "不如",
+      "pinyin": "bùrú",
+      "gloss": "not as good as, worse than"
+    },
+    {
+      "hanzi": "卷毛",
+      "pinyin": "juǎnmáo",
+      "gloss": "curly-haired"
+    },
+    {
+      "hanzi": "狒狒",
+      "pinyin": "fèifèi",
+      "gloss": "baboon"
+    }
+  ],
+  "hardest": 7
+}

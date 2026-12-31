@@ -1,0 +1,122 @@
+{
+  "id": "joy-of-life-blunt-question",
+  "date": "2027-03-10",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "Fan Xian",
+    "url": "https://www.youtube.com/watch?v=7bi7OZkFVFQ",
+    "start": 371.68,
+    "end": 373.66
+  },
+  "context": "In Joy of Life (2019), young Fan Xian has had enough of Wu Zhu's short, unhelpful answers and asks him about the past.",
+  "hanzi": "我娘是不是被你气死的？",
+  "pinyin": "wǒ niáng shì bú shì bèi nǐ qìsǐ de?",
+  "translation": "Did my mom die from being so mad at you?",
+  "chunks": [
+    {
+      "meaning": "my mother",
+      "accept": [
+        "my mom",
+        "my mum",
+        "my mother",
+        "my ma",
+        "my mama",
+        "my mommy",
+        "my mummy",
+        "mom",
+        "mum",
+        "mother"
+      ]
+    },
+    {
+      "meaning": "died",
+      "accept": [
+        "die",
+        "died",
+        "dead",
+        "death",
+        "dying",
+        "killed",
+        "kill",
+        "to death",
+        "killing",
+        "passed away",
+        "into her grave",
+        "to her grave",
+        "into grave",
+        "finished her off"
+      ]
+    },
+    {
+      "meaning": "of anger at you",
+      "accept": [
+        "anger",
+        "angry",
+        "angered",
+        "mad",
+        "rage",
+        "enraged",
+        "fury",
+        "furious",
+        "annoyed",
+        "annoying",
+        "annoy",
+        "pissed",
+        "piss",
+        "infuriated",
+        "infuriating",
+        "infuriate",
+        "irritated",
+        "irritating",
+        "irritate",
+        "exasperated",
+        "exasperation",
+        "frustration",
+        "frustrated",
+        "frustrating",
+        "aggravated",
+        "aggravating",
+        "upset",
+        "driving her crazy",
+        "drove her crazy",
+        "drive her crazy"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I, my"
+    },
+    {
+      "hanzi": "娘",
+      "pinyin": "niáng",
+      "gloss": "mom (old-fashioned)"
+    },
+    {
+      "hanzi": "是不是",
+      "pinyin": "shì bú shì",
+      "gloss": "is it or not"
+    },
+    {
+      "hanzi": "被",
+      "pinyin": "bèi",
+      "gloss": "(passive) by"
+    },
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    },
+    {
+      "hanzi": "气死",
+      "pinyin": "qìsǐ",
+      "gloss": "to anger to death"
+    }
+  ],
+  "hardest": 5
+}

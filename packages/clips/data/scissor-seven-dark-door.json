@@ -1,0 +1,125 @@
+{
+  "id": "scissor-seven-dark-door",
+  "date": "2027-03-16",
+  "language": "zh-CN",
+  "source": {
+    "title": "Scissor Seven",
+    "titleZh": "刺客伍六七",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=5_ozrdp5OXk",
+    "start": 37.9,
+    "end": 41.15
+  },
+  "context": "In the official teaser for the film Scissor Seven: The Movie, a voice speaks calmly while a man in white holds a guard's face up to a door scanner.",
+  "hanzi": "有些事总是需要有人去做的。",
+  "pinyin": "yǒuxiē shì zǒngshì xūyào yǒu rén qù zuò de.",
+  "translation": "Some things always need someone to do them.",
+  "chunks": [
+    {
+      "meaning": "some things",
+      "accept": [
+        "some things",
+        "something",
+        "somethings",
+        "certain things",
+        "some matters",
+        "certain matters",
+        "some jobs",
+        "certain jobs",
+        "some tasks",
+        "certain tasks",
+        "some work",
+        "certain work",
+        "some stuff",
+        "some missions",
+        "there are things",
+        "there are always things",
+        "there are jobs",
+        "things that",
+        "there will always be things",
+        "some affairs",
+        "someone has to do",
+        "somebody has to do",
+        "someone has got to do",
+        "somebody has got to do",
+        "someone must do"
+      ]
+    },
+    {
+      "meaning": "always need / have to",
+      "accept": [
+        "need",
+        "needs",
+        "needed",
+        "require",
+        "requires",
+        "have to",
+        "has to",
+        "must",
+        "got to",
+        "gotta",
+        "should",
+        "necessary",
+        "call for",
+        "calls for"
+      ]
+    },
+    {
+      "meaning": "someone to do them",
+      "accept": [
+        "someone",
+        "somebody",
+        "some one",
+        "people",
+        "person",
+        "anyone",
+        "one has to",
+        "be done",
+        "get done",
+        "getting done",
+        "be handled",
+        "be taken care of",
+        "be completed",
+        "done by"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "有些",
+      "pinyin": "yǒuxiē",
+      "gloss": "some"
+    },
+    {
+      "hanzi": "事",
+      "pinyin": "shì",
+      "gloss": "thing, matter"
+    },
+    {
+      "hanzi": "总是",
+      "pinyin": "zǒngshì",
+      "gloss": "always"
+    },
+    {
+      "hanzi": "需要",
+      "pinyin": "xūyào",
+      "gloss": "to need"
+    },
+    {
+      "hanzi": "有人",
+      "pinyin": "yǒu rén",
+      "gloss": "someone"
+    },
+    {
+      "hanzi": "去",
+      "pinyin": "qù",
+      "gloss": "to go (and do)"
+    },
+    {
+      "hanzi": "做",
+      "pinyin": "zuò",
+      "gloss": "to do"
+    }
+  ],
+  "hardest": 3
+}

@@ -1,0 +1,111 @@
+{
+  "id": "false-memory-long-lecture",
+  "date": "2027-03-11",
+  "language": "zh-CN",
+  "source": {
+    "title": "False Memory",
+    "titleZh": "记忆管理局",
+    "kind": "show",
+    "character": "Fang Tang",
+    "url": "https://www.youtube.com/watch?v=006F7EQDBAU",
+    "start": 250.1,
+    "end": 252.65
+  },
+  "context": "In the original False Memory short film (2020), Fang Tang is explaining the job at length while the new intern blows bubble gum.",
+  "hanzi": "这到底有没有在听啊？",
+  "pinyin": "zhè dàodǐ yǒu méiyǒu zài tīng a?",
+  "translation": "Is she even listening?",
+  "chunks": [
+    {
+      "meaning": "listening",
+      "accept": [
+        "listening",
+        "listen",
+        "listened",
+        "paying attention",
+        "pay attention",
+        "hearing",
+        "hear",
+        "heard"
+      ]
+    },
+    {
+      "meaning": "is it so or not",
+      "accept": [
+        "is she",
+        "is he",
+        "is it",
+        "is this",
+        "is that",
+        "is anyone",
+        "is anybody",
+        "is bai zhong",
+        "is kid",
+        "is girl",
+        "is intern",
+        "are you",
+        "are they",
+        "are not you",
+        "is not she",
+        "is not he",
+        "was she",
+        "was he",
+        "were you",
+        "has she",
+        "has he",
+        "has this",
+        "has that",
+        "has anyone",
+        "has anybody",
+        "have you",
+        "have they",
+        "did you",
+        "did she",
+        "did he",
+        "did anyone",
+        "does she",
+        "does he",
+        "does anyone",
+        "do you",
+        "am i being",
+        "you listening",
+        "you even",
+        "she even",
+        "he even",
+        "even listening",
+        "or not",
+        "whether",
+        "if",
+        "wonder"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "这",
+      "pinyin": "zhè",
+      "gloss": "this (one)"
+    },
+    {
+      "hanzi": "到底",
+      "pinyin": "dàodǐ",
+      "gloss": "after all, on earth"
+    },
+    {
+      "hanzi": "有没有",
+      "pinyin": "yǒu méiyǒu",
+      "gloss": "… or not?"
+    },
+    {
+      "hanzi": "在",
+      "pinyin": "zài",
+      "gloss": "(in the middle of doing)"
+    },
+    {
+      "hanzi": "听",
+      "pinyin": "tīng",
+      "gloss": "to listen"
+    }
+  ],
+  "hardest": 1
+}

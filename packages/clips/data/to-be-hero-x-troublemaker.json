@@ -1,0 +1,139 @@
+{
+  "id": "to-be-hero-x-troublemaker",
+  "date": "2027-01-30",
+  "language": "zh-CN",
+  "source": {
+    "title": "To Be Hero X",
+    "titleZh": "凸变英雄X",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=2e-WQ4I_Bbs",
+    "start": 160.18,
+    "end": 163.79
+  },
+  "context": "In To Be Hero X (2025), Little Johnny is asking his mother, at her memorial under a tree, what he was like when he was small, when his father walks up and answers.",
+  "hanzi": "那你可比大强捣蛋得多，没少惹你妈生气。",
+  "pinyin": "nà nǐ kě bǐ Dàqiáng dǎodàn de duō, méi shǎo rě nǐ mā shēngqì.",
+  "translation": "Well, you were much naughtier than Big Johnny. You made your mum angry plenty of times.",
+  "chunks": [
+    {
+      "meaning": "you were much naughtier than Big Johnny",
+      "accept": [
+        "naughtier",
+        "naughty",
+        "more mischievous",
+        "mischievous",
+        "mischief",
+        "more trouble",
+        "troublemaker",
+        "more troublesome",
+        "troublesome",
+        "worse than",
+        "much worse",
+        "far worse",
+        "way worse",
+        "more destructive",
+        "destructive",
+        "worse behaved",
+        "rowdier",
+        "more disobedient",
+        "bigger handful",
+        "more of handful",
+        "trouble than",
+        "trouble maker",
+        "more misbehaved",
+        "misbehaved",
+        "wilder",
+        "more unruly",
+        "cheekier",
+        "more annoying"
+      ]
+    },
+    {
+      "meaning": "you made your mum angry",
+      "accept": [
+        "angry",
+        "mad",
+        "anger",
+        "angered",
+        "upset",
+        "furious",
+        "cross",
+        "annoyed",
+        "pissed",
+        "temper",
+        "infuriated",
+        "rage",
+        "on her nerves",
+        "upsetting",
+        "annoying your",
+        "pissing",
+        "angering"
+      ]
+    },
+    {
+      "meaning": "a lot",
+      "accept": [
+        "often",
+        "plenty",
+        "lot",
+        "lots",
+        "many",
+        "much",
+        "quite few",
+        "all time",
+        "always",
+        "not few",
+        "constantly",
+        "no shortage",
+        "no small",
+        "used to",
+        "so many times",
+        "frequently",
+        "not rarely",
+        "not seldom",
+        "quite bit",
+        "regularly",
+        "countless",
+        "more than once"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "比…得多",
+      "pinyin": "bǐ … de duō",
+      "gloss": "much more … than"
+    },
+    {
+      "hanzi": "可",
+      "pinyin": "kě",
+      "gloss": "really (adds emphasis)"
+    },
+    {
+      "hanzi": "大强",
+      "pinyin": "Dàqiáng",
+      "gloss": "Big Johnny (name)"
+    },
+    {
+      "hanzi": "捣蛋",
+      "pinyin": "dǎodàn",
+      "gloss": "to make trouble, to be naughty"
+    },
+    {
+      "hanzi": "没少",
+      "pinyin": "méi shǎo",
+      "gloss": "quite often (literally: not a little)"
+    },
+    {
+      "hanzi": "惹…生气",
+      "pinyin": "rě … shēngqì",
+      "gloss": "to make … angry"
+    },
+    {
+      "hanzi": "妈",
+      "pinyin": "mā",
+      "gloss": "mum"
+    }
+  ],
+  "hardest": 4
+}

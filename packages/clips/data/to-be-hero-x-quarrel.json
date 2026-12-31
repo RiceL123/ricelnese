@@ -1,0 +1,129 @@
+{
+  "id": "to-be-hero-x-quarrel",
+  "date": "2027-03-02",
+  "language": "zh-CN",
+  "source": {
+    "title": "To Be Hero X",
+    "titleZh": "凸变英雄X",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=ZXh-o7SuyOY",
+    "start": 153.5,
+    "end": 155.9
+  },
+  "context": "In To Be Hero X (2025), Little Johnny and a pink-haired girl are bickering in a camp tent, with a white-haired older man stuck between them.",
+  "hanzi": "你们俩孩子也该消停会儿了。",
+  "pinyin": "nǐmen liǎ háizi yě gāi xiāotíng huìr le.",
+  "translation": "You two kids should settle down for a bit.",
+  "chunks": [
+    {
+      "meaning": "you two kids",
+      "accept": [
+        "you two",
+        "two kids",
+        "two children",
+        "both",
+        "two of you",
+        "you kids",
+        "you children",
+        "you guys",
+        "you pair",
+        "two youngsters",
+        "you youngsters",
+        "two brats",
+        "you brats"
+      ]
+    },
+    {
+      "meaning": "should",
+      "accept": [
+        "should",
+        "ought to",
+        "time to",
+        "time you",
+        "time for",
+        "time that",
+        "need to",
+        "must",
+        "have to",
+        "had better",
+        "better",
+        "got to",
+        "please",
+        "can you",
+        "could you",
+        "enough",
+        "gotta"
+      ]
+    },
+    {
+      "meaning": "settle down for a while",
+      "accept": [
+        "settle",
+        "settle down",
+        "calm down",
+        "calm",
+        "calmed",
+        "quiet",
+        "quiet down",
+        "quieten",
+        "simmer down",
+        "cool it",
+        "cool down",
+        "stop",
+        "knock it off",
+        "cut it out",
+        "give it a rest",
+        "rest",
+        "take a break",
+        "have a break",
+        "take break",
+        "be still",
+        "pipe down",
+        "chill",
+        "enough",
+        "relax",
+        "stop fighting",
+        "stop arguing",
+        "behave",
+        "peace",
+        "pause",
+        "take it easy",
+        "give it break",
+        "take breather"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "你们",
+      "pinyin": "nǐmen",
+      "gloss": "you (plural)"
+    },
+    {
+      "hanzi": "俩",
+      "pinyin": "liǎ",
+      "gloss": "two (people)"
+    },
+    {
+      "hanzi": "孩子",
+      "pinyin": "háizi",
+      "gloss": "child, kid"
+    },
+    {
+      "hanzi": "也该…了",
+      "pinyin": "yě gāi … le",
+      "gloss": "it's about time (to) …"
+    },
+    {
+      "hanzi": "消停",
+      "pinyin": "xiāotíng",
+      "gloss": "to settle down, to stop fussing"
+    },
+    {
+      "hanzi": "会儿",
+      "pinyin": "huìr",
+      "gloss": "a while"
+    }
+  ],
+  "hardest": 4
+}

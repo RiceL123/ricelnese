@@ -1,0 +1,109 @@
+{
+  "id": "false-memory-flying-washer",
+  "date": "2027-06-04",
+  "language": "zh-CN",
+  "source": {
+    "title": "False Memory",
+    "titleZh": "记忆管理局",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=8f8iXCwaRXo",
+    "start": 194.08,
+    "end": 198.9
+  },
+  "context": "In False Memory (2026), Bai Zhong is scolded after she sends a giant washing machine flying, while Guan Chao watches in a daze.",
+  "hanzi": "另外，现在也不是偷袭我的时候吧。这不没成功吗？",
+  "pinyin": "lìngwài, xiànzài yě bú shì tōuxí wǒ de shíhou ba. zhè bù méi chénggōng ma?",
+  "translation": "Besides, now's not the time to ambush me, is it? Well, it didn't work, did it?",
+  "chunks": [
+    {
+      "meaning": "now is not the time",
+      "accept": [
+        "not time",
+        "not right time",
+        "not best time",
+        "not good time",
+        "not really time",
+        "not exactly time",
+        "not moment",
+        "not right moment",
+        "bad time",
+        "wrong time",
+        "really time",
+        "right time",
+        "is now time",
+        "is this time",
+        "not when",
+        "good time",
+        "hardly time",
+        "best time",
+        "not proper time"
+      ]
+    },
+    {
+      "meaning": "to ambush me",
+      "accept": [
+        "ambush",
+        "ambushing",
+        "sneak attack",
+        "surprise attack",
+        "attack",
+        "attacking",
+        "sneak up",
+        "jump me",
+        "assault",
+        "blindside",
+        "sneak"
+      ]
+    },
+    {
+      "meaning": "it didn't succeed",
+      "accept": [
+        "not succeed",
+        "not work",
+        "not successful",
+        "failed",
+        "fail",
+        "unsuccessful",
+        "not make it",
+        "not succeeded",
+        "not worked",
+        "not land",
+        "not get you",
+        "not hit you",
+        "no success",
+        "not pull it off",
+        "without success",
+        "not success",
+        "not manage"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "另外",
+      "pinyin": "lìngwài",
+      "gloss": "besides"
+    },
+    {
+      "hanzi": "现在",
+      "pinyin": "xiànzài",
+      "gloss": "now"
+    },
+    {
+      "hanzi": "不是…的时候",
+      "pinyin": "bú shì … de shíhou",
+      "gloss": "not the time to …"
+    },
+    {
+      "hanzi": "偷袭",
+      "pinyin": "tōuxí",
+      "gloss": "to make a sneak attack on"
+    },
+    {
+      "hanzi": "成功",
+      "pinyin": "chénggōng",
+      "gloss": "to succeed"
+    }
+  ],
+  "hardest": 3
+}

@@ -1,0 +1,121 @@
+{
+  "id": "scissor-seven-tree-fire",
+  "date": "2027-01-12",
+  "language": "zh-CN",
+  "source": {
+    "title": "Scissor Seven",
+    "titleZh": "刺客伍六七",
+    "kind": "show",
+    "character": "Seven",
+    "url": "https://www.youtube.com/watch?v=ylrfVUcWqII",
+    "start": 17.8,
+    "end": 21.75
+  },
+  "context": "In a scene of Scissor Seven (first shown in 2018), Seven sits by a night fire with the assassin who wounded him and tries to make small talk.",
+  "hanzi": "你为什么会叫十三这么奇怪的名字啊？",
+  "pinyin": "nǐ wèishénme huì jiào shísān zhème qíguài de míngzi a?",
+  "translation": "Why do you have such a strange name as Thirteen?",
+  "chunks": [
+    {
+      "meaning": "why",
+      "accept": [
+        "why",
+        "how come",
+        "what is with",
+        "how did you get",
+        "how did you end up",
+        "what made",
+        "for what reason",
+        "what is the reason",
+        "how is it"
+      ]
+    },
+    {
+      "meaning": "Thirteen",
+      "accept": [
+        "thirteen",
+        "13",
+        "shisan",
+        "shi san"
+      ]
+    },
+    {
+      "meaning": "such a strange name",
+      "accept": [
+        "strange name",
+        "weird name",
+        "odd name",
+        "peculiar name",
+        "funny name",
+        "bizarre name",
+        "unusual name",
+        "strange a name",
+        "weird a name",
+        "odd a name",
+        "name so strange",
+        "name so weird",
+        "name so odd",
+        "name is so strange",
+        "name is so weird",
+        "name is so odd",
+        "name is strange",
+        "name is weird",
+        "name is odd",
+        "name that is so strange",
+        "name that is so weird",
+        "name that strange",
+        "name that weird",
+        "strange sounding name",
+        "name like that is strange",
+        "it is strange",
+        "it is weird",
+        "it is odd",
+        "so strange",
+        "so weird",
+        "so odd",
+        "that is strange",
+        "that is weird",
+        "such a weird",
+        "such a strange"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    },
+    {
+      "hanzi": "为什么",
+      "pinyin": "wèishénme",
+      "gloss": "why"
+    },
+    {
+      "hanzi": "叫",
+      "pinyin": "jiào",
+      "gloss": "to be called"
+    },
+    {
+      "hanzi": "十三",
+      "pinyin": "shísān",
+      "gloss": "thirteen (here a name)"
+    },
+    {
+      "hanzi": "这么",
+      "pinyin": "zhème",
+      "gloss": "so, this"
+    },
+    {
+      "hanzi": "奇怪",
+      "pinyin": "qíguài",
+      "gloss": "strange"
+    },
+    {
+      "hanzi": "名字",
+      "pinyin": "míngzi",
+      "gloss": "name"
+    }
+  ],
+  "hardest": 5
+}

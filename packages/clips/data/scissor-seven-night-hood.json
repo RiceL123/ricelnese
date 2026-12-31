@@ -1,0 +1,114 @@
+{
+  "id": "scissor-seven-night-hood",
+  "date": "2027-03-24",
+  "language": "zh-CN",
+  "source": {
+    "title": "Scissor Seven",
+    "titleZh": "刺客伍六七",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=8cQDMaYnjQk",
+    "start": 50.2,
+    "end": 55.25
+  },
+  "context": "In a trailer for Scissor Seven season 5 (2024), a dark-haired young man in a purple cloak lets his hood fall back under the night clouds as a voice speaks.",
+  "hanzi": "你记不记得，两年前我们也在这里相遇。",
+  "pinyin": "nǐ jì bu jìdé, liǎng nián qián wǒmen yě zài zhèlǐ xiāngyù.",
+  "translation": "Do you remember? Two years ago we met here too.",
+  "chunks": [
+    {
+      "meaning": "do you remember",
+      "accept": [
+        "remember",
+        "recall",
+        "forgotten",
+        "forget",
+        "recollect",
+        "ring a bell"
+      ]
+    },
+    {
+      "meaning": "two years ago",
+      "accept": [
+        "two years ago",
+        "2 years ago",
+        "two years back",
+        "2 years back",
+        "two years earlier",
+        "two years before",
+        "couple of years ago",
+        "couple years ago",
+        "two years prior"
+      ]
+    },
+    {
+      "meaning": "we met here",
+      "accept": [
+        "met here",
+        "meet here",
+        "met each other here",
+        "encountered each other here",
+        "met in this place",
+        "met at this place",
+        "met in this very place",
+        "met at this very place",
+        "met right here",
+        "met in this spot",
+        "met on this spot",
+        "met at this spot",
+        "met in this same place",
+        "met in same place",
+        "met at same place",
+        "also met here",
+        "ran into each other here",
+        "crossed paths here",
+        "bumped into each other here",
+        "encounter here",
+        "here that we met",
+        "here we met",
+        "where we met",
+        "place we met",
+        "met each other in this place",
+        "met each other right here",
+        "meeting here"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    },
+    {
+      "hanzi": "记不记得",
+      "pinyin": "jì bu jìdé",
+      "gloss": "do you remember"
+    },
+    {
+      "hanzi": "两年前",
+      "pinyin": "liǎng nián qián",
+      "gloss": "two years ago"
+    },
+    {
+      "hanzi": "我们",
+      "pinyin": "wǒmen",
+      "gloss": "we"
+    },
+    {
+      "hanzi": "也",
+      "pinyin": "yě",
+      "gloss": "also"
+    },
+    {
+      "hanzi": "在这里",
+      "pinyin": "zài zhèlǐ",
+      "gloss": "here"
+    },
+    {
+      "hanzi": "相遇",
+      "pinyin": "xiāngyù",
+      "gloss": "to meet (by chance or fate)"
+    }
+  ],
+  "hardest": 6
+}

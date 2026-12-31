@@ -1,0 +1,145 @@
+{
+  "id": "go-ahead-studio-panic",
+  "date": "2027-01-21",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=FaaA9IRMZy0",
+    "start": 1606.2,
+    "end": 1608.36
+  },
+  "context": "In Go Ahead (2020), a man at the studio grumbles about Li Jianjian, who has just been accused of plagiarism.",
+  "hanzi": "真是皇上不急急死太监。",
+  "pinyin": "zhēnshi huángshang bù jí jí sǐ tàijiàn.",
+  "translation": "The emperor isn't worried, but the eunuch is worried to death.",
+  "chunks": [
+    {
+      "meaning": "the emperor isn't worried",
+      "accept": [
+        "emperor is not",
+        "emperor not",
+        "emperor does not",
+        "emperor himself is not",
+        "emperor is calm",
+        "emperor calm",
+        "emperor stays calm",
+        "emperor is relaxed",
+        "emperor is fine",
+        "emperor is in no",
+        "emperor has no",
+        "emperors are not",
+        "king is not",
+        "king not",
+        "king does not",
+        "king is calm",
+        "king is in no",
+        "ruler is not",
+        "majesty is not",
+        "person concerned is not",
+        "person involved is not",
+        "one concerned is not",
+        "one involved is not",
+        "one who should be worried is not",
+        "one who should be is not",
+        "more worried than",
+        "more anxious than",
+        "more stressed than",
+        "more worried about it than",
+        "more stressed about it than"
+      ]
+    },
+    {
+      "meaning": "the eunuch is worried to death",
+      "accept": [
+        "eunuch",
+        "eunuchs",
+        "servant",
+        "servants",
+        "bystander",
+        "bystanders",
+        "onlooker",
+        "onlookers",
+        "everyone else",
+        "others",
+        "outsiders",
+        "outsider",
+        "people around",
+        "more worried than",
+        "more anxious than",
+        "more stressed than",
+        "more concerned than",
+        "more worried about it than",
+        "more stressed about it than"
+      ]
+    },
+    {
+      "meaning": "worry",
+      "accept": [
+        "worry",
+        "worried",
+        "worries",
+        "worrying",
+        "anxious",
+        "anxiety",
+        "anxiously",
+        "hurry",
+        "hurried",
+        "rush",
+        "rushed",
+        "rushing",
+        "urgent",
+        "panic",
+        "panics",
+        "panicking",
+        "panicked",
+        "nervous",
+        "stressed",
+        "stressing",
+        "stress",
+        "impatient",
+        "frantic",
+        "concerned",
+        "fretting",
+        "frets",
+        "fret",
+        "freaking out",
+        "freaks out",
+        "in hurry",
+        "calm",
+        "upset",
+        "agitated",
+        "sweating"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "真是",
+      "pinyin": "zhēnshi",
+      "gloss": "really, truly"
+    },
+    {
+      "hanzi": "皇上",
+      "pinyin": "huángshang",
+      "gloss": "the emperor"
+    },
+    {
+      "hanzi": "不急",
+      "pinyin": "bù jí",
+      "gloss": "not worried, not in a hurry"
+    },
+    {
+      "hanzi": "急死",
+      "pinyin": "jí sǐ",
+      "gloss": "to be worried to death"
+    },
+    {
+      "hanzi": "太监",
+      "pinyin": "tàijiàn",
+      "gloss": "eunuch (palace servant)"
+    }
+  ],
+  "hardest": 4
+}

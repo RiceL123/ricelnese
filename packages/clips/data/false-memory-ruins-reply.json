@@ -1,0 +1,105 @@
+{
+  "id": "false-memory-ruins-reply",
+  "date": "2027-04-23",
+  "language": "zh-CN",
+  "source": {
+    "title": "False Memory",
+    "titleZh": "记忆管理局",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=giJbgrpmdLM",
+    "start": 154.95,
+    "end": 158
+  },
+  "context": "In False Memory (2026), someone in a ruined city answers Guan Chao, who has just been talking himself down.",
+  "hanzi": "你这么说，是因为你仍然有想做的事，不是吗？",
+  "pinyin": "nǐ zhème shuō, shì yīnwèi nǐ réngrán yǒu xiǎng zuò de shì, bú shì ma?",
+  "translation": "You say that because there's still something you want to do, isn't there?",
+  "chunks": [
+    {
+      "meaning": "you say that because",
+      "accept": [
+        "say",
+        "said",
+        "saying",
+        "talk",
+        "talking",
+        "because",
+        "cause",
+        "cos",
+        "coz",
+        "since",
+        "reason"
+      ]
+    },
+    {
+      "meaning": "you still",
+      "accept": [
+        "still",
+        "yet",
+        "remaining",
+        "left",
+        "even now"
+      ]
+    },
+    {
+      "meaning": "have something you want to do",
+      "accept": [
+        "want to do",
+        "wanna do",
+        "want to accomplish",
+        "want to achieve",
+        "wish to do",
+        "would like to do",
+        "want to get done",
+        "wanted to do",
+        "want done",
+        "to do",
+        "things you want",
+        "something you want"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "这么",
+      "pinyin": "zhème",
+      "gloss": "like this, so"
+    },
+    {
+      "hanzi": "说",
+      "pinyin": "shuō",
+      "gloss": "to say"
+    },
+    {
+      "hanzi": "因为",
+      "pinyin": "yīnwèi",
+      "gloss": "because"
+    },
+    {
+      "hanzi": "仍然",
+      "pinyin": "réngrán",
+      "gloss": "still"
+    },
+    {
+      "hanzi": "想",
+      "pinyin": "xiǎng",
+      "gloss": "to want to"
+    },
+    {
+      "hanzi": "做",
+      "pinyin": "zuò",
+      "gloss": "to do"
+    },
+    {
+      "hanzi": "事",
+      "pinyin": "shì",
+      "gloss": "thing, matter"
+    },
+    {
+      "hanzi": "不是吗",
+      "pinyin": "bú shì ma",
+      "gloss": "isn't it so?"
+    }
+  ],
+  "hardest": 3
+}

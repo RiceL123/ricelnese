@@ -1,0 +1,105 @@
+{
+  "id": "to-be-hero-x-new-home",
+  "date": "2027-05-29",
+  "language": "zh-CN",
+  "source": {
+    "title": "To Be Hero X",
+    "titleZh": "凸变英雄X",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=2e-WQ4I_Bbs",
+    "start": 38.45,
+    "end": 40.85
+  },
+  "context": "In To Be Hero X (2025), young Little Johnny stands in front of the car with his arms full, just after he and his father arrive at their new home.",
+  "hanzi": "别愣着了，快来帮忙。",
+  "pinyin": "bié lèng zhe le, kuài lái bāngmáng.",
+  "translation": "Don't just stand there, come and help.",
+  "chunks": [
+    {
+      "meaning": "don't just stand there",
+      "accept": [
+        "not just stand",
+        "not stand",
+        "not stand there",
+        "not standing",
+        "not just stare",
+        "not stare",
+        "not staring",
+        "stop standing",
+        "stop staring",
+        "quit standing",
+        "quit staring",
+        "not space out",
+        "not zone out",
+        "stop spacing out",
+        "stop zoning out",
+        "snap out of it",
+        "stop daydreaming",
+        "not daydream",
+        "not be in daze",
+        "not freeze",
+        "not dawdle",
+        "stop dawdling",
+        "not idle",
+        "not be idle",
+        "not just sit",
+        "not sit there",
+        "stop gawking",
+        "not gawk",
+        "not be dazed",
+        "stop being dazed",
+        "stop gaping",
+        "not gape",
+        "not hesitate",
+        "not zoned out",
+        "not stay there",
+        "not be stunned",
+        "quit daydreaming",
+        "quit spacing out",
+        "quit zoning out",
+        "not be frozen",
+        "stop freezing",
+        "not stand around"
+      ]
+    },
+    {
+      "meaning": "come and help",
+      "accept": [
+        "help",
+        "hand",
+        "lend me hand",
+        "give me hand",
+        "assist",
+        "help out"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "别…了",
+      "pinyin": "bié … le",
+      "gloss": "stop (doing), don't … any more"
+    },
+    {
+      "hanzi": "愣着",
+      "pinyin": "lèng zhe",
+      "gloss": "to stand there blankly"
+    },
+    {
+      "hanzi": "快",
+      "pinyin": "kuài",
+      "gloss": "quickly, hurry"
+    },
+    {
+      "hanzi": "来",
+      "pinyin": "lái",
+      "gloss": "to come"
+    },
+    {
+      "hanzi": "帮忙",
+      "pinyin": "bāngmáng",
+      "gloss": "to help, to lend a hand"
+    }
+  ],
+  "hardest": 1
+}

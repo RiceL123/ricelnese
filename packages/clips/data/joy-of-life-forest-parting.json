@@ -1,0 +1,126 @@
+{
+  "id": "joy-of-life-forest-parting",
+  "date": "2027-04-29",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "Fei Jie",
+    "url": "https://www.youtube.com/watch?v=hk3EtqkUV9k",
+    "start": 90.65,
+    "end": 97.45
+  },
+  "context": "In Joy of Life (2019), Fan Xian's old teacher Fei Jie says goodbye in the woods and gives him some last important advice.",
+  "hanzi": "下次再顺梨，你挑那肥的，胖的，那样的梨才甜。",
+  "pinyin": "xià cì zài shùn lí, nǐ tiāo nà féi de, pàng de, nàyàng de lí cái tián.",
+  "translation": "Next time you swipe pears, pick the big fat ones. That's the kind that's sweet.",
+  "chunks": [
+    {
+      "meaning": "next time",
+      "accept": [
+        "next time",
+        "again",
+        "another time",
+        "in future",
+        "next",
+        "from now on"
+      ]
+    },
+    {
+      "meaning": "take pears",
+      "accept": [
+        "pear",
+        "pears"
+      ]
+    },
+    {
+      "meaning": "choose the big fat ones",
+      "accept": [
+        "fat",
+        "fatter",
+        "fattest",
+        "plump",
+        "plumper",
+        "plumpest",
+        "chubby",
+        "chubbier",
+        "chubbiest",
+        "big",
+        "bigger",
+        "biggest",
+        "large",
+        "larger",
+        "largest",
+        "round",
+        "rounder",
+        "thick",
+        "juicy",
+        "meaty",
+        "fleshy",
+        "chunky"
+      ]
+    },
+    {
+      "meaning": "those are sweet",
+      "accept": [
+        "sweet",
+        "sweeter",
+        "sweetest",
+        "taste better",
+        "taste best",
+        "tastier",
+        "tastiest",
+        "sugary"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "下次",
+      "pinyin": "xià cì",
+      "gloss": "next time"
+    },
+    {
+      "hanzi": "顺",
+      "pinyin": "shùn",
+      "gloss": "(slang) to swipe, to pinch"
+    },
+    {
+      "hanzi": "梨",
+      "pinyin": "lí",
+      "gloss": "pear"
+    },
+    {
+      "hanzi": "挑",
+      "pinyin": "tiāo",
+      "gloss": "to pick, to choose"
+    },
+    {
+      "hanzi": "肥",
+      "pinyin": "féi",
+      "gloss": "fat (of animals, meat)"
+    },
+    {
+      "hanzi": "胖",
+      "pinyin": "pàng",
+      "gloss": "fat, chubby (of people)"
+    },
+    {
+      "hanzi": "那样",
+      "pinyin": "nàyàng",
+      "gloss": "like that"
+    },
+    {
+      "hanzi": "才",
+      "pinyin": "cái",
+      "gloss": "only then, only (that kind)"
+    },
+    {
+      "hanzi": "甜",
+      "pinyin": "tián",
+      "gloss": "sweet"
+    }
+  ],
+  "hardest": 1
+}

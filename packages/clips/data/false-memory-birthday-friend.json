@@ -1,0 +1,148 @@
+{
+  "id": "false-memory-birthday-friend",
+  "date": "2027-04-14",
+  "language": "zh-CN",
+  "source": {
+    "title": "False Memory",
+    "titleZh": "记忆管理局",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=006F7EQDBAU",
+    "start": 376.35,
+    "end": 380.75
+  },
+  "context": "In the original False Memory short film (2020), a boy with glasses remembers what his best friend did on his birthday.",
+  "hanzi": "他居然把我家准备的所有蛋糕都吃完了。",
+  "pinyin": "tā jūrán bǎ wǒ jiā zhǔnbèi de suǒyǒu dàngāo dōu chī wán le.",
+  "translation": "He actually ate all the cake my family had prepared.",
+  "chunks": [
+    {
+      "meaning": "he ate it up",
+      "accept": [
+        "ate",
+        "eaten",
+        "eat",
+        "eats",
+        "finished",
+        "devoured",
+        "gobbled",
+        "scarfed",
+        "wolfed",
+        "polished off",
+        "downed",
+        "consumed",
+        "had all"
+      ]
+    },
+    {
+      "meaning": "all the cakes",
+      "accept": [
+        "all of cake",
+        "all of cakes",
+        "all cake",
+        "all cakes",
+        "every cake",
+        "every single cake",
+        "whole cake",
+        "entire cake",
+        "all my cake",
+        "all my cakes",
+        "all our cake",
+        "all our cakes",
+        "all of our",
+        "all of my",
+        "every bit of cake",
+        "every last cake",
+        "every piece of cake",
+        "every last bit of cake",
+        "cakes up",
+        "cake up",
+        "cake all",
+        "cakes all",
+        "finished cake",
+        "finished cakes",
+        "finished off cake",
+        "finished off cakes",
+        "all birthday cake",
+        "all birthday cakes",
+        "all that cake",
+        "all those cakes",
+        "all sweet cakes"
+      ]
+    },
+    {
+      "meaning": "that my family prepared",
+      "accept": [
+        "prepared",
+        "prepare",
+        "preparing",
+        "made",
+        "make",
+        "ready",
+        "readied",
+        "baked",
+        "bought",
+        "set out",
+        "laid out",
+        "put out",
+        "arranged",
+        "cake my family",
+        "cakes my family",
+        "cake my parents",
+        "cakes my parents",
+        "family had",
+        "parents had",
+        "we had",
+        "we got",
+        "family got",
+        "parents got",
+        "my house",
+        "our house",
+        "my home",
+        "our home",
+        "my place",
+        "family s",
+        "parents s",
+        "our cake",
+        "our cakes"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "居然",
+      "pinyin": "jūrán",
+      "gloss": "unexpectedly, actually"
+    },
+    {
+      "hanzi": "把",
+      "pinyin": "bǎ",
+      "gloss": "(marks the thing acted on)"
+    },
+    {
+      "hanzi": "我家",
+      "pinyin": "wǒ jiā",
+      "gloss": "my family, my home"
+    },
+    {
+      "hanzi": "准备",
+      "pinyin": "zhǔnbèi",
+      "gloss": "to prepare"
+    },
+    {
+      "hanzi": "所有",
+      "pinyin": "suǒyǒu",
+      "gloss": "all"
+    },
+    {
+      "hanzi": "蛋糕",
+      "pinyin": "dàngāo",
+      "gloss": "cake"
+    },
+    {
+      "hanzi": "吃完",
+      "pinyin": "chī wán",
+      "gloss": "to finish eating"
+    }
+  ],
+  "hardest": 0
+}

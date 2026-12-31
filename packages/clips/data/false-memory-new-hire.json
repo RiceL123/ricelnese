@@ -1,0 +1,125 @@
+{
+  "id": "false-memory-new-hire",
+  "date": "2027-03-27",
+  "language": "zh-CN",
+  "source": {
+    "title": "False Memory",
+    "titleZh": "记忆管理局",
+    "kind": "show",
+    "character": "Bai Zhong",
+    "url": "https://www.youtube.com/watch?v=006F7EQDBAU",
+    "start": 587.65,
+    "end": 590.1
+  },
+  "context": "In the original False Memory short film (2020), a boy wakes up in a strange place and asks Bai Zhong, an intern, where he is.",
+  "hanzi": "我也才到，没法给你解释啊。",
+  "pinyin": "wǒ yě cái dào, méi fǎ gěi nǐ jiěshì a.",
+  "translation": "I only just got here myself, I can't explain it to you.",
+  "chunks": [
+    {
+      "meaning": "I also just arrived",
+      "accept": [
+        "just got here",
+        "just arrived",
+        "just came",
+        "just get here",
+        "just got in",
+        "just here",
+        "just started",
+        "only got here",
+        "only arrived",
+        "only came",
+        "only started",
+        "only now got here",
+        "new here",
+        "newcomer",
+        "new too",
+        "new as well",
+        "just now got here",
+        "just now arrived",
+        "got here just now",
+        "arrived just now",
+        "just showed up",
+        "also just",
+        "only just",
+        "recently arrived",
+        "got here too",
+        "just joined",
+        "i am new",
+        "first day",
+        "just reached"
+      ]
+    },
+    {
+      "meaning": "I can't",
+      "accept": [
+        "cant",
+        "couldnt",
+        "can not",
+        "cannot",
+        "no way",
+        "not able",
+        "unable",
+        "could not",
+        "not possible",
+        "impossible",
+        "no idea how",
+        "do not know how",
+        "not in position",
+        "hard to",
+        "can hardly",
+        "not be able",
+        "not really"
+      ]
+    },
+    {
+      "meaning": "explain it to you",
+      "accept": [
+        "explain",
+        "explaining",
+        "explanation",
+        "tell you",
+        "clarify",
+        "fill you in"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I, me"
+    },
+    {
+      "hanzi": "也",
+      "pinyin": "yě",
+      "gloss": "also"
+    },
+    {
+      "hanzi": "才",
+      "pinyin": "cái",
+      "gloss": "only just"
+    },
+    {
+      "hanzi": "到",
+      "pinyin": "dào",
+      "gloss": "to arrive"
+    },
+    {
+      "hanzi": "没法",
+      "pinyin": "méi fǎ",
+      "gloss": "to have no way to"
+    },
+    {
+      "hanzi": "给",
+      "pinyin": "gěi",
+      "gloss": "to, for"
+    },
+    {
+      "hanzi": "解释",
+      "pinyin": "jiěshì",
+      "gloss": "to explain"
+    }
+  ],
+  "hardest": 4
+}

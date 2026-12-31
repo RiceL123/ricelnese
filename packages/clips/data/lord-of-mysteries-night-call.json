@@ -1,0 +1,125 @@
+{
+  "id": "lord-of-mysteries-night-call",
+  "date": "2027-02-17",
+  "language": "zh-CN",
+  "source": {
+    "title": "Lord of Mysteries",
+    "titleZh": "诡秘之主",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=GK0eOTF2s4c",
+    "start": 31.7,
+    "end": 34.75
+  },
+  "context": "In an official chibi short of Lord of Mysteries (2025), office worker Zhou Mingrui is finally walking home late at night when his boss phones him with bad news.",
+  "hanzi": "新同事动了你的代码，程序崩溃了。",
+  "pinyin": "xīn tóngshì dòng le nǐ de dàimǎ, chéngxù bēngkuì le.",
+  "translation": "The new colleague touched your code, and the program crashed.",
+  "chunks": [
+    {
+      "meaning": "the new colleague",
+      "accept": [
+        "new colleague",
+        "new colleagues",
+        "new coworker",
+        "new coworkers",
+        "new co worker",
+        "new co workers",
+        "new guy",
+        "new girl",
+        "new employee",
+        "new employees",
+        "new hire",
+        "new person",
+        "new staff",
+        "new team member",
+        "new teammate",
+        "new worker",
+        "new workmate",
+        "new one",
+        "new kid",
+        "newbie",
+        "newcomer",
+        "new associate",
+        "new programmer",
+        "new developer",
+        "new dev"
+      ]
+    },
+    {
+      "meaning": "touched your code",
+      "accept": [
+        "your code",
+        "your codes",
+        "your coding",
+        "code you wrote",
+        "code of yours",
+        "your source code",
+        "your program code",
+        "your script"
+      ]
+    },
+    {
+      "meaning": "the program crashed",
+      "accept": [
+        "crash",
+        "crashed",
+        "crashes",
+        "crashing",
+        "broke",
+        "broken",
+        "broke down",
+        "collapsed",
+        "collapse",
+        "went down",
+        "is down",
+        "failed",
+        "fell apart",
+        "stopped working",
+        "not working",
+        "not work",
+        "does not run",
+        "died",
+        "blew up",
+        "breaking down"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "新",
+      "pinyin": "xīn",
+      "gloss": "new"
+    },
+    {
+      "hanzi": "同事",
+      "pinyin": "tóngshì",
+      "gloss": "colleague"
+    },
+    {
+      "hanzi": "动",
+      "pinyin": "dòng",
+      "gloss": "to touch, to change"
+    },
+    {
+      "hanzi": "你的",
+      "pinyin": "nǐ de",
+      "gloss": "your"
+    },
+    {
+      "hanzi": "代码",
+      "pinyin": "dàimǎ",
+      "gloss": "code"
+    },
+    {
+      "hanzi": "程序",
+      "pinyin": "chéngxù",
+      "gloss": "program"
+    },
+    {
+      "hanzi": "崩溃",
+      "pinyin": "bēngkuì",
+      "gloss": "to crash, to collapse"
+    }
+  ],
+  "hardest": 6
+}

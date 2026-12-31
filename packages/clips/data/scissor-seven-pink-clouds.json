@@ -1,0 +1,103 @@
+{
+  "id": "scissor-seven-pink-clouds",
+  "date": "2027-01-23",
+  "language": "zh-CN",
+  "source": {
+    "title": "Scissor Seven",
+    "titleZh": "刺客伍六七",
+    "kind": "show",
+    "character": "Seven",
+    "url": "https://www.youtube.com/watch?v=qHtbbp33X_U",
+    "start": 1.7,
+    "end": 5.3
+  },
+  "context": "In a scene of Scissor Seven (first shown in 2018), Seven turns round under a pink sky and introduces himself with his scissors in hand.",
+  "hanzi": "我？我就是这个岛上最强的发型师。",
+  "pinyin": "wǒ? wǒ jiùshì zhège dǎo shàng zuì qiáng de fàxíngshī.",
+  "translation": "Me? I'm the best hairdresser on this island.",
+  "chunks": [
+    {
+      "meaning": "the strongest / best",
+      "accept": [
+        "strongest",
+        "best",
+        "greatest",
+        "most powerful",
+        "top",
+        "number one",
+        "mightiest",
+        "finest",
+        "most skilled",
+        "most talented",
+        "most amazing",
+        "most badass",
+        "toughest"
+      ]
+    },
+    {
+      "meaning": "hairdresser",
+      "accept": [
+        "hairdresser",
+        "hair dresser",
+        "barber",
+        "hairstylist",
+        "hair stylist",
+        "stylist",
+        "haircutter",
+        "hair cutter",
+        "hair designer",
+        "coiffeur"
+      ]
+    },
+    {
+      "meaning": "on this island",
+      "accept": [
+        "island",
+        "isle"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I, me"
+    },
+    {
+      "hanzi": "就是",
+      "pinyin": "jiùshì",
+      "gloss": "am exactly, am none other than"
+    },
+    {
+      "hanzi": "这个",
+      "pinyin": "zhège",
+      "gloss": "this"
+    },
+    {
+      "hanzi": "岛",
+      "pinyin": "dǎo",
+      "gloss": "island"
+    },
+    {
+      "hanzi": "上",
+      "pinyin": "shàng",
+      "gloss": "on"
+    },
+    {
+      "hanzi": "最",
+      "pinyin": "zuì",
+      "gloss": "most"
+    },
+    {
+      "hanzi": "强",
+      "pinyin": "qiáng",
+      "gloss": "strong, powerful"
+    },
+    {
+      "hanzi": "发型师",
+      "pinyin": "fàxíngshī",
+      "gloss": "hairdresser, hair stylist"
+    }
+  ],
+  "hardest": 7
+}

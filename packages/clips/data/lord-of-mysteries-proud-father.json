@@ -1,0 +1,121 @@
+{
+  "id": "lord-of-mysteries-proud-father",
+  "date": "2027-04-25",
+  "language": "zh-CN",
+  "source": {
+    "title": "Lord of Mysteries",
+    "titleZh": "诡秘之主",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=aBPOFBu8Pz0",
+    "start": 130.35,
+    "end": 134.18
+  },
+  "context": "In an official chibi short of Lord of Mysteries (2025), Audrey Hall has passed off Mr. Fool's political advice as her own idea, and her father the earl is overjoyed.",
+  "hanzi": "不愧是我的女儿，帮爸爸大忙了！",
+  "pinyin": "bùkuì shì wǒ de nǚ'ér, bāng bàba dà máng le!",
+  "translation": "That's my daughter! You've been a huge help to your dad.",
+  "chunks": [
+    {
+      "meaning": "truly my daughter",
+      "accept": [
+        "daughter",
+        "daughters",
+        "my girl",
+        "my little girl",
+        "my child",
+        "my kid"
+      ]
+    },
+    {
+      "meaning": "you helped",
+      "accept": [
+        "help",
+        "helped",
+        "helping",
+        "helps",
+        "helpful",
+        "favor",
+        "favour",
+        "assisted",
+        "assistance",
+        "saved",
+        "aided"
+      ]
+    },
+    {
+      "meaning": "helped dad",
+      "accept": [
+        "dad",
+        "daddy",
+        "father",
+        "papa",
+        "pa",
+        "pop",
+        "me",
+        "your old man"
+      ]
+    },
+    {
+      "meaning": "a great deal",
+      "accept": [
+        "big",
+        "huge",
+        "great",
+        "greatly",
+        "a lot",
+        "lots",
+        "so much",
+        "very much",
+        "massive",
+        "massively",
+        "enormous",
+        "enormously",
+        "really",
+        "tremendous",
+        "tremendously",
+        "major",
+        "immensely",
+        "much",
+        "very",
+        "big time",
+        "saved",
+        "such",
+        "so helpful",
+        "hugely"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "不愧是",
+      "pinyin": "bùkuì shì",
+      "gloss": "worthy of being, just what you'd expect of"
+    },
+    {
+      "hanzi": "我的",
+      "pinyin": "wǒ de",
+      "gloss": "my"
+    },
+    {
+      "hanzi": "女儿",
+      "pinyin": "nǚ'ér",
+      "gloss": "daughter"
+    },
+    {
+      "hanzi": "帮…忙",
+      "pinyin": "bāng … máng",
+      "gloss": "to help …, do … a favour"
+    },
+    {
+      "hanzi": "爸爸",
+      "pinyin": "bàba",
+      "gloss": "dad"
+    },
+    {
+      "hanzi": "大",
+      "pinyin": "dà",
+      "gloss": "big"
+    }
+  ],
+  "hardest": 0
+}

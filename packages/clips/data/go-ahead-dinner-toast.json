@@ -1,0 +1,110 @@
+{
+  "id": "go-ahead-dinner-toast",
+  "date": "2027-02-05",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "Li Jianjian",
+    "url": "https://www.youtube.com/watch?v=CjJM0wyDsDs",
+    "start": 81.7,
+    "end": 85.28
+  },
+  "context": "In Go Ahead (2020), Li Jianjian has just made a big announcement at the family dinner table, and nobody says a word.",
+  "hanzi": "你们愣着干什么呀？不恭喜我？",
+  "pinyin": "nǐmen lèngzhe gàn shénme ya? bù gōngxǐ wǒ?",
+  "translation": "Why are you all just sitting there stunned? Aren't you going to congratulate me?",
+  "chunks": [
+    {
+      "meaning": "why are you all in a daze",
+      "accept": [
+        "what are you",
+        "what are you all",
+        "what are you guys",
+        "why are you",
+        "why are you all",
+        "why are you guys",
+        "what is everyone",
+        "why is everyone",
+        "why is everybody",
+        "what is everybody",
+        "what are y all",
+        "why are y all",
+        "whats with",
+        "what is with",
+        "why so stunned",
+        "why so quiet",
+        "why stunned",
+        "why just",
+        "why do you",
+        "why do you all",
+        "why you",
+        "what you",
+        "how come you",
+        "staring",
+        "stunned",
+        "frozen",
+        "in daze",
+        "dazed",
+        "spacing out",
+        "zoning out",
+        "spaced out",
+        "speechless",
+        "standing there",
+        "sitting there",
+        "blank faces",
+        "blank stares",
+        "just stand there",
+        "just sit there",
+        "gawking"
+      ]
+    },
+    {
+      "meaning": "aren't you going to congratulate me",
+      "accept": [
+        "congratulate me",
+        "congratulating me",
+        "congratulated me",
+        "congratulations",
+        "congrats",
+        "congratulation",
+        "say congratulations",
+        "happy for me"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "你们",
+      "pinyin": "nǐmen",
+      "gloss": "you (plural)"
+    },
+    {
+      "hanzi": "愣着",
+      "pinyin": "lèngzhe",
+      "gloss": "to be frozen, staring blankly"
+    },
+    {
+      "hanzi": "干什么",
+      "pinyin": "gàn shénme",
+      "gloss": "what for, what are you doing"
+    },
+    {
+      "hanzi": "不",
+      "pinyin": "bù",
+      "gloss": "not"
+    },
+    {
+      "hanzi": "恭喜",
+      "pinyin": "gōngxǐ",
+      "gloss": "to congratulate"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I, me"
+    }
+  ],
+  "hardest": 1
+}
