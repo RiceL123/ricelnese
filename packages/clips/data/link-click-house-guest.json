@@ -1,0 +1,101 @@
+{
+  "id": "link-click-house-guest",
+  "date": "2027-03-11",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "character": "Cheng Xiaoshi",
+    "url": "https://www.youtube.com/watch?v=uHEaeSwblG0",
+    "start": 3729.1,
+    "end": 3732.65
+  },
+  "context": "In Link Click season 3 (2026), Lu Guang has just offered to let Xia Fei stay with them at the photo studio, and Cheng Xiaoshi calls up the stairs to him.",
+  "hanzi": "这……和你挤还是和我挤一张床啊？",
+  "pinyin": "zhè... hé nǐ jǐ háishì hé wǒ jǐ yī zhāng chuáng a?",
+  "translation": "So... is he squeezing into a bed with you or with me?",
+  "chunks": [
+    {
+      "meaning": "share one bed",
+      "accept": [
+        "bed",
+        "beds",
+        "mattress",
+        "bunk"
+      ]
+    },
+    {
+      "meaning": "with you or with me",
+      "accept": [
+        "you or me",
+        "you or with me",
+        "me or you",
+        "me or with you",
+        "you or i",
+        "you or squeeze in with me",
+        "yours or mine",
+        "mine or yours",
+        "your bed or my bed",
+        "my bed or your bed",
+        "your bed or mine",
+        "my bed or yours",
+        "you or share with me",
+        "you or squeeze with me",
+        "you or in with me",
+        "you or in mine",
+        "you or is it with me",
+        "you or is he sharing with me",
+        "your or my",
+        "my or your",
+        "your bed or in my bed",
+        "your bed or in mine",
+        "my bed or in your bed",
+        "my bed or in yours",
+        "yours or in mine",
+        "you or is he with me",
+        "you or is he in with me",
+        "you or will he share with me",
+        "me or is he with you"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "这",
+      "pinyin": "zhè",
+      "gloss": "this; well…"
+    },
+    {
+      "hanzi": "和",
+      "pinyin": "hé",
+      "gloss": "with"
+    },
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    },
+    {
+      "hanzi": "挤",
+      "pinyin": "jǐ",
+      "gloss": "to squeeze in, to crowd"
+    },
+    {
+      "hanzi": "还是",
+      "pinyin": "háishì",
+      "gloss": "or (in a question)"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "me"
+    },
+    {
+      "hanzi": "一张床",
+      "pinyin": "yī zhāng chuáng",
+      "gloss": "one bed"
+    }
+  ],
+  "hardest": 3
+}

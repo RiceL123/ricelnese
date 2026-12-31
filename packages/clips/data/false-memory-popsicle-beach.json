@@ -1,0 +1,148 @@
+{
+  "id": "false-memory-popsicle-beach",
+  "date": "2027-07-18",
+  "language": "zh-CN",
+  "source": {
+    "title": "False Memory",
+    "titleZh": "记忆管理局",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=006F7EQDBAU",
+    "start": 904.6,
+    "end": 908.2
+  },
+  "context": "In the original False Memory short film (2020), a boy lies on a dreamlike beach littered with popsicle sticks.",
+  "hanzi": "不行，我不能再在这儿待下去了。",
+  "pinyin": "bù xíng, wǒ bù néng zài zài zhèr dāi xiàqù le.",
+  "translation": "No, I can't stay here any longer.",
+  "chunks": [
+    {
+      "meaning": "I can't",
+      "accept": [
+        "cant",
+        "couldnt",
+        "can not",
+        "cannot",
+        "must not",
+        "should not",
+        "no longer",
+        "not able",
+        "unable",
+        "could not",
+        "got to stop",
+        "have to stop",
+        "no more",
+        "got to leave",
+        "have to leave",
+        "need to leave",
+        "must leave",
+        "got to go",
+        "have to go",
+        "need to go",
+        "got to get out",
+        "have to get out",
+        "need to get out",
+        "must get out",
+        "must go",
+        "better leave",
+        "gotta leave",
+        "gotta go",
+        "gotta get out",
+        "better go",
+        "better get out",
+        "should leave",
+        "should go",
+        "should get out"
+      ]
+    },
+    {
+      "meaning": "stay on",
+      "accept": [
+        "stay",
+        "staying",
+        "remain",
+        "remaining",
+        "be here",
+        "being here",
+        "linger",
+        "lingering",
+        "hang around",
+        "stick around",
+        "wait here",
+        "live here",
+        "sit here",
+        "lie here",
+        "go on",
+        "keep on",
+        "keep staying",
+        "keep living",
+        "keep waiting",
+        "got to leave",
+        "got to go",
+        "got to get out",
+        "gotta leave",
+        "gotta go",
+        "gotta get out",
+        "have to leave",
+        "have to go",
+        "have to get out",
+        "need to leave",
+        "need to go",
+        "need to get out",
+        "must leave",
+        "must go",
+        "must get out",
+        "better leave",
+        "better go",
+        "better get out",
+        "should leave",
+        "should go",
+        "should get out"
+      ]
+    },
+    {
+      "meaning": "here any longer",
+      "accept": [
+        "here",
+        "this place"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "不行",
+      "pinyin": "bù xíng",
+      "gloss": "no, this won't do"
+    },
+    {
+      "hanzi": "不能",
+      "pinyin": "bù néng",
+      "gloss": "cannot"
+    },
+    {
+      "hanzi": "再",
+      "pinyin": "zài",
+      "gloss": "any more, again"
+    },
+    {
+      "hanzi": "在",
+      "pinyin": "zài",
+      "gloss": "at, in"
+    },
+    {
+      "hanzi": "这儿",
+      "pinyin": "zhèr",
+      "gloss": "here"
+    },
+    {
+      "hanzi": "待",
+      "pinyin": "dāi",
+      "gloss": "to stay"
+    },
+    {
+      "hanzi": "下去",
+      "pinyin": "xiàqù",
+      "gloss": "to go on (doing)"
+    }
+  ],
+  "hardest": 6
+}

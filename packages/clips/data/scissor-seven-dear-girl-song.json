@@ -1,0 +1,95 @@
+{
+  "id": "scissor-seven-dear-girl-song",
+  "date": "2027-05-18",
+  "language": "zh-CN",
+  "source": {
+    "title": "Scissor Seven",
+    "titleZh": "刺客伍六七",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=DW2uy-KGMpY",
+    "start": 15.8,
+    "end": 23
+  },
+  "context": "From \"Dear Girl, Why Must You Leave\" (亲爱的姑娘你为何要离开) by Zhang Hexuan (张赫宣), a sad ballad heard in Scissor Seven (2018), shown over the singer beside a drawn Seven.",
+  "hanzi": "我曾爱上了一只猫",
+  "pinyin": "wǒ céng ài shàng le yì zhī māo",
+  "translation": "I once fell in love with a cat.",
+  "chunks": [
+    {
+      "meaning": "once, in the past",
+      "accept": [
+        "once",
+        "used to",
+        "one time",
+        "before",
+        "in past",
+        "ever",
+        "previously",
+        "long ago",
+        "formerly",
+        "had fallen",
+        "i fell",
+        "i loved",
+        "i have loved",
+        "i have fallen",
+        "i had loved",
+        "there was a time",
+        "at one point",
+        "back then",
+        "was in love"
+      ]
+    },
+    {
+      "meaning": "fell in love",
+      "accept": [
+        "love",
+        "loved",
+        "fell for",
+        "fallen for",
+        "falling for",
+        "fall for",
+        "loving",
+        "lost my heart",
+        "gave my heart"
+      ]
+    },
+    {
+      "meaning": "a cat",
+      "accept": [
+        "cat",
+        "kitty",
+        "kitten",
+        "cats",
+        "feline"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I"
+    },
+    {
+      "hanzi": "曾",
+      "pinyin": "céng",
+      "gloss": "once, in the past"
+    },
+    {
+      "hanzi": "爱上",
+      "pinyin": "ài shàng",
+      "gloss": "to fall in love with"
+    },
+    {
+      "hanzi": "一只",
+      "pinyin": "yì zhī",
+      "gloss": "one, a (measure word for animals)"
+    },
+    {
+      "hanzi": "猫",
+      "pinyin": "māo",
+      "gloss": "cat"
+    }
+  ],
+  "hardest": 1
+}

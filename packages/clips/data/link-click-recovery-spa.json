@@ -1,0 +1,130 @@
+{
+  "id": "link-click-recovery-spa",
+  "date": "2027-05-22",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "character": "Cheng Xiaoshi",
+    "url": "https://www.youtube.com/watch?v=a8HGRhcSzng",
+    "start": 141.2,
+    "end": 146.9
+  },
+  "context": "In a chibi mini-theatre short of Link Click, an injured Cheng Xiaoshi makes the most of his recovery and has Qiao Ling massage his shoulders.",
+  "hanzi": "乔苓，再用力点！没吃饭吗？用力点！",
+  "pinyin": "Qiáo Líng, zài yònglì diǎn! méi chīfàn ma? yònglì diǎn!",
+  "translation": "Qiao Ling, harder! Haven't you eaten? Put some muscle into it!",
+  "chunks": [
+    {
+      "meaning": "press harder",
+      "accept": [
+        "harder",
+        "hard",
+        "stronger",
+        "strong",
+        "strength",
+        "more force",
+        "more power",
+        "muscle",
+        "firmer",
+        "forcefully",
+        "more pressure",
+        "effort",
+        "use force",
+        "some force",
+        "power",
+        "energy",
+        "firmly",
+        "more strongly",
+        "vigorously",
+        "vigour",
+        "vigor",
+        "back into it"
+      ]
+    },
+    {
+      "meaning": "haven't you eaten?",
+      "accept": [
+        "not you eaten",
+        "not you eat",
+        "not eaten",
+        "not eat",
+        "skip",
+        "skipped",
+        "no food",
+        "no lunch",
+        "no breakfast",
+        "no dinner",
+        "have you eaten",
+        "did you eat",
+        "you eaten",
+        "are you hungry",
+        "not been eating",
+        "forget to eat",
+        "empty stomach",
+        "not you been eating",
+        "starving",
+        "not fed",
+        "not you have lunch",
+        "not you have dinner",
+        "not you have breakfast",
+        "not you have food",
+        "not you have meal",
+        "not have lunch",
+        "not have dinner",
+        "not have breakfast",
+        "not have food",
+        "not have meal",
+        "not had lunch",
+        "not had dinner",
+        "not had breakfast",
+        "not had food",
+        "not had meal",
+        "not you had lunch",
+        "not you had dinner",
+        "not you had breakfast",
+        "not you had food",
+        "not you had meal",
+        "not you have any food",
+        "not had any food",
+        "not you had any food",
+        "not had anything to eat",
+        "not you had anything to eat"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "乔苓",
+      "pinyin": "Qiáo Líng",
+      "gloss": "Qiao Ling (a name)"
+    },
+    {
+      "hanzi": "再",
+      "pinyin": "zài",
+      "gloss": "even more, again"
+    },
+    {
+      "hanzi": "用力",
+      "pinyin": "yònglì",
+      "gloss": "to use strength"
+    },
+    {
+      "hanzi": "点",
+      "pinyin": "diǎn",
+      "gloss": "a bit (more)"
+    },
+    {
+      "hanzi": "没",
+      "pinyin": "méi",
+      "gloss": "didn't, haven't"
+    },
+    {
+      "hanzi": "吃饭",
+      "pinyin": "chīfàn",
+      "gloss": "to eat, to have a meal"
+    }
+  ],
+  "hardest": 2
+}

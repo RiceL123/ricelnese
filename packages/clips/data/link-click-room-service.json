@@ -1,0 +1,105 @@
+{
+  "id": "link-click-room-service",
+  "date": "2027-01-15",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "character": "Qiao Ling",
+    "url": "https://www.youtube.com/watch?v=RLcRAjGILU8",
+    "start": 574.1,
+    "end": 577.15
+  },
+  "context": "In Link Click (2021), Qiao Ling hands Cheng Xiaoshi a cup while he is busy staring at his laptop.",
+  "hanzi": "请你喝奶茶，怎么也不说谢谢啊？",
+  "pinyin": "qǐng nǐ hē nǎichá, zěnme yě bù shuō xièxie a?",
+  "translation": "I treat you to milk tea and you don't even say thank you?",
+  "chunks": [
+    {
+      "meaning": "I treat you to milk tea",
+      "accept": [
+        "milk tea",
+        "bubble tea",
+        "boba",
+        "milktea",
+        "tea with milk"
+      ]
+    },
+    {
+      "meaning": "you don't say thank you",
+      "accept": [
+        "thank you",
+        "thanks",
+        "thank me",
+        "thank",
+        "thanked",
+        "thanking",
+        "thankful",
+        "grateful",
+        "gratitude",
+        "ungrateful"
+      ]
+    },
+    {
+      "meaning": "complaint: not even",
+      "accept": [
+        "not",
+        "no",
+        "never",
+        "without",
+        "why",
+        "how come",
+        "forget",
+        "forgot",
+        "where is",
+        "should",
+        "at least",
+        "ungrateful"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "请",
+      "pinyin": "qǐng",
+      "gloss": "to treat someone (to food or drink)"
+    },
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    },
+    {
+      "hanzi": "喝",
+      "pinyin": "hē",
+      "gloss": "to drink"
+    },
+    {
+      "hanzi": "奶茶",
+      "pinyin": "nǎichá",
+      "gloss": "milk tea"
+    },
+    {
+      "hanzi": "怎么",
+      "pinyin": "zěnme",
+      "gloss": "how come"
+    },
+    {
+      "hanzi": "也不",
+      "pinyin": "yě bù",
+      "gloss": "not even"
+    },
+    {
+      "hanzi": "说",
+      "pinyin": "shuō",
+      "gloss": "to say"
+    },
+    {
+      "hanzi": "谢谢",
+      "pinyin": "xièxie",
+      "gloss": "thank you"
+    }
+  ],
+  "hardest": 0
+}

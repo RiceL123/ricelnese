@@ -1,0 +1,94 @@
+{
+  "id": "scissor-seven-by-your-side-song",
+  "date": "2027-06-27",
+  "language": "zh-CN",
+  "source": {
+    "title": "Scissor Seven",
+    "titleZh": "刺客伍六七",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=L4nylk-CHCY",
+    "start": 23.7,
+    "end": 27.28
+  },
+  "context": "From \"Always by Your Side\" (陪在你左右) by Xie Chunhua (谢春花), the ending song of Scissor Seven season 3 (2021).",
+  "hanzi": "时间不会停留",
+  "pinyin": "shíjiān bú huì tíngliú",
+  "translation": "Time won't stand still.",
+  "chunks": [
+    {
+      "meaning": "time",
+      "accept": [
+        "time"
+      ]
+    },
+    {
+      "meaning": "will not stop or stay",
+      "accept": [
+        "not stop",
+        "not stopping",
+        "not stay",
+        "not staying",
+        "not stand still",
+        "not standing still",
+        "not wait",
+        "not waiting",
+        "not pause",
+        "not linger",
+        "not remain",
+        "not halt",
+        "not rest",
+        "not freeze",
+        "not stop moving",
+        "not going to stop",
+        "not going to stay",
+        "not going to wait",
+        "not going to stand still",
+        "not going to pause",
+        "never stops",
+        "never stop",
+        "never stands still",
+        "never stand still",
+        "never waits",
+        "never wait",
+        "never stays",
+        "never pauses",
+        "never lingers",
+        "never stopping",
+        "cannot stop",
+        "waits for no one",
+        "waits for no man",
+        "waits for nobody",
+        "keeps moving",
+        "keeps going",
+        "keeps on going",
+        "keeps passing",
+        "keeps flowing",
+        "goes on",
+        "marches on",
+        "moves on",
+        "stops for no one",
+        "stops for nobody",
+        "does not stop",
+        "cannot be stopped"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "时间",
+      "pinyin": "shíjiān",
+      "gloss": "time"
+    },
+    {
+      "hanzi": "不会",
+      "pinyin": "bú huì",
+      "gloss": "will not"
+    },
+    {
+      "hanzi": "停留",
+      "pinyin": "tíngliú",
+      "gloss": "to stay, to stop for a while"
+    }
+  ],
+  "hardest": 2
+}

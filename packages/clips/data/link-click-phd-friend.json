@@ -1,0 +1,153 @@
+{
+  "id": "link-click-phd-friend",
+  "date": "2027-05-04",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "character": "Cheng Xiaoshi",
+    "url": "https://www.youtube.com/watch?v=RLcRAjGILU8",
+    "start": 1065.85,
+    "end": 1069.55
+  },
+  "context": "In Link Click (2021), Cheng Xiaoshi teases his old classmate Xu Shanshan, who should be preparing for her PhD entrance exam but has dropped by the photo studio.",
+  "hanzi": "也难怪，书读多了是容易和社会脱节。",
+  "pinyin": "yě nánguài, shū dú duō le shì róngyì hé shèhuì tuōjié.",
+  "translation": "No wonder. If you study too much, it really is easy to lose touch with society.",
+  "chunks": [
+    {
+      "meaning": "no wonder",
+      "accept": [
+        "no wonder",
+        "not wonder",
+        "little wonder",
+        "small wonder",
+        "not surprising",
+        "not surprised",
+        "no surprise",
+        "not surprise",
+        "makes sense",
+        "understandable",
+        "not blame",
+        "that explains",
+        "that is why"
+      ]
+    },
+    {
+      "meaning": "study / read too many books",
+      "accept": [
+        "read",
+        "reads",
+        "reading",
+        "study",
+        "studies",
+        "studying",
+        "studied",
+        "book",
+        "books",
+        "education",
+        "educated",
+        "school",
+        "schooling"
+      ]
+    },
+    {
+      "meaning": "lose touch with society",
+      "accept": [
+        "out of touch",
+        "lose touch",
+        "losing touch",
+        "loses touch",
+        "lost touch",
+        "in touch",
+        "disconnect",
+        "disconnected",
+        "disconnects",
+        "disconnecting",
+        "detached",
+        "detach",
+        "detaches",
+        "detached from",
+        "isolated",
+        "isolate",
+        "isolates",
+        "cut off",
+        "cuts off",
+        "cuts you off",
+        "apart from society",
+        "away from society",
+        "separated",
+        "separate",
+        "separates",
+        "out of step",
+        "out of sync",
+        "alienated",
+        "alienate",
+        "alienates",
+        "divorced from",
+        "lose contact",
+        "losing contact",
+        "lose connection",
+        "losing connection",
+        "lose your connection",
+        "lose sight",
+        "removed from",
+        "estranged",
+        "withdrawn",
+        "break from society",
+        "no longer fit",
+        "not fit in",
+        "not know society",
+        "lose track of",
+        "out of loop",
+        "get left behind",
+        "connection to society",
+        "connection with society"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "难怪",
+      "pinyin": "nánguài",
+      "gloss": "no wonder"
+    },
+    {
+      "hanzi": "书",
+      "pinyin": "shū",
+      "gloss": "book"
+    },
+    {
+      "hanzi": "读",
+      "pinyin": "dú",
+      "gloss": "to read, to study"
+    },
+    {
+      "hanzi": "多了",
+      "pinyin": "duō le",
+      "gloss": "too much, a lot"
+    },
+    {
+      "hanzi": "容易",
+      "pinyin": "róngyì",
+      "gloss": "easily, easy to"
+    },
+    {
+      "hanzi": "和",
+      "pinyin": "hé",
+      "gloss": "with, and"
+    },
+    {
+      "hanzi": "社会",
+      "pinyin": "shèhuì",
+      "gloss": "society"
+    },
+    {
+      "hanzi": "脱节",
+      "pinyin": "tuōjié",
+      "gloss": "to lose touch, to come apart"
+    }
+  ],
+  "hardest": 7
+}

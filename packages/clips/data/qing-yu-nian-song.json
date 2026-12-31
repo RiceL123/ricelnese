@@ -1,0 +1,122 @@
+{
+  "id": "qing-yu-nian-song",
+  "date": "2027-07-17",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=is0JLinxFPA",
+    "start": 46.25,
+    "end": 51.25
+  },
+  "context": "From \"Excuse Me, Let Me Pass\" (借过一下) by Zhou Shen (周深), the ending theme of Joy of Life season 2 (2024), shown over the singer's portrait.",
+  "hanzi": "少年爬上城墙，去见他的月亮",
+  "pinyin": "shàonián pá shàng chéngqiáng, qù jiàn tā de yuèliang",
+  "translation": "The boy climbs up the city wall to go and see his moon.",
+  "chunks": [
+    {
+      "meaning": "the boy",
+      "accept": [
+        "boy",
+        "boys",
+        "young man",
+        "young men",
+        "youth",
+        "youths",
+        "youngster",
+        "young",
+        "lad",
+        "teenager",
+        "teen",
+        "adolescent",
+        "young one",
+        "kid",
+        "young guy",
+        "young fellow"
+      ]
+    },
+    {
+      "meaning": "climbs the city wall",
+      "accept": [
+        "climb",
+        "climbs",
+        "climbed",
+        "climbing",
+        "climbs up",
+        "scale",
+        "scales",
+        "scaled",
+        "scaling",
+        "clambers",
+        "clambered",
+        "clamber",
+        "up wall",
+        "up city wall",
+        "up city walls",
+        "up walls",
+        "on top of wall",
+        "on top of city wall",
+        "onto wall",
+        "onto city wall",
+        "up on wall",
+        "up on city wall",
+        "up onto city wall",
+        "up onto wall",
+        "up ramparts",
+        "crawls up",
+        "crawled up"
+      ]
+    },
+    {
+      "meaning": "to see his moon",
+      "accept": [
+        "his moon",
+        "moon of his",
+        "moon that is his",
+        "see moon",
+        "meet moon",
+        "moon",
+        "own moon"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "少年",
+      "pinyin": "shàonián",
+      "gloss": "boy, youth"
+    },
+    {
+      "hanzi": "爬上",
+      "pinyin": "pá shàng",
+      "gloss": "to climb up"
+    },
+    {
+      "hanzi": "城墙",
+      "pinyin": "chéngqiáng",
+      "gloss": "city wall"
+    },
+    {
+      "hanzi": "去",
+      "pinyin": "qù",
+      "gloss": "to go"
+    },
+    {
+      "hanzi": "见",
+      "pinyin": "jiàn",
+      "gloss": "to see, to meet"
+    },
+    {
+      "hanzi": "他的",
+      "pinyin": "tā de",
+      "gloss": "his"
+    },
+    {
+      "hanzi": "月亮",
+      "pinyin": "yuèliang",
+      "gloss": "moon"
+    }
+  ],
+  "hardest": 2
+}

@@ -1,0 +1,120 @@
+{
+  "id": "joy-of-life-song-2",
+  "date": "2027-07-24",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=34PpC19Rraw",
+    "start": 29.74,
+    "end": 34.72
+  },
+  "context": "From \"In Our Lifetime\" (有生之年) by Li Jian (李健), the opening theme of Joy of Life season 2 (2024), shown over the singer's portrait.",
+  "hanzi": "让我们再慢些走",
+  "pinyin": "ràng wǒmen zài màn xiē zǒu",
+  "translation": "Let's walk a little slower.",
+  "chunks": [
+    {
+      "meaning": "let us",
+      "accept": [
+        "let us",
+        "lets",
+        "we should",
+        "we should all",
+        "shall we",
+        "why do not we",
+        "how about we",
+        "we could",
+        "we can",
+        "we must",
+        "we ought to",
+        "may we",
+        "allow us",
+        "have us",
+        "make us"
+      ]
+    },
+    {
+      "meaning": "walk or go",
+      "accept": [
+        "walk",
+        "walking",
+        "go",
+        "going",
+        "move",
+        "moving",
+        "stroll",
+        "strolling",
+        "travel",
+        "keep on",
+        "proceed",
+        "our steps",
+        "our pace",
+        "our walk",
+        "slow down",
+        "take it slower",
+        "take it slow",
+        "on our way",
+        "leave",
+        "head"
+      ]
+    },
+    {
+      "meaning": "more slowly",
+      "accept": [
+        "slower",
+        "slowly",
+        "more slow",
+        "slow down",
+        "slow",
+        "slow it down",
+        "unhurried",
+        "unhurriedly",
+        "less quickly",
+        "less fast",
+        "not so fast",
+        "not rush",
+        "without rushing",
+        "not hurry",
+        "without hurrying",
+        "leisurely",
+        "gently",
+        "take our time"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "让",
+      "pinyin": "ràng",
+      "gloss": "let"
+    },
+    {
+      "hanzi": "我们",
+      "pinyin": "wǒmen",
+      "gloss": "we, us"
+    },
+    {
+      "hanzi": "再",
+      "pinyin": "zài",
+      "gloss": "even more, still further"
+    },
+    {
+      "hanzi": "慢",
+      "pinyin": "màn",
+      "gloss": "slow"
+    },
+    {
+      "hanzi": "些",
+      "pinyin": "xiē",
+      "gloss": "a bit (after an adjective)"
+    },
+    {
+      "hanzi": "走",
+      "pinyin": "zǒu",
+      "gloss": "to walk, to go"
+    }
+  ],
+  "hardest": 4
+}
