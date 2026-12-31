@@ -1,5 +1,19 @@
 <script lang="ts">
   import { resolve } from '$app/paths'
+  import { MAX_GUESSES, feedback, grade } from '@ricelnese/core'
+
+  // Made up for this page, so it gives no real clip away.
+  const example = {
+    hanzi: '他不喜欢猫。',
+    translation: "He doesn't like cats.",
+    chunks: [
+      { meaning: 'he', accept: ['he', 'that guy', 'that man'] },
+      { meaning: "doesn't like", accept: ['not like', 'dislikes', 'hates', 'not fond of', 'not fan of', 'not into'] },
+      { meaning: 'cats', accept: ['cat', 'cats', 'kitties'] },
+    ],
+  }
+  let attempt = $state('He hates dogs')
+  const hits = $derived(grade(example, attempt))
 
   const groups = [
     {
@@ -43,6 +57,53 @@
   A daily Mandarin listening game: watch a short clip from a show, game or song, hear one line, and type what it means in English.
 </p>
 <p><a href={resolve('/(game)')}>Play today's clip</a></p>
+
+<h2>How to play</h2>
+<ul>
+  <li>There is one clip a day, and it changes at midnight where you are. You can go back to days you missed.</li>
+  <li>You have {MAX_GUESSES} guesses to say in English what the line means. Replay the clip as often as you like.</li>
+  <li>After each guess you see which parts of the meaning you have. A guess wins when it has all of them at once.</li>
+  <li>Then you see the answer, and get one guess at where the clip is from. That is only a bonus.</li>
+  <li>Your streak counts days in a row that you won on the day itself. Playing old days does not change it.</li>
+  <li>Games are saved in this browser only, so another device starts from zero.</li>
+</ul>
+
+<h2>Hints</h2>
+<p>Each wrong guess unlocks one more:</p>
+<ol>
+  <li>Slow playback, at 0.6 times the speed</li>
+  <li>The line in pinyin</li>
+  <li>The line in Chinese characters</li>
+  <li>The meaning of its hardest word</li>
+</ol>
+
+<h2>How answers are checked</h2>
+<p>
+  No AI reads your guess. Each line is split into two to four ideas, and each idea has a list of English words and phrases that
+  count for it. You have an idea when your guess contains any one of its phrases.
+</p>
+<p>
+  Try it with <span lang="zh-CN">{example.hanzi}</span> ("{example.translation}"):
+</p>
+<label for="attempt">Your guess</label>
+<input id="attempt" bind:value={attempt} autocomplete="off" />
+<p role="status">{feedback(example, hits)} {hits.every(Boolean) ? 'This wins.' : 'Not yet.'}</p>
+<ul>
+  {#each example.chunks as chunk (chunk)}
+    <li>{chunk.meaning}: {chunk.accept.join(', ')}</li>
+  {/each}
+</ul>
+<ul>
+  <li>The ideas can come in any order, and extra words are fine.</li>
+  <li>The words of a phrase must be next to each other.</li>
+  <li>Capitals, punctuation and a, an, the do not matter. Short forms are spelled out, so "doesn't" is "does not".</li>
+  <li>One typo is forgiven in words of six letters or more.</li>
+</ul>
+<p>
+  So it matches words and does not understand them. A good translation can miss if nobody thought of your wording, and an odd one
+  can slip through. If a fair answer was refused,
+  <a href="https://github.com/RiceL123/ricelnese/issues">report it on GitHub</a> and it can be added.
+</p>
 
 <h2>Source code</h2>
 <p>The code is on GitHub: <a href="https://github.com/RiceL123/ricelnese">RiceL123/ricelnese</a>.</p>

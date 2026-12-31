@@ -41,7 +41,7 @@ export function mediaOf(id: string): string {
 export function gradingErrors(clip: Pick<Clip, 'chunks' | 'translation'>, right: string[], wrong: string[]): string[] {
   const misses = (text: string) => {
     // grade() passes the translation itself whatever the phrases are, which would hide gaps in them here.
-    const hits = grade({ ...clip, translation: '' } as Clip, text)
+    const hits = grade({ ...clip, translation: '' }, text)
     return clip.chunks.filter((_, i) => !hits[i]).map((c) => c.meaning)
   }
   const errors = [clip.translation, ...right].flatMap((text) => {

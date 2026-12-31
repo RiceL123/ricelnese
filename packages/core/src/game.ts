@@ -50,7 +50,7 @@ export function hints(clip: Clip, misses: number): Hint[] {
 }
 
 /** The guess's feedback: chunks it has are named, the others are blanks. */
-export function feedback(clip: Clip, hits: boolean[]): string {
+export function feedback(clip: Pick<Clip, 'chunks'>, hits: boolean[]): string {
   return clip.chunks.map((c, i) => (hits[i] ? `[${c.meaning}]` : '[ ? ]')).join(' ')
 }
 

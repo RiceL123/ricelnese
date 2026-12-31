@@ -47,7 +47,7 @@ function contains(words: string[], phrase: string[]): boolean {
 }
 
 /** Which of the clip's chunks the guess has, in chunk order. */
-export function grade(clip: Clip, guess: string): boolean[] {
+export function grade(clip: Pick<Clip, 'chunks' | 'translation'>, guess: string): boolean[] {
   const words = normalize(guess)
   if (words.join(' ') === normalize(clip.translation).join(' ')) return clip.chunks.map(() => true)
   return clip.chunks.map((c) => c.accept.some((phrase) => contains(words, normalize(phrase))))
