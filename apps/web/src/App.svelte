@@ -1,15 +1,17 @@
 <script lang="ts">
   import { START, clips } from '@ricelnese/clips'
-  import { MAX_GUESSES, clipFor, playableDates, status, streak, today } from '@ricelnese/core'
+  import { MAX_GUESSES, addDays, clipFor, playableDates, status, streak, today } from '@ricelnese/core'
   import Puzzle from './Puzzle.svelte'
   import { store, wonOnDay } from './store.svelte.ts'
 
   const BASE = import.meta.env.BASE_URL
-  // A day's page is <base>YYYY-MM-DD/. Anything else is today.
+  // A day's page is <base>YYYY-MM-DD/. Days to come are not listed, but their links work up to the last clip,
+  // and always for tomorrow, which is already today for someone further east. Anything else is today.
   const wanted = location.pathname.slice(BASE.length).replace(/\/$/, '')
 
   let now = $state(today())
-  const date = playableDates(START, today()).includes(wanted) ? wanted : today()
+  const lastOpen = [addDays(today(), 1), clips.at(-1)!.date].sort().at(-1)!
+  const date = playableDates(START, lastOpen).includes(wanted) ? wanted : today()
 
   const dates = $derived(playableDates(START, now))
   const clip = clipFor(clips, date)

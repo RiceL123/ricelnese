@@ -5,7 +5,7 @@ export interface Play {
   game: Game
   /** The title picked in the bonus round. */
   bonus?: string
-  /** Won on the puzzle's own day, so it counts for the streak. */
+  /** Won on the puzzle's own day or before it, so it counts for the streak. */
   onDay?: boolean
 }
 

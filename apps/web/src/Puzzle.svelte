@@ -44,7 +44,7 @@
       return
     }
     const outcome = status(next)
-    save(date, { ...play, game: next, onDay: outcome === 'won' && today() === date })
+    save(date, { ...play, game: next, onDay: outcome === 'won' && today() <= date })
     text = ''
     if (outcome === 'playing') {
       const hint = hints(clip, next.guesses.length).at(-1)!
