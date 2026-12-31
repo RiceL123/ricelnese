@@ -1,0 +1,71 @@
+<script lang="ts">
+  import { clips } from '@ricelnese/clips'
+  import { today, type Clip } from '@ricelnese/core'
+
+  const BASE = import.meta.env.BASE_URL
+  const now = today()
+
+  let search = $state('')
+  let copied = $state('')
+  const found = $derived(
+    clips.filter((c) => JSON.stringify([c.id, c.date, c.source, c.context, c.hanzi, c.translation]).toLowerCase().includes(search.trim().toLowerCase())),
+  )
+  const upcoming = $derived(found.filter((c) => c.date > now))
+  const past = $derived(found.filter((c) => c.date <= now).reverse())
+
+  const json = (value: unknown) => JSON.stringify(value, null, 2)
+  const everything = URL.createObjectURL(new Blob([json(clips)], { type: 'application/json' }))
+  const original = ({ url, start }: Clip['source']) => `${url}${url.includes('?') ? '&' : '?'}t=${Math.floor(start)}`
+
+  async function copy(clip: Clip) {
+    try {
+      await navigator.clipboard.writeText(json(clip))
+      copied = `Copied ${clip.id}.`
+    } catch {
+      copied = 'Your browser did not allow copying. Download all details instead.'
+    }
+  }
+</script>
+
+{#snippet list(title: string, some: Clip[])}
+  <h2>{title} ({some.length})</h2>
+  {#each some as c (c.id)}
+    <details>
+      <summary>{c.date}: {c.source.title}, <span lang={c.language}>{c.hanzi}</span></summary>
+      <!-- svelte-ignore a11y_media_has_caption -->
+      <video src="{BASE}clips/{c.id}.mp4" poster="{BASE}clips/{c.id}.jpg" preload="none" controls></video>
+      <p>{c.pinyin}<br />{c.translation}</p>
+      <p>{c.context}</p>
+      <p>
+        {c.source.title} (<span lang={c.language}>{c.source.titleZh}</span>), {c.source.kind}{c.source.character ? `, ${c.source.character}` : ''}<br />
+        <a href={original(c.source)} target="_blank" rel="noreferrer">Original video</a>, {c.source.start} to {c.source.end} seconds
+      </p>
+      <p>Words:</p>
+      <ul>
+        {#each c.words as word, i (i)}
+          <li><span lang={c.language}>{word.hanzi}</span> {word.pinyin}: {word.gloss}{i === c.hardest ? ' (hardest)' : ''}</li>
+        {/each}
+      </ul>
+      <p>A right answer has all of these:</p>
+      <ul>
+        {#each c.chunks as chunk, i (i)}<li>{chunk.meaning}: {chunk.accept.join(', ')}</li>{/each}
+      </ul>
+      <p>
+        <button type="button" onclick={() => copy(c)}>Copy details</button>
+        <a href="{BASE}clips/{c.id}.mp4" download>Download clip</a>
+        <a href="{BASE}{c.date}/">Play {c.date}</a>
+      </p>
+    </details>
+  {:else}
+    <p>None.</p>
+  {/each}
+{/snippet}
+
+<h1>ricelnese clips</h1>
+<p>Every clip with its answer, days to come included. <a href={BASE}>Back to the game</a></p>
+<p><label>Search <input type="search" bind:value={search} /></label></p>
+<p><a href={everything} download="ricelnese-clips.json">Download all details</a></p>
+<p role="status">{copied}</p>
+
+{@render list('Days to come', upcoming)}
+{@render list('Today and before', past)}

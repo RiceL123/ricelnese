@@ -62,6 +62,8 @@ export function previews(): Plugin {
       const write = (path: string, head: string) => writeFileSync(`${dist}/${path}`, html.replace('<!-- preview -->', head))
       write('index.html', HOME)
       write('404.html', HOME)
+      mkdirSync(`${dist}/admin`, { recursive: true })
+      write('admin/index.html', `<title>ricelnese clips</title>\n    <meta name="robots" content="noindex" />`)
       for (const date of playableDates(START, addDays(today(), 366))) {
         const { id } = clipFor(clips, date)!
         mkdirSync(`${dist}/${date}`, { recursive: true })

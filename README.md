@@ -35,6 +35,8 @@ Each clip has a day. New ones go on days still to come, and a day without its ow
 To do it by hand, use `scripts/cut.ts`, write `packages/clips/data/<id>.json` (fields in `packages/core/src/types.ts`),
 and run `node packages/clips/write-index.ts`.
 
+`<site>/admin/` shows every clip with its answer and details, days to come included, but changes nothing.
+
 ## Clips by agents
 
 `apps/admin/mcp.sh` is an MCP server with the same tools, so any agent that supports MCP can add and review clips.
