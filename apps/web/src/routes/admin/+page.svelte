@@ -1,25 +1,26 @@
 <script lang="ts">
-  import { clips } from '@ricelnese/clips'
+  import { resolve } from '$app/paths'
+  import { media } from '#lib/media.ts'
   import { today, type Clip } from '@ricelnese/core'
+  import type { PageProps } from './$types'
 
-  const BASE = import.meta.env.BASE_URL
+  let { data }: PageProps = $props()
+
   const now = today()
 
   let search = $state('')
   let copied = $state('')
   const found = $derived(
-    clips.filter((c) => JSON.stringify([c.id, c.date, c.source, c.context, c.hanzi, c.translation]).toLowerCase().includes(search.trim().toLowerCase())),
+    data.clips.filter((c) => JSON.stringify([c.id, c.date, c.source, c.context, c.hanzi, c.translation]).toLowerCase().includes(search.trim().toLowerCase())),
   )
   const upcoming = $derived(found.filter((c) => c.date > now))
   const past = $derived(found.filter((c) => c.date <= now).reverse())
 
-  const json = (value: unknown) => JSON.stringify(value, null, 2)
-  const everything = URL.createObjectURL(new Blob([json(clips)], { type: 'application/json' }))
   const original = ({ url, start }: Clip['source']) => `${url}${url.includes('?') ? '&' : '?'}t=${Math.floor(start)}`
 
   async function copy(clip: Clip) {
     try {
-      await navigator.clipboard.writeText(json(clip))
+      await navigator.clipboard.writeText(JSON.stringify(clip, null, 2))
       copied = `Copied ${clip.id}.`
     } catch {
       copied = 'Your browser did not allow copying. Download all details instead.'
@@ -33,7 +34,7 @@
     <details>
       <summary>{c.date}: {c.source.title}, <span lang={c.language}>{c.hanzi}</span></summary>
       <!-- svelte-ignore a11y_media_has_caption -->
-      <video src="{BASE}clips/{c.id}.mp4" poster="{BASE}clips/{c.id}.jpg" preload="none" controls></video>
+      <video src={media(c.id, 'mp4')} poster={media(c.id, 'jpg')} preload="none" controls></video>
       <p>{c.pinyin}<br />{c.translation}</p>
       <p>{c.context}</p>
       <p>
@@ -42,18 +43,18 @@
       </p>
       <p>Words:</p>
       <ul>
-        {#each c.words as word, i (i)}
+        {#each c.words as word, i (word)}
           <li><span lang={c.language}>{word.hanzi}</span> {word.pinyin}: {word.gloss}{i === c.hardest ? ' (hardest)' : ''}</li>
         {/each}
       </ul>
       <p>A right answer has all of these:</p>
       <ul>
-        {#each c.chunks as chunk, i (i)}<li>{chunk.meaning}: {chunk.accept.join(', ')}</li>{/each}
+        {#each c.chunks as chunk (chunk)}<li>{chunk.meaning}: {chunk.accept.join(', ')}</li>{/each}
       </ul>
       <p>
         <button type="button" onclick={() => copy(c)}>Copy details</button>
-        <a href="{BASE}clips/{c.id}.mp4" download>Download clip</a>
-        <a href="{BASE}{c.date}/">Play {c.date}</a>
+        <a href={media(c.id, 'mp4')} download>Download clip</a>
+        <a href={resolve('/(game)/[date=date]', { date: c.date })}>Play {c.date}</a>
       </p>
     </details>
   {:else}
@@ -61,10 +62,15 @@
   {/each}
 {/snippet}
 
+<svelte:head>
+  <title>ricelnese clips</title>
+  <meta name="robots" content="noindex" />
+</svelte:head>
+
 <h1>ricelnese clips</h1>
-<p>Every clip with its answer, days to come included. <a href={BASE}>Back to the game</a></p>
+<p>Every clip with its answer, days to come included. <a href={resolve('/(game)')}>Back to the game</a></p>
 <p><label>Search <input type="search" bind:value={search} /></label></p>
-<p><a href={everything} download="ricelnese-clips.json">Download all details</a></p>
+<p><a href={resolve('/admin/clips.json')} download="ricelnese-clips.json">Download all details</a></p>
 <p role="status">{copied}</p>
 
 {@render list('Days to come', upcoming)}

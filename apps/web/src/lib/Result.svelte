@@ -1,17 +1,17 @@
 <script lang="ts">
-  import { clips } from '@ricelnese/clips'
+  import { page } from '$app/state'
   import { MAX_GUESSES, share, status, type Clip } from '@ricelnese/core'
   import { tick } from 'svelte'
-  import { save, type Play } from './store.svelte.ts'
+  import { getPlayer, type Play } from './player.svelte.ts'
 
-  let { date, clip, play }: { date: string; clip: Clip; play: Play } = $props()
+  let { date, clip, titles, play }: { date: string; clip: Clip; titles: string[]; play: Play } = $props()
+
+  const player = getPlayer()
 
   let heading: HTMLElement
   let source = $state<HTMLElement>()
   let copied = $state('')
   let fallback = $state('')
-
-  const TITLES = [...new Set(clips.map((c) => c.source.title))].sort()
 
   const sourceUrl = $derived.by(() => {
     const url = new URL(clip.source.url)
@@ -28,13 +28,13 @@
   }
 
   async function answer(title: string) {
-    save(date, { ...play, bonus: title })
+    player.save(date, { ...play, bonus: title, title: clip.source.title })
     await tick()
     source?.focus()
   }
 
   async function copy() {
-    const text = share(date, play.game, `${location.origin}${import.meta.env.BASE_URL}${date}/`)
+    const text = share(date, play.game, page.url.origin + page.url.pathname)
     try {
       await navigator.clipboard.writeText(text)
       copied = 'Copied.'
@@ -59,7 +59,7 @@
 </dl>
 <h4>Words</h4>
 <ul>
-  {#each clip.words as word, i (i)}
+  {#each clip.words as word (word)}
     <li><span lang="zh-CN">{word.hanzi}</span> (<span lang="zh-Latn">{word.pinyin}</span>): {word.gloss}</li>
   {/each}
 </ul>
@@ -78,8 +78,8 @@
 {:else}
   <fieldset>
     <legend>Bonus: where is it from? You have one guess.</legend>
-    {#each TITLES as title (title)}
-      <button type="button" onclick={() => answer(title)}>{title}</button>{' '}
+    {#each titles as title (title)}
+      <button type="button" onclick={() => answer(title)}>{title}</button>
     {/each}
   </fieldset>
 {/if}

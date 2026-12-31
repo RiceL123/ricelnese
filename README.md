@@ -53,4 +53,4 @@ Drafts stay on your computer in `apps/admin/drafts`. Transcribing needs `python3
 ## Link previews
 
 Each day has its own page, `<site>/YYYY-MM-DD/`, with a picture and the clip for Discord, Twitter and others.
-`apps/web/previews.ts` makes them for a year ahead at each build.
+They are prerendered by SvelteKit for a year ahead at each build, from `apps/web/src/routes/(game)/[date=date]`.

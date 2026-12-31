@@ -1,9 +1,14 @@
-import { svelte } from '@sveltejs/vite-plugin-svelte'
+import adapter from '@sveltejs/adapter-static'
+import { sveltekit } from '@sveltejs/kit/vite'
 import { defineConfig } from 'vite'
-import { previews } from './previews.ts'
 
-// public/clips is a symlink to packages/clips/media, so clips keep the plain URL <base>clips/<id>.mp4.
 export default defineConfig({
-  base: '/ricelnese/',
-  plugins: [svelte(), previews()],
+  plugins: [
+    sveltekit({
+      compilerOptions: { runes: true },
+      // GitHub Pages serves 404.html for any page that does not exist.
+      adapter: adapter({ fallback: '404.html' }),
+      paths: { origin: 'https://ricel123.github.io', base: '/ricelnese' },
+    }),
+  ],
 })
