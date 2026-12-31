@@ -54,3 +54,12 @@ Drafts stay on your computer in `apps/admin/drafts`. Transcribing needs `python3
 
 Each day has its own page, `<site>/YYYY-MM-DD/`, with a picture and the clip for Discord, Twitter and others.
 They are prerendered by SvelteKit for a year ahead at each build, from `apps/web/src/routes/(game)/[date=date]`.
+
+## License
+
+Copyright (c) 2026-2027 Eric L. The code is under the [PolyForm Strict License 1.0.0](LICENSE.md): read it, learn from it and
+run it for anything noncommercial, but do not share copies, change it or build on it.
+
+The clips in `packages/clips/media` are not covered. They belong to the people who made the shows, games and songs.
+
+Pull requests are not accepted. Issues are welcome, above all for fair answers that the game refused.
