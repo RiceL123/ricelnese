@@ -167,8 +167,12 @@ export function slowPage(env: Env, date: string, clip: Clip): string {
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width">
+<meta name="robots" content="noindex">
 <title>ricelnese ${date}, slow</title>
-<video src="${env.SITE_URL}clips/${clip.id}.mp4" controls playsinline style="max-width:100%"></video>
+<main>
+<h1>Clip for ${date}, slow</h1>
+<video aria-label="Clip for ${date} at 0.6 times the speed" src="${env.SITE_URL}clips/${clip.id}.mp4" controls playsinline style="max-width:100%"></video>
+</main>
 <script>
   const video = document.querySelector('video')
   video.defaultPlaybackRate = video.playbackRate = 0.6

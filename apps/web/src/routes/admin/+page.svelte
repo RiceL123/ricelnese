@@ -64,14 +64,17 @@
 
 <svelte:head>
   <title>ricelnese clips</title>
+  <meta name="description" content="Every ricelnese clip with its answer, days to come included." />
   <meta name="robots" content="noindex" />
 </svelte:head>
 
-<h1>ricelnese clips</h1>
-<p>Every clip with its answer, days to come included. <a href={resolve('/(game)')}>Back to the game</a></p>
-<p><label>Search <input type="search" bind:value={search} /></label></p>
-<p><a href={resolve('/admin/clips.json')} download="ricelnese-clips.json">Download all details</a></p>
-<p role="status">{copied}</p>
+<main>
+  <h1>ricelnese clips</h1>
+  <p>Every clip with its answer, days to come included. <a href={resolve('/(game)')}>Back to the game</a></p>
+  <p><label>Search <input type="search" bind:value={search} /></label></p>
+  <p><a href={resolve('/admin/clips.json')} download="ricelnese-clips.json">Download all details</a></p>
+  <p role="status">{copied}</p>
 
-{@render list('Days to come', upcoming)}
-{@render list('Today and before', past)}
+  {@render list('Days to come', upcoming)}
+  {@render list('Today and before', past)}
+</main>

@@ -1,6 +1,7 @@
 <script lang="ts">
   import Days from '#lib/Days.svelte'
   import { Player, setPlayer } from '#lib/player.svelte.ts'
+  import { page } from '$app/state'
   import { playableDates } from '@ricelnese/core'
   import { onMount } from 'svelte'
   import type { LayoutProps } from './$types'
@@ -9,6 +10,8 @@
 
   const player = setPlayer(new Player())
   const dates = $derived(player.today ? playableDates(data.start, player.today) : [])
+  /** The saved games are loaded and the home page has moved on to a day. */
+  const ready = $derived(!!player.today && !!page.params.date)
 
   onMount(() => {
     player.load()
@@ -24,13 +27,14 @@
 <header>
   <h1>ricelnese</h1>
   <p>Watch the clip, listen to the line, and type what it means in English.</p>
-  {#if player.today}<p>Streak: {player.streak} {player.streak === 1 ? 'day' : 'days'}</p>{/if}
+  <p>Streak: {#if player.today}{player.streak} {player.streak === 1 ? 'day' : 'days'}{:else}...{/if}</p>
 </header>
 
-<main>
+<!-- Until then the footer stays below the screen, so that it does not jump when the rest appears. -->
+<main style:min-height={ready ? undefined : '100vh'}>
   {@render children()}
 </main>
 
-{#if player.today}
+{#if ready}
   <Days {dates} />
 {/if}

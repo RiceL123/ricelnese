@@ -8,6 +8,8 @@ export default defineConfig({
       compilerOptions: { runes: true },
       // GitHub Pages serves 404.html for any page that does not exist.
       adapter: adapter({ fallback: '404.html' }),
+      // The little CSS there is goes in the page, so nothing holds up the first paint.
+      inlineStyleThreshold: 5000,
       paths: { origin: 'https://ricel123.github.io', base: '/ricelnese' },
     }),
   ],

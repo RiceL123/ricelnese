@@ -7,6 +7,8 @@
   <title>ricelnese</title>
 </svelte:head>
 
-<h1>ricelnese</h1>
-<p>{page.status === 404 ? 'There is no clip here.' : 'This page could not be loaded.'}</p>
-<p><a href={resolve('/(game)')}>Play today's clip</a></p>
+<main>
+  <h1>ricelnese</h1>
+  <p>{page.status === 404 ? 'There is no clip here.' : 'This page could not be loaded.'}</p>
+  <p><a href={resolve('/(game)')}>Play today's clip</a></p>
+</main>
