@@ -1,0 +1,138 @@
+{
+  "id": "scissor-seven-red-eyes",
+  "date": "2027-02-16",
+  "language": "zh-CN",
+  "source": {
+    "title": "Scissor Seven",
+    "titleZh": "刺客伍六七",
+    "kind": "show",
+    "character": "Prince of Stan",
+    "url": "https://www.youtube.com/watch?v=TfohxkRUvM8",
+    "start": 35.75,
+    "end": 39.8
+  },
+  "context": "In Scissor Seven season 1 (2018), the Prince of Stan has just seen a red-eyed Seven put an arm around Thirteen and dare anyone to stop him.",
+  "hanzi": "他怎么像换了个人一样？我居然觉得有点害怕。",
+  "pinyin": "tā zěnme xiàng huàn le gè rén yīyàng? wǒ jūrán juéde yǒudiǎn hàipà.",
+  "translation": "Why does he seem like a different person? I actually feel a bit scared.",
+  "chunks": [
+    {
+      "meaning": "he seems like a different person",
+      "accept": [
+        "different person",
+        "different guy",
+        "different man",
+        "another person",
+        "another man",
+        "someone else",
+        "somebody else",
+        "someone different",
+        "somebody different",
+        "changed person",
+        "changed man",
+        "new person",
+        "new man",
+        "whole other person",
+        "completely different",
+        "totally different",
+        "so different",
+        "seem different",
+        "seems different",
+        "look different",
+        "looks different",
+        "acting different",
+        "not same person",
+        "not same guy",
+        "not same man",
+        "swapped out",
+        "switched out",
+        "been replaced",
+        "swapped with",
+        "switched with",
+        "personality changed",
+        "changed so much",
+        "changed into",
+        "completely changed",
+        "totally changed"
+      ]
+    },
+    {
+      "meaning": "I feel scared",
+      "accept": [
+        "scared",
+        "afraid",
+        "frightened",
+        "fear",
+        "fearful",
+        "scary",
+        "terrified",
+        "frightening",
+        "intimidated",
+        "intimidating",
+        "spooked",
+        "terrifying",
+        "creeped out",
+        "freaked out",
+        "nervous"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "他",
+      "pinyin": "tā",
+      "gloss": "he"
+    },
+    {
+      "hanzi": "怎么",
+      "pinyin": "zěnme",
+      "gloss": "how come, why"
+    },
+    {
+      "hanzi": "像…一样",
+      "pinyin": "xiàng … yīyàng",
+      "gloss": "to be just like …"
+    },
+    {
+      "hanzi": "换",
+      "pinyin": "huàn",
+      "gloss": "to change, to swap"
+    },
+    {
+      "hanzi": "个",
+      "pinyin": "gè",
+      "gloss": "(measure word for people)"
+    },
+    {
+      "hanzi": "人",
+      "pinyin": "rén",
+      "gloss": "person"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I, me"
+    },
+    {
+      "hanzi": "居然",
+      "pinyin": "jūrán",
+      "gloss": "unexpectedly, actually (surprise)"
+    },
+    {
+      "hanzi": "觉得",
+      "pinyin": "juéde",
+      "gloss": "to feel, to think"
+    },
+    {
+      "hanzi": "有点",
+      "pinyin": "yǒudiǎn",
+      "gloss": "a bit, somewhat"
+    },
+    {
+      "hanzi": "害怕",
+      "pinyin": "hàipà",
+      "gloss": "to be scared"
+    }
+  ],
+  "hardest": 7
+}

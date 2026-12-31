@@ -1,0 +1,135 @@
+{
+  "id": "qing-yu-nian-dabao",
+  "date": "2027-02-22",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "Lin Dabao",
+    "url": "https://www.youtube.com/watch?v=UBhvXPMYhbE",
+    "start": 316.55,
+    "end": 318.95
+  },
+  "context": "In Joy of Life (2019), Fan Xian has promised childlike Lin Dabao a trip to the sea, and Dabao thinks of his younger brother Erbao.",
+  "hanzi": "我们要不要带二宝一起去呀？",
+  "pinyin": "wǒmen yào bú yào dài Èrbǎo yìqǐ qù ya?",
+  "translation": "Should we take Erbao along with us?",
+  "chunks": [
+    {
+      "meaning": "should we / do we want to",
+      "accept": [
+        "should we",
+        "shall we",
+        "do we want",
+        "do we need",
+        "do we have to",
+        "are we going to",
+        "are we gonna",
+        "are we taking",
+        "are we bringing",
+        "can we",
+        "could we",
+        "may we",
+        "do you want",
+        "do you think we should",
+        "want to",
+        "wanna",
+        "why not",
+        "why do not we",
+        "how about",
+        "what about",
+        "what if we",
+        "will we",
+        "would we",
+        "would you like",
+        "we should",
+        "should not we",
+        "do we take",
+        "do we bring",
+        "must we",
+        "should i",
+        "ought we",
+        "let us"
+      ]
+    },
+    {
+      "meaning": "Erbao",
+      "accept": [
+        "erbao",
+        "er bao",
+        "er bo",
+        "second treasure",
+        "second baby",
+        "second brother",
+        "second child",
+        "second son",
+        "second kid",
+        "erbo",
+        "arbao",
+        "ar bao",
+        "urbao",
+        "little brother",
+        "younger brother",
+        "number two"
+      ]
+    },
+    {
+      "meaning": "take him along",
+      "accept": [
+        "take",
+        "taking",
+        "bring",
+        "bringing",
+        "along",
+        "together",
+        "with us",
+        "go with",
+        "come with",
+        "come too",
+        "come as well",
+        "join",
+        "invite",
+        "inviting"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "我们",
+      "pinyin": "wǒmen",
+      "gloss": "we"
+    },
+    {
+      "hanzi": "要不要",
+      "pinyin": "yào bú yào",
+      "gloss": "should we or not, do we want to"
+    },
+    {
+      "hanzi": "带",
+      "pinyin": "dài",
+      "gloss": "to take along, to bring"
+    },
+    {
+      "hanzi": "二宝",
+      "pinyin": "Èrbǎo",
+      "gloss": "Erbao, a name (\"second treasure\")"
+    },
+    {
+      "hanzi": "一起",
+      "pinyin": "yìqǐ",
+      "gloss": "together"
+    },
+    {
+      "hanzi": "去",
+      "pinyin": "qù",
+      "gloss": "to go"
+    },
+    {
+      "hanzi": "呀",
+      "pinyin": "ya",
+      "gloss": "softens a question"
+    }
+  ],
+  "hardest": 2
+}

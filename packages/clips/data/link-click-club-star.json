@@ -1,0 +1,155 @@
+{
+  "id": "link-click-club-star",
+  "date": "2027-01-11",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "character": "Cheng Xiaoshi",
+    "url": "https://www.youtube.com/watch?v=QIbOSfNajqI",
+    "start": 53.28,
+    "end": 55.95
+  },
+  "context": "In the Bridon Arc of Link Click (2024), Cheng Xiaoshi talks to the anime club president, who is very proud of her new member Lu Guang.",
+  "hanzi": "您到底是看上陆光哪一点了？",
+  "pinyin": "nín dàodǐ shì kànshàng Lù Guāng nǎ yì diǎn le?",
+  "translation": "What exactly do you see in Lu Guang?",
+  "chunks": [
+    {
+      "meaning": "what is it that",
+      "accept": [
+        "what",
+        "which",
+        "where",
+        "why",
+        "how"
+      ]
+    },
+    {
+      "meaning": "you like / see in",
+      "accept": [
+        "see in",
+        "saw in",
+        "seen in",
+        "find in",
+        "found in",
+        "find so",
+        "found so",
+        "like about",
+        "liked about",
+        "likes about",
+        "love about",
+        "loved about",
+        "like in",
+        "liked in",
+        "like so much",
+        "like him",
+        "like lu guang",
+        "like luguang",
+        "liked lu guang",
+        "love lu guang",
+        "attracts you",
+        "attracted you",
+        "attracted to",
+        "attract you",
+        "attractive",
+        "appeal",
+        "appeals to you",
+        "appealed to you",
+        "appealing",
+        "interested in",
+        "interests you",
+        "fancy",
+        "fancied",
+        "fond of",
+        "caught your eye",
+        "catches your eye",
+        "catch your eye",
+        "took a liking",
+        "taken a liking",
+        "take a liking",
+        "fell for",
+        "fall for",
+        "fallen for",
+        "falling for",
+        "drew you to",
+        "draws you to",
+        "drawn to",
+        "so special about",
+        "special about",
+        "so great about",
+        "great about",
+        "so good about",
+        "good about",
+        "admire",
+        "pick",
+        "picked",
+        "choose",
+        "chose",
+        "chosen",
+        "set your eyes on",
+        "set your sights on",
+        "have your eye on",
+        "into lu guang",
+        "into him",
+        "quality",
+        "qualities",
+        "that you like",
+        "you like so",
+        "do you like",
+        "did you like",
+        "you love",
+        "won you over"
+      ]
+    },
+    {
+      "meaning": "Lu Guang",
+      "accept": [
+        "lu guang",
+        "luguang",
+        "lu guangs",
+        "guang",
+        "guangguang",
+        "him",
+        "he",
+        "his",
+        "this guy",
+        "that guy"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "您",
+      "pinyin": "nín",
+      "gloss": "you (polite)"
+    },
+    {
+      "hanzi": "到底",
+      "pinyin": "dàodǐ",
+      "gloss": "exactly, on earth (in questions)"
+    },
+    {
+      "hanzi": "看上",
+      "pinyin": "kànshàng",
+      "gloss": "to take a liking to"
+    },
+    {
+      "hanzi": "陆光",
+      "pinyin": "Lù Guāng",
+      "gloss": "Lu Guang (name)"
+    },
+    {
+      "hanzi": "哪",
+      "pinyin": "nǎ",
+      "gloss": "which"
+    },
+    {
+      "hanzi": "一点",
+      "pinyin": "yì diǎn",
+      "gloss": "one point, one aspect"
+    }
+  ],
+  "hardest": 2
+}

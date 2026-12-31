@@ -1,0 +1,136 @@
+{
+  "id": "scissor-seven-lost-arm",
+  "date": "2027-01-27",
+  "language": "zh-CN",
+  "source": {
+    "title": "Scissor Seven",
+    "titleZh": "刺客伍六七",
+    "kind": "show",
+    "character": "Prince of Stan",
+    "url": "https://www.youtube.com/watch?v=TfohxkRUvM8",
+    "start": 96,
+    "end": 99.75
+  },
+  "context": "In Scissor Seven season 1 (2018), the Prince of Stan has lost an arm of his armour in the fight with Seven, but he is not giving up.",
+  "hanzi": "我还有秘密武器！机器人模式，启动！",
+  "pinyin": "wǒ hái yǒu mìmì wǔqì! jīqìrén móshì, qǐdòng!",
+  "translation": "I still have a secret weapon! Robot mode, activate!",
+  "chunks": [
+    {
+      "meaning": "I still have a secret weapon",
+      "accept": [
+        "secret weapon",
+        "secret weapons",
+        "hidden weapon",
+        "hidden weapons",
+        "secret arm",
+        "secret arms",
+        "covert weapon",
+        "mystery weapon",
+        "weapon that is secret",
+        "concealed weapon",
+        "ace up my sleeve",
+        "trump card",
+        "secret armament"
+      ]
+    },
+    {
+      "meaning": "robot mode",
+      "accept": [
+        "robot",
+        "robotic",
+        "robots",
+        "mech",
+        "mecha",
+        "android",
+        "robo",
+        "machine man",
+        "machine mode",
+        "robot mode"
+      ]
+    },
+    {
+      "meaning": "activate",
+      "accept": [
+        "activate",
+        "activated",
+        "activating",
+        "activation",
+        "start",
+        "starting",
+        "started",
+        "starts",
+        "start up",
+        "launch",
+        "launching",
+        "launched",
+        "initiate",
+        "initiated",
+        "initiating",
+        "engage",
+        "engaged",
+        "engaging",
+        "boot up",
+        "booting",
+        "boot",
+        "begin",
+        "turn on",
+        "turned on",
+        "turning on",
+        "switch on",
+        "enable",
+        "enabled",
+        "power on",
+        "power up",
+        "on",
+        "go",
+        "online",
+        "deploy",
+        "initialize",
+        "initialise",
+        "fire up",
+        "commence",
+        "trigger",
+        "open"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I, me"
+    },
+    {
+      "hanzi": "还有",
+      "pinyin": "hái yǒu",
+      "gloss": "still have"
+    },
+    {
+      "hanzi": "秘密",
+      "pinyin": "mìmì",
+      "gloss": "secret"
+    },
+    {
+      "hanzi": "武器",
+      "pinyin": "wǔqì",
+      "gloss": "weapon"
+    },
+    {
+      "hanzi": "机器人",
+      "pinyin": "jīqìrén",
+      "gloss": "robot"
+    },
+    {
+      "hanzi": "模式",
+      "pinyin": "móshì",
+      "gloss": "mode"
+    },
+    {
+      "hanzi": "启动",
+      "pinyin": "qǐdòng",
+      "gloss": "to start up, to activate"
+    }
+  ],
+  "hardest": 6
+}

@@ -1,0 +1,178 @@
+{
+  "id": "go-ahead-sofa-meltdown",
+  "date": "2027-01-18",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "Li Jianjian",
+    "url": "https://www.youtube.com/watch?v=p5IqEZQD84k",
+    "start": 39.85,
+    "end": 42.85
+  },
+  "context": "In Go Ahead (2020), Li Jianjian sits on the sofa ranting to Ling Xiao about her falling-out with her friend Tang Can.",
+  "hanzi": "她今天要是不跟我道歉，我今天晚上会爆炸！",
+  "pinyin": "tā jīntiān yàoshi bù gēn wǒ dàoqiàn, wǒ jīntiān wǎnshang huì bàozhà!",
+  "translation": "If she doesn't apologize to me today, I'm going to explode tonight!",
+  "chunks": [
+    {
+      "meaning": "if she doesn't apologize to me",
+      "accept": [
+        "not say she is sorry",
+        "not say he is sorry",
+        "never apologizes",
+        "never apologises",
+        "without apology",
+        "not get apology",
+        "not give me apology",
+        "unless she apologizes",
+        "unless she apologises",
+        "unless he apologizes",
+        "unless he apologises",
+        "unless she says sorry",
+        "unless he says sorry",
+        "unless i get apology",
+        "not make apology",
+        "not offer apology",
+        "refuses to apologize",
+        "refuses to apologise",
+        "no apology",
+        "better apologize",
+        "better apologise",
+        "had better say sorry",
+        "better say sorry",
+        "she does not apologize",
+        "she does not apologise",
+        "she does not say sorry",
+        "she will not apologize",
+        "she will not apologise",
+        "she will not say sorry",
+        "she did not apologize",
+        "she did not apologise",
+        "she did not say sorry",
+        "she is not apologizing",
+        "she is not apologising",
+        "she is not going to apologize",
+        "she is not going to apologise",
+        "she is not going to say sorry",
+        "he does not apologize",
+        "he does not apologise",
+        "he does not say sorry",
+        "he will not apologize",
+        "he will not apologise",
+        "he will not say sorry",
+        "he did not apologize",
+        "he did not apologise",
+        "he did not say sorry",
+        "he is not apologizing",
+        "he is not apologising",
+        "he is not going to apologize",
+        "he is not going to apologise",
+        "he is not going to say sorry",
+        "they do not apologize",
+        "they do not apologise",
+        "they do not say sorry",
+        "they will not apologize",
+        "they will not apologise",
+        "they will not say sorry",
+        "they did not apologize",
+        "they did not apologise",
+        "they did not say sorry",
+        "they are not apologizing",
+        "they are not apologising",
+        "they are not going to apologize",
+        "they are not going to apologise",
+        "they are not going to say sorry",
+        "not apologize to me",
+        "not apologise to me",
+        "not say sorry to me",
+        "not apologizing to me",
+        "not apologising to me",
+        "without apologizing to me",
+        "without apologising to me",
+        "she has not apologized",
+        "she has not apologised",
+        "she has not said sorry",
+        "he has not apologized",
+        "he has not apologised",
+        "he has not said sorry"
+      ]
+    },
+    {
+      "meaning": "I'll explode",
+      "accept": [
+        "explode",
+        "exploding",
+        "blow up",
+        "blowing up",
+        "burst",
+        "bursting",
+        "blow my top",
+        "lose it",
+        "blow fuse",
+        "go off",
+        "going to pop",
+        "combust",
+        "erupt",
+        "go ballistic",
+        "self destruct"
+      ]
+    },
+    {
+      "meaning": "tonight",
+      "accept": [
+        "tonight",
+        "this evening",
+        "this night",
+        "by night",
+        "today at night",
+        "at night",
+        "in evening"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "她",
+      "pinyin": "tā",
+      "gloss": "she"
+    },
+    {
+      "hanzi": "今天",
+      "pinyin": "jīntiān",
+      "gloss": "today"
+    },
+    {
+      "hanzi": "要是",
+      "pinyin": "yàoshi",
+      "gloss": "if"
+    },
+    {
+      "hanzi": "跟",
+      "pinyin": "gēn",
+      "gloss": "to, with"
+    },
+    {
+      "hanzi": "道歉",
+      "pinyin": "dàoqiàn",
+      "gloss": "to apologize"
+    },
+    {
+      "hanzi": "今天晚上",
+      "pinyin": "jīntiān wǎnshang",
+      "gloss": "tonight"
+    },
+    {
+      "hanzi": "会",
+      "pinyin": "huì",
+      "gloss": "will"
+    },
+    {
+      "hanzi": "爆炸",
+      "pinyin": "bàozhà",
+      "gloss": "to explode"
+    }
+  ],
+  "hardest": 7
+}

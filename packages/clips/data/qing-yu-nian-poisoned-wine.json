@@ -1,0 +1,136 @@
+{
+  "id": "qing-yu-nian-poisoned-wine",
+  "date": "2027-02-18",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "Li Chengze",
+    "url": "https://www.youtube.com/watch?v=KoRojqwccFg",
+    "start": 24.45,
+    "end": 28.75
+  },
+  "context": "In Joy of Life season 2 (2024), the Second Prince Li Chengze suspects that Fan Xian has poisoned the wine.",
+  "hanzi": "你敢当着这么多人，杀我？",
+  "pinyin": "nǐ gǎn dāngzhe zhème duō rén, shā wǒ?",
+  "translation": "You'd dare to kill me in front of this many people?",
+  "chunks": [
+    {
+      "meaning": "you dare",
+      "accept": [
+        "dare",
+        "dares",
+        "daring",
+        "dared",
+        "have the guts",
+        "have guts",
+        "got the guts",
+        "have the courage",
+        "have the nerve",
+        "have the audacity",
+        "have the balls",
+        "brave enough",
+        "bold enough",
+        "are you brave",
+        "would you really",
+        "would really",
+        "are you really going",
+        "you are really going",
+        "are you seriously going",
+        "are you going to",
+        "would you",
+        "you would"
+      ]
+    },
+    {
+      "meaning": "in front of so many people",
+      "accept": [
+        "so many people",
+        "this many people",
+        "all these people",
+        "all of these people",
+        "these many people",
+        "that many people",
+        "many people",
+        "lots of people",
+        "lot of people",
+        "so many witnesses",
+        "all these witnesses",
+        "this many witnesses",
+        "many witnesses",
+        "everyone",
+        "everybody",
+        "crowd",
+        "such a crowd",
+        "so many others",
+        "so many eyes",
+        "in public",
+        "publicly",
+        "so many here",
+        "so many around"
+      ]
+    },
+    {
+      "meaning": "kill me",
+      "accept": [
+        "kill me",
+        "killing me",
+        "murder me",
+        "murdering me",
+        "assassinate me",
+        "assassinating me",
+        "slay me",
+        "take my life",
+        "end my life",
+        "end me",
+        "try to kill",
+        "have me killed",
+        "poison me"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    },
+    {
+      "hanzi": "敢",
+      "pinyin": "gǎn",
+      "gloss": "to dare"
+    },
+    {
+      "hanzi": "当着",
+      "pinyin": "dāngzhe",
+      "gloss": "in front of, in the presence of"
+    },
+    {
+      "hanzi": "这么",
+      "pinyin": "zhème",
+      "gloss": "so, this (much)"
+    },
+    {
+      "hanzi": "多",
+      "pinyin": "duō",
+      "gloss": "many"
+    },
+    {
+      "hanzi": "人",
+      "pinyin": "rén",
+      "gloss": "people"
+    },
+    {
+      "hanzi": "杀",
+      "pinyin": "shā",
+      "gloss": "to kill"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "me"
+    }
+  ],
+  "hardest": 2
+}

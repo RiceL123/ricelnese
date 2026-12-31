@@ -1,0 +1,111 @@
+{
+  "id": "to-be-hero-x-camp-kitchen",
+  "date": "2027-01-15",
+  "language": "zh-CN",
+  "source": {
+    "title": "To Be Hero X",
+    "titleZh": "凸变英雄X",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=DY_gcsHcBRQ",
+    "start": 26.4,
+    "end": 28.85
+  },
+  "context": "In To Be Hero X (2025), a girl in a red jacket is making lunch at a camp and turns to the quiet man helping her.",
+  "hanzi": "菜都切好了吗？可以下锅啦。",
+  "pinyin": "cài dōu qiē hǎo le ma? kěyǐ xià guō la.",
+  "translation": "Are the vegetables all cut? They can go in the pot now.",
+  "chunks": [
+    {
+      "meaning": "the vegetables",
+      "accept": [
+        "vegetable",
+        "vegetables",
+        "veggie",
+        "veggies",
+        "veg",
+        "vegs",
+        "greens",
+        "food",
+        "dish",
+        "dishes",
+        "ingredients",
+        "produce"
+      ]
+    },
+    {
+      "meaning": "are they all cut",
+      "accept": [
+        "cut",
+        "cutting",
+        "chopped",
+        "chop",
+        "chopping",
+        "sliced",
+        "slice",
+        "slicing",
+        "diced",
+        "prepped",
+        "cut up"
+      ]
+    },
+    {
+      "meaning": "they can go in the pot",
+      "accept": [
+        "pot",
+        "pan",
+        "wok",
+        "pots",
+        "start cooking",
+        "begin cooking",
+        "can cook",
+        "cook them",
+        "cook it",
+        "be cooked",
+        "time to cook",
+        "ready to cook",
+        "get cooking",
+        "ready for cooking",
+        "throw them in",
+        "put them in",
+        "toss them in",
+        "throw it in",
+        "put it in",
+        "go in",
+        "drop them in"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "菜",
+      "pinyin": "cài",
+      "gloss": "vegetables; dish"
+    },
+    {
+      "hanzi": "都",
+      "pinyin": "dōu",
+      "gloss": "all"
+    },
+    {
+      "hanzi": "切好",
+      "pinyin": "qiē hǎo",
+      "gloss": "finish cutting (好 = done properly)"
+    },
+    {
+      "hanzi": "可以",
+      "pinyin": "kěyǐ",
+      "gloss": "can, may"
+    },
+    {
+      "hanzi": "下锅",
+      "pinyin": "xià guō",
+      "gloss": "to put into the pot or wok"
+    },
+    {
+      "hanzi": "啦",
+      "pinyin": "la",
+      "gloss": "now, already (lively 了)"
+    }
+  ],
+  "hardest": 4
+}

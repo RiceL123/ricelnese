@@ -1,0 +1,130 @@
+{
+  "id": "qing-yu-nian-mothers-slap",
+  "date": "2027-02-08",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "Liu Ruyu",
+    "url": "https://www.youtube.com/watch?v=_m3kCSqdROw",
+    "start": 44.06,
+    "end": 46.4
+  },
+  "context": "In Joy of Life season 2 (2024), Liu Ruyu has just hit her son Fan Sizhe, whose return she can't believe is real.",
+  "hanzi": "梦里不会疼，你疼吗？",
+  "pinyin": "mèng lǐ bú huì téng, nǐ téng ma?",
+  "translation": "It doesn't hurt in dreams. Does it hurt?",
+  "chunks": [
+    {
+      "meaning": "in dreams",
+      "accept": [
+        "dream",
+        "dreams",
+        "dreaming",
+        "dreamed",
+        "dreamt"
+      ]
+    },
+    {
+      "meaning": "it doesn't hurt",
+      "accept": [
+        "not hurt",
+        "not feel pain",
+        "not feel any pain",
+        "not feel hurt",
+        "not be painful",
+        "not painful",
+        "no pain",
+        "never hurt",
+        "never hurts",
+        "not be in pain",
+        "not in pain",
+        "not be hurt",
+        "not cause pain",
+        "not ache",
+        "not feel anything",
+        "without pain",
+        "not sore",
+        "painless",
+        "cannot feel pain",
+        "not have pain",
+        "not be any pain",
+        "not any pain",
+        "not get hurt",
+        "nothing hurts",
+        "not experience pain"
+      ]
+    },
+    {
+      "meaning": "does it hurt you?",
+      "accept": [
+        "does it hurt",
+        "does that hurt",
+        "did it hurt",
+        "did that hurt",
+        "do you hurt",
+        "are you hurt",
+        "are you hurting",
+        "does this hurt",
+        "did this hurt",
+        "you hurt",
+        "you hurting",
+        "is it painful",
+        "was it painful",
+        "was that painful",
+        "is it sore",
+        "are you in pain",
+        "are you sore",
+        "do you feel pain",
+        "do you feel any pain",
+        "did you feel pain",
+        "do you feel it",
+        "did you feel it",
+        "did you feel that",
+        "do you feel that",
+        "can you feel it",
+        "can you feel pain",
+        "feeling pain",
+        "feel hurt",
+        "are you feeling it",
+        "in pain now",
+        "do you ache",
+        "you in pain"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "梦",
+      "pinyin": "mèng",
+      "gloss": "dream"
+    },
+    {
+      "hanzi": "里",
+      "pinyin": "lǐ",
+      "gloss": "in, inside"
+    },
+    {
+      "hanzi": "不会",
+      "pinyin": "bú huì",
+      "gloss": "won't, doesn't"
+    },
+    {
+      "hanzi": "疼",
+      "pinyin": "téng",
+      "gloss": "to hurt, painful"
+    },
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    },
+    {
+      "hanzi": "吗",
+      "pinyin": "ma",
+      "gloss": "(makes a yes/no question)"
+    }
+  ],
+  "hardest": 3
+}

@@ -1,0 +1,110 @@
+{
+  "id": "to-be-hero-x-helping-hand",
+  "date": "2027-02-09",
+  "language": "zh-CN",
+  "source": {
+    "title": "To Be Hero X",
+    "titleZh": "凸变英雄X",
+    "kind": "show",
+    "character": "Little Johnny",
+    "url": "https://www.youtube.com/watch?v=ZXh-o7SuyOY",
+    "start": 57.2,
+    "end": 60.5
+  },
+  "context": "In To Be Hero X (2025), Little Johnny has decided that the silent hero Ghostblade needs his help.",
+  "hanzi": "那就让我来帮你表达爱意吧，默杀前辈！",
+  "pinyin": "nà jiù ràng wǒ lái bāng nǐ biǎodá àiyì ba, Mòshā qiánbèi!",
+  "translation": "Then let me help you express your love, Ghostblade!",
+  "chunks": [
+    {
+      "meaning": "let me help you",
+      "accept": [
+        "let me",
+        "allow me",
+        "i will help",
+        "i can help",
+        "help you",
+        "i shall help",
+        "i am going to help",
+        "i will do it for you",
+        "for you",
+        "i will be one to",
+        "leave it to me"
+      ]
+    },
+    {
+      "meaning": "express",
+      "accept": [
+        "express",
+        "expressing",
+        "show",
+        "tell",
+        "confess",
+        "convey",
+        "say",
+        "communicate",
+        "declare",
+        "expression",
+        "reveal",
+        "put into words",
+        "voice",
+        "profess",
+        "get across",
+        "admit",
+        "share"
+      ]
+    },
+    {
+      "meaning": "your love",
+      "accept": [
+        "love",
+        "affection",
+        "affections",
+        "feelings",
+        "romantic",
+        "crush",
+        "heart",
+        "loving",
+        "adoration"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "那就",
+      "pinyin": "nà jiù",
+      "gloss": "then, in that case"
+    },
+    {
+      "hanzi": "让",
+      "pinyin": "ràng",
+      "gloss": "to let"
+    },
+    {
+      "hanzi": "帮",
+      "pinyin": "bāng",
+      "gloss": "to help"
+    },
+    {
+      "hanzi": "表达",
+      "pinyin": "biǎodá",
+      "gloss": "to express"
+    },
+    {
+      "hanzi": "爱意",
+      "pinyin": "àiyì",
+      "gloss": "love, affection"
+    },
+    {
+      "hanzi": "默杀",
+      "pinyin": "Mòshā",
+      "gloss": "Ghostblade (name)"
+    },
+    {
+      "hanzi": "前辈",
+      "pinyin": "qiánbèi",
+      "gloss": "senior (respectful)"
+    }
+  ],
+  "hardest": 4
+}

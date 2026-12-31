@@ -1,0 +1,131 @@
+{
+  "id": "qing-yu-nian-palace-feast",
+  "date": "2027-02-13",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "Fan Xian",
+    "url": "https://www.youtube.com/watch?v=f1OlDqWuo-o",
+    "start": 324.3,
+    "end": 329.62
+  },
+  "context": "In Joy of Life (2019), the old scholar Zhuang Mohan has accused Fan Xian in front of the whole palace feast, and Fan Xian gets up to reply.",
+  "hanzi": "你说得没错，这首诗，是我抄的。",
+  "pinyin": "nǐ shuō de méi cuò, zhè shǒu shī, shì wǒ chāo de.",
+  "translation": "You're right. I did copy this poem.",
+  "chunks": [
+    {
+      "meaning": "you are right",
+      "accept": [
+        "you are right",
+        "you were right",
+        "right",
+        "not wrong",
+        "correct",
+        "correctly",
+        "true",
+        "what you said is true",
+        "not mistaken",
+        "no mistake",
+        "not incorrect",
+        "nothing wrong",
+        "spoke truth",
+        "speak truth",
+        "telling truth",
+        "agree",
+        "accurate"
+      ]
+    },
+    {
+      "meaning": "this poem",
+      "accept": [
+        "poem",
+        "poems",
+        "poetry",
+        "verse",
+        "verses"
+      ]
+    },
+    {
+      "meaning": "I copied it",
+      "accept": [
+        "i copied",
+        "i did copy",
+        "i had copied",
+        "i have copied",
+        "i just copied",
+        "i only copied",
+        "i plagiarized",
+        "i plagiarised",
+        "i did plagiarize",
+        "i did plagiarise",
+        "i have plagiarized",
+        "i stole",
+        "i did steal",
+        "copied by me",
+        "plagiarized by me",
+        "plagiarised by me",
+        "stolen by me",
+        "i was one who copied",
+        "i am one who copied",
+        "me who copied",
+        "i who copied",
+        "i that copied",
+        "my copy",
+        "i cribbed",
+        "i ripped off",
+        "i lifted",
+        "was copied",
+        "is copied",
+        "was plagiarized",
+        "was plagiarised",
+        "is plagiarized",
+        "is plagiarised",
+        "was stolen",
+        "i transcribed",
+        "not write",
+        "not written by me"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    },
+    {
+      "hanzi": "说得",
+      "pinyin": "shuō de",
+      "gloss": "what one says is …"
+    },
+    {
+      "hanzi": "没错",
+      "pinyin": "méi cuò",
+      "gloss": "right, not wrong"
+    },
+    {
+      "hanzi": "这首",
+      "pinyin": "zhè shǒu",
+      "gloss": "this (for poems and songs)"
+    },
+    {
+      "hanzi": "诗",
+      "pinyin": "shī",
+      "gloss": "poem"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I, me"
+    },
+    {
+      "hanzi": "抄",
+      "pinyin": "chāo",
+      "gloss": "to copy, to plagiarize"
+    }
+  ],
+  "hardest": 6
+}

@@ -1,0 +1,162 @@
+{
+  "id": "link-click-landlady",
+  "date": "2027-02-21",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "character": "Qiao Ling",
+    "url": "https://www.youtube.com/watch?v=RLcRAjGILU8",
+    "start": 58.7,
+    "end": 62.3
+  },
+  "context": "In Link Click (2021), Qiao Ling, the landlady of the photo studio, grumbles to Lu Guang about his partner Cheng Xiaoshi.",
+  "hanzi": "哼，要不是看在你的面子上，我才懒得管他。",
+  "pinyin": "hēng, yàobushì kàn zài nǐ de miànzi shàng, wǒ cái lǎnde guǎn tā.",
+  "translation": "Hmph. If it weren't for your sake, I couldn't be bothered with him.",
+  "chunks": [
+    {
+      "meaning": "if it weren't for",
+      "accept": [
+        "if not for",
+        "were it not for",
+        "if i were not",
+        "if i was not",
+        "if i did not",
+        "had it not been",
+        "if it had not been",
+        "if it is not",
+        "but for you",
+        "if it were not",
+        "if it was not",
+        "only doing it for",
+        "only do it for",
+        "only for",
+        "only putting up",
+        "otherwise",
+        "only because",
+        "only doing this for",
+        "just for you",
+        "just for your",
+        "unless",
+        "only reason",
+        "if you were not",
+        "if you was not",
+        "only put up with",
+        "only look after",
+        "only help him",
+        "only bother",
+        "only deal with"
+      ]
+    },
+    {
+      "meaning": "your sake (your face)",
+      "accept": [
+        "your sake",
+        "your face",
+        "for you",
+        "because of you",
+        "your feelings",
+        "your feeling",
+        "respect you",
+        "you i would",
+        "you i will",
+        "you being here",
+        "you were not here",
+        "you were not around",
+        "considering you",
+        "consideration of you",
+        "your account",
+        "favor to you",
+        "favour to you",
+        "your reputation",
+        "your honor",
+        "your honour",
+        "giving you face",
+        "give you face",
+        "reason is you"
+      ]
+    },
+    {
+      "meaning": "I couldn't be bothered with him",
+      "accept": [
+        "not be bothered",
+        "not bother",
+        "not care",
+        "not give him",
+        "not deal with",
+        "not even deal",
+        "not even bother",
+        "not even care",
+        "too lazy",
+        "not look after",
+        "not take care",
+        "not help him",
+        "not put up with",
+        "not waste my time",
+        "not have bothered",
+        "not pay attention",
+        "not pay him",
+        "not want to deal",
+        "not mind him",
+        "ignore him",
+        "leave him",
+        "not be dealing",
+        "not be helping",
+        "not have time for him",
+        "not worry about him",
+        "not give damn",
+        "not look at him",
+        "not be looking after",
+        "not be taking care",
+        "not concern myself",
+        "not even look after",
+        "only put up with",
+        "put up with him because",
+        "only look after him",
+        "only bother with him",
+        "only deal with him",
+        "only help him"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "要不是",
+      "pinyin": "yàobushì",
+      "gloss": "if it weren't for"
+    },
+    {
+      "hanzi": "看在…面子上",
+      "pinyin": "kàn zài … miànzi shàng",
+      "gloss": "for the sake of …, out of respect for …"
+    },
+    {
+      "hanzi": "你的",
+      "pinyin": "nǐ de",
+      "gloss": "your"
+    },
+    {
+      "hanzi": "才",
+      "pinyin": "cái",
+      "gloss": "(stresses 'would never')"
+    },
+    {
+      "hanzi": "懒得",
+      "pinyin": "lǎnde",
+      "gloss": "can't be bothered to"
+    },
+    {
+      "hanzi": "管",
+      "pinyin": "guǎn",
+      "gloss": "to look after, to bother about"
+    },
+    {
+      "hanzi": "他",
+      "pinyin": "tā",
+      "gloss": "him"
+    }
+  ],
+  "hardest": 1
+}

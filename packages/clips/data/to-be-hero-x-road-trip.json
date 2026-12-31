@@ -1,0 +1,121 @@
+{
+  "id": "to-be-hero-x-road-trip",
+  "date": "2027-01-30",
+  "language": "zh-CN",
+  "source": {
+    "title": "To Be Hero X",
+    "titleZh": "凸变英雄X",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=2e-WQ4I_Bbs",
+    "start": 5.3,
+    "end": 10.4
+  },
+  "context": "In To Be Hero X (2025), Little Johnny talks with his father, a hero who has just retired, as they drive through the mountains.",
+  "hanzi": "爸，我们现在要去哪？一个没有人认识我们的地方。",
+  "pinyin": "bà, wǒmen xiànzài yào qù nǎ? yī gè méiyǒu rén rènshi wǒmen de dìfang.",
+  "translation": "Dad, where are we going now? Somewhere nobody knows us.",
+  "chunks": [
+    {
+      "meaning": "Dad",
+      "accept": [
+        "dad",
+        "daddy",
+        "father",
+        "papa",
+        "pa",
+        "pops",
+        "pop"
+      ]
+    },
+    {
+      "meaning": "where are we going",
+      "accept": [
+        "where are we",
+        "where we are",
+        "where are we going",
+        "where we going",
+        "where do we go",
+        "where will we go",
+        "where to",
+        "where we are going",
+        "where should we go",
+        "where are we headed",
+        "where are we heading",
+        "where are we off",
+        "where now"
+      ]
+    },
+    {
+      "meaning": "a place where nobody knows us",
+      "accept": [
+        "no one knows",
+        "nobody knows",
+        "no one will know",
+        "nobody will know",
+        "no one would know",
+        "nobody would know",
+        "no one recognizes",
+        "nobody recognizes",
+        "no one recognises",
+        "nobody recognises",
+        "no one will recognize",
+        "nobody will recognize",
+        "no one can recognize",
+        "nobody can recognize",
+        "not know us",
+        "not know who we are",
+        "not recognize us",
+        "not recognise us",
+        "not be recognized",
+        "not be recognised",
+        "we are unknown",
+        "we are strangers",
+        "no people know",
+        "without anyone who knows",
+        "without anyone knowing",
+        "no one that knows",
+        "no one who knows",
+        "nobody that knows",
+        "nobody who knows"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "爸",
+      "pinyin": "bà",
+      "gloss": "dad"
+    },
+    {
+      "hanzi": "现在",
+      "pinyin": "xiànzài",
+      "gloss": "now"
+    },
+    {
+      "hanzi": "去",
+      "pinyin": "qù",
+      "gloss": "to go"
+    },
+    {
+      "hanzi": "哪",
+      "pinyin": "nǎ",
+      "gloss": "where (short for 哪里 / 哪儿)"
+    },
+    {
+      "hanzi": "没有人",
+      "pinyin": "méiyǒu rén",
+      "gloss": "nobody"
+    },
+    {
+      "hanzi": "认识",
+      "pinyin": "rènshi",
+      "gloss": "to know (a person)"
+    },
+    {
+      "hanzi": "地方",
+      "pinyin": "dìfang",
+      "gloss": "place"
+    }
+  ],
+  "hardest": 5
+}

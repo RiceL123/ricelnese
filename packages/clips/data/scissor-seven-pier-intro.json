@@ -1,0 +1,165 @@
+{
+  "id": "scissor-seven-pier-intro",
+  "date": "2027-01-17",
+  "language": "zh-CN",
+  "source": {
+    "title": "Scissor Seven",
+    "titleZh": "刺客伍六七",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=nvYnAvK1BiA",
+    "start": 33.1,
+    "end": 39.25
+  },
+  "context": "In Scissor Seven season 1 (2018), Seven has just proudly introduced himself on a pier, and the bodyguard he is facing can hardly believe his ears.",
+  "hanzi": "好厉害！你做刺客，居然把自己的真实身份告诉给别人！",
+  "pinyin": "hǎo lìhai! nǐ zuò cìkè, jūrán bǎ zìjǐ de zhēnshí shēnfèn gàosù gěi biérén!",
+  "translation": "Wow! You're an assassin, and you actually tell other people your real identity?",
+  "chunks": [
+    {
+      "meaning": "you, an assassin",
+      "accept": [
+        "assassin",
+        "assassins",
+        "killer",
+        "killers",
+        "hitman",
+        "hitmen",
+        "hit man",
+        "hit men",
+        "murderer",
+        "murderers",
+        "contract killer"
+      ]
+    },
+    {
+      "meaning": "tell other people",
+      "accept": [
+        "tell",
+        "tells",
+        "telling",
+        "told",
+        "reveal",
+        "reveals",
+        "revealed",
+        "revealing",
+        "give away",
+        "gave away",
+        "giving away",
+        "gives away",
+        "given away",
+        "share",
+        "shared",
+        "sharing",
+        "shares",
+        "expose",
+        "exposed",
+        "exposing",
+        "disclose",
+        "disclosed",
+        "disclosing",
+        "let people know",
+        "let others know",
+        "let someone know",
+        "announce",
+        "announced",
+        "announcing",
+        "say",
+        "said",
+        "saying",
+        "spill",
+        "spilled",
+        "spilling",
+        "give out",
+        "gave out",
+        "giving out"
+      ]
+    },
+    {
+      "meaning": "your real identity",
+      "accept": [
+        "identity",
+        "identities",
+        "who you are",
+        "who you really are",
+        "who they are",
+        "who they really are",
+        "who you actually are",
+        "who you truly are",
+        "real name",
+        "true name",
+        "real self",
+        "true self",
+        "real person",
+        "about yourself"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "好",
+      "pinyin": "hǎo",
+      "gloss": "so, very"
+    },
+    {
+      "hanzi": "厉害",
+      "pinyin": "lìhai",
+      "gloss": "impressive, awesome"
+    },
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    },
+    {
+      "hanzi": "做",
+      "pinyin": "zuò",
+      "gloss": "to work as, to be"
+    },
+    {
+      "hanzi": "刺客",
+      "pinyin": "cìkè",
+      "gloss": "assassin"
+    },
+    {
+      "hanzi": "居然",
+      "pinyin": "jūrán",
+      "gloss": "unexpectedly, actually (surprise)"
+    },
+    {
+      "hanzi": "把",
+      "pinyin": "bǎ",
+      "gloss": "(puts the object before the verb)"
+    },
+    {
+      "hanzi": "自己",
+      "pinyin": "zìjǐ",
+      "gloss": "oneself, one's own"
+    },
+    {
+      "hanzi": "真实",
+      "pinyin": "zhēnshí",
+      "gloss": "real, true"
+    },
+    {
+      "hanzi": "身份",
+      "pinyin": "shēnfèn",
+      "gloss": "identity"
+    },
+    {
+      "hanzi": "告诉",
+      "pinyin": "gàosù",
+      "gloss": "to tell"
+    },
+    {
+      "hanzi": "给",
+      "pinyin": "gěi",
+      "gloss": "to (someone)"
+    },
+    {
+      "hanzi": "别人",
+      "pinyin": "biérén",
+      "gloss": "other people"
+    }
+  ],
+  "hardest": 9
+}

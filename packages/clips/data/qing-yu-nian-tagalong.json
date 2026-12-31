@@ -1,0 +1,111 @@
+{
+  "id": "qing-yu-nian-tagalong",
+  "date": "2027-01-24",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "Fan Ruoruo",
+    "url": "https://www.youtube.com/watch?v=hSlWIpOVFOY",
+    "start": 245.5,
+    "end": 247.55
+  },
+  "context": "In Joy of Life (2019), Fan Sizhe grumbles in the carriage on a family outing, and his sister Fan Ruoruo answers him.",
+  "hanzi": "是谁说要跟着出来的？",
+  "pinyin": "shì shéi shuō yào gēnzhe chūlái de?",
+  "translation": "Who was it that said he wanted to come along?",
+  "chunks": [
+    {
+      "meaning": "who was it",
+      "accept": [
+        "who",
+        "whose",
+        "whos"
+      ]
+    },
+    {
+      "meaning": "said, asked",
+      "accept": [
+        "said",
+        "say",
+        "says",
+        "saying",
+        "asked",
+        "ask",
+        "asking",
+        "insisted",
+        "insisting",
+        "wanted",
+        "told",
+        "idea",
+        "begged",
+        "demanded",
+        "suggested",
+        "decided"
+      ]
+    },
+    {
+      "meaning": "to come out along with us",
+      "accept": [
+        "come",
+        "came",
+        "coming",
+        "follow",
+        "followed",
+        "following",
+        "tag along",
+        "tagging along",
+        "tagged along",
+        "go with",
+        "going with",
+        "go along",
+        "going along",
+        "go out",
+        "going out",
+        "join",
+        "joining",
+        "joined",
+        "accompany",
+        "be here",
+        "went out",
+        "went with",
+        "get out",
+        "leave with"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "是…的",
+      "pinyin": "shì … de",
+      "gloss": "stresses who did it: \"it was … that\""
+    },
+    {
+      "hanzi": "谁",
+      "pinyin": "shéi",
+      "gloss": "who"
+    },
+    {
+      "hanzi": "说",
+      "pinyin": "shuō",
+      "gloss": "to say"
+    },
+    {
+      "hanzi": "要",
+      "pinyin": "yào",
+      "gloss": "to want to"
+    },
+    {
+      "hanzi": "跟着",
+      "pinyin": "gēnzhe",
+      "gloss": "to follow, along with"
+    },
+    {
+      "hanzi": "出来",
+      "pinyin": "chūlái",
+      "gloss": "to come out"
+    }
+  ],
+  "hardest": 4
+}

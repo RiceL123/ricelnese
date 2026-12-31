@@ -1,0 +1,173 @@
+{
+  "id": "qing-yu-nian-exam-speech",
+  "date": "2027-01-14",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "Fan Xian",
+    "url": "https://www.youtube.com/watch?v=w3yMqzN97Fw",
+    "start": 34.65,
+    "end": 41.18
+  },
+  "context": "In Joy of Life season 2 (2024), Fan Xian rides a white horse past the scholars as he opens the imperial exam.",
+  "hanzi": "我祝各位前程似锦，也劝你们好自为之。",
+  "pinyin": "wǒ zhù gèwèi qiánchéng sì jǐn, yě quàn nǐmen hǎo zì wéi zhī.",
+  "translation": "I wish you all a brilliant future, and I advise you to conduct yourselves well.",
+  "chunks": [
+    {
+      "meaning": "I wish you all",
+      "accept": [
+        "wish",
+        "wishes",
+        "wishing",
+        "may you",
+        "may your",
+        "may all",
+        "may everyone",
+        "hope",
+        "hopes",
+        "hoping",
+        "good luck",
+        "best of luck"
+      ]
+    },
+    {
+      "meaning": "a brilliant future",
+      "accept": [
+        "future",
+        "futures",
+        "prospects",
+        "career",
+        "careers",
+        "success",
+        "successful",
+        "succeed",
+        "bright path",
+        "bright road",
+        "road ahead",
+        "path ahead",
+        "journey ahead",
+        "days ahead",
+        "go far",
+        "great things",
+        "splendid life",
+        "prosperity",
+        "prosperous",
+        "prosper",
+        "flourish"
+      ]
+    },
+    {
+      "meaning": "I advise you",
+      "accept": [
+        "advise",
+        "advising",
+        "advice",
+        "urge",
+        "urging",
+        "suggest",
+        "recommend",
+        "warn",
+        "warning",
+        "caution",
+        "counsel",
+        "encourage",
+        "tell you to",
+        "telling you to",
+        "remind",
+        "exhort",
+        "ask you to",
+        "persuade",
+        "better",
+        "should"
+      ]
+    },
+    {
+      "meaning": "behave yourselves",
+      "accept": [
+        "behave",
+        "behaving",
+        "behave yourselves",
+        "conduct yourself",
+        "conduct yourselves",
+        "conduct yourselves well",
+        "look after yourself",
+        "look after yourselves",
+        "take care of yourself",
+        "take care of yourselves",
+        "watch yourself",
+        "watch yourselves",
+        "watch your step",
+        "watch your behavior",
+        "watch your behaviour",
+        "watch your conduct",
+        "mind yourself",
+        "mind yourselves",
+        "mind your conduct",
+        "mind your behavior",
+        "be careful",
+        "act properly",
+        "act right",
+        "act accordingly",
+        "act wisely",
+        "act with integrity",
+        "be on your best behavior",
+        "be on your best behaviour",
+        "be good",
+        "do right thing",
+        "do what is right",
+        "do right",
+        "do your best",
+        "do well for yourselves",
+        "do well by yourselves",
+        "be responsible",
+        "stay out of trouble",
+        "stay in line",
+        "good conduct",
+        "keep yourselves in check",
+        "take responsibility",
+        "be prudent"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "祝",
+      "pinyin": "zhù",
+      "gloss": "to wish (someone something good)"
+    },
+    {
+      "hanzi": "各位",
+      "pinyin": "gèwèi",
+      "gloss": "everyone, all of you (polite)"
+    },
+    {
+      "hanzi": "前程似锦",
+      "pinyin": "qiánchéng sì jǐn",
+      "gloss": "a future as bright as brocade"
+    },
+    {
+      "hanzi": "也",
+      "pinyin": "yě",
+      "gloss": "also"
+    },
+    {
+      "hanzi": "劝",
+      "pinyin": "quàn",
+      "gloss": "to advise, to urge"
+    },
+    {
+      "hanzi": "你们",
+      "pinyin": "nǐmen",
+      "gloss": "you (plural)"
+    },
+    {
+      "hanzi": "好自为之",
+      "pinyin": "hǎo zì wéi zhī",
+      "gloss": "conduct yourself well, you're on your own"
+    }
+  ],
+  "hardest": 6
+}

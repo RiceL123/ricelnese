@@ -1,0 +1,137 @@
+{
+  "id": "to-be-hero-x-hostage",
+  "date": "2027-01-25",
+  "language": "zh-CN",
+  "source": {
+    "title": "To Be Hero X",
+    "titleZh": "凸变英雄X",
+    "kind": "show",
+    "character": "Ghostblade",
+    "url": "https://www.youtube.com/watch?v=6lxPSMlvd10",
+    "start": 62.05,
+    "end": 66
+  },
+  "context": "In To Be Hero X (2025), Ghostblade remembers how he met his future wife, when a thug was holding her hostage.",
+  "hanzi": "我从来没见过一个人可以像她那样安静。",
+  "pinyin": "wǒ cónglái méi jiàn guo yī gè rén kěyǐ xiàng tā nàyàng ānjìng.",
+  "translation": "I'd never seen anyone who could be as quiet as her.",
+  "chunks": [
+    {
+      "meaning": "I had never seen",
+      "accept": [
+        "never",
+        "not ever",
+        "not once",
+        "not seen",
+        "not met",
+        "not see",
+        "not meet",
+        "no one",
+        "nobody",
+        "first time"
+      ]
+    },
+    {
+      "meaning": "a person",
+      "accept": [
+        "anyone",
+        "anybody",
+        "someone",
+        "somebody",
+        "person",
+        "people",
+        "one who",
+        "no one",
+        "nobody",
+        "woman",
+        "girl",
+        "human",
+        "else"
+      ]
+    },
+    {
+      "meaning": "as quiet",
+      "accept": [
+        "quiet",
+        "quieter",
+        "quietly",
+        "calm",
+        "calmer",
+        "calmly",
+        "silent",
+        "silently",
+        "still",
+        "peaceful",
+        "composed",
+        "serene",
+        "tranquil",
+        "quietness",
+        "calmness"
+      ]
+    },
+    {
+      "meaning": "like her",
+      "accept": [
+        "like her",
+        "as her",
+        "than her",
+        "as she",
+        "like she",
+        "than she",
+        "like him",
+        "as him",
+        "as he",
+        "than him",
+        "like that",
+        "that quiet",
+        "that calm",
+        "so quiet",
+        "so calm",
+        "this quiet",
+        "this calm",
+        "like this",
+        "that silent",
+        "so silent",
+        "that still"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "从来没…过",
+      "pinyin": "cónglái méi … guo",
+      "gloss": "have never …"
+    },
+    {
+      "hanzi": "见",
+      "pinyin": "jiàn",
+      "gloss": "to see, to meet"
+    },
+    {
+      "hanzi": "人",
+      "pinyin": "rén",
+      "gloss": "person"
+    },
+    {
+      "hanzi": "可以",
+      "pinyin": "kěyǐ",
+      "gloss": "can"
+    },
+    {
+      "hanzi": "像…那样",
+      "pinyin": "xiàng … nàyàng",
+      "gloss": "as … as, like"
+    },
+    {
+      "hanzi": "她",
+      "pinyin": "tā",
+      "gloss": "she, her"
+    },
+    {
+      "hanzi": "安静",
+      "pinyin": "ānjìng",
+      "gloss": "quiet, calm"
+    }
+  ],
+  "hardest": 4
+}

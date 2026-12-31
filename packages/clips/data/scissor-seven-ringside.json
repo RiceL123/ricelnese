@@ -1,0 +1,104 @@
+{
+  "id": "scissor-seven-ringside",
+  "date": "2027-02-06",
+  "language": "zh-CN",
+  "source": {
+    "title": "Scissor Seven",
+    "titleZh": "刺客伍六七",
+    "kind": "show",
+    "character": "Dai Bo",
+    "url": "https://www.youtube.com/watch?v=pPCTfyStFUo",
+    "start": 27.6,
+    "end": 30.6
+  },
+  "context": "In Scissor Seven season 1 (2018), little Dai Bo watches from the ringside as Da Fei, a blue chicken, fights the much bigger King Pheasant.",
+  "hanzi": "大飞真的好厉害哦！",
+  "pinyin": "Dàfēi zhēn de hǎo lìhai o!",
+  "translation": "Da Fei is really amazing!",
+  "chunks": [
+    {
+      "meaning": "Da Fei",
+      "accept": [
+        "da fei",
+        "dafei",
+        "da feis",
+        "dafeis",
+        "da fei s",
+        "dafei s",
+        "big fei",
+        "fei",
+        "he",
+        "she",
+        "dai fei",
+        "da fay",
+        "dafay",
+        "big fly"
+      ]
+    },
+    {
+      "meaning": "is really amazing",
+      "accept": [
+        "amazing",
+        "awesome",
+        "impressive",
+        "incredible",
+        "so good",
+        "really good",
+        "very good",
+        "great",
+        "strong",
+        "powerful",
+        "skilled",
+        "skillful",
+        "talented",
+        "formidable",
+        "fierce",
+        "tough",
+        "badass",
+        "fantastic",
+        "brilliant",
+        "excellent",
+        "so cool",
+        "really cool",
+        "very cool",
+        "wonderful",
+        "extraordinary",
+        "remarkable",
+        "mighty",
+        "capable",
+        "the best",
+        "insane",
+        "something else",
+        "crazy good"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "大飞",
+      "pinyin": "Dàfēi",
+      "gloss": "Da Fei (a name)"
+    },
+    {
+      "hanzi": "真的",
+      "pinyin": "zhēn de",
+      "gloss": "really, truly"
+    },
+    {
+      "hanzi": "好",
+      "pinyin": "hǎo",
+      "gloss": "so, very"
+    },
+    {
+      "hanzi": "厉害",
+      "pinyin": "lìhai",
+      "gloss": "amazing, formidable"
+    },
+    {
+      "hanzi": "哦",
+      "pinyin": "o",
+      "gloss": "(softens or adds feeling)"
+    }
+  ],
+  "hardest": 3
+}

@@ -1,0 +1,102 @@
+{
+  "id": "qing-yu-nian-rainy-farewell",
+  "date": "2027-01-09",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "Fan Sizhe",
+    "url": "https://www.youtube.com/watch?v=RXFmTsHKYtI",
+    "start": 48.95,
+    "end": 51.5
+  },
+  "context": "In Joy of Life season 2 (2024), Fan Sizhe sits in a carriage with his older brother Fan Xian, who is sending him away from the capital.",
+  "hanzi": "哥，那你陪我一块儿哭吧。",
+  "pinyin": "gē, nà nǐ péi wǒ yíkuàir kū ba.",
+  "translation": "Brother, then cry together with me.",
+  "chunks": [
+    {
+      "meaning": "brother",
+      "accept": [
+        "brother",
+        "bro",
+        "big bro",
+        "gege",
+        "ge",
+        "brother mine",
+        "older bro"
+      ]
+    },
+    {
+      "meaning": "cry",
+      "accept": [
+        "cry",
+        "crying",
+        "weep",
+        "weeping",
+        "sob",
+        "sobbing",
+        "cries",
+        "tears",
+        "bawl"
+      ]
+    },
+    {
+      "meaning": "together with me",
+      "accept": [
+        "with me",
+        "together",
+        "join me",
+        "accompany me",
+        "accompanying me",
+        "keep me company",
+        "along with me",
+        "alongside me",
+        "by my side",
+        "beside me",
+        "be my company",
+        "and me",
+        "you and i"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "哥",
+      "pinyin": "gē",
+      "gloss": "older brother"
+    },
+    {
+      "hanzi": "那",
+      "pinyin": "nà",
+      "gloss": "then, in that case"
+    },
+    {
+      "hanzi": "陪",
+      "pinyin": "péi",
+      "gloss": "to keep someone company"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "me"
+    },
+    {
+      "hanzi": "一块儿",
+      "pinyin": "yíkuàir",
+      "gloss": "together"
+    },
+    {
+      "hanzi": "哭",
+      "pinyin": "kū",
+      "gloss": "to cry"
+    },
+    {
+      "hanzi": "吧",
+      "pinyin": "ba",
+      "gloss": "(makes a suggestion)"
+    }
+  ],
+  "hardest": 2
+}
