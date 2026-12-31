@@ -1,0 +1,121 @@
+{
+  "id": "black-myth-wukong",
+  "date": "2027-01-02",
+  "language": "zh-CN",
+  "source": {
+    "title": "Black Myth: Wukong",
+    "titleZh": "黑神话：悟空",
+    "kind": "game",
+    "url": "https://www.youtube.com/watch?v=LHOVDbuWPB8",
+    "start": 172.6,
+    "end": 178.5
+  },
+  "context": "A blue-horned old man in the release date trailer for Black Myth: Wukong (2024) turns from a painted wall to face the viewer.",
+  "hanzi": "这天命，你还想要吗？",
+  "pinyin": "zhè tiānmìng, nǐ hái xiǎng yào ma?",
+  "translation": "This destiny, do you still want it?",
+  "chunks": [
+    {
+      "meaning": "this destiny",
+      "accept": [
+        "destiny",
+        "fate",
+        "mandate",
+        "mandate of heaven",
+        "heavens mandate",
+        "heavenly mandate",
+        "divine mandate",
+        "heavens will",
+        "will of heaven",
+        "heavens decree",
+        "heavenly decree",
+        "calling",
+        "divine calling",
+        "fated path",
+        "destined path",
+        "preordained",
+        "ordained",
+        "what is destined",
+        "what you are destined for",
+        "life purpose",
+        "predestination",
+        "providence",
+        "kismet"
+      ]
+    },
+    {
+      "meaning": "still want it",
+      "accept": [
+        "still want",
+        "still wanting",
+        "still desire",
+        "still wish",
+        "still seek",
+        "still crave",
+        "still yearn",
+        "still like",
+        "still interested",
+        "still after",
+        "still willing",
+        "still choose",
+        "still long for",
+        "still care for",
+        "still would want",
+        "still do want",
+        "want it still",
+        "want this still",
+        "want that still",
+        "want to still",
+        "want this destiny still",
+        "want this fate still",
+        "want your destiny still",
+        "want it anymore",
+        "want it any more",
+        "want this anymore",
+        "want that anymore",
+        "want this destiny anymore",
+        "want this fate anymore",
+        "want your destiny anymore",
+        "want this mandate anymore",
+        "want your fate anymore",
+        "even want",
+        "continue to want",
+        "continue wanting",
+        "keep wanting"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "这",
+      "pinyin": "zhè",
+      "gloss": "this"
+    },
+    {
+      "hanzi": "天命",
+      "pinyin": "tiānmìng",
+      "gloss": "destiny; heaven's mandate"
+    },
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    },
+    {
+      "hanzi": "还",
+      "pinyin": "hái",
+      "gloss": "still"
+    },
+    {
+      "hanzi": "想要",
+      "pinyin": "xiǎng yào",
+      "gloss": "to want"
+    },
+    {
+      "hanzi": "吗",
+      "pinyin": "ma",
+      "gloss": "(turns it into a question)"
+    }
+  ],
+  "hardest": 1
+}

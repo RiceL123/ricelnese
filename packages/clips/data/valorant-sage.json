@@ -1,0 +1,157 @@
+{
+  "id": "valorant-sage",
+  "date": "2027-01-01",
+  "language": "zh-CN",
+  "source": {
+    "title": "VALORANT",
+    "titleZh": "无畏契约",
+    "kind": "game",
+    "character": "Sage",
+    "url": "https://www.youtube.com/watch?v=F5qEtdVtsvo",
+    "start": 6.6,
+    "end": 12.15
+  },
+  "context": "Sage from VALORANT (2020) opens the game's China launch cinematic (2023), glowing energy swirling around her hand just before the ruined battlefield comes into view.",
+  "hanzi": "这片地方，我感应到一种痛苦。",
+  "pinyin": "zhè piàn dìfang, wǒ gǎnyìng dào yì zhǒng tòngkǔ.",
+  "translation": "In this place, I sense a kind of pain.",
+  "chunks": [
+    {
+      "meaning": "this place",
+      "accept": [
+        "this place",
+        "this area",
+        "this land",
+        "this region",
+        "this spot",
+        "this location",
+        "this site",
+        "this ground",
+        "this patch",
+        "this piece of land",
+        "this stretch of land",
+        "this territory",
+        "this field",
+        "this part",
+        "these lands",
+        "these parts",
+        "these grounds",
+        "place like this",
+        "around here",
+        "in here",
+        "from here",
+        "over here",
+        "right here",
+        "here i",
+        "pain here",
+        "suffering here",
+        "agony here",
+        "anguish here",
+        "misery here",
+        "sorrow here",
+        "torment here",
+        "hurt here",
+        "something here",
+        "place is",
+        "place has",
+        "place feels"
+      ]
+    },
+    {
+      "meaning": "I sense",
+      "accept": [
+        "sense",
+        "sensed",
+        "sensing",
+        "can sense",
+        "i feel",
+        "i felt",
+        "i can feel",
+        "i could feel",
+        "i am feeling",
+        "i have felt",
+        "feel",
+        "feeling",
+        "felt",
+        "i perceive",
+        "i can perceive",
+        "perceive",
+        "perceived",
+        "i detect",
+        "i can detect",
+        "detect",
+        "detected",
+        "i am picking up",
+        "i pick up",
+        "i am getting",
+        "i notice",
+        "i can tell there is"
+      ]
+    },
+    {
+      "meaning": "a kind of pain",
+      "accept": [
+        "pain",
+        "painful",
+        "pains",
+        "suffering",
+        "sufferings",
+        "agony",
+        "anguish",
+        "misery",
+        "torment",
+        "sorrow",
+        "distress",
+        "hurt",
+        "hurting",
+        "torture",
+        "grief",
+        "affliction",
+        "woe",
+        "ache",
+        "aching",
+        "bitterness",
+        "anguished",
+        "despair"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "这",
+      "pinyin": "zhè",
+      "gloss": "this"
+    },
+    {
+      "hanzi": "片",
+      "pinyin": "piàn",
+      "gloss": "measure word for a stretch of land"
+    },
+    {
+      "hanzi": "地方",
+      "pinyin": "dìfang",
+      "gloss": "place"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I"
+    },
+    {
+      "hanzi": "感应到",
+      "pinyin": "gǎnyìng dào",
+      "gloss": "to sense; to pick up on"
+    },
+    {
+      "hanzi": "一种",
+      "pinyin": "yì zhǒng",
+      "gloss": "a kind of"
+    },
+    {
+      "hanzi": "痛苦",
+      "pinyin": "tòngkǔ",
+      "gloss": "pain; suffering"
+    }
+  ],
+  "hardest": 4
+}

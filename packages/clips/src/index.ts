@@ -10,6 +10,10 @@ import c7 from '../data/go-ahead.json' with { type: 'json' }
 import c8 from '../data/lord-of-mysteries.json' with { type: 'json' }
 import c9 from '../data/endfield-si.json' with { type: 'json' }
 import c10 from '../data/to-be-hero-x.json' with { type: 'json' }
+import c11 from '../data/valorant-sage.json' with { type: 'json' }
+import c12 from '../data/black-myth-wukong.json' with { type: 'json' }
+import c13 from '../data/where-winds-meet.json' with { type: 'json' }
+import c14 from '../data/all-devouring-whale.json' with { type: 'json' }
 
 /** In date order. */
 export const clips = [
@@ -23,6 +27,10 @@ export const clips = [
   c8,
   c9,
   c10,
+  c11,
+  c12,
+  c13,
+  c14,
 ] as Clip[]
 
 /** The date of the first clip. */

@@ -1,0 +1,192 @@
+{
+  "id": "where-winds-meet",
+  "date": "2027-01-03",
+  "language": "zh-CN",
+  "source": {
+    "title": "Where Winds Meet",
+    "titleZh": "燕云十六声",
+    "kind": "game",
+    "url": "https://www.youtube.com/watch?v=weDvFQHpGiw",
+    "start": 2.4,
+    "end": 8.1
+  },
+  "context": "In the 2026 Qinchuan trailer for Where Winds Meet, a child on a rooftop points up at the night sky beside a grown-up in red.",
+  "hanzi": "看，天上有个白玉盘。那是月亮。",
+  "pinyin": "kàn, tiānshàng yǒu ge báiyù pán. nà shì yuèliang.",
+  "translation": "Look, there's a white jade plate in the sky. That's the moon.",
+  "chunks": [
+    {
+      "meaning": "in the sky",
+      "accept": [
+        "in sky",
+        "in night sky",
+        "in heavens",
+        "in heaven",
+        "in our sky",
+        "up in sky",
+        "up above",
+        "up there",
+        "sky has",
+        "sky there is",
+        "sky holds",
+        "sky contains",
+        "on sky",
+        "above us",
+        "overhead",
+        "in air",
+        "at sky",
+        "across sky",
+        "from sky",
+        "heavens have",
+        "of sky"
+      ]
+    },
+    {
+      "meaning": "a white jade plate",
+      "accept": [
+        "white jade plate",
+        "white jade plates",
+        "white jade dish",
+        "white jade disc",
+        "white jade disk",
+        "white jade platter",
+        "white jade tray",
+        "white jade saucer",
+        "white jade bowl",
+        "jade plate",
+        "jade plates",
+        "jade dish",
+        "jade disc",
+        "jade disk",
+        "jade platter",
+        "jade tray",
+        "jade saucer",
+        "jade bowl",
+        "white plate",
+        "white plates",
+        "white dish",
+        "white disc",
+        "white disk",
+        "white platter",
+        "white tray",
+        "white saucer",
+        "white bowl",
+        "pale jade plate",
+        "pale jade plates",
+        "pale jade dish",
+        "pale jade disc",
+        "pale jade disk",
+        "pale jade platter",
+        "pale jade tray",
+        "pale jade saucer",
+        "pale jade bowl",
+        "white stone plate",
+        "white stone plates",
+        "white stone dish",
+        "white stone disc",
+        "white stone disk",
+        "white stone platter",
+        "white stone tray",
+        "white stone saucer",
+        "white stone bowl",
+        "round white plate",
+        "round white plates",
+        "round white dish",
+        "round white disc",
+        "round white disk",
+        "round white platter",
+        "round white tray",
+        "round white saucer",
+        "round white bowl",
+        "plate of white jade",
+        "plate of jade",
+        "plate made of white jade",
+        "plate made of jade",
+        "plate made from jade",
+        "plate made from white jade",
+        "dish of white jade",
+        "dish of jade",
+        "disc of white jade",
+        "disc of jade",
+        "disk of white jade",
+        "disk of jade",
+        "platter of white jade",
+        "platter of jade",
+        "plate that is white",
+        "plate white as jade"
+      ]
+    },
+    {
+      "meaning": "that's the moon",
+      "accept": [
+        "that is moon",
+        "thats moon",
+        "it is moon",
+        "its moon",
+        "this is moon",
+        "is moon",
+        "that would be moon",
+        "that one is moon",
+        "that is called moon",
+        "it is called moon",
+        "that was moon",
+        "thats called moon",
+        "that there is moon",
+        "moon is what that is",
+        "moon that is",
+        "is our moon",
+        "that be moon",
+        "you mean moon",
+        "that moon"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "看",
+      "pinyin": "kàn",
+      "gloss": "to look; look!"
+    },
+    {
+      "hanzi": "天上",
+      "pinyin": "tiānshàng",
+      "gloss": "in the sky"
+    },
+    {
+      "hanzi": "有",
+      "pinyin": "yǒu",
+      "gloss": "there is; to have"
+    },
+    {
+      "hanzi": "个",
+      "pinyin": "ge",
+      "gloss": "measure word for things and people"
+    },
+    {
+      "hanzi": "白玉",
+      "pinyin": "báiyù",
+      "gloss": "white jade"
+    },
+    {
+      "hanzi": "盘",
+      "pinyin": "pán",
+      "gloss": "plate; dish"
+    },
+    {
+      "hanzi": "那",
+      "pinyin": "nà",
+      "gloss": "that"
+    },
+    {
+      "hanzi": "是",
+      "pinyin": "shì",
+      "gloss": "to be"
+    },
+    {
+      "hanzi": "月亮",
+      "pinyin": "yuèliang",
+      "gloss": "the moon"
+    }
+  ],
+  "hardest": 4
+}
