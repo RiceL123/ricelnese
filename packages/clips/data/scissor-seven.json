@@ -1,0 +1,29 @@
+{
+  "id": "scissor-seven",
+  "language": "zh-CN",
+  "source": {
+    "title": "Scissor Seven",
+    "titleZh": "刺客伍六七",
+    "kind": "show",
+    "character": "Seven",
+    "url": "https://www.youtube.com/watch?v=nvYnAvK1BiA",
+    "start": 40.6,
+    "end": 45.5
+  },
+  "hanzi": "对哦，刺客跟保镖是不一样的哦。",
+  "pinyin": "duì o, cìkè gēn bǎobiāo shì bù yīyàng de o.",
+  "translation": "Oh right, assassins are different from bodyguards.",
+  "chunks": [
+    { "meaning": "assassins", "accept": ["assassin", "assassins", "killer", "killers", "hitman", "hitmen", "hit man", "hit men", "murderer", "murderers", "contract killer", "contract killers"] },
+    { "meaning": "bodyguards", "accept": ["bodyguard", "bodyguards", "body guard", "body guards", "guard", "guards", "security guard", "security guards", "bouncer", "bouncers", "protector", "protectors"] },
+    { "meaning": "are different", "accept": ["different", "differ", "differs", "differently", "difference", "differences", "not same", "not exactly same", "not quite same", "not really same", "not alike", "not like", "not equal", "not equivalent", "unlike", "distinct", "nothing like", "two separate things", "separate things"] }
+  ],
+  "words": [
+    { "hanzi": "对哦", "pinyin": "duì o", "gloss": "oh right (just realising)" },
+    { "hanzi": "刺客", "pinyin": "cìkè", "gloss": "assassin" },
+    { "hanzi": "跟", "pinyin": "gēn", "gloss": "with, and (in comparisons)" },
+    { "hanzi": "保镖", "pinyin": "bǎobiāo", "gloss": "bodyguard" },
+    { "hanzi": "不一样", "pinyin": "bù yīyàng", "gloss": "different, not the same" }
+  ],
+  "hardest": 3
+}

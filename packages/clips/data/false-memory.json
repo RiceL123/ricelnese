@@ -1,0 +1,41 @@
+{
+  "id": "false-memory",
+  "language": "zh-CN",
+  "source": {
+    "title": "False Memory",
+    "titleZh": "记忆管理局",
+    "kind": "show",
+    "character": "Guan Chao",
+    "url": "https://www.youtube.com/watch?v=C3X0-olQ_jo",
+    "start": 245.1,
+    "end": 247.4
+  },
+  "hanzi": "我又不知道这东西怎么用！",
+  "pinyin": "wǒ yòu bù zhīdào zhè dōngxi zěnme yòng!",
+  "translation": "How am I supposed to know how to use this thing?",
+  "chunks": [
+    {
+      "meaning": "I don't know",
+      "accept": ["not know", "not even know", "not really know", "not actually know", "did not know", "never knew", "not like I know", "not as if I know", "not as though I know", "am I supposed to know", "was I supposed to know", "am I meant to know", "should I know", "would I know", "could I know", "do I know", "can I know", "no idea", "no clue", "not have clue", "not sure", "not understand", "not get how", "not figure out", "clueless"]
+    },
+    {
+      "meaning": "how to use",
+      "accept": ["how to use", "how you use", "how I use", "how do you use", "how do I use", "how I should use", "how I am supposed to use", "how you are supposed to use", "how to work", "how to operate", "how to make this work", "how it works", "how this works", "how that works", "how this thing works", "how that thing works", "how this stuff works", "how does it work", "how does this work", "how does this thing work", "how it is used", "how this is used", "how this thing is used", "how to handle"]
+    },
+    {
+      "meaning": "this thing",
+      "accept": ["this thing", "that thing", "this stuff", "these things", "this object", "this item", "this gadget", "this device", "use this", "use it", "use that", "use these", "work this", "work it", "operate this", "operate it", "handle this", "handle it", "how this works", "how it works", "how that works", "does this work", "does it work", "this is used", "it is used", "make this work", "make it work"]
+    }
+  ],
+  "words": [
+    { "hanzi": "我", "pinyin": "wǒ", "gloss": "I" },
+    { "hanzi": "又", "pinyin": "yòu", "gloss": "again; here it stresses the negative: it's not like..." },
+    { "hanzi": "不", "pinyin": "bù", "gloss": "not" },
+    { "hanzi": "知道", "pinyin": "zhīdào", "gloss": "to know" },
+    { "hanzi": "这", "pinyin": "zhè", "gloss": "this" },
+    { "hanzi": "东西", "pinyin": "dōngxi", "gloss": "thing" },
+    { "hanzi": "怎么", "pinyin": "zěnme", "gloss": "how" },
+    { "hanzi": "用", "pinyin": "yòng", "gloss": "to use" }
+  ],
+  "hardest": 1
+}

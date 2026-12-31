@@ -1,0 +1,181 @@
+{
+  "id": "tangtang",
+  "language": "zh-CN",
+  "source": {
+    "title": "Arknights: Endfield",
+    "titleZh": "明日方舟：终末地",
+    "kind": "game",
+    "character": "Tangtang",
+    "url": "https://www.youtube.com/watch?v=4VPix3I4P64",
+    "start": 78.25,
+    "end": 82.42
+  },
+  "hanzi": "要更帅气，更传奇，表现出我的威风！",
+  "pinyin": "yào gèng shuàiqì, gèng chuánqí, biǎoxiàn chū wǒ de wēifēng!",
+  "translation": "Make it cooler, more legendary, and show how awe-inspiring I am!",
+  "chunks": [
+    {
+      "meaning": "cooler",
+      "accept": [
+        "cooler",
+        "more cool",
+        "even cooler",
+        "more handsome",
+        "handsomer",
+        "more dashing",
+        "more stylish",
+        "more badass",
+        "more awesome",
+        "more good looking",
+        "better looking",
+        "more attractive",
+        "more suave",
+        "more swagger",
+        "more gallant"
+      ]
+    },
+    {
+      "meaning": "more legendary",
+      "accept": [
+        "more legendary",
+        "even legendary",
+        "and legendary",
+        "more legend",
+        "more epic",
+        "more mythical",
+        "more of legend",
+        "more like legend",
+        "cooler legendary",
+        "more fabled",
+        "more fantastic",
+        "more storied",
+        "be legendary"
+      ]
+    },
+    {
+      "meaning": "show my might",
+      "accept": [
+        "my might",
+        "my power",
+        "my majesty",
+        "my awesomeness",
+        "my prestige",
+        "my greatness",
+        "my glory",
+        "my grandeur",
+        "my mightiness",
+        "my strength",
+        "my dignity",
+        "my impressiveness",
+        "my swagger",
+        "my bravado",
+        "my authority",
+        "my awe",
+        "my aura",
+        "my commanding presence",
+        "my imposing",
+        "my presence",
+        "my awe inspiring",
+        "my impressive",
+        "my mighty",
+        "my majestic",
+        "my powerful",
+        "my coolness",
+        "my dominance",
+        "my valor",
+        "my prowess",
+        "my splendor",
+        "my true might",
+        "my full might",
+        "my true power",
+        "my badass",
+        "how awe inspiring i am",
+        "how awe inspiring i can be",
+        "how awe inspiring i look",
+        "how awe inspiring i really am",
+        "how mighty i am",
+        "how mighty i can be",
+        "how mighty i look",
+        "how mighty i really am",
+        "how powerful i am",
+        "how powerful i can be",
+        "how powerful i look",
+        "how powerful i really am",
+        "how majestic i am",
+        "how majestic i can be",
+        "how majestic i look",
+        "how majestic i really am",
+        "how impressive i am",
+        "how impressive i can be",
+        "how impressive i look",
+        "how impressive i really am",
+        "how awesome i am",
+        "how awesome i can be",
+        "how awesome i look",
+        "how awesome i really am",
+        "how imposing i am",
+        "how imposing i can be",
+        "how imposing i look",
+        "how imposing i really am",
+        "how great i am",
+        "how great i can be",
+        "how great i look",
+        "how great i really am",
+        "how formidable i am",
+        "how formidable i can be",
+        "how formidable i look",
+        "how formidable i really am",
+        "how amazing i am",
+        "how amazing i can be",
+        "how amazing i look",
+        "how amazing i really am",
+        "how strong i am",
+        "how strong i can be",
+        "how strong i look",
+        "how strong i really am",
+        "how badass i am",
+        "how badass i can be",
+        "how badass i look",
+        "how badass i really am"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "要",
+      "pinyin": "yào",
+      "gloss": "must; should; to want"
+    },
+    {
+      "hanzi": "更",
+      "pinyin": "gèng",
+      "gloss": "more; even more"
+    },
+    {
+      "hanzi": "帅气",
+      "pinyin": "shuàiqì",
+      "gloss": "cool; handsome; dashing"
+    },
+    {
+      "hanzi": "传奇",
+      "pinyin": "chuánqí",
+      "gloss": "legendary; legend"
+    },
+    {
+      "hanzi": "表现出",
+      "pinyin": "biǎoxiàn chū",
+      "gloss": "to show; to display"
+    },
+    {
+      "hanzi": "我的",
+      "pinyin": "wǒ de",
+      "gloss": "my"
+    },
+    {
+      "hanzi": "威风",
+      "pinyin": "wēifēng",
+      "gloss": "might; awe-inspiring air"
+    }
+  ],
+  "hardest": 6
+}

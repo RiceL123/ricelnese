@@ -1,0 +1,16 @@
+{
+  "$schema": "../../node_modules/wrangler/config-schema.json",
+  "name": "ricelnese-discord",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-17",
+  // Every hour, in UTC. The worker posts only in the hour when a new day begins in TIME_ZONE.
+  "triggers": { "crons": ["0 * * * *"] },
+  // None of these are secret. The bot token is: see README.md.
+  "vars": {
+    "DISCORD_PUBLIC_KEY": "",
+    "CHANNEL_ID": "",
+    "TIME_ZONE": "Australia/Sydney",
+    "SITE_URL": "https://ricel123.github.io/ricelnese/"
+  },
+  "observability": { "enabled": true }
+}

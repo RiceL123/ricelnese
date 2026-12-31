@@ -1,0 +1,8 @@
+# Copy to .dev.vars (git ignores it). Used by `npm run register` and `npm run dev`.
+
+# Developer Portal > your app > Bot > Reset Token
+DISCORD_TOKEN=
+
+# Optional. These replace the values in wrangler.jsonc during `npm run dev`.
+# DISCORD_PUBLIC_KEY=
+# CHANNEL_ID=

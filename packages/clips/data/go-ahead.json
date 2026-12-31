@@ -1,0 +1,39 @@
+{
+  "id": "go-ahead",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "Li Jianjian",
+    "url": "https://www.youtube.com/watch?v=kqxzTZ6Jp-M",
+    "start": 995.27,
+    "end": 998.5
+  },
+  "hanzi": "他不是我哥哥，我不要后妈！",
+  "pinyin": "tā bú shì wǒ gēge, wǒ bú yào hòumā!",
+  "translation": "He's not my brother! I don't want a stepmother!",
+  "chunks": [
+    {
+      "meaning": "he's not my brother",
+      "accept": ["not my brother", "not my big brother", "not my older brother", "not my elder brother", "not my bro", "not my big bro", "not my older bro", "not brother of mine", "not my real brother", "no brother of mine", "not my gege", "never my brother"]
+    },
+    {
+      "meaning": "I don't want",
+      "accept": ["do not want", "do not wanna", "dont want", "dont wanna", "do not need", "dont need", "not want", "want no", "need no", "will not have", "will not accept", "refuse to have", "refuse", "no stepmother", "no stepmom", "no step mother", "no step mom"]
+    },
+    {
+      "meaning": "a stepmother",
+      "accept": ["stepmother", "stepmom", "stepmum", "step mother", "step mom", "step mum", "stepmothers", "stepmoms", "stepmums", "stepmommy", "stepmummy"]
+    }
+  ],
+  "words": [
+    { "hanzi": "他", "pinyin": "tā", "gloss": "he" },
+    { "hanzi": "不是", "pinyin": "bú shì", "gloss": "is not" },
+    { "hanzi": "我", "pinyin": "wǒ", "gloss": "I, my" },
+    { "hanzi": "哥哥", "pinyin": "gēge", "gloss": "older brother" },
+    { "hanzi": "不要", "pinyin": "bú yào", "gloss": "to not want" },
+    { "hanzi": "后妈", "pinyin": "hòumā", "gloss": "stepmother" }
+  ],
+  "hardest": 5
+}

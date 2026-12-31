@@ -1,0 +1,34 @@
+{
+  "id": "qing-yu-nian",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "Fan Xian",
+    "url": "https://www.youtube.com/watch?v=845tQfYFYo8",
+    "start": 223.65,
+    "end": 227.75
+  },
+  "hanzi": "吐着吐着就习惯了。",
+  "pinyin": "tù zhe tù zhe jiù xíguàn le.",
+  "translation": "Keep throwing up and you'll get used to it.",
+  "chunks": [
+    {
+      "meaning": "throwing up",
+      "accept": ["throw up", "throwing up", "throws up", "threw up", "thrown up", "throw it up", "vomit", "vomits", "vomiting", "vomited", "puke", "pukes", "puking", "puked", "barf", "barfing", "barfed", "spew", "spewing", "hurl", "hurling", "being sick", "spit", "spitting", "spit up", "spitting up"]
+    },
+    {
+      "meaning": "get used to it",
+      "accept": ["used to it", "used to throwing up", "used to vomiting", "used to puking", "used to spitting", "used to that", "used to this", "used to doing it", "accustomed to it", "accustomed to that", "accustomed to this", "accustomed to throwing up", "accustomed to vomiting", "accustomed to puking", "become accustomed", "get accustomed", "grow accustomed", "habit", "second nature", "habituated", "feel normal", "feels normal", "adapt", "adjust to it"]
+    }
+  ],
+  "words": [
+    { "hanzi": "吐", "pinyin": "tù", "gloss": "to vomit, to throw up" },
+    { "hanzi": "着", "pinyin": "zhe", "gloss": "marks an ongoing action; verb着verb着 means \"while doing it, before you know it\"" },
+    { "hanzi": "就", "pinyin": "jiù", "gloss": "then, as a result" },
+    { "hanzi": "习惯", "pinyin": "xíguàn", "gloss": "to get used to; habit" },
+    { "hanzi": "了", "pinyin": "le", "gloss": "marks a change" }
+  ],
+  "hardest": 0
+}

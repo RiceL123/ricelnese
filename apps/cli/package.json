@@ -1,0 +1,16 @@
+{
+  "name": "@ricelnese/cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "tsc -p ."
+  },
+  "dependencies": {
+    "@ricelnese/clips": "*",
+    "@ricelnese/core": "*"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12"
+  }
+}

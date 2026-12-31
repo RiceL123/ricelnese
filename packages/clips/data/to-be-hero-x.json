@@ -1,0 +1,30 @@
+{
+  "id": "to-be-hero-x",
+  "language": "zh-CN",
+  "source": {
+    "title": "To Be Hero X",
+    "titleZh": "凸变英雄X",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=b9Cse2SWJ6U",
+    "start": 124.7,
+    "end": 127.3
+  },
+  "hanzi": "你都几岁了，还在做英雄梦？",
+  "pinyin": "nǐ dōu jǐ suì le, hái zài zuò yīngxióng mèng?",
+  "translation": "How old are you now? Still dreaming of being a hero?",
+  "chunks": [
+    { "meaning": "how old are you", "accept": ["how old", "what age", "at your age", "at this age", "your age", "you are too old", "you are so old", "you are already old", "you are old", "too old", "old enough", "are you not too old", "you are grown", "you are all grown up", "you are grown up", "you are adult", "how many years old"] },
+    { "meaning": "still", "accept": ["still", "even now", "to this day", "not stopped", "not given up", "not grown out", "not let go", "keep dreaming", "keep having", "continue to dream", "continuing to dream"] },
+    { "meaning": "dreaming", "accept": ["dream", "dreams", "dreaming", "dreamed", "dreamt", "daydream", "daydreams", "daydreaming", "dreamer", "fantasy", "fantasies", "fantasizing", "fantasising", "fantasize"] },
+    { "meaning": "of being a hero", "accept": ["hero", "heroes", "heros", "superhero", "superheroes", "heroic", "heroism"] }
+  ],
+  "words": [
+    { "hanzi": "你", "pinyin": "nǐ", "gloss": "you" },
+    { "hanzi": "都…了", "pinyin": "dōu … le", "gloss": "already (stresses how late or how old)" },
+    { "hanzi": "几岁", "pinyin": "jǐ suì", "gloss": "how old" },
+    { "hanzi": "还在", "pinyin": "hái zài", "gloss": "still (doing)" },
+    { "hanzi": "做梦", "pinyin": "zuò mèng", "gloss": "to dream (split here: 做…梦)" },
+    { "hanzi": "英雄", "pinyin": "yīngxióng", "gloss": "hero" }
+  ],
+  "hardest": 5
+}

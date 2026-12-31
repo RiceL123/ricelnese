@@ -1,0 +1,33 @@
+{
+  "id": "lord-of-mysteries",
+  "language": "zh-CN",
+  "source": {
+    "title": "Lord of Mysteries",
+    "titleZh": "诡秘之主",
+    "kind": "show",
+    "character": "Klein Moretti (Zhou Mingrui)",
+    "url": "https://www.youtube.com/watch?v=beE3U99SJ_M",
+    "start": 85.5,
+    "end": 88.75
+  },
+  "hanzi": "淡定，周明瑞，不就是钱吗？",
+  "pinyin": "dàndìng, Zhōu Míngruì, bú jiùshì qián ma?",
+  "translation": "Calm down, Zhou Mingrui. It's only money.",
+  "chunks": [
+    {
+      "meaning": "calm down",
+      "accept": ["calm down", "stay calm", "keep calm", "be calm", "remain calm", "calm yourself", "calm", "relax", "chill", "take it easy", "easy now", "settle down", "compose yourself", "keep your composure", "keep your cool", "keep cool", "stay cool", "be cool", "play it cool", "cool it", "steady", "get a grip", "do not panic", "do not freak out", "do not get excited"]
+    },
+    {
+      "meaning": "it's only money",
+      "accept": ["just money", "only money", "merely money", "simply money", "nothing but money", "just some money", "only some money", "just bit of money", "only bit of money", "just little money", "only little money", "just cash", "only cash", "just about money", "only about money", "nothing more than money", "no more than money", "is not that just money", "it is money is it not", "money is all it is", "money that is all", "money is just money", "what is money", "just matter of money"]
+    }
+  ],
+  "words": [
+    { "hanzi": "淡定", "pinyin": "dàndìng", "gloss": "calm, unfazed; (as a command) stay cool" },
+    { "hanzi": "周明瑞", "pinyin": "Zhōu Míngruì", "gloss": "Zhou Mingrui (a name)" },
+    { "hanzi": "不就是…吗", "pinyin": "bú jiùshì ... ma", "gloss": "isn't it just...? (it's no big deal)" },
+    { "hanzi": "钱", "pinyin": "qián", "gloss": "money" }
+  ],
+  "hardest": 0
+}

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Watch a short clip, hear a line of Mandarin, type what it means." />
+    <link rel="icon" href="data:," />
+    <title>ricelnese</title>
+    <!-- Only what makes the page readable: a narrow column, line height, room to tap. No theme. -->
+    <style>
+      body {
+        max-width: 40rem;
+        margin: 2rem auto;
+        padding: 0 1rem;
+        font: 1.125rem/1.6 sans-serif;
+      }
+      h1, h2, h3, h4 {
+        line-height: 1.2;
+      }
+      video {
+        display: block;
+        max-width: 100%;
+      }
+      button, input, textarea {
+        font: inherit;
+        max-width: 100%;
+        box-sizing: border-box;
+      }
+      #guess, textarea {
+        display: block;
+        width: 100%;
+        margin: 0.5rem 0;
+      }
+      fieldset button {
+        margin: 0.25rem 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app"></div>
+    <noscript>This game needs JavaScript.</noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

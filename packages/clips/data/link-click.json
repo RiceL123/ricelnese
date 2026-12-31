@@ -1,0 +1,29 @@
+{
+  "id": "link-click",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=kvYirhYZVUs",
+    "start": 636.2,
+    "end": 640.1
+  },
+  "hanzi": "没想到竟然还有跟我一样的人。",
+  "pinyin": "méi xiǎngdào jìngrán hái yǒu gēn wǒ yīyàng de rén.",
+  "translation": "I never thought there'd be someone else like me.",
+  "chunks": [
+    { "meaning": "I never expected", "accept": ["not expect", "not expected", "not expecting", "never expected", "not think", "not have thought", "not have expected", "not have imagined", "not have guessed", "not thought", "never thought", "never would have", "would have thought", "would have guessed", "would have imagined", "not imagine", "not imagined", "never imagined", "never guessed", "not realize", "not realise", "never realized", "not know", "never knew", "had no idea", "who knew", "not believe", "surprised", "surprising", "surprisingly", "surprise", "unexpected", "unexpectedly", "to think"] },
+    { "meaning": "there is someone else", "accept": ["someone", "somebody", "anyone", "anybody", "person", "persons", "people", "others", "another", "other one", "one else", "other kid", "other human", "those", "there are more", "not only one", "not alone"] },
+    { "meaning": "like me", "accept": ["like me", "like myself", "like i am", "like i do", "same as me", "same as i", "same as myself", "similar to me", "similar to myself", "who is same", "who are same", "as me", "as i am", "identical to me", "resembles me", "in same boat", "in same situation", "with same ability", "with same power", "not only one", "not alone"] }
+  ],
+  "words": [
+    { "hanzi": "没想到", "pinyin": "méi xiǎngdào", "gloss": "didn't expect" },
+    { "hanzi": "竟然", "pinyin": "jìngrán", "gloss": "unexpectedly, actually (surprise)" },
+    { "hanzi": "还有", "pinyin": "hái yǒu", "gloss": "there is also" },
+    { "hanzi": "跟…一样", "pinyin": "gēn … yīyàng", "gloss": "the same as …" },
+    { "hanzi": "我", "pinyin": "wǒ", "gloss": "I, me" },
+    { "hanzi": "人", "pinyin": "rén", "gloss": "person" }
+  ],
+  "hardest": 1
+}
