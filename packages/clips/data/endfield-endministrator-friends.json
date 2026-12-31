@@ -1,0 +1,136 @@
+{
+  "id": "endfield-endministrator-friends",
+  "date": "2027-03-11",
+  "language": "zh-CN",
+  "source": {
+    "title": "Arknights: Endfield",
+    "titleZh": "明日方舟：终末地",
+    "kind": "game",
+    "url": "https://www.youtube.com/watch?v=FMQqh5ILayQ",
+    "start": 69.55,
+    "end": 74.5
+  },
+  "context": "In an Arknights: Endfield trailer (2026), the Endministrator has just listed what people say: a saviour, a tyrant, a traitor.",
+  "hanzi": "但我其实，更喜欢和大家在一起的感觉。",
+  "pinyin": "dàn wǒ qíshí, gèng xǐhuan hé dàjiā zài yìqǐ de gǎnjué.",
+  "translation": "But actually, I prefer the feeling of being together with everyone.",
+  "chunks": [
+    {
+      "meaning": "actually prefer",
+      "accept": [
+        "prefer",
+        "preferred",
+        "prefers",
+        "like more",
+        "like better",
+        "like it more",
+        "like it better",
+        "rather",
+        "more like",
+        "like even more",
+        "love more",
+        "love it more",
+        "enjoy more",
+        "enjoy it more",
+        "much more",
+        "more",
+        "like being",
+        "like feeling",
+        "enjoy",
+        "love",
+        "like"
+      ]
+    },
+    {
+      "meaning": "the feeling",
+      "accept": [
+        "feeling",
+        "feelings",
+        "feel",
+        "feels",
+        "sense",
+        "sensation",
+        "vibe",
+        "being",
+        "be",
+        "spending",
+        "hanging",
+        "staying",
+        "when i am",
+        "when we are",
+        "when i was",
+        "how it feels",
+        "hang out",
+        "spend time",
+        "stay"
+      ]
+    },
+    {
+      "meaning": "together with everyone",
+      "accept": [
+        "with everyone",
+        "with everybody",
+        "with you all",
+        "with all of you",
+        "with you guys",
+        "with others",
+        "with other people",
+        "with all",
+        "everyone together",
+        "everybody together",
+        "all together",
+        "we are together",
+        "us together",
+        "being together",
+        "be together",
+        "with people",
+        "together with everyone",
+        "around everyone",
+        "around everybody"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "但",
+      "pinyin": "dàn",
+      "gloss": "but"
+    },
+    {
+      "hanzi": "其实",
+      "pinyin": "qíshí",
+      "gloss": "actually, in fact"
+    },
+    {
+      "hanzi": "更",
+      "pinyin": "gèng",
+      "gloss": "more, even more"
+    },
+    {
+      "hanzi": "喜欢",
+      "pinyin": "xǐhuan",
+      "gloss": "to like"
+    },
+    {
+      "hanzi": "和",
+      "pinyin": "hé",
+      "gloss": "with, and"
+    },
+    {
+      "hanzi": "大家",
+      "pinyin": "dàjiā",
+      "gloss": "everyone"
+    },
+    {
+      "hanzi": "在一起",
+      "pinyin": "zài yìqǐ",
+      "gloss": "to be together"
+    },
+    {
+      "hanzi": "感觉",
+      "pinyin": "gǎnjué",
+      "gloss": "feeling"
+    }
+  ],
+  "hardest": 1
+}

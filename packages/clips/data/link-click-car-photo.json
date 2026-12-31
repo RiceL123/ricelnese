@@ -1,0 +1,107 @@
+{
+  "id": "link-click-car-photo",
+  "date": "2027-03-20",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "character": "Officer Chen",
+    "url": "https://www.youtube.com/watch?v=bEJzrWt7mPo",
+    "start": 13.1,
+    "end": 15.2
+  },
+  "context": "In Link Click season 2 (2023), Cheng Xiaoshi has asked about the photo on a phone in the car, and Officer Chen answers from behind the wheel.",
+  "hanzi": "前年我们领证那天拍的。",
+  "pinyin": "qiánnián wǒmen lǐng zhèng nà tiān pāi de.",
+  "translation": "It was taken the year before last, on the day we got our marriage certificate.",
+  "chunks": [
+    {
+      "meaning": "the year before last",
+      "accept": [
+        "year before last",
+        "two years ago",
+        "2 years ago",
+        "two years back",
+        "2 years back",
+        "couple of years ago",
+        "couple years ago",
+        "two years earlier",
+        "two years before",
+        "year before previous"
+      ]
+    },
+    {
+      "meaning": "the day we got our marriage certificate",
+      "accept": [
+        "marriage",
+        "married",
+        "marry",
+        "wedding certificate",
+        "wedding license",
+        "certificate",
+        "certificates",
+        "registered",
+        "got hitched",
+        "tied knot",
+        "wed",
+        "papers"
+      ]
+    },
+    {
+      "meaning": "it was taken",
+      "accept": [
+        "taken",
+        "took",
+        "take",
+        "shot",
+        "snapped",
+        "photo",
+        "photograph",
+        "photographed",
+        "picture",
+        "pic",
+        "it was",
+        "it is from",
+        "this is from",
+        "this was",
+        "that was",
+        "that is from",
+        "from day",
+        "from when",
+        "day we",
+        "day that we",
+        "when we",
+        "day of"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "前年",
+      "pinyin": "qiánnián",
+      "gloss": "the year before last"
+    },
+    {
+      "hanzi": "我们",
+      "pinyin": "wǒmen",
+      "gloss": "we"
+    },
+    {
+      "hanzi": "领证",
+      "pinyin": "lǐng zhèng",
+      "gloss": "to pick up a certificate: to register a marriage"
+    },
+    {
+      "hanzi": "那天",
+      "pinyin": "nà tiān",
+      "gloss": "that day"
+    },
+    {
+      "hanzi": "拍",
+      "pinyin": "pāi",
+      "gloss": "to take (a photo)"
+    }
+  ],
+  "hardest": 2
+}

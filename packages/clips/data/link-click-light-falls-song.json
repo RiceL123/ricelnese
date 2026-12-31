@@ -1,0 +1,148 @@
+{
+  "id": "link-click-light-falls-song",
+  "date": "2027-02-18",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=XtenZ60iAfg",
+    "start": 41.88,
+    "end": 45.2
+  },
+  "context": "Wu Yaotao (吴垚滔) sings Light Falls (光落), the opening song of the second part of Link Click season 3 (2026).",
+  "hanzi": "我们总有说不完的话",
+  "pinyin": "wǒmen zǒng yǒu shuō bù wán de huà",
+  "translation": "We always have endless things to say to each other",
+  "chunks": [
+    {
+      "meaning": "we always have",
+      "accept": [
+        "we always",
+        "always have",
+        "we have always",
+        "we never",
+        "we never run out",
+        "we have",
+        "we had",
+        "we could",
+        "we can",
+        "there is always",
+        "there was always",
+        "there are always",
+        "between us",
+        "us always",
+        "we will always",
+        "we forever",
+        "we constantly",
+        "we would always",
+        "our"
+      ]
+    },
+    {
+      "meaning": "things to say",
+      "accept": [
+        "say",
+        "said",
+        "saying",
+        "talk",
+        "talks",
+        "talking",
+        "talked",
+        "talk about",
+        "words",
+        "chat",
+        "chats",
+        "chatting",
+        "chatted",
+        "conversation",
+        "conversations",
+        "speak",
+        "speaking",
+        "tell each other",
+        "things to tell",
+        "topics",
+        "discuss",
+        "stories"
+      ]
+    },
+    {
+      "meaning": "never finished, endless",
+      "accept": [
+        "endless",
+        "endlessly",
+        "unending",
+        "never ending",
+        "never end",
+        "never ends",
+        "never run out",
+        "never ran out",
+        "never running out",
+        "not run out",
+        "never finish",
+        "never finished",
+        "not finish",
+        "not be finished",
+        "unfinished",
+        "never stop",
+        "never stopped",
+        "not stop",
+        "without end",
+        "no end",
+        "neverending",
+        "forever",
+        "for hours",
+        "so much",
+        "so many",
+        "more to",
+        "more things",
+        "plenty",
+        "lots",
+        "too much",
+        "too many",
+        "inexhaustible",
+        "limitless",
+        "infinite",
+        "countless",
+        "never done",
+        "never enough",
+        "on and on",
+        "not finish saying",
+        "tons",
+        "loads",
+        "a lot",
+        "things left",
+        "stuff left",
+        "always something"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "我们",
+      "pinyin": "wǒmen",
+      "gloss": "we, us"
+    },
+    {
+      "hanzi": "总",
+      "pinyin": "zǒng",
+      "gloss": "always"
+    },
+    {
+      "hanzi": "有",
+      "pinyin": "yǒu",
+      "gloss": "to have"
+    },
+    {
+      "hanzi": "说不完",
+      "pinyin": "shuō bù wán",
+      "gloss": "can't finish saying"
+    },
+    {
+      "hanzi": "话",
+      "pinyin": "huà",
+      "gloss": "words, talk"
+    }
+  ],
+  "hardest": 3
+}

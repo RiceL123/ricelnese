@@ -1,0 +1,131 @@
+{
+  "id": "link-click-owl-diet",
+  "date": "2027-03-05",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "character": "Xia Fei",
+    "url": "https://www.youtube.com/watch?v=HQhVq7ZoHs4",
+    "start": 192.3,
+    "end": 195.5
+  },
+  "context": "In a chibi mini-theatre short of Link Click, Xia Fei loses his temper with the chubby owl he was hired to put on a diet.",
+  "hanzi": "这鸟成精了！它绝对在耍我！",
+  "pinyin": "zhè niǎo chéngjīng le! tā juéduì zài shuǎ wǒ!",
+  "translation": "This bird is some kind of demon! It's definitely messing with me!",
+  "chunks": [
+    {
+      "meaning": "this bird",
+      "accept": [
+        "bird",
+        "birds",
+        "owl",
+        "birdie"
+      ]
+    },
+    {
+      "meaning": "has become a spirit / is too clever",
+      "accept": [
+        "spirit",
+        "spirits",
+        "demon",
+        "monster",
+        "sentient",
+        "goblin",
+        "possessed",
+        "supernatural",
+        "magical",
+        "magic",
+        "human",
+        "too smart",
+        "so smart",
+        "too clever",
+        "so clever",
+        "very smart",
+        "very clever",
+        "intelligent",
+        "smart",
+        "clever",
+        "cunning",
+        "evil",
+        "become a being",
+        "conscious",
+        "self aware",
+        "yaoguai",
+        "devil",
+        "fairy",
+        "crafty",
+        "sly"
+      ]
+    },
+    {
+      "meaning": "it's toying with me",
+      "accept": [
+        "messing with me",
+        "mess with me",
+        "messes with me",
+        "playing me",
+        "playing with me",
+        "plays with me",
+        "toying with me",
+        "toy with me",
+        "tricking me",
+        "trick me",
+        "tricked me",
+        "fooling me",
+        "fool me",
+        "making fun of me",
+        "make fun of me",
+        "mocking me",
+        "teasing me",
+        "tease me",
+        "pranking me",
+        "making a fool",
+        "making fool",
+        "fooling around with me",
+        "fucking with me",
+        "screwing with me",
+        "trolling me",
+        "playing tricks",
+        "playing games",
+        "pulling my leg",
+        "taunting me",
+        "kidding me",
+        "joking with me",
+        "having me on",
+        "taking piss",
+        "laughing at me"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "鸟",
+      "pinyin": "niǎo",
+      "gloss": "bird"
+    },
+    {
+      "hanzi": "成精",
+      "pinyin": "chéngjīng",
+      "gloss": "to turn into a spirit (as clever as a person)"
+    },
+    {
+      "hanzi": "绝对",
+      "pinyin": "juéduì",
+      "gloss": "absolutely, definitely"
+    },
+    {
+      "hanzi": "在",
+      "pinyin": "zài",
+      "gloss": "(in the middle of doing)"
+    },
+    {
+      "hanzi": "耍",
+      "pinyin": "shuǎ",
+      "gloss": "to play tricks on, to toy with"
+    }
+  ],
+  "hardest": 1
+}

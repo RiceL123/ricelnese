@@ -1,0 +1,147 @@
+{
+  "id": "lord-of-mysteries-farewell-song",
+  "date": "2027-01-17",
+  "language": "zh-CN",
+  "source": {
+    "title": "Lord of Mysteries",
+    "titleZh": "诡秘之主",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=309QldUgeno",
+    "start": 35.2,
+    "end": 40.2
+  },
+  "context": "Pu Yixing (蒲熠星) sings The Erased (勿忘我), the finale song of Lord of Mysteries (2025).",
+  "hanzi": "原谅我这次走得匆忙",
+  "pinyin": "yuánliàng wǒ zhè cì zǒu de cōngmáng",
+  "translation": "Forgive me for leaving in such a hurry this time",
+  "chunks": [
+    {
+      "meaning": "forgive me",
+      "accept": [
+        "forgive",
+        "forgive me",
+        "forgiveness",
+        "pardon",
+        "excuse me",
+        "excuse my",
+        "sorry",
+        "apologize",
+        "apologise",
+        "apologies",
+        "my apology",
+        "not blame me",
+        "not hold it against me",
+        "not be mad",
+        "not be angry",
+        "my bad"
+      ]
+    },
+    {
+      "meaning": "for leaving this time",
+      "accept": [
+        "leaving",
+        "leave",
+        "left",
+        "departing",
+        "depart",
+        "departed",
+        "departure",
+        "going",
+        "go",
+        "gone",
+        "went",
+        "walking",
+        "walked",
+        "walk away",
+        "walk out",
+        "heading off",
+        "heading out",
+        "running off",
+        "running out",
+        "rushing off",
+        "rushing out",
+        "rushed off",
+        "rushed out",
+        "rush off",
+        "exit",
+        "rushing away",
+        "rush away",
+        "rushed away",
+        "dash off",
+        "dashing off",
+        "dashed off",
+        "hurrying off",
+        "hurry off",
+        "hurried off",
+        "take off",
+        "taking off",
+        "took off"
+      ]
+    },
+    {
+      "meaning": "in a hurry",
+      "accept": [
+        "hurry",
+        "hurried",
+        "hurriedly",
+        "hurrying",
+        "rush",
+        "rushed",
+        "rushing",
+        "rushedly",
+        "haste",
+        "hasty",
+        "hastily",
+        "abrupt",
+        "abruptly",
+        "sudden",
+        "suddenly",
+        "quickly",
+        "so quick",
+        "in such quick",
+        "so fast",
+        "so soon",
+        "too soon",
+        "on such short notice",
+        "dash",
+        "dashing",
+        "dashed",
+        "quick",
+        "swiftly"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "原谅",
+      "pinyin": "yuánliàng",
+      "gloss": "to forgive"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I, me"
+    },
+    {
+      "hanzi": "这次",
+      "pinyin": "zhè cì",
+      "gloss": "this time"
+    },
+    {
+      "hanzi": "走",
+      "pinyin": "zǒu",
+      "gloss": "to leave, to walk"
+    },
+    {
+      "hanzi": "得",
+      "pinyin": "de",
+      "gloss": "links a verb to how it is done"
+    },
+    {
+      "hanzi": "匆忙",
+      "pinyin": "cōngmáng",
+      "gloss": "hurried, in a rush"
+    }
+  ],
+  "hardest": 5
+}

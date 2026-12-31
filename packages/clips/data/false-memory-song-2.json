@@ -1,0 +1,137 @@
+{
+  "id": "false-memory-song-2",
+  "date": "2027-02-02",
+  "language": "zh-CN",
+  "source": {
+    "title": "False Memory",
+    "titleZh": "记忆管理局",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=0PrvQ0P19pY",
+    "start": 25.65,
+    "end": 31.45
+  },
+  "context": "From \"Flying Pine\" (飞松), sung by Chen Li (陈粒), a song from episode 7 of False Memory (2026), over quiet pictures of a city.",
+  "hanzi": "结伴而行的人都睡着了",
+  "pinyin": "jiébàn ér xíng de rén dōu shuìzháo le",
+  "translation": "The people travelling together have all fallen asleep",
+  "chunks": [
+    {
+      "meaning": "the people",
+      "accept": [
+        "people",
+        "everyone",
+        "everybody",
+        "all",
+        "they",
+        "those",
+        "travelers",
+        "travellers",
+        "companions",
+        "companion",
+        "friends",
+        "ones",
+        "persons",
+        "others",
+        "passengers",
+        "folks",
+        "group",
+        "anyone",
+        "who",
+        "no one is awake",
+        "nobody is awake"
+      ]
+    },
+    {
+      "meaning": "travelling together",
+      "accept": [
+        "together",
+        "companions",
+        "companion",
+        "side by side",
+        "in company",
+        "in group",
+        "in groups",
+        "as group",
+        "with each other",
+        "with one another",
+        "with me",
+        "with us",
+        "with you",
+        "accompanying",
+        "accompanied",
+        "accompany",
+        "alongside",
+        "fellow travelers",
+        "fellow travellers",
+        "fellow passengers",
+        "in pairs",
+        "along with",
+        "came along",
+        "come along",
+        "joined"
+      ]
+    },
+    {
+      "meaning": "are asleep",
+      "accept": [
+        "asleep",
+        "sleeping",
+        "sleep",
+        "sleeps",
+        "slept",
+        "dozed off",
+        "dozing",
+        "drifted off",
+        "nodded off",
+        "in dreamland",
+        "dreaming",
+        "slumbering",
+        "no one is awake",
+        "nobody is awake"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "结伴",
+      "pinyin": "jiébàn",
+      "gloss": "to go in company with others"
+    },
+    {
+      "hanzi": "而",
+      "pinyin": "ér",
+      "gloss": "links how to the action (literary)"
+    },
+    {
+      "hanzi": "行",
+      "pinyin": "xíng",
+      "gloss": "to travel, to go (literary)"
+    },
+    {
+      "hanzi": "的",
+      "pinyin": "de",
+      "gloss": "particle: links a description to its noun"
+    },
+    {
+      "hanzi": "人",
+      "pinyin": "rén",
+      "gloss": "people"
+    },
+    {
+      "hanzi": "都",
+      "pinyin": "dōu",
+      "gloss": "all"
+    },
+    {
+      "hanzi": "睡着",
+      "pinyin": "shuìzháo",
+      "gloss": "to fall asleep"
+    },
+    {
+      "hanzi": "了",
+      "pinyin": "le",
+      "gloss": "particle: completed"
+    }
+  ],
+  "hardest": 0
+}

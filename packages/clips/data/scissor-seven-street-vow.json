@@ -1,0 +1,97 @@
+{
+  "id": "scissor-seven-street-vow",
+  "date": "2027-02-12",
+  "language": "zh-CN",
+  "source": {
+    "title": "Scissor Seven",
+    "titleZh": "刺客伍六七",
+    "kind": "show",
+    "character": "Seven",
+    "url": "https://www.youtube.com/watch?v=5VV34waXfec",
+    "start": 4.95,
+    "end": 7.45
+  },
+  "context": "In a scene shown in the studio's making-of reel for seasons 1 and 2 of Scissor Seven (2018), Seven stands in the street holding his scissors up to the sky.",
+  "hanzi": "这个任务就交给我吧。",
+  "pinyin": "zhège rènwu jiù jiāo gěi wǒ ba.",
+  "translation": "Leave this mission to me.",
+  "chunks": [
+    {
+      "meaning": "this mission",
+      "accept": [
+        "mission",
+        "task",
+        "job",
+        "assignment",
+        "quest"
+      ]
+    },
+    {
+      "meaning": "leave it to me",
+      "accept": [
+        "to me",
+        "up to me",
+        "on me",
+        "with me",
+        "give me",
+        "i can handle",
+        "i can take",
+        "in my hands",
+        "hand me",
+        "trust me",
+        "entrust me",
+        "count on me",
+        "rely on me",
+        "let me take",
+        "let me handle",
+        "let me do",
+        "let me deal with",
+        "i will take",
+        "i will handle",
+        "i will do",
+        "i will deal with",
+        "i will accept",
+        "i am going to take",
+        "i am going to handle",
+        "i am going to do",
+        "i have got this",
+        "i got this",
+        "allow me to handle",
+        "allow me to take"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "这个",
+      "pinyin": "zhège",
+      "gloss": "this"
+    },
+    {
+      "hanzi": "任务",
+      "pinyin": "rènwu",
+      "gloss": "mission, task"
+    },
+    {
+      "hanzi": "就",
+      "pinyin": "jiù",
+      "gloss": "then, just (emphasis)"
+    },
+    {
+      "hanzi": "交给",
+      "pinyin": "jiāo gěi",
+      "gloss": "to hand over to"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I, me"
+    },
+    {
+      "hanzi": "吧",
+      "pinyin": "ba",
+      "gloss": "(suggestion particle)"
+    }
+  ],
+  "hardest": 3
+}

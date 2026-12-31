@@ -1,0 +1,111 @@
+{
+  "id": "joy-of-life-song",
+  "date": "2027-03-22",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=KqjC2f3xtng",
+    "start": 28.95,
+    "end": 35.35
+  },
+  "context": "From \"One Thought, One Lifetime\" (一念一生) by Li Jian (李健), the theme song of Joy of Life (2019), as Fan Xian appears and then the singer himself, standing among tall reeds.",
+  "hanzi": "你可曾听说过雪山悬崖",
+  "pinyin": "nǐ kě céng tīngshuō guo xuěshān xuányá",
+  "translation": "Have you ever heard of the cliffs of the snowy mountain?",
+  "chunks": [
+    {
+      "meaning": "have you ever heard of",
+      "accept": [
+        "you heard",
+        "you ever heard",
+        "you hear",
+        "you ever hear",
+        "you have heard",
+        "you had heard",
+        "you ever been told",
+        "you been told",
+        "heard of",
+        "heard about",
+        "heard tell",
+        "hear of",
+        "hear about",
+        "you know of",
+        "you ever known of"
+      ]
+    },
+    {
+      "meaning": "snowy mountain",
+      "accept": [
+        "snowy mountain",
+        "snowy mountains",
+        "snow mountain",
+        "snow mountains",
+        "snow covered mountain",
+        "snow covered mountains",
+        "snow capped mountain",
+        "snow capped mountains",
+        "snowcapped mountain",
+        "snowcapped mountains",
+        "snowy peak",
+        "snowy peaks",
+        "snowy",
+        "snow",
+        "icy mountain",
+        "icy mountains"
+      ]
+    },
+    {
+      "meaning": "cliff",
+      "accept": [
+        "cliff",
+        "cliffs",
+        "precipice",
+        "precipices",
+        "crag",
+        "crags",
+        "bluff",
+        "bluffs",
+        "cliffside",
+        "cliff face",
+        "sheer drop",
+        "steep rock face",
+        "escarpment"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    },
+    {
+      "hanzi": "可曾",
+      "pinyin": "kě céng",
+      "gloss": "have (you) ever (literary)"
+    },
+    {
+      "hanzi": "听说",
+      "pinyin": "tīngshuō",
+      "gloss": "to hear of"
+    },
+    {
+      "hanzi": "过",
+      "pinyin": "guo",
+      "gloss": "particle: past experience"
+    },
+    {
+      "hanzi": "雪山",
+      "pinyin": "xuěshān",
+      "gloss": "snow-capped mountain"
+    },
+    {
+      "hanzi": "悬崖",
+      "pinyin": "xuányá",
+      "gloss": "cliff"
+    }
+  ],
+  "hardest": 5
+}

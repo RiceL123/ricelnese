@@ -1,0 +1,81 @@
+{
+  "id": "link-click-watermelon",
+  "date": "2027-02-23",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "character": "Cheng Xiaoshi",
+    "url": "https://www.youtube.com/watch?v=a8HGRhcSzng",
+    "start": 95.95,
+    "end": 99.4
+  },
+  "context": "In a chibi mini-theatre short of Link Click, the injured Cheng Xiaoshi explains to Lu Guang why his watermelon has to be cut into small cubes.",
+  "hanzi": "医生说了要细嚼慢咽啦。",
+  "pinyin": "yīshēng shuō le yào xì jiáo màn yàn la.",
+  "translation": "The doctor said I have to chew well and eat slowly!",
+  "chunks": [
+    {
+      "meaning": "the doctor said",
+      "accept": [
+        "doctor",
+        "doctors",
+        "doc",
+        "physician"
+      ]
+    },
+    {
+      "meaning": "chew thoroughly / eat slowly",
+      "accept": [
+        "chew",
+        "chewing",
+        "chewed",
+        "eat slowly",
+        "eat slow",
+        "eating slowly",
+        "eat it slowly",
+        "eat them slowly",
+        "eat more slowly",
+        "eat my food slowly",
+        "slowly eat",
+        "swallow slowly",
+        "swallowing slowly",
+        "slowly swallow",
+        "small bites",
+        "little bites",
+        "tiny bites",
+        "take my time eating",
+        "eat carefully",
+        "not eat too fast",
+        "not eat fast",
+        "not eat quickly",
+        "not eat too quickly",
+        "not wolf"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "医生",
+      "pinyin": "yīshēng",
+      "gloss": "doctor"
+    },
+    {
+      "hanzi": "说",
+      "pinyin": "shuō",
+      "gloss": "to say"
+    },
+    {
+      "hanzi": "要",
+      "pinyin": "yào",
+      "gloss": "must, should"
+    },
+    {
+      "hanzi": "细嚼慢咽",
+      "pinyin": "xì jiáo màn yàn",
+      "gloss": "to chew carefully and swallow slowly"
+    }
+  ],
+  "hardest": 3
+}

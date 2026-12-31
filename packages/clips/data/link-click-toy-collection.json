@@ -1,0 +1,97 @@
+{
+  "id": "link-click-toy-collection",
+  "date": "2027-03-30",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "character": "Xia Fei",
+    "url": "https://www.youtube.com/watch?v=HQhVq7ZoHs4",
+    "start": 119.7,
+    "end": 121.85
+  },
+  "context": "In a chibi mini-theatre short of Link Click, Xia Fei spots a whole set of sold-out collectible toys lying around in Liu Xiao's mansion.",
+  "hanzi": "我跟你们这些有钱人拼了！",
+  "pinyin": "wǒ gēn nǐmen zhèxiē yǒuqián rén pīn le!",
+  "translation": "I'm going to fight you rich people to the death!",
+  "chunks": [
+    {
+      "meaning": "you rich people",
+      "accept": [
+        "rich",
+        "wealthy",
+        "money",
+        "millionaires",
+        "billionaires",
+        "loaded",
+        "moneyed",
+        "well off"
+      ]
+    },
+    {
+      "meaning": "I'll fight you with all I have",
+      "accept": [
+        "fight",
+        "fighting",
+        "battle",
+        "war",
+        "to death",
+        "go all out",
+        "going all out",
+        "take you on",
+        "taking you on",
+        "take on",
+        "taking on",
+        "have it out",
+        "having it out",
+        "duel",
+        "risk my life",
+        "risking my life",
+        "risk it all",
+        "give it my all",
+        "everything i have",
+        "everything i have got",
+        "had it with",
+        "not forgive",
+        "get you",
+        "destroy you",
+        "kill you",
+        "beat you",
+        "take you down",
+        "taking you down",
+        "showdown",
+        "bring it on",
+        "come at me"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "跟",
+      "pinyin": "gēn",
+      "gloss": "with, against"
+    },
+    {
+      "hanzi": "你们",
+      "pinyin": "nǐmen",
+      "gloss": "you (plural)"
+    },
+    {
+      "hanzi": "这些",
+      "pinyin": "zhèxiē",
+      "gloss": "these"
+    },
+    {
+      "hanzi": "有钱人",
+      "pinyin": "yǒuqián rén",
+      "gloss": "rich people"
+    },
+    {
+      "hanzi": "拼了",
+      "pinyin": "pīn le",
+      "gloss": "to go all out, to fight to the death"
+    }
+  ],
+  "hardest": 4
+}

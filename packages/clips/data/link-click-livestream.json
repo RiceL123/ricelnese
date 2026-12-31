@@ -1,0 +1,127 @@
+{
+  "id": "link-click-livestream",
+  "date": "2027-02-08",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "character": "Xia Fei",
+    "url": "https://www.youtube.com/watch?v=V6D-wii-Zdg",
+    "start": 254.3,
+    "end": 258.6
+  },
+  "context": "In a chibi mini-theatre short of Link Click, Xia Fei is opening mystery boxes on a livestream when a viewer accuses him of cheating.",
+  "hanzi": "饭可以乱吃，呃，不对，话可不能乱说。",
+  "pinyin": "fàn kěyǐ luàn chī, è, bú duì, huà kě bù néng luàn shuō.",
+  "translation": "You can eat whatever you like, uh, no wait, but you can't just say whatever you like.",
+  "chunks": [
+    {
+      "meaning": "you can eat anything",
+      "accept": [
+        "eat",
+        "eating",
+        "food",
+        "meal",
+        "meals"
+      ]
+    },
+    {
+      "meaning": "you can't say just anything",
+      "accept": [
+        "not say",
+        "not just say",
+        "not go saying",
+        "not be saying",
+        "not speak",
+        "not just speak",
+        "not talk",
+        "not just talk",
+        "not go around saying",
+        "not go around talking",
+        "not go talking",
+        "not be talking",
+        "not make things up",
+        "not run your mouth",
+        "not spout",
+        "not go spouting",
+        "not spread",
+        "not go spreading",
+        "not throw words",
+        "cannot say",
+        "cannot just say",
+        "cannot speak",
+        "cannot just speak",
+        "cannot talk",
+        "cannot just talk",
+        "cannot go around saying",
+        "watch what you say",
+        "watch your words",
+        "watch your mouth",
+        "careful what you say",
+        "careful with your words",
+        "careful with what you say",
+        "mind your words",
+        "not words",
+        "never say",
+        "words cannot",
+        "words can not",
+        "words should not",
+        "words must not",
+        "not saying",
+        "not talk nonsense",
+        "not allowed to say",
+        "not ok to say",
+        "not okay to say"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "饭",
+      "pinyin": "fàn",
+      "gloss": "food, a meal"
+    },
+    {
+      "hanzi": "可以",
+      "pinyin": "kěyǐ",
+      "gloss": "can, may"
+    },
+    {
+      "hanzi": "乱",
+      "pinyin": "luàn",
+      "gloss": "carelessly, at random"
+    },
+    {
+      "hanzi": "吃",
+      "pinyin": "chī",
+      "gloss": "to eat"
+    },
+    {
+      "hanzi": "不对",
+      "pinyin": "bú duì",
+      "gloss": "wrong, that's not right"
+    },
+    {
+      "hanzi": "话",
+      "pinyin": "huà",
+      "gloss": "words, speech"
+    },
+    {
+      "hanzi": "可",
+      "pinyin": "kě",
+      "gloss": "(stresses what follows)"
+    },
+    {
+      "hanzi": "不能",
+      "pinyin": "bù néng",
+      "gloss": "cannot, must not"
+    },
+    {
+      "hanzi": "说",
+      "pinyin": "shuō",
+      "gloss": "to say"
+    }
+  ],
+  "hardest": 2
+}

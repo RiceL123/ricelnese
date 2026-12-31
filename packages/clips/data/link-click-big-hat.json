@@ -1,0 +1,120 @@
+{
+  "id": "link-click-big-hat",
+  "date": "2027-01-09",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "character": "Liu Xiao",
+    "url": "https://www.youtube.com/watch?v=wjfUZSmC6Xw",
+    "start": 130.5,
+    "end": 132.98
+  },
+  "context": "In a chibi mini-theatre short of Link Click, Liu Xiao looks over what his friend Vein has chosen to wear to a graduation ceremony.",
+  "hanzi": "你不觉得这样太引人注目了吗？",
+  "pinyin": "nǐ bù juéde zhèyàng tài yǐn rén zhùmù le ma?",
+  "translation": "Don't you think this is too eye-catching?",
+  "chunks": [
+    {
+      "meaning": "don't you think",
+      "accept": [
+        "do not you think",
+        "do you not think",
+        "not think",
+        "not you think",
+        "do not you feel",
+        "do you not feel",
+        "not feel",
+        "not you feel",
+        "do not you find",
+        "do you not find",
+        "not find",
+        "would not you say",
+        "not you reckon",
+        "do you think",
+        "do you feel",
+        "do you find",
+        "not it seem",
+        "not it a bit",
+        "is not this",
+        "is not that",
+        "is not it",
+        "not you believe",
+        "do you really think",
+        "do you reckon",
+        "are not you",
+        "are you not",
+        "will not you",
+        "will not this",
+        "will not that"
+      ]
+    },
+    {
+      "meaning": "too eye-catching",
+      "accept": [
+        "eye catching",
+        "eyecatching",
+        "attention",
+        "conspicuous",
+        "noticeable",
+        "attract",
+        "attracts",
+        "attracting",
+        "attractive",
+        "stand out",
+        "stands out",
+        "standing out",
+        "stick out",
+        "sticks out",
+        "sticking out",
+        "flashy",
+        "showy",
+        "obvious",
+        "noticed",
+        "draws eyes",
+        "draw eyes",
+        "catches eye",
+        "catch eye",
+        "striking",
+        "ostentatious",
+        "flamboyant",
+        "turn heads",
+        "turning heads",
+        "high profile",
+        "stares",
+        "visible",
+        "loud",
+        "over the top",
+        "over top",
+        "look at us",
+        "looking at us",
+        "look at you",
+        "looking at you"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "觉得",
+      "pinyin": "juéde",
+      "gloss": "to feel, to think"
+    },
+    {
+      "hanzi": "这样",
+      "pinyin": "zhèyàng",
+      "gloss": "like this, this way"
+    },
+    {
+      "hanzi": "太…了",
+      "pinyin": "tài … le",
+      "gloss": "too …"
+    },
+    {
+      "hanzi": "引人注目",
+      "pinyin": "yǐn rén zhùmù",
+      "gloss": "eye-catching, drawing attention"
+    }
+  ],
+  "hardest": 3
+}
