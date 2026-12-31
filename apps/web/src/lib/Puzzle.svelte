@@ -21,7 +21,6 @@
   let result = $state<Result>()
   let slow = $state(false)
   let failed = $state(false)
-  let text = $state('')
   let message = $state('')
 
   // A saved game on another clip is from before this day got its own.
@@ -29,6 +28,9 @@
   const isCurrent = $derived(saved?.game.clipId === clip.id && saved.game.guesses.every((g) => g.hits.length === clip.chunks.length))
   const play = $derived(saved && isCurrent ? saved : { game: newGame(clip) })
   const game = $derived(play.game)
+  const lastGuess = $derived(game.guesses.at(-1)?.text ?? '')
+  // What is being typed. It starts from the last guess, so a miss can be edited.
+  let text = $derived(lastGuess)
   const over = $derived(status(game) !== 'playing')
   const left = $derived(MAX_GUESSES - game.guesses.length)
   const allHints = $derived(hints(clip, MAX_GUESSES))
@@ -56,11 +58,11 @@
       message = 'Type at least one English word.'
       return
     }
-    text = ''
     if (status(next) === 'playing') {
       player.save(date, { ...play, game: next })
       const hint = hints(clip, next.guesses.length).at(-1)!
       message = `${feedback(clip, next.guesses.at(-1)!.hits)}. New hint: ${HINT_NAMES[hint.kind]}.`
+      replay()
     } else {
       await finish(next)
     }
