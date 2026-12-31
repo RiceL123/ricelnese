@@ -1,0 +1,80 @@
+{
+  "id": "to-be-hero-x-test-results",
+  "date": "2027-03-14",
+  "language": "zh-CN",
+  "source": {
+    "title": "To Be Hero X",
+    "titleZh": "凸变英雄X",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=6lxPSMlvd10",
+    "start": 162.62,
+    "end": 164.6
+  },
+  "context": "In To Be Hero X (2025), Zhang Lan is in a hospital bed after fainting, eyes on her phone, when the nurse says there is one more thing.",
+  "hanzi": "恭喜您，有喜啦！",
+  "pinyin": "gōngxǐ nín, yǒuxǐ la!",
+  "translation": "Congratulations, you're pregnant!",
+  "chunks": [
+    {
+      "meaning": "congratulations",
+      "accept": [
+        "congratulations",
+        "congratulation",
+        "congrats",
+        "congratulate",
+        "grats",
+        "good news",
+        "happy news",
+        "wonderful news",
+        "great news"
+      ]
+    },
+    {
+      "meaning": "you're expecting",
+      "accept": [
+        "pregnant",
+        "expecting",
+        "having baby",
+        "having child",
+        "have baby",
+        "have child",
+        "going to be mother",
+        "going to be mom",
+        "going to be mum",
+        "going to be parent",
+        "going to be parents",
+        "with child",
+        "baby on way",
+        "pregnancy",
+        "baby",
+        "be mother",
+        "be mom",
+        "be mum",
+        "having kid"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "恭喜",
+      "pinyin": "gōngxǐ",
+      "gloss": "congratulations"
+    },
+    {
+      "hanzi": "您",
+      "pinyin": "nín",
+      "gloss": "you (polite)"
+    },
+    {
+      "hanzi": "有喜",
+      "pinyin": "yǒuxǐ",
+      "gloss": "to be expecting (literally: to have a happy event)"
+    },
+    {
+      "hanzi": "啦",
+      "pinyin": "la",
+      "gloss": "now, already (lively 了)"
+    }
+  ],
+  "hardest": 2
+}

@@ -1,0 +1,109 @@
+{
+  "id": "to-be-hero-x-park-bench",
+  "date": "2027-03-23",
+  "language": "zh-CN",
+  "source": {
+    "title": "To Be Hero X",
+    "titleZh": "凸变英雄X",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=-Huq_ETsvxQ",
+    "start": 176.22,
+    "end": 180.1
+  },
+  "context": "In To Be Hero X (2025), Zhang Lan meets the silent hero Ghostblade on a park bench, with the toy rabbit he bought for their daughter's birthday between them.",
+  "hanzi": "她喜欢穿什么，吃什么，看什么，你通通不知道！",
+  "pinyin": "tā xǐhuan chuān shénme, chī shénme, kàn shénme, nǐ tōngtōng bù zhīdào!",
+  "translation": "What she likes to wear, to eat, to watch: you don't know any of it!",
+  "chunks": [
+    {
+      "meaning": "what she likes to wear",
+      "accept": [
+        "wear",
+        "wears",
+        "wearing",
+        "clothes",
+        "clothing",
+        "dress",
+        "outfits",
+        "put on",
+        "fashion"
+      ]
+    },
+    {
+      "meaning": "what she likes to eat",
+      "accept": [
+        "eat",
+        "eats",
+        "eating",
+        "food",
+        "foods"
+      ]
+    },
+    {
+      "meaning": "you know none of it",
+      "accept": [
+        "you do not know",
+        "you do not even know",
+        "you not know",
+        "you do not have clue",
+        "you do not have idea",
+        "you do not have any idea",
+        "you do not have slightest",
+        "you have no idea",
+        "you have no clue",
+        "you have not got clue",
+        "you have absolutely no idea",
+        "you know nothing",
+        "you know none",
+        "you know not one",
+        "you never know",
+        "you never knew",
+        "you did not know",
+        "you clearly do not know",
+        "you really do not know",
+        "you just do not know",
+        "you simply do not know",
+        "you are clueless",
+        "you are unaware",
+        "nothing about her",
+        "know thing about her",
+        "you know absolutely nothing",
+        "and you do not know",
+        "you all do not know"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "喜欢",
+      "pinyin": "xǐhuan",
+      "gloss": "to like"
+    },
+    {
+      "hanzi": "穿",
+      "pinyin": "chuān",
+      "gloss": "to wear"
+    },
+    {
+      "hanzi": "吃",
+      "pinyin": "chī",
+      "gloss": "to eat"
+    },
+    {
+      "hanzi": "看",
+      "pinyin": "kàn",
+      "gloss": "to watch, to read"
+    },
+    {
+      "hanzi": "通通",
+      "pinyin": "tōngtōng",
+      "gloss": "all, entirely (every single one)"
+    },
+    {
+      "hanzi": "不知道",
+      "pinyin": "bù zhīdào",
+      "gloss": "to not know"
+    }
+  ],
+  "hardest": 4
+}

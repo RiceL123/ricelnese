@@ -1,0 +1,103 @@
+{
+  "id": "go-ahead-shoulder-to-cry-on",
+  "date": "2027-03-13",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "Li Jianjian",
+    "url": "https://www.youtube.com/watch?v=B3u6cJdww8Q",
+    "start": 1317.75,
+    "end": 1320.8
+  },
+  "context": "In Go Ahead (2020), Li Jianjian hugs her friend, who has finally broken up with a bad boyfriend.",
+  "hanzi": "好了好了，高兴的事，你哭啥？",
+  "pinyin": "hǎo le hǎo le, gāoxìng de shì, nǐ kū shá?",
+  "translation": "There, there. This is a happy thing. What are you crying for?",
+  "chunks": [
+    {
+      "meaning": "it's a happy thing",
+      "accept": [
+        "happy",
+        "happily",
+        "good news",
+        "good thing",
+        "glad",
+        "joyful",
+        "joyous",
+        "joy",
+        "cheerful",
+        "great thing",
+        "great news",
+        "celebrate",
+        "celebration",
+        "pleased",
+        "pleasant"
+      ]
+    },
+    {
+      "meaning": "what are you crying for?",
+      "accept": [
+        "cry",
+        "crying",
+        "cried",
+        "cries",
+        "tears",
+        "weep",
+        "weeping",
+        "sob",
+        "sobbing",
+        "bawling"
+      ]
+    },
+    {
+      "meaning": "why?",
+      "accept": [
+        "why",
+        "what",
+        "what for",
+        "no need",
+        "no reason",
+        "not cry",
+        "stop crying",
+        "nothing to cry",
+        "how come",
+        "not need"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "好了好了",
+      "pinyin": "hǎo le hǎo le",
+      "gloss": "there, there; all right now"
+    },
+    {
+      "hanzi": "高兴",
+      "pinyin": "gāoxìng",
+      "gloss": "happy, glad"
+    },
+    {
+      "hanzi": "事",
+      "pinyin": "shì",
+      "gloss": "matter, thing"
+    },
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    },
+    {
+      "hanzi": "哭",
+      "pinyin": "kū",
+      "gloss": "to cry"
+    },
+    {
+      "hanzi": "啥",
+      "pinyin": "shá",
+      "gloss": "what (casual)"
+    }
+  ],
+  "hardest": 5
+}

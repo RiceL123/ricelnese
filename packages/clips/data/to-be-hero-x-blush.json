@@ -1,0 +1,115 @@
+{
+  "id": "to-be-hero-x-blush",
+  "date": "2027-01-17",
+  "language": "zh-CN",
+  "source": {
+    "title": "To Be Hero X",
+    "titleZh": "凸变英雄X",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=b9Cse2SWJ6U",
+    "start": 537.85,
+    "end": 541.2
+  },
+  "context": "In To Be Hero X (2025), Lin Ling is in a car on the way to meet his idol when the man in the front seat turns around to look at him.",
+  "hanzi": "你脸红什么啊？到底是紧张还是兴奋啊？",
+  "pinyin": "nǐ liǎnhóng shénme a? dàodǐ shì jǐnzhāng háishi xīngfèn a?",
+  "translation": "What are you blushing for? Are you nervous or excited?",
+  "chunks": [
+    {
+      "meaning": "why are you blushing",
+      "accept": [
+        "blush",
+        "blushing",
+        "blushed",
+        "face red",
+        "face so red",
+        "face is red",
+        "face is so red",
+        "face all red",
+        "face is all red",
+        "face turning red",
+        "face is turning red",
+        "face getting red",
+        "face going red",
+        "face went red",
+        "face gone red",
+        "red face",
+        "red faced",
+        "going red",
+        "turning red",
+        "getting red",
+        "gone red",
+        "turn red",
+        "so red",
+        "flushed",
+        "flushing",
+        "red in face"
+      ]
+    },
+    {
+      "meaning": "nervous",
+      "accept": [
+        "nervous",
+        "nerves",
+        "nervousness",
+        "anxious",
+        "anxiety",
+        "tense",
+        "tension",
+        "worried",
+        "stressed",
+        "scared",
+        "uptight",
+        "on edge"
+      ]
+    },
+    {
+      "meaning": "or excited",
+      "accept": [
+        "excited",
+        "excitement",
+        "thrilled",
+        "exhilarated",
+        "hyped",
+        "pumped",
+        "stoked",
+        "aroused",
+        "worked up",
+        "turned on"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "脸红",
+      "pinyin": "liǎnhóng",
+      "gloss": "to blush (face red)"
+    },
+    {
+      "hanzi": "什么",
+      "pinyin": "shénme",
+      "gloss": "what, what for"
+    },
+    {
+      "hanzi": "到底",
+      "pinyin": "dàodǐ",
+      "gloss": "after all, really (presses for an answer)"
+    },
+    {
+      "hanzi": "紧张",
+      "pinyin": "jǐnzhāng",
+      "gloss": "nervous"
+    },
+    {
+      "hanzi": "还是",
+      "pinyin": "háishi",
+      "gloss": "or (in a question)"
+    },
+    {
+      "hanzi": "兴奋",
+      "pinyin": "xīngfèn",
+      "gloss": "excited"
+    }
+  ],
+  "hardest": 2
+}

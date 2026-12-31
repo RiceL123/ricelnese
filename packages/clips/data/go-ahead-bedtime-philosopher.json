@@ -1,0 +1,96 @@
+{
+  "id": "go-ahead-bedtime-philosopher",
+  "date": "2027-03-22",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "Li Jianjian",
+    "url": "https://www.youtube.com/watch?v=mlVHIDeFI_Y",
+    "start": 83.5,
+    "end": 85.5
+  },
+  "context": "In Go Ahead (2020), Li Jianjian has been sharing her wisdom about life with her two brothers in the dark at bedtime, and He Ziqiu is impressed.",
+  "hanzi": "怎么了，开始崇拜我了？",
+  "pinyin": "zěnme le, kāishǐ chóngbài wǒ le?",
+  "translation": "What, have you started to worship me?",
+  "chunks": [
+    {
+      "meaning": "starting to",
+      "accept": [
+        "start",
+        "starts",
+        "started",
+        "starting",
+        "begin",
+        "began",
+        "begun",
+        "beginning",
+        "beginning to",
+        "now",
+        "already",
+        "becoming",
+        "become"
+      ]
+    },
+    {
+      "meaning": "worship me",
+      "accept": [
+        "worship me",
+        "worshipping me",
+        "worshiping me",
+        "worshipped me",
+        "worshiped me",
+        "admire me",
+        "admiring me",
+        "admired me",
+        "adore me",
+        "adoring me",
+        "idolize me",
+        "idolizing me",
+        "idolise me",
+        "idolising me",
+        "idolized me",
+        "look up to me",
+        "looking up to me",
+        "looked up to me",
+        "my fan",
+        "fan of mine",
+        "fans of mine",
+        "my fans",
+        "in awe of me",
+        "revere me",
+        "respect me",
+        "respecting me",
+        "impressed by me",
+        "impressed with me",
+        "your idol",
+        "your hero"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "怎么了",
+      "pinyin": "zěnme le",
+      "gloss": "what is it, what's up"
+    },
+    {
+      "hanzi": "开始",
+      "pinyin": "kāishǐ",
+      "gloss": "to start"
+    },
+    {
+      "hanzi": "崇拜",
+      "pinyin": "chóngbài",
+      "gloss": "to worship, to idolize"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I, me"
+    }
+  ],
+  "hardest": 2
+}

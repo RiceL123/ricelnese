@@ -1,0 +1,117 @@
+{
+  "id": "to-be-hero-x-camp-walkout",
+  "date": "2027-04-21",
+  "language": "zh-CN",
+  "source": {
+    "title": "To Be Hero X",
+    "titleZh": "凸变英雄X",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=DY_gcsHcBRQ",
+    "start": 127.2,
+    "end": 133.95
+  },
+  "context": "In To Be Hero X (2025), a young woman in a red jacket brings coffee to the quiet man cooking with her at a camp, and sees him walking off.",
+  "hanzi": "你这是要去哪儿？怎么又丢下烂摊子不管了？",
+  "pinyin": "nǐ zhè shì yào qù nǎr? zěnme yòu diūxià làntānzi bù guǎn le?",
+  "translation": "Where are you off to? Why are you leaving a mess behind again?",
+  "chunks": [
+    {
+      "meaning": "where are you going",
+      "accept": [
+        "where are you",
+        "where you going",
+        "where you are",
+        "where are you going",
+        "where are you off",
+        "where are you headed",
+        "where are you heading",
+        "where to",
+        "where do you think",
+        "where you off",
+        "where do you want to go",
+        "where you headed"
+      ]
+    },
+    {
+      "meaning": "leaving a mess",
+      "accept": [
+        "mess",
+        "messes",
+        "shambles",
+        "chaos",
+        "disaster",
+        "dirty work",
+        "unfinished",
+        "unfinished work",
+        "leaving work",
+        "abandoning",
+        "abandon",
+        "not clean up",
+        "not cleaning up",
+        "not finish",
+        "not finishing",
+        "not finished",
+        "clean up after you",
+        "leaving everything",
+        "leave everything",
+        "leaving it all",
+        "leave it all",
+        "leaving things",
+        "job half done"
+      ]
+    },
+    {
+      "meaning": "again",
+      "accept": [
+        "again",
+        "once more",
+        "another",
+        "always",
+        "keep",
+        "keep on",
+        "every time",
+        "this time too",
+        "yet more",
+        "one more"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "你这是要…",
+      "pinyin": "nǐ zhè shì yào …",
+      "gloss": "so you're about to …?"
+    },
+    {
+      "hanzi": "哪儿",
+      "pinyin": "nǎr",
+      "gloss": "where"
+    },
+    {
+      "hanzi": "怎么",
+      "pinyin": "zěnme",
+      "gloss": "how come, why"
+    },
+    {
+      "hanzi": "又",
+      "pinyin": "yòu",
+      "gloss": "again"
+    },
+    {
+      "hanzi": "丢下",
+      "pinyin": "diūxià",
+      "gloss": "to leave behind, to abandon"
+    },
+    {
+      "hanzi": "烂摊子",
+      "pinyin": "làntānzi",
+      "gloss": "a mess (literally: a rotten market stall)"
+    },
+    {
+      "hanzi": "不管",
+      "pinyin": "bù guǎn",
+      "gloss": "to not take care of"
+    }
+  ],
+  "hardest": 5
+}

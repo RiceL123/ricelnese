@@ -1,0 +1,167 @@
+{
+  "id": "go-ahead-folding-blanket",
+  "date": "2027-04-08",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "Li Jianjian",
+    "url": "https://www.youtube.com/watch?v=qqp0N_VZEIE",
+    "start": 1046.85,
+    "end": 1049.15
+  },
+  "context": "In Go Ahead (2020), Li Jianjian folds a blanket with Ling Xiao, who is sorry about how his teenage half-sister has been treating her.",
+  "hanzi": "我一个大人，跟一个小屁孩计较什么呀？",
+  "pinyin": "wǒ yí gè dàrén, gēn yí gè xiǎopìhái jìjiào shénme ya?",
+  "translation": "I'm an adult. Why would I fuss over what a little brat does?",
+  "chunks": [
+    {
+      "meaning": "I'm an adult",
+      "accept": [
+        "adult",
+        "adults",
+        "grown up",
+        "grownup",
+        "grown ups",
+        "grownups",
+        "grown woman",
+        "grown person",
+        "grown ass",
+        "grown man",
+        "older one",
+        "big person",
+        "full grown",
+        "fully grown",
+        "mature person"
+      ]
+    },
+    {
+      "meaning": "with a little brat",
+      "accept": [
+        "brat",
+        "brats",
+        "kid",
+        "kids",
+        "kiddo",
+        "child",
+        "children",
+        "little one",
+        "youngster",
+        "little punk",
+        "little rascal",
+        "little twerp",
+        "squirt",
+        "snot nose",
+        "toddler",
+        "teenager"
+      ]
+    },
+    {
+      "meaning": "why would I take it to heart",
+      "accept": [
+        "fuss",
+        "fussing",
+        "fussy",
+        "bother",
+        "bothered",
+        "bothering",
+        "argue",
+        "arguing",
+        "argument",
+        "fight",
+        "fighting",
+        "quarrel",
+        "quarreling",
+        "quarrelling",
+        "bicker",
+        "bickering",
+        "squabble",
+        "take seriously",
+        "taking seriously",
+        "take it seriously",
+        "taking it seriously",
+        "seriously",
+        "take to heart",
+        "take it to heart",
+        "taking it to heart",
+        "personally",
+        "mind",
+        "care",
+        "caring",
+        "hold it against",
+        "hold against",
+        "hold",
+        "holding against",
+        "hold anything against",
+        "hold that against",
+        "hold grudge",
+        "hold grudges",
+        "holding grudge",
+        "get worked up",
+        "get upset",
+        "be upset",
+        "getting upset",
+        "upset",
+        "get mad",
+        "be mad",
+        "get angry",
+        "be angry",
+        "angry",
+        "mad",
+        "petty",
+        "haggle",
+        "nitpick",
+        "be calculating",
+        "keep score",
+        "keeping score",
+        "get even",
+        "sweat",
+        "stoop",
+        "compete",
+        "make big deal",
+        "big deal",
+        "dispute",
+        "pick on",
+        "make issue",
+        "find fault",
+        "get into it with",
+        "offended",
+        "worry about"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "一个",
+      "pinyin": "yí gè",
+      "gloss": "one, a"
+    },
+    {
+      "hanzi": "大人",
+      "pinyin": "dàrén",
+      "gloss": "adult, grown-up"
+    },
+    {
+      "hanzi": "跟",
+      "pinyin": "gēn",
+      "gloss": "with"
+    },
+    {
+      "hanzi": "小屁孩",
+      "pinyin": "xiǎopìhái",
+      "gloss": "little brat, little kid (cheeky)"
+    },
+    {
+      "hanzi": "计较",
+      "pinyin": "jìjiào",
+      "gloss": "to fuss over, to take to heart"
+    },
+    {
+      "hanzi": "什么",
+      "pinyin": "shénme",
+      "gloss": "what (here: what for?)"
+    }
+  ],
+  "hardest": 4
+}

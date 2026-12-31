@@ -1,0 +1,132 @@
+{
+  "id": "go-ahead-clinic-compliment",
+  "date": "2027-01-31",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "Li Jianjian",
+    "url": "https://www.youtube.com/watch?v=De5B1ybIMBU",
+    "start": 45.55,
+    "end": 48
+  },
+  "context": "In Go Ahead (2020), Li Jianjian sits with an ice pack on her cheek in the dental clinic where Ling Xiao, back after nine years, now works.",
+  "hanzi": "哥，你穿白大褂真好看。",
+  "pinyin": "gē, nǐ chuān bái dàguà zhēn hǎokàn.",
+  "translation": "Bro, you look really good in a white coat.",
+  "chunks": [
+    {
+      "meaning": "you look really good",
+      "accept": [
+        "look good",
+        "looks good",
+        "look great",
+        "looks great",
+        "look really good",
+        "looks really good",
+        "look so good",
+        "looks so good",
+        "look very good",
+        "looks very good",
+        "look nice",
+        "looks nice",
+        "look really nice",
+        "look so nice",
+        "look really great",
+        "look so great",
+        "look handsome",
+        "so handsome",
+        "really handsome",
+        "very handsome",
+        "handsome",
+        "look cool",
+        "look so cool",
+        "look really cool",
+        "look amazing",
+        "look awesome",
+        "look attractive",
+        "good looking",
+        "look beautiful",
+        "beautiful",
+        "look dashing",
+        "dashing",
+        "suits you",
+        "suit you",
+        "looking good",
+        "looking great",
+        "look pretty",
+        "look fantastic",
+        "look wonderful",
+        "look stunning",
+        "look hot",
+        "looks nice on you",
+        "looks really nice",
+        "looks so nice",
+        "nice on you",
+        "good on you",
+        "great on you",
+        "looks beautiful",
+        "looks handsome"
+      ]
+    },
+    {
+      "meaning": "in a white coat",
+      "accept": [
+        "white coat",
+        "lab coat",
+        "doctors coat",
+        "doctor s coat",
+        "white gown",
+        "white robe",
+        "white uniform",
+        "doctor coat",
+        "medical coat",
+        "white lab coat",
+        "white scrubs",
+        "labcoat",
+        "white jacket",
+        "white overcoat",
+        "dentists coat",
+        "dentist s coat",
+        "white coats",
+        "lab coats",
+        "white lab coats",
+        "doctors coats"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "哥",
+      "pinyin": "gē",
+      "gloss": "older brother"
+    },
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    },
+    {
+      "hanzi": "穿",
+      "pinyin": "chuān",
+      "gloss": "to wear"
+    },
+    {
+      "hanzi": "白大褂",
+      "pinyin": "bái dàguà",
+      "gloss": "white coat (doctors, labs)"
+    },
+    {
+      "hanzi": "真",
+      "pinyin": "zhēn",
+      "gloss": "really"
+    },
+    {
+      "hanzi": "好看",
+      "pinyin": "hǎokàn",
+      "gloss": "good-looking"
+    }
+  ],
+  "hardest": 3
+}

@@ -1,0 +1,138 @@
+{
+  "id": "scissor-seven-spinning-top",
+  "date": "2027-02-22",
+  "language": "zh-CN",
+  "source": {
+    "title": "Scissor Seven",
+    "titleZh": "刺客伍六七",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=otvtjcGJHPA",
+    "start": 13.9,
+    "end": 19.5
+  },
+  "context": "In Scissor Seven season 5 (2024), a voice in a blue-lit hall gives two waiting assassins some news about their mission.",
+  "hanzi": "我安排了一个人跟你们一起去，他是暗影刺客的新成员。",
+  "pinyin": "wǒ ānpái le yī gè rén gēn nǐmen yīqǐ qù, tā shì Ànyǐng Cìkè de xīn chéngyuán.",
+  "translation": "I've arranged for someone to go with you. He's a new member of the Shadow Assassins.",
+  "chunks": [
+    {
+      "meaning": "someone will go with you",
+      "accept": [
+        "with you",
+        "go together",
+        "going together",
+        "accompany",
+        "accompanying",
+        "join you",
+        "joining you",
+        "come along",
+        "coming along",
+        "go along",
+        "going along",
+        "tag along",
+        "alongside you",
+        "by your side",
+        "escort you",
+        "travel together",
+        "send someone",
+        "sent someone",
+        "sending someone",
+        "sending you someone",
+        "arranged for someone",
+        "arranged someone",
+        "arranged person",
+        "assigned someone",
+        "assigned person"
+      ]
+    },
+    {
+      "meaning": "a new member",
+      "accept": [
+        "new member",
+        "new members",
+        "newest member",
+        "newest members",
+        "newest",
+        "newly",
+        "new recruit",
+        "new recruits",
+        "newcomer",
+        "new addition",
+        "new one",
+        "new guy",
+        "new person",
+        "new shadow",
+        "new assassin",
+        "new killer",
+        "just joined",
+        "recently joined",
+        "rookie",
+        "newbie",
+        "new to",
+        "is new",
+        "new in"
+      ]
+    },
+    {
+      "meaning": "of the Shadow Assassins",
+      "accept": [
+        "assassin",
+        "assassins",
+        "killer",
+        "killers",
+        "shadow",
+        "shadows",
+        "hitman",
+        "hitmen"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "安排",
+      "pinyin": "ānpái",
+      "gloss": "to arrange"
+    },
+    {
+      "hanzi": "一个人",
+      "pinyin": "yī gè rén",
+      "gloss": "one person"
+    },
+    {
+      "hanzi": "跟",
+      "pinyin": "gēn",
+      "gloss": "with"
+    },
+    {
+      "hanzi": "你们",
+      "pinyin": "nǐmen",
+      "gloss": "you (plural)"
+    },
+    {
+      "hanzi": "一起",
+      "pinyin": "yīqǐ",
+      "gloss": "together"
+    },
+    {
+      "hanzi": "去",
+      "pinyin": "qù",
+      "gloss": "to go"
+    },
+    {
+      "hanzi": "暗影刺客",
+      "pinyin": "Ànyǐng Cìkè",
+      "gloss": "Shadow Assassins (an elite group)"
+    },
+    {
+      "hanzi": "新",
+      "pinyin": "xīn",
+      "gloss": "new"
+    },
+    {
+      "hanzi": "成员",
+      "pinyin": "chéngyuán",
+      "gloss": "member"
+    }
+  ],
+  "hardest": 6
+}

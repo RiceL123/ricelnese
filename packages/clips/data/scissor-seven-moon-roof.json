@@ -1,0 +1,127 @@
+{
+  "id": "scissor-seven-moon-roof",
+  "date": "2027-05-01",
+  "language": "zh-CN",
+  "source": {
+    "title": "Scissor Seven",
+    "titleZh": "刺客伍六七",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=7ayGOoz9LKM",
+    "start": 19.2,
+    "end": 22.5
+  },
+  "context": "In Scissor Seven season 5 (2024), a mysterious monk stands on a roof under a huge full moon and speaks to Seven, who thinks he is dangerous.",
+  "hanzi": "不急，可以先听在下讲个故事。",
+  "pinyin": "bù jí, kěyǐ xiān tīng zàixià jiǎng gè gùshi.",
+  "translation": "No hurry. You can listen to me tell a story first.",
+  "chunks": [
+    {
+      "meaning": "no hurry",
+      "accept": [
+        "no hurry",
+        "no rush",
+        "not hurry",
+        "not rush",
+        "not in hurry",
+        "not in rush",
+        "no need to hurry",
+        "no need to rush",
+        "not urgent",
+        "no urgency",
+        "take your time",
+        "patience",
+        "be patient",
+        "not so fast",
+        "slow down",
+        "not be so hasty",
+        "not be hasty",
+        "not hasty",
+        "easy now",
+        "relax",
+        "calm down",
+        "plenty of time",
+        "wait",
+        "hold on",
+        "not worry",
+        "not be anxious",
+        "not so impatient",
+        "not be impatient",
+        "no worries",
+        "there is time",
+        "we have time",
+        "not be in such hurry",
+        "not in such hurry",
+        "not be in hurry",
+        "not be in rush"
+      ]
+    },
+    {
+      "meaning": "listen to me tell",
+      "accept": [
+        "listen",
+        "listening",
+        "hear",
+        "hear out",
+        "let me tell",
+        "let me share",
+        "i tell",
+        "i will tell",
+        "i can tell",
+        "i could tell",
+        "i will first tell",
+        "allow me",
+        "tell you",
+        "tell",
+        "lend me your ear",
+        "lend me your ears"
+      ]
+    },
+    {
+      "meaning": "a story",
+      "accept": [
+        "story",
+        "stories",
+        "tale",
+        "tales"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "急",
+      "pinyin": "jí",
+      "gloss": "in a hurry, anxious"
+    },
+    {
+      "hanzi": "可以",
+      "pinyin": "kěyǐ",
+      "gloss": "can, may"
+    },
+    {
+      "hanzi": "先",
+      "pinyin": "xiān",
+      "gloss": "first"
+    },
+    {
+      "hanzi": "听",
+      "pinyin": "tīng",
+      "gloss": "to listen"
+    },
+    {
+      "hanzi": "在下",
+      "pinyin": "zàixià",
+      "gloss": "I (humble, old-fashioned)"
+    },
+    {
+      "hanzi": "讲",
+      "pinyin": "jiǎng",
+      "gloss": "to tell"
+    },
+    {
+      "hanzi": "故事",
+      "pinyin": "gùshi",
+      "gloss": "story"
+    }
+  ],
+  "hardest": 4
+}

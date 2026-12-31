@@ -1,0 +1,119 @@
+{
+  "id": "go-ahead-noodle-shop-snub",
+  "date": "2027-01-21",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=JrvTFi35CwU",
+    "start": 1657.5,
+    "end": 1659.58
+  },
+  "context": "In Go Ahead (2020), a woman who had her eye on noodle shop owner Li Haichao has just watched him walk out with someone else.",
+  "hanzi": "李海潮，我真是看错你了！",
+  "pinyin": "Lǐ Hǎicháo, wǒ zhēnshi kàncuò nǐ le!",
+  "translation": "Li Haichao, I really misjudged you!",
+  "chunks": [
+    {
+      "meaning": "I misjudged",
+      "accept": [
+        "misjudged",
+        "misjudge",
+        "judged you wrong",
+        "judged you wrongly",
+        "judged you incorrectly",
+        "misread",
+        "was wrong",
+        "were wrong",
+        "am wrong",
+        "been wrong",
+        "was mistaken",
+        "am mistaken",
+        "been mistaken",
+        "was so wrong",
+        "was really wrong",
+        "was truly wrong",
+        "was totally wrong",
+        "was completely wrong",
+        "got you wrong",
+        "got you all wrong",
+        "had you wrong",
+        "had you all wrong",
+        "have you wrong",
+        "read you wrong",
+        "saw you wrong",
+        "saw you wrongly",
+        "saw you incorrectly",
+        "seen you wrong",
+        "seen you wrongly",
+        "looked at you wrong",
+        "pegged you wrong",
+        "took you for",
+        "thought you were better",
+        "thought better of you",
+        "thought more of you",
+        "thought you were different",
+        "expected better",
+        "expected more",
+        "mistook",
+        "misunderstood",
+        "wrong idea",
+        "wrong impression",
+        "wrong person",
+        "not who i thought",
+        "not person i thought",
+        "not man i thought",
+        "not kind of man",
+        "not what i thought",
+        "overestimated",
+        "bad judge",
+        "mistake about you",
+        "disappointed in you"
+      ]
+    },
+    {
+      "meaning": "you",
+      "accept": [
+        "you",
+        "your",
+        "li haichao",
+        "haichao",
+        "hai chao"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "李海潮",
+      "pinyin": "Lǐ Hǎicháo",
+      "gloss": "Li Haichao (name)"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I"
+    },
+    {
+      "hanzi": "真是",
+      "pinyin": "zhēnshi",
+      "gloss": "really, truly"
+    },
+    {
+      "hanzi": "看错",
+      "pinyin": "kàncuò",
+      "gloss": "to misjudge, to see wrongly"
+    },
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    },
+    {
+      "hanzi": "了",
+      "pinyin": "le",
+      "gloss": "(shows it has happened)"
+    }
+  ],
+  "hardest": 3
+}

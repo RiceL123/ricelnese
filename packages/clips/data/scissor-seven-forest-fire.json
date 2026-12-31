@@ -1,0 +1,95 @@
+{
+  "id": "scissor-seven-forest-fire",
+  "date": "2027-01-28",
+  "language": "zh-CN",
+  "source": {
+    "title": "Scissor Seven",
+    "titleZh": "刺客伍六七",
+    "kind": "show",
+    "character": "Manjusaka",
+    "url": "https://www.youtube.com/watch?v=x1g6JB-9X5o",
+    "start": 48.8,
+    "end": 51.5
+  },
+  "context": "In Scissor Seven season 4 (2023), Manjusaka watches a huge explosion swallow Green Phoenix, and her partner Shimen stands beside her.",
+  "hanzi": "他没那么容易死。",
+  "pinyin": "tā méi nàme róngyì sǐ.",
+  "translation": "He won't die that easily.",
+  "chunks": [
+    {
+      "meaning": "he will not die",
+      "accept": [
+        "not die",
+        "not dying",
+        "not dead",
+        "never die",
+        "not killed",
+        "not kill",
+        "not be killed",
+        "not get killed",
+        "not be dead",
+        "not going to die",
+        "hard to kill",
+        "not easy to kill",
+        "not easily killed",
+        "not easily die",
+        "not so easily die",
+        "not that easily die",
+        "not that easy to kill",
+        "not so easy to kill",
+        "takes more than that to kill",
+        "take more than that to kill",
+        "survive",
+        "survived",
+        "not so easily killed",
+        "not that easily killed",
+        "harder to kill"
+      ]
+    },
+    {
+      "meaning": "so easily",
+      "accept": [
+        "easily",
+        "easy",
+        "so simply",
+        "that simply",
+        "that quickly",
+        "so quickly",
+        "hard to kill",
+        "harder to kill",
+        "more than that",
+        "without fight",
+        "just like that",
+        "from that"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "他",
+      "pinyin": "tā",
+      "gloss": "he"
+    },
+    {
+      "hanzi": "没",
+      "pinyin": "méi",
+      "gloss": "not"
+    },
+    {
+      "hanzi": "那么",
+      "pinyin": "nàme",
+      "gloss": "so, that (much)"
+    },
+    {
+      "hanzi": "容易",
+      "pinyin": "róngyì",
+      "gloss": "easy"
+    },
+    {
+      "hanzi": "死",
+      "pinyin": "sǐ",
+      "gloss": "to die"
+    }
+  ],
+  "hardest": 3
+}

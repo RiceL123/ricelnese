@@ -1,0 +1,131 @@
+{
+  "id": "go-ahead-seafood-sold-out",
+  "date": "2027-01-11",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "Li Haichao",
+    "url": "https://www.youtube.com/watch?v=auxxtzBgDAQ",
+    "start": 32.95,
+    "end": 35.6
+  },
+  "context": "In Go Ahead (2020), Ling Xiao turns up hungry at Li Haichao's restaurant and asks for seafood noodles, but the seafood has run out.",
+  "hanzi": "我给你做牛肉面，加点鱼丸行不行？",
+  "pinyin": "wǒ gěi nǐ zuò niúròu miàn, jiā diǎn yúwán xíng bu xíng?",
+  "translation": "I'll make you beef noodles and add some fish balls, all right?",
+  "chunks": [
+    {
+      "meaning": "I'll make you beef noodles",
+      "accept": [
+        "beef noodles",
+        "beef noodle",
+        "beef noodle soup",
+        "noodles with beef",
+        "beef ramen",
+        "noodle with beef",
+        "beef and noodles",
+        "noodle soup with beef",
+        "noodles and beef",
+        "beef soup noodles"
+      ]
+    },
+    {
+      "meaning": "add some fish balls",
+      "accept": [
+        "fish balls",
+        "fish ball",
+        "fishballs",
+        "fishball",
+        "fish meatballs",
+        "fish dumplings",
+        "balls of fish",
+        "fish cakes"
+      ]
+    },
+    {
+      "meaning": "is that all right?",
+      "accept": [
+        "okay",
+        "ok",
+        "all right",
+        "alright",
+        "is that good",
+        "is that fine",
+        "would that be good",
+        "would that be fine",
+        "would that do",
+        "will that do",
+        "does that work",
+        "would that work",
+        "will that work",
+        "is it good",
+        "is it fine",
+        "is it ok",
+        "good",
+        "fine",
+        "sound good",
+        "sounds good",
+        "how about",
+        "how does that sound",
+        "what about",
+        "what do you say",
+        "can i",
+        "could i",
+        "shall i",
+        "should i",
+        "do you want",
+        "would you like",
+        "want me to",
+        "right",
+        "yes or no",
+        "deal",
+        "how is that"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I, me"
+    },
+    {
+      "hanzi": "给你",
+      "pinyin": "gěi nǐ",
+      "gloss": "for you"
+    },
+    {
+      "hanzi": "做",
+      "pinyin": "zuò",
+      "gloss": "to make"
+    },
+    {
+      "hanzi": "牛肉面",
+      "pinyin": "niúròu miàn",
+      "gloss": "beef noodles"
+    },
+    {
+      "hanzi": "加",
+      "pinyin": "jiā",
+      "gloss": "to add"
+    },
+    {
+      "hanzi": "点",
+      "pinyin": "diǎn",
+      "gloss": "a bit, some"
+    },
+    {
+      "hanzi": "鱼丸",
+      "pinyin": "yúwán",
+      "gloss": "fish balls"
+    },
+    {
+      "hanzi": "行不行",
+      "pinyin": "xíng bu xíng",
+      "gloss": "is that okay?"
+    }
+  ],
+  "hardest": 6
+}

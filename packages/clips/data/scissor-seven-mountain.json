@@ -1,0 +1,151 @@
+{
+  "id": "scissor-seven-mountain",
+  "date": "2027-01-18",
+  "language": "zh-CN",
+  "source": {
+    "title": "Scissor Seven",
+    "titleZh": "刺客伍六七",
+    "kind": "show",
+    "character": "Eleven",
+    "url": "https://www.youtube.com/watch?v=oIVMV6fH4-w",
+    "start": 4.55,
+    "end": 10.43
+  },
+  "context": "In Scissor Seven season 5 (2024), Eleven has just introduced herself to a boy at the foot of a snowy mountain, and tells him about the place.",
+  "hanzi": "这里以前是我家，现在被一个白发老头霸占了。",
+  "pinyin": "zhèlǐ yǐqián shì wǒ jiā, xiànzài bèi yī gè báifà lǎotóu bàzhàn le.",
+  "translation": "This used to be my home, but now a white-haired old man has taken it over.",
+  "chunks": [
+    {
+      "meaning": "this used to be my home",
+      "accept": [
+        "used to be my",
+        "used to be our",
+        "was my",
+        "was our",
+        "was once my",
+        "once was my",
+        "was previously my",
+        "was formerly my",
+        "was originally my",
+        "was before my",
+        "is my old",
+        "is my former",
+        "my old home",
+        "my old house",
+        "my former home",
+        "my former house",
+        "used to live",
+        "i lived",
+        "we lived",
+        "my home before",
+        "my house before",
+        "my family home",
+        "my home",
+        "my house",
+        "my place"
+      ]
+    },
+    {
+      "meaning": "a white-haired old man",
+      "accept": [
+        "white haired",
+        "white hair",
+        "old man",
+        "old guy",
+        "old dude",
+        "old geezer",
+        "old fart",
+        "geezer",
+        "old fellow",
+        "old bloke",
+        "old codger",
+        "grandpa",
+        "gray haired",
+        "grey haired",
+        "old coot",
+        "elderly man"
+      ]
+    },
+    {
+      "meaning": "has taken it over",
+      "accept": [
+        "taken over",
+        "took over",
+        "taken it over",
+        "took it over",
+        "taking over",
+        "taken by",
+        "taken it",
+        "took it",
+        "taken",
+        "occupied",
+        "occupies",
+        "occupying",
+        "occupy",
+        "seized",
+        "stolen",
+        "stole",
+        "claimed",
+        "hogging",
+        "hogged",
+        "hogs",
+        "squatting",
+        "squats",
+        "moved in",
+        "commandeered",
+        "usurped",
+        "controlled",
+        "captured",
+        "invaded",
+        "snatched",
+        "grabbed",
+        "forcibly",
+        "conquered"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "这里",
+      "pinyin": "zhèlǐ",
+      "gloss": "here, this place"
+    },
+    {
+      "hanzi": "以前",
+      "pinyin": "yǐqián",
+      "gloss": "before, in the past"
+    },
+    {
+      "hanzi": "我家",
+      "pinyin": "wǒ jiā",
+      "gloss": "my home"
+    },
+    {
+      "hanzi": "现在",
+      "pinyin": "xiànzài",
+      "gloss": "now"
+    },
+    {
+      "hanzi": "被",
+      "pinyin": "bèi",
+      "gloss": "by (passive)"
+    },
+    {
+      "hanzi": "白发",
+      "pinyin": "báifà",
+      "gloss": "white hair"
+    },
+    {
+      "hanzi": "老头",
+      "pinyin": "lǎotóu",
+      "gloss": "old man (informal)"
+    },
+    {
+      "hanzi": "霸占",
+      "pinyin": "bàzhàn",
+      "gloss": "to seize and occupy by force"
+    }
+  ],
+  "hardest": 7
+}

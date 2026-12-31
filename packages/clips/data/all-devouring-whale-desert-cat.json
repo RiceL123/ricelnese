@@ -1,0 +1,126 @@
+{
+  "id": "all-devouring-whale-desert-cat",
+  "date": "2027-04-26",
+  "language": "zh-CN",
+  "source": {
+    "title": "The All-devouring Whale: Homecoming",
+    "titleZh": "鲲吞天下之掌门归来",
+    "kind": "show",
+    "character": "Gu Ling",
+    "url": "https://www.youtube.com/watch?v=pDpjs7xxRH0",
+    "start": 655.2,
+    "end": 657.65
+  },
+  "context": "In The All-devouring Whale: Homecoming (2025), Gu Ling runs across the desert towards Heimi, a fellow disciple's big black cat.",
+  "hanzi": "我还以为再也见不到你了。",
+  "pinyin": "wǒ hái yǐwéi zài yě jiàn bú dào nǐ le.",
+  "translation": "I thought I'd never see you again.",
+  "chunks": [
+    {
+      "meaning": "I thought (but was wrong)",
+      "accept": [
+        "i thought",
+        "i had thought",
+        "i was thinking",
+        "i really thought",
+        "i even thought",
+        "i actually thought",
+        "i honestly thought",
+        "i almost thought",
+        "thought i",
+        "thought that i",
+        "thought we",
+        "i assumed",
+        "i believed",
+        "i figured",
+        "i was sure",
+        "i was convinced",
+        "i was afraid",
+        "i was scared",
+        "i feared",
+        "i was worried",
+        "i did not think",
+        "i did not expect",
+        "i never thought",
+        "i never expected",
+        "i did not believe",
+        "i had given up",
+        "thought",
+        "so sure",
+        "starting to think"
+      ]
+    },
+    {
+      "meaning": "never see you again",
+      "accept": [
+        "never see you",
+        "never be able to see you",
+        "never get to see you",
+        "never going to see you",
+        "never gonna see you",
+        "never meet you",
+        "never be seeing you",
+        "never have seen you again",
+        "not see you again",
+        "not see you anymore",
+        "not see you any more",
+        "not ever see you",
+        "not be able to see you",
+        "not be seeing you",
+        "not get to see you",
+        "not going to see you",
+        "not meet you again",
+        "ever see you",
+        "ever get to see you",
+        "ever be able to see you",
+        "could not see you",
+        "would not see you",
+        "see you anymore",
+        "see you any more",
+        "see you ever again",
+        "ever meet you",
+        "ever meet again",
+        "never meet again",
+        "not meet again",
+        "never see each other",
+        "seen last of you",
+        "lost you",
+        "lost you forever",
+        "lost you for good",
+        "wouldnt be able to see you",
+        "wouldnt see you",
+        "unable to see you",
+        "could never see you",
+        "no longer see you"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "还",
+      "pinyin": "hái",
+      "gloss": "even, still (adds feeling)"
+    },
+    {
+      "hanzi": "以为",
+      "pinyin": "yǐwéi",
+      "gloss": "to think (wrongly)"
+    },
+    {
+      "hanzi": "再也",
+      "pinyin": "zài yě",
+      "gloss": "(never) again"
+    },
+    {
+      "hanzi": "见不到",
+      "pinyin": "jiàn bú dào",
+      "gloss": "cannot see, cannot meet"
+    },
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    }
+  ],
+  "hardest": 1
+}
