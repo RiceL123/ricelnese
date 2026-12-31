@@ -9,7 +9,7 @@ Play: https://ricel123.github.io/ricelnese/
 |---|---|
 | `packages/core` | The rules: grading, hints, schedule, streak, share text |
 | `packages/clips` | The clips: one JSON and one mp4 each, in the order they run |
-| `apps/web` | The website (Svelte, Vite) |
+| `apps/web` | The website (SvelteKit) |
 | `apps/discord` | The Discord bot (Cloudflare Worker), [setup](apps/discord/README.md) |
 | `apps/cli` | The terminal version |
 | `apps/admin` | A page for adding clips, only on your own computer |
