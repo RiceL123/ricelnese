@@ -1,0 +1,105 @@
+{
+  "id": "to-be-hero-x-dark-alley",
+  "date": "2027-01-15",
+  "language": "zh-CN",
+  "source": {
+    "title": "To Be Hero X",
+    "titleZh": "凸变英雄X",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=AKVfORpFZeE",
+    "start": 16.55,
+    "end": 19.3
+  },
+  "context": "In To Be Hero X (2025), a smiling hero in a shining cape looks down at someone hurt in a dark alley.",
+  "hanzi": "可怜的狗狗，遇到什么麻烦了？",
+  "pinyin": "kělián de gǒugou, yùdào shénme máfan le?",
+  "translation": "Poor doggy, what trouble have you run into?",
+  "chunks": [
+    {
+      "meaning": "poor",
+      "accept": [
+        "poor",
+        "pitiful",
+        "pitiable",
+        "pathetic",
+        "unfortunate",
+        "wretched",
+        "unlucky",
+        "miserable",
+        "sad little",
+        "sorry little"
+      ]
+    },
+    {
+      "meaning": "doggy",
+      "accept": [
+        "dog",
+        "dogs",
+        "doggy",
+        "doggie",
+        "doggies",
+        "puppy",
+        "pup",
+        "puppies",
+        "pooch",
+        "doggo",
+        "hound"
+      ]
+    },
+    {
+      "meaning": "what trouble",
+      "accept": [
+        "trouble",
+        "troubles",
+        "problem",
+        "problems",
+        "what happened",
+        "what is wrong",
+        "what has happened",
+        "what is matter",
+        "difficulty",
+        "difficulties",
+        "bother",
+        "mess",
+        "pickle",
+        "jam",
+        "what went wrong",
+        "whats wrong",
+        "whats matter",
+        "whats happened",
+        "whats going on",
+        "what is going on",
+        "what did you run into",
+        "what have you run into"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "可怜",
+      "pinyin": "kělián",
+      "gloss": "poor, pitiful"
+    },
+    {
+      "hanzi": "狗狗",
+      "pinyin": "gǒugou",
+      "gloss": "doggy"
+    },
+    {
+      "hanzi": "遇到",
+      "pinyin": "yùdào",
+      "gloss": "to run into, to meet with"
+    },
+    {
+      "hanzi": "什么",
+      "pinyin": "shénme",
+      "gloss": "what, some kind of"
+    },
+    {
+      "hanzi": "麻烦",
+      "pinyin": "máfan",
+      "gloss": "trouble"
+    }
+  ],
+  "hardest": 2
+}

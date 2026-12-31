@@ -1,0 +1,137 @@
+{
+  "id": "overwatch-mei-antenna",
+  "date": "2027-02-19",
+  "language": "zh-CN",
+  "source": {
+    "title": "Overwatch",
+    "titleZh": "守望先锋",
+    "kind": "game",
+    "character": "Mei",
+    "url": "https://www.youtube.com/watch?v=oUipiVwEUrI",
+    "start": 240.2,
+    "end": 244.45
+  },
+  "context": "Mei from Overwatch stands in the Antarctic snow outside her research station with her little robot Snowball and finds one more problem, in the animated short about her (2017).",
+  "hanzi": "天线坏了，要怎么发送资料啊？",
+  "pinyin": "tiānxiàn huài le, yào zěnme fāsòng zīliào a?",
+  "translation": "The antenna's broken. How am I going to send the data?",
+  "chunks": [
+    {
+      "meaning": "the antenna",
+      "accept": [
+        "antenna",
+        "antennas",
+        "antennae",
+        "aerial",
+        "aerials",
+        "dish"
+      ]
+    },
+    {
+      "meaning": "is broken",
+      "accept": [
+        "broken",
+        "broke",
+        "break",
+        "damaged",
+        "down",
+        "busted",
+        "not working",
+        "not work",
+        "dead",
+        "ruined",
+        "out of order",
+        "malfunctioning",
+        "destroyed",
+        "bust",
+        "gone bad",
+        "failed",
+        "wrecked",
+        "out",
+        "is off",
+        "defective",
+        "faulty",
+        "shot"
+      ]
+    },
+    {
+      "meaning": "how to send",
+      "accept": [
+        "how am i",
+        "how do i",
+        "how can i",
+        "how will i",
+        "how should i",
+        "how could i",
+        "how would i",
+        "how are we",
+        "how do we",
+        "how can we",
+        "how will we",
+        "how should we",
+        "how is",
+        "how to",
+        "how i",
+        "how we",
+        "how do you",
+        "how on earth",
+        "how else",
+        "how can",
+        "how will",
+        "how could",
+        "how should",
+        "how would"
+      ]
+    },
+    {
+      "meaning": "send the data",
+      "accept": [
+        "data",
+        "information",
+        "info",
+        "files",
+        "file",
+        "material",
+        "materials",
+        "documents",
+        "research",
+        "results",
+        "findings",
+        "records"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "天线",
+      "pinyin": "tiānxiàn",
+      "gloss": "antenna"
+    },
+    {
+      "hanzi": "坏了",
+      "pinyin": "huài le",
+      "gloss": "is broken"
+    },
+    {
+      "hanzi": "要",
+      "pinyin": "yào",
+      "gloss": "to be going to, need to"
+    },
+    {
+      "hanzi": "怎么",
+      "pinyin": "zěnme",
+      "gloss": "how"
+    },
+    {
+      "hanzi": "发送",
+      "pinyin": "fāsòng",
+      "gloss": "to send, to transmit"
+    },
+    {
+      "hanzi": "资料",
+      "pinyin": "zīliào",
+      "gloss": "data, material"
+    }
+  ],
+  "hardest": 0
+}

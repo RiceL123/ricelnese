@@ -1,0 +1,121 @@
+{
+  "id": "go-ahead-piggyback-promise",
+  "date": "2027-02-14",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "He Ziqiu",
+    "url": "https://www.youtube.com/watch?v=lxgAPhGsuhQ",
+    "start": 1133.85,
+    "end": 1136.4
+  },
+  "context": "He Ziqiu from Go Ahead (2020) carries Li Jianjian home on his back while she worries about her brothers leaving for university.",
+  "hanzi": "不管我在哪儿，每天都给你打电话。",
+  "pinyin": "bùguǎn wǒ zài nǎr, měi tiān dōu gěi nǐ dǎ diànhuà.",
+  "translation": "No matter where I am, I'll call you every day.",
+  "chunks": [
+    {
+      "meaning": "no matter where I am",
+      "accept": [
+        "no matter where",
+        "wherever",
+        "where ever",
+        "regardless of where",
+        "does not matter where",
+        "doesnt matter where",
+        "not matter where",
+        "anywhere",
+        "whatever place",
+        "no matter what place",
+        "no matter which place",
+        "regardless of location",
+        "regardless of my location",
+        "regardless of place",
+        "do not care where",
+        "even if i am far",
+        "no matter my location",
+        "irrespective of where",
+        "everywhere"
+      ]
+    },
+    {
+      "meaning": "every day",
+      "accept": [
+        "every day",
+        "everyday",
+        "daily",
+        "each day",
+        "every single day",
+        "each and every day"
+      ]
+    },
+    {
+      "meaning": "I'll call you",
+      "accept": [
+        "call you",
+        "calling you",
+        "phone you",
+        "phoning you",
+        "ring you",
+        "ringing you",
+        "give you call",
+        "give you ring",
+        "giving you call",
+        "give you phone call",
+        "telephone you",
+        "make phone call to you",
+        "make call to you",
+        "phone call",
+        "phone calls",
+        "be on phone with you",
+        "on phone",
+        "you call",
+        "you phone",
+        "call u",
+        "calls to you",
+        "call to you",
+        "dial you"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "不管",
+      "pinyin": "bùguǎn",
+      "gloss": "no matter, regardless of"
+    },
+    {
+      "hanzi": "在",
+      "pinyin": "zài",
+      "gloss": "to be at"
+    },
+    {
+      "hanzi": "哪儿",
+      "pinyin": "nǎr",
+      "gloss": "where"
+    },
+    {
+      "hanzi": "每天",
+      "pinyin": "měi tiān",
+      "gloss": "every day"
+    },
+    {
+      "hanzi": "都",
+      "pinyin": "dōu",
+      "gloss": "always, without exception"
+    },
+    {
+      "hanzi": "给",
+      "pinyin": "gěi",
+      "gloss": "to, for"
+    },
+    {
+      "hanzi": "打电话",
+      "pinyin": "dǎ diànhuà",
+      "gloss": "to make a phone call"
+    }
+  ],
+  "hardest": 0
+}

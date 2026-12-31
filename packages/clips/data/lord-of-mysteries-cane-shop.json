@@ -1,0 +1,168 @@
+{
+  "id": "lord-of-mysteries-cane-shop",
+  "date": "2027-02-17",
+  "language": "zh-CN",
+  "source": {
+    "title": "Lord of Mysteries",
+    "titleZh": "诡秘之主",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=39A59AkhwSg",
+    "start": 48.25,
+    "end": 51.9
+  },
+  "context": "In a chibi short of Lord of Mysteries (2025), Klein is choosing a cane when the bored shop assistant catches sight of what is in his pocket.",
+  "hanzi": "究竟是什么人，才会随身带这么多金镑？",
+  "pinyin": "jiūjìng shì shénme rén, cái huì suíshēn dài zhème duō jīnbàng?",
+  "translation": "What kind of person carries this many gold pounds around with them?",
+  "chunks": [
+    {
+      "meaning": "what kind of person, who",
+      "accept": [
+        "who",
+        "what kind of person",
+        "what sort of person",
+        "what type of person",
+        "what kind of people",
+        "what sort of people",
+        "what type of people",
+        "what kind of man",
+        "what sort of man",
+        "what kind of guy",
+        "what person",
+        "what people",
+        "what man",
+        "what kind of someone",
+        "which person",
+        "what kind of customer",
+        "what is this person",
+        "what is this guy",
+        "kind of person"
+      ]
+    },
+    {
+      "meaning": "carries on them",
+      "accept": [
+        "carry",
+        "carries",
+        "carrying",
+        "carried",
+        "carry around",
+        "bring",
+        "brings",
+        "bringing",
+        "brought",
+        "walk around with",
+        "walks around with",
+        "walking around with",
+        "go around with",
+        "goes around with",
+        "going around with",
+        "has on them",
+        "have on them",
+        "has on him",
+        "have on him",
+        "having on them",
+        "on their person",
+        "on his person",
+        "on them",
+        "on him",
+        "keep on",
+        "keeps on",
+        "takes",
+        "take",
+        "travel with",
+        "travels with",
+        "with them",
+        "with him",
+        "in their pocket",
+        "in his pocket"
+      ]
+    },
+    {
+      "meaning": "so much money (pounds)",
+      "accept": [
+        "so many pounds",
+        "this many pounds",
+        "that many pounds",
+        "so many gold",
+        "this many gold",
+        "that many gold",
+        "so much gold",
+        "this much gold",
+        "that much gold",
+        "so much money",
+        "this much money",
+        "that much money",
+        "so much cash",
+        "this much cash",
+        "that much cash",
+        "so many golden",
+        "this many golden",
+        "these many",
+        "such a lot of",
+        "a lot of money",
+        "a lot of pounds",
+        "a lot of gold",
+        "a lot of cash",
+        "lots of",
+        "all this money",
+        "all that money",
+        "all these pounds",
+        "all those pounds",
+        "all this gold",
+        "all that gold",
+        "all this cash",
+        "all that cash",
+        "so many sovereigns",
+        "this many sovereigns",
+        "so many bills",
+        "so many notes",
+        "such large amount",
+        "such large sum",
+        "many pounds",
+        "many gold",
+        "much gold",
+        "much money",
+        "much cash"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "究竟",
+      "pinyin": "jiūjìng",
+      "gloss": "on earth, exactly (in questions)"
+    },
+    {
+      "hanzi": "什么人",
+      "pinyin": "shénme rén",
+      "gloss": "what kind of person, who"
+    },
+    {
+      "hanzi": "才会",
+      "pinyin": "cái huì",
+      "gloss": "only then would"
+    },
+    {
+      "hanzi": "随身",
+      "pinyin": "suíshēn",
+      "gloss": "on one's person"
+    },
+    {
+      "hanzi": "带",
+      "pinyin": "dài",
+      "gloss": "to carry, to bring"
+    },
+    {
+      "hanzi": "这么多",
+      "pinyin": "zhème duō",
+      "gloss": "so many, so much"
+    },
+    {
+      "hanzi": "金镑",
+      "pinyin": "jīnbàng",
+      "gloss": "gold pound (money in this world)"
+    }
+  ],
+  "hardest": 3
+}

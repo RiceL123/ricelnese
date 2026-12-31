@@ -1,0 +1,128 @@
+{
+  "id": "all-devouring-whale-song",
+  "date": "2027-03-08",
+  "language": "zh-CN",
+  "source": {
+    "title": "The All-devouring Whale: Homecoming",
+    "titleZh": "鲲吞天下之掌门归来",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=PmTRYz-Q4pQ",
+    "start": 44.1,
+    "end": 50.4
+  },
+  "context": "From \"Can You Hear It\" (听得到吗), sung by Yuan Yexi (袁野夕), the finale song of The All-devouring Whale: Homecoming (2025), over scenes from its episodes.",
+  "hanzi": "如果你在身边，也会夸奖我吧",
+  "pinyin": "rúguǒ nǐ zài shēnbiān, yě huì kuājiǎng wǒ ba",
+  "translation": "If you were by my side, you'd praise me too, wouldn't you?",
+  "chunks": [
+    {
+      "meaning": "if you were by my side",
+      "accept": [
+        "by my side",
+        "at my side",
+        "beside me",
+        "next to me",
+        "near me",
+        "with me",
+        "around me",
+        "close to me",
+        "alongside me",
+        "by side",
+        "if you were here",
+        "if you are here",
+        "if you were there",
+        "if you are there",
+        "if you were around",
+        "if you are around",
+        "if you were near",
+        "if you were nearby",
+        "if you are nearby",
+        "if you were close",
+        "were you here",
+        "had you been here",
+        "if you had been here",
+        "when you are here",
+        "when you were here"
+      ]
+    },
+    {
+      "meaning": "you would praise me",
+      "accept": [
+        "praise me",
+        "praise me too",
+        "praising me",
+        "praised me",
+        "give me praise",
+        "compliment me",
+        "complimenting me",
+        "give me a compliment",
+        "give me compliments",
+        "commend me",
+        "applaud me",
+        "be proud of me",
+        "proud of me",
+        "say i did well",
+        "say i did good",
+        "say i did a good job",
+        "tell me i did well",
+        "tell me i did a good job",
+        "tell me good job",
+        "say good job",
+        "say well done",
+        "tell me well done",
+        "speak highly of me",
+        "pat me on back",
+        "give me credit",
+        "sing my praises"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "如果",
+      "pinyin": "rúguǒ",
+      "gloss": "if"
+    },
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    },
+    {
+      "hanzi": "在",
+      "pinyin": "zài",
+      "gloss": "to be at"
+    },
+    {
+      "hanzi": "身边",
+      "pinyin": "shēnbiān",
+      "gloss": "by one's side"
+    },
+    {
+      "hanzi": "也",
+      "pinyin": "yě",
+      "gloss": "also"
+    },
+    {
+      "hanzi": "会",
+      "pinyin": "huì",
+      "gloss": "would, will"
+    },
+    {
+      "hanzi": "夸奖",
+      "pinyin": "kuājiǎng",
+      "gloss": "to praise"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "me"
+    },
+    {
+      "hanzi": "吧",
+      "pinyin": "ba",
+      "gloss": "particle: right?, I suppose"
+    }
+  ],
+  "hardest": 6
+}

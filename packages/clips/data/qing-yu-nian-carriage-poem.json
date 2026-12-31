@@ -1,0 +1,118 @@
+{
+  "id": "qing-yu-nian-carriage-poem",
+  "date": "2027-01-19",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "Lin Wan'er",
+    "url": "https://www.youtube.com/watch?v=gGpkc12xzz8",
+    "start": 72.36,
+    "end": 74.36
+  },
+  "context": "In Joy of Life season 2 (2024), Lin Wan'er asks Fan Xian for a poem, as he has written them for others, and he hesitates.",
+  "hanzi": "怎么到我这儿就难了？",
+  "pinyin": "zěnme dào wǒ zhèr jiù nán le?",
+  "translation": "How come it gets hard when it's my turn?",
+  "chunks": [
+    {
+      "meaning": "how come",
+      "accept": [
+        "how come",
+        "why",
+        "whys",
+        "why s",
+        "how is it",
+        "how does it",
+        "how did it",
+        "how can it",
+        "what makes it",
+        "what about me makes",
+        "how has it",
+        "how could it"
+      ]
+    },
+    {
+      "meaning": "when it comes to me",
+      "accept": [
+        "comes to me",
+        "came to me",
+        "coming to me",
+        "gets to me",
+        "got to me",
+        "get to me",
+        "my turn",
+        "for me",
+        "to me",
+        "with me",
+        "reaches me",
+        "at me",
+        "i ask",
+        "i am one",
+        "it is me",
+        "it was me",
+        "about me",
+        "i want one",
+        "my case",
+        "my poem",
+        "mine",
+        "i am involved",
+        "asking for one"
+      ]
+    },
+    {
+      "meaning": "it becomes hard",
+      "accept": [
+        "hard",
+        "harder",
+        "difficult",
+        "difficulty",
+        "tough",
+        "tougher",
+        "tricky",
+        "trickier",
+        "challenging",
+        "not easy",
+        "not so easy",
+        "problem",
+        "struggle",
+        "struggling",
+        "trouble"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "怎么",
+      "pinyin": "zěnme",
+      "gloss": "how come, why"
+    },
+    {
+      "hanzi": "到",
+      "pinyin": "dào",
+      "gloss": "to reach, when it gets to"
+    },
+    {
+      "hanzi": "我这儿",
+      "pinyin": "wǒ zhèr",
+      "gloss": "me, my place (here where I am)"
+    },
+    {
+      "hanzi": "就",
+      "pinyin": "jiù",
+      "gloss": "then, all of a sudden"
+    },
+    {
+      "hanzi": "难",
+      "pinyin": "nán",
+      "gloss": "hard, difficult"
+    },
+    {
+      "hanzi": "了",
+      "pinyin": "le",
+      "gloss": "(shows a change)"
+    }
+  ],
+  "hardest": 2
+}

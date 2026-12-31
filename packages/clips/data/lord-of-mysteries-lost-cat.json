@@ -1,0 +1,93 @@
+{
+  "id": "lord-of-mysteries-lost-cat",
+  "date": "2027-02-27",
+  "language": "zh-CN",
+  "source": {
+    "title": "Lord of Mysteries",
+    "titleZh": "诡秘之主",
+    "kind": "show",
+    "character": "Klein Moretti",
+    "url": "https://www.youtube.com/watch?v=1T3AIQLf4hY",
+    "start": 52.25,
+    "end": 54.15
+  },
+  "context": "In a chibi short of Lord of Mysteries (2025), Klein has just used a little magic to find a missing black cat in the park, and is delighted that it worked.",
+  "hanzi": "尼尔先生果然靠谱。",
+  "pinyin": "Ní'ěr xiānsheng guǒrán kàopǔ.",
+  "translation": "Mr. Neil really is reliable.",
+  "chunks": [
+    {
+      "meaning": "Mr. Neil",
+      "accept": [
+        "neil",
+        "mr neil",
+        "mister neil",
+        "neal",
+        "niel",
+        "nil",
+        "neill",
+        "old neil",
+        "sir neil"
+      ]
+    },
+    {
+      "meaning": "is reliable",
+      "accept": [
+        "reliable",
+        "dependable",
+        "trustworthy",
+        "can be relied on",
+        "can be relied upon",
+        "can rely on",
+        "could rely on",
+        "can be trusted",
+        "can trust",
+        "could trust",
+        "can count on",
+        "could count on",
+        "can be counted on",
+        "can depend on",
+        "can be depended on",
+        "knows his stuff",
+        "knows what he is doing",
+        "knew what he was doing",
+        "legit",
+        "solid",
+        "came through",
+        "comes through",
+        "did not let me down",
+        "does not let me down",
+        "never lets me down",
+        "does not disappoint",
+        "did not disappoint",
+        "never disappoints",
+        "is the real deal",
+        "delivers",
+        "delivered"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "尼尔",
+      "pinyin": "Ní'ěr",
+      "gloss": "Neil (name)"
+    },
+    {
+      "hanzi": "先生",
+      "pinyin": "xiānsheng",
+      "gloss": "Mr., sir"
+    },
+    {
+      "hanzi": "果然",
+      "pinyin": "guǒrán",
+      "gloss": "sure enough, just as expected"
+    },
+    {
+      "hanzi": "靠谱",
+      "pinyin": "kàopǔ",
+      "gloss": "reliable (casual)"
+    }
+  ],
+  "hardest": 3
+}

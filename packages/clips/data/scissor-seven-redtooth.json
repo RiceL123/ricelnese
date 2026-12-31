@@ -1,0 +1,151 @@
+{
+  "id": "scissor-seven-redtooth",
+  "date": "2027-03-03",
+  "language": "zh-CN",
+  "source": {
+    "title": "Scissor Seven",
+    "titleZh": "刺客伍六七",
+    "kind": "show",
+    "character": "Redtooth",
+    "url": "https://www.youtube.com/watch?v=bwvZwVG7QIA",
+    "start": 0.55,
+    "end": 5.95
+  },
+  "context": "In Scissor Seven season 2 (2019), the assassin Redtooth stands beside a hooded young Seven in a canyon, just before they fight.",
+  "hanzi": "让我来见识一下，你是不是真的这么厉害。",
+  "pinyin": "ràng wǒ lái jiànshi yīxià, nǐ shì bu shì zhēn de zhème lìhai.",
+  "translation": "Let me see whether you're really that good.",
+  "chunks": [
+    {
+      "meaning": "let me see",
+      "accept": [
+        "let me see",
+        "let me have look",
+        "let me take look",
+        "let me look",
+        "let me witness",
+        "let me experience",
+        "let me find out",
+        "let me check",
+        "let me test",
+        "let me get taste",
+        "let me know",
+        "let me learn",
+        "let us see",
+        "let us find out",
+        "let us test",
+        "i will see",
+        "i want to see",
+        "i would like to see",
+        "i am going to see",
+        "i will find out",
+        "i want to find out",
+        "i will test",
+        "i want to know",
+        "i want to witness",
+        "allow me to see",
+        "allow me to witness",
+        "show me",
+        "time to see",
+        "see if",
+        "see whether",
+        "see how",
+        "find out if",
+        "find out whether"
+      ]
+    },
+    {
+      "meaning": "if you are really",
+      "accept": [
+        "really",
+        "truly",
+        "actually",
+        "real",
+        "for real",
+        "in fact",
+        "indeed",
+        "genuinely",
+        "live up to",
+        "as they say",
+        "as people say"
+      ]
+    },
+    {
+      "meaning": "so good",
+      "accept": [
+        "good",
+        "great",
+        "strong",
+        "powerful",
+        "amazing",
+        "awesome",
+        "impressive",
+        "skilled",
+        "skilful",
+        "skillful",
+        "tough",
+        "formidable",
+        "incredible",
+        "fierce",
+        "terrific",
+        "capable",
+        "badass",
+        "mighty",
+        "talented",
+        "fearsome",
+        "excellent",
+        "cool",
+        "as they say",
+        "live up to"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "让",
+      "pinyin": "ràng",
+      "gloss": "let"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I, me"
+    },
+    {
+      "hanzi": "见识",
+      "pinyin": "jiànshi",
+      "gloss": "to see for oneself, to experience"
+    },
+    {
+      "hanzi": "一下",
+      "pinyin": "yīxià",
+      "gloss": "a bit (softens the verb)"
+    },
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    },
+    {
+      "hanzi": "是不是",
+      "pinyin": "shì bu shì",
+      "gloss": "whether or not"
+    },
+    {
+      "hanzi": "真的",
+      "pinyin": "zhēn de",
+      "gloss": "really"
+    },
+    {
+      "hanzi": "这么",
+      "pinyin": "zhème",
+      "gloss": "so, this"
+    },
+    {
+      "hanzi": "厉害",
+      "pinyin": "lìhai",
+      "gloss": "formidable, impressive"
+    }
+  ],
+  "hardest": 2
+}

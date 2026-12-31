@@ -1,0 +1,157 @@
+{
+  "id": "overwatch-tonight",
+  "date": "2027-02-07",
+  "language": "zh-CN",
+  "source": {
+    "title": "Overwatch",
+    "titleZh": "守望先锋",
+    "kind": "game",
+    "character": "Wuyang",
+    "url": "https://www.youtube.com/watch?v=MHFQT5b8zDs",
+    "start": 2.35,
+    "end": 6
+  },
+  "context": "Wuyang from Overwatch opens his 2025 hero trailer by telling us about a night when sparks are flying over his school's training arena.",
+  "hanzi": "今晚事情的发展跟我想的不太一样。",
+  "pinyin": "jīnwǎn shìqing de fāzhǎn gēn wǒ xiǎng de bú tài yíyàng.",
+  "translation": "Things tonight aren't going quite the way I pictured.",
+  "chunks": [
+    {
+      "meaning": "things tonight",
+      "accept": [
+        "tonight",
+        "this evening",
+        "this night",
+        "evening"
+      ]
+    },
+    {
+      "meaning": "not quite the same, different",
+      "accept": [
+        "not same",
+        "not quite same",
+        "not really same",
+        "not exactly same",
+        "not very same",
+        "not too same",
+        "not quite",
+        "not exactly",
+        "not really",
+        "not go",
+        "not going",
+        "not gone",
+        "not turn out",
+        "not turning out",
+        "not turned out",
+        "not develop",
+        "not developing",
+        "not work out",
+        "not working out",
+        "not match",
+        "not play out",
+        "not playing out",
+        "not happen",
+        "not what",
+        "not how",
+        "not as",
+        "not like",
+        "not way",
+        "not entirely",
+        "different",
+        "differently",
+        "differ",
+        "differs",
+        "differed",
+        "unlike",
+        "off from",
+        "not unfold",
+        "not unfolding",
+        "other than"
+      ]
+    },
+    {
+      "meaning": "from what I imagined",
+      "accept": [
+        "i thought",
+        "i had thought",
+        "i imagined",
+        "i had imagined",
+        "i expected",
+        "i was expecting",
+        "i had expected",
+        "i pictured",
+        "i had pictured",
+        "i planned",
+        "i had planned",
+        "i envisioned",
+        "i had envisioned",
+        "i was thinking",
+        "i was imagining",
+        "i had in mind",
+        "i figured",
+        "i anticipated",
+        "i had anticipated",
+        "i was picturing",
+        "i would have thought",
+        "i would imagined",
+        "i would imagine",
+        "i supposed",
+        "i hoped",
+        "my expectations",
+        "my expectation",
+        "my plan",
+        "my plans",
+        "my imagination",
+        "my thoughts",
+        "i assumed",
+        "i predicted",
+        "as expected",
+        "as planned",
+        "as imagined",
+        "than expected",
+        "than planned",
+        "than imagined",
+        "to plan",
+        "according to plan"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "今晚",
+      "pinyin": "jīnwǎn",
+      "gloss": "tonight"
+    },
+    {
+      "hanzi": "事情",
+      "pinyin": "shìqing",
+      "gloss": "thing, matter"
+    },
+    {
+      "hanzi": "发展",
+      "pinyin": "fāzhǎn",
+      "gloss": "to develop; development"
+    },
+    {
+      "hanzi": "跟",
+      "pinyin": "gēn",
+      "gloss": "with, (compared) with"
+    },
+    {
+      "hanzi": "我想的",
+      "pinyin": "wǒ xiǎng de",
+      "gloss": "what I thought"
+    },
+    {
+      "hanzi": "不太",
+      "pinyin": "bú tài",
+      "gloss": "not quite, not very"
+    },
+    {
+      "hanzi": "一样",
+      "pinyin": "yíyàng",
+      "gloss": "the same"
+    }
+  ],
+  "hardest": 2
+}

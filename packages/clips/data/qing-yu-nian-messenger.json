@@ -1,0 +1,146 @@
+{
+  "id": "qing-yu-nian-messenger",
+  "date": "2027-02-28",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "Haitang Duoduo",
+    "url": "https://www.youtube.com/watch?v=M_cohbsYG1o",
+    "start": 584.15,
+    "end": 588
+  },
+  "context": "In Joy of Life (2019), the Northern Qi saint Haitang Duoduo has just told the secret police to let their captives go, and their commander told her to stay out of it.",
+  "hanzi": "这话不是我说的，是陛下的旨意。",
+  "pinyin": "zhè huà bú shì wǒ shuō de, shì bìxià de zhǐyì.",
+  "translation": "Those aren't my words. It's His Majesty's order.",
+  "chunks": [
+    {
+      "meaning": "I am not the one saying this",
+      "accept": [
+        "not my words",
+        "not my word",
+        "not my idea",
+        "not my order",
+        "not my orders",
+        "not my decision",
+        "not mine",
+        "not me who said",
+        "not me who says",
+        "not me saying",
+        "not me who is saying",
+        "not i who said",
+        "not said by me",
+        "not what i said",
+        "not what i say",
+        "not something i said",
+        "not i who say",
+        "not something i say",
+        "not something i am saying",
+        "not from me",
+        "not come from me",
+        "not coming from me",
+        "not me talking",
+        "not me speaking",
+        "not me that said",
+        "not one who said",
+        "not one saying",
+        "not one who is saying",
+        "did not say this",
+        "did not say that",
+        "did not say it",
+        "did not say these",
+        "not say this",
+        "not saying this",
+        "not saying that",
+        "not saying it",
+        "was not one"
+      ]
+    },
+    {
+      "meaning": "it is the emperor's",
+      "accept": [
+        "majesty",
+        "majestys",
+        "emperor",
+        "emperors",
+        "king",
+        "kings",
+        "highness",
+        "sovereign",
+        "imperial",
+        "royal"
+      ]
+    },
+    {
+      "meaning": "order, decree",
+      "accept": [
+        "order",
+        "orders",
+        "ordered",
+        "decree",
+        "decrees",
+        "decreed",
+        "edict",
+        "command",
+        "commands",
+        "commanded",
+        "will",
+        "wish",
+        "wishes",
+        "intention",
+        "intentions",
+        "instruction",
+        "instructions",
+        "mandate",
+        "decision",
+        "directive",
+        "demand",
+        "ruling",
+        "proclamation",
+        "ordering",
+        "commanding",
+        "orders it"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "这",
+      "pinyin": "zhè",
+      "gloss": "this, these"
+    },
+    {
+      "hanzi": "话",
+      "pinyin": "huà",
+      "gloss": "words, what is said"
+    },
+    {
+      "hanzi": "不是…是…",
+      "pinyin": "bú shì … shì …",
+      "gloss": "it's not … but …"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I, me"
+    },
+    {
+      "hanzi": "说",
+      "pinyin": "shuō",
+      "gloss": "to say"
+    },
+    {
+      "hanzi": "陛下",
+      "pinyin": "bìxià",
+      "gloss": "His Majesty, Your Majesty"
+    },
+    {
+      "hanzi": "旨意",
+      "pinyin": "zhǐyì",
+      "gloss": "decree, an emperor's order"
+    }
+  ],
+  "hardest": 6
+}

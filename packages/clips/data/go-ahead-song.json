@@ -1,0 +1,114 @@
+{
+  "id": "go-ahead-song",
+  "date": "2027-02-24",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=MO0On37bKRg",
+    "start": 14.4,
+    "end": 20.95
+  },
+  "context": "From \"I Will Stay Right Here\" (我会守在这里) by Mao Buyi (毛不易), the ending song of Go Ahead (2020), as Li Jianjian and Ling Xiao appear in scenes from their school days.",
+  "hanzi": "一个渐渐变大了，另一个变小了",
+  "pinyin": "yī gè jiànjiàn biàn dà le, lìng yī gè biàn xiǎo le",
+  "translation": "One gradually grew bigger, the other grew smaller",
+  "chunks": [
+    {
+      "meaning": "one got bigger",
+      "accept": [
+        "bigger",
+        "big",
+        "larger",
+        "large",
+        "grew up",
+        "grown up",
+        "growing up",
+        "grows up",
+        "taller",
+        "older",
+        "grew larger",
+        "grew in size",
+        "enlarged",
+        "expanded",
+        "increased in size"
+      ]
+    },
+    {
+      "meaning": "the other",
+      "accept": [
+        "other",
+        "another",
+        "others",
+        "second",
+        "one got smaller",
+        "one became smaller",
+        "one becomes smaller",
+        "one gets smaller",
+        "one grew smaller",
+        "one is getting smaller",
+        "one shrank",
+        "one shrinks",
+        "one turned small",
+        "one became small"
+      ]
+    },
+    {
+      "meaning": "got smaller",
+      "accept": [
+        "smaller",
+        "small",
+        "shrank",
+        "shrinks",
+        "shrunk",
+        "shrinking",
+        "shrink",
+        "tinier",
+        "tiny",
+        "littler",
+        "little",
+        "shorter",
+        "decreased in size"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "一个",
+      "pinyin": "yī gè",
+      "gloss": "one"
+    },
+    {
+      "hanzi": "渐渐",
+      "pinyin": "jiànjiàn",
+      "gloss": "gradually"
+    },
+    {
+      "hanzi": "变",
+      "pinyin": "biàn",
+      "gloss": "to become"
+    },
+    {
+      "hanzi": "大",
+      "pinyin": "dà",
+      "gloss": "big"
+    },
+    {
+      "hanzi": "另一个",
+      "pinyin": "lìng yī gè",
+      "gloss": "the other one"
+    },
+    {
+      "hanzi": "小",
+      "pinyin": "xiǎo",
+      "gloss": "small"
+    },
+    {
+      "hanzi": "了",
+      "pinyin": "le",
+      "gloss": "particle: change"
+    }
+  ],
+  "hardest": 1
+}

@@ -22,49 +22,63 @@ import c19 from '../data/qing-yu-nian-rainy-farewell.json' with { type: 'json' }
 import c20 from '../data/to-be-hero-x-crowd.json' with { type: 'json' }
 import c21 from '../data/link-click-club-star.json' with { type: 'json' }
 import c22 from '../data/go-ahead-27-seconds.json' with { type: 'json' }
-import c23 from '../data/false-memory-courier-fee.json' with { type: 'json' }
+import c23 from '../data/scissor-seven-pier-intro.json' with { type: 'json' }
 import c24 from '../data/qing-yu-nian-exam-speech.json' with { type: 'json' }
-import c25 from '../data/to-be-hero-x-camp-kitchen.json' with { type: 'json' }
+import c25 from '../data/to-be-hero-x-dark-alley.json' with { type: 'json' }
 import c26 from '../data/link-click-handshake.json' with { type: 'json' }
-import c27 from '../data/scissor-seven-pier-intro.json' with { type: 'json' }
-import c28 from '../data/go-ahead-sofa-meltdown.json' with { type: 'json' }
-import c29 from '../data/joy-of-life-shop-door.json' with { type: 'json' }
-import c30 from '../data/to-be-hero-x-angry-boss.json' with { type: 'json' }
+import c27 from '../data/go-ahead-sofa-meltdown.json' with { type: 'json' }
+import c28 from '../data/false-memory-courier-fee.json' with { type: 'json' }
+import c29 from '../data/qing-yu-nian-carriage-poem.json' with { type: 'json' }
+import c30 from '../data/to-be-hero-x-camp-kitchen.json' with { type: 'json' }
 import c31 from '../data/link-click-bleachers.json' with { type: 'json' }
-import c32 from '../data/false-memory-way-home.json' with { type: 'json' }
-import c33 from '../data/all-devouring-whale-pond.json' with { type: 'json' }
-import c34 from '../data/qing-yu-nian-tagalong.json' with { type: 'json' }
-import c35 from '../data/to-be-hero-x-hostage.json' with { type: 'json' }
+import c32 from '../data/scissor-seven-hooded.json' with { type: 'json' }
+import c33 from '../data/go-ahead-broke-heir.json' with { type: 'json' }
+import c34 from '../data/joy-of-life-shop-door.json' with { type: 'json' }
+import c35 from '../data/to-be-hero-x-angry-boss.json' with { type: 'json' }
 import c36 from '../data/link-click-old-platform.json' with { type: 'json' }
-import c37 from '../data/scissor-seven-lost-arm.json' with { type: 'json' }
-import c38 from '../data/go-ahead-broke-heir.json' with { type: 'json' }
-import c39 from '../data/joy-of-life-secret-novel.json' with { type: 'json' }
-import c40 from '../data/to-be-hero-x-road-trip.json' with { type: 'json' }
+import c37 from '../data/overwatch-mei-wakes-up.json' with { type: 'json' }
+import c38 from '../data/all-devouring-whale-pond.json' with { type: 'json' }
+import c39 from '../data/qing-yu-nian-tagalong.json' with { type: 'json' }
+import c40 from '../data/to-be-hero-x-hostage.json' with { type: 'json' }
 import c41 from '../data/link-click-low-presence.json' with { type: 'json' }
-import c42 from '../data/false-memory-in-the-ruins.json' with { type: 'json' }
-import c43 from '../data/all-devouring-whale-excuse.json' with { type: 'json' }
-import c44 from '../data/joy-of-life-courtyard-chase.json' with { type: 'json' }
-import c45 from '../data/to-be-hero-x-makeover.json' with { type: 'json' }
-import c46 from '../data/link-click-phone-home.json' with { type: 'json' }
-import c47 from '../data/scissor-seven-ringside.json' with { type: 'json' }
-import c48 from '../data/go-ahead-riverside-run.json' with { type: 'json' }
-import c49 from '../data/qing-yu-nian-mothers-slap.json' with { type: 'json' }
-import c50 from '../data/to-be-hero-x-helping-hand.json' with { type: 'json' }
-import c51 from '../data/link-click-vivian.json' with { type: 'json' }
-import c52 from '../data/false-memory-taking-aim.json' with { type: 'json' }
-import c53 from '../data/all-devouring-whale-peach.json' with { type: 'json' }
-import c54 from '../data/qing-yu-nian-palace-feast.json' with { type: 'json' }
-import c55 from '../data/to-be-hero-x-new-face.json' with { type: 'json' }
-import c56 from '../data/link-click-sofa-rules.json' with { type: 'json' }
-import c57 from '../data/scissor-seven-red-eyes.json' with { type: 'json' }
-import c58 from '../data/go-ahead-night-plea.json' with { type: 'json' }
-import c59 from '../data/qing-yu-nian-poisoned-wine.json' with { type: 'json' }
-import c60 from '../data/false-memory-wrapped-gift.json' with { type: 'json' }
-import c61 from '../data/to-be-hero-x-grand-entrance.json' with { type: 'json' }
-import c62 from '../data/link-click-landlady.json' with { type: 'json' }
-import c63 from '../data/qing-yu-nian-dabao.json' with { type: 'json' }
-import c64 from '../data/joy-of-life-carriage-impostor.json' with { type: 'json' }
-import c65 from '../data/joy-of-life-swing-boy.json' with { type: 'json' }
+import c42 from '../data/false-memory-way-home.json' with { type: 'json' }
+import c43 from '../data/scissor-seven-lost-arm.json' with { type: 'json' }
+import c44 from '../data/joy-of-life-secret-novel.json' with { type: 'json' }
+import c45 from '../data/to-be-hero-x-road-trip.json' with { type: 'json' }
+import c46 from '../data/go-ahead-riverside-run.json' with { type: 'json' }
+import c47 from '../data/link-click-phone-home.json' with { type: 'json' }
+import c48 from '../data/overwatch-tonight.json' with { type: 'json' }
+import c49 from '../data/joy-of-life-courtyard-chase.json' with { type: 'json' }
+import c50 from '../data/to-be-hero-x-makeover.json' with { type: 'json' }
+import c51 from '../data/all-devouring-whale-excuse.json' with { type: 'json' }
+import c52 from '../data/false-memory-in-the-ruins.json' with { type: 'json' }
+import c53 from '../data/scissor-seven-ringside.json' with { type: 'json' }
+import c54 from '../data/qing-yu-nian-mothers-slap.json' with { type: 'json' }
+import c55 from '../data/go-ahead-piggyback-promise.json' with { type: 'json' }
+import c56 from '../data/link-click-vivian.json' with { type: 'json' }
+import c57 from '../data/to-be-hero-x-helping-hand.json' with { type: 'json' }
+import c58 from '../data/lord-of-mysteries-cane-shop.json' with { type: 'json' }
+import c59 from '../data/qing-yu-nian-palace-feast.json' with { type: 'json' }
+import c60 from '../data/overwatch-mei-antenna.json' with { type: 'json' }
+import c61 from '../data/all-devouring-whale-peach.json' with { type: 'json' }
+import c62 from '../data/false-memory-taking-aim.json' with { type: 'json' }
+import c63 from '../data/scissor-seven-red-eyes.json' with { type: 'json' }
+import c64 from '../data/qing-yu-nian-poisoned-wine.json' with { type: 'json' }
+import c65 from '../data/go-ahead-song.json' with { type: 'json' }
+import c66 from '../data/link-click-sofa-rules.json' with { type: 'json' }
+import c67 from '../data/to-be-hero-x-new-face.json' with { type: 'json' }
+import c68 from '../data/lord-of-mysteries-lost-cat.json' with { type: 'json' }
+import c69 from '../data/qing-yu-nian-messenger.json' with { type: 'json' }
+import c70 from '../data/overwatch-errand.json' with { type: 'json' }
+import c71 from '../data/false-memory-wrapped-gift.json' with { type: 'json' }
+import c72 from '../data/scissor-seven-redtooth.json' with { type: 'json' }
+import c73 from '../data/go-ahead-night-plea.json' with { type: 'json' }
+import c74 from '../data/qing-yu-nian-dabao.json' with { type: 'json' }
+import c75 from '../data/link-click-landlady.json' with { type: 'json' }
+import c76 from '../data/to-be-hero-x-grand-entrance.json' with { type: 'json' }
+import c77 from '../data/all-devouring-whale-song.json' with { type: 'json' }
+import c78 from '../data/joy-of-life-carriage-impostor.json' with { type: 'json' }
+import c79 from '../data/joy-of-life-swing-boy.json' with { type: 'json' }
 
 /** In date order. */
 export const clips = [
@@ -133,6 +147,20 @@ export const clips = [
   c63,
   c64,
   c65,
+  c66,
+  c67,
+  c68,
+  c69,
+  c70,
+  c71,
+  c72,
+  c73,
+  c74,
+  c75,
+  c76,
+  c77,
+  c78,
+  c79,
 ] as Clip[]
 
 /** The date of the first clip. */

@@ -1,0 +1,116 @@
+{
+  "id": "scissor-seven-hooded",
+  "date": "2027-01-22",
+  "language": "zh-CN",
+  "source": {
+    "title": "Scissor Seven",
+    "titleZh": "刺客伍六七",
+    "kind": "show",
+    "character": "Seven",
+    "url": "https://www.youtube.com/watch?v=bwvZwVG7QIA",
+    "start": 15.05,
+    "end": 17.2
+  },
+  "context": "In Scissor Seven season 2 (2019), Seven, here a hooded young assassin, coldly answers Redtooth, who has a clawed hand on his shoulder and wants a fight.",
+  "hanzi": "我不杀任务以外的人。",
+  "pinyin": "wǒ bù shā rènwu yǐwài de rén.",
+  "translation": "I don't kill anyone outside my mission.",
+  "chunks": [
+    {
+      "meaning": "I don't kill",
+      "accept": [
+        "not kill",
+        "not killing",
+        "never kill",
+        "not murder",
+        "not slay",
+        "not assassinate",
+        "only kill",
+        "only killing",
+        "just kill",
+        "only assassinate",
+        "only murder",
+        "no killing",
+        "not take lives",
+        "refuse to kill"
+      ]
+    },
+    {
+      "meaning": "people",
+      "accept": [
+        "people",
+        "person",
+        "persons",
+        "anyone",
+        "anybody",
+        "someone",
+        "somebody",
+        "those",
+        "them",
+        "who",
+        "targets",
+        "target",
+        "others",
+        "one",
+        "ones",
+        "humans",
+        "lives",
+        "everyone",
+        "outsiders",
+        "bystanders"
+      ]
+    },
+    {
+      "meaning": "outside the mission",
+      "accept": [
+        "mission",
+        "missions",
+        "task",
+        "tasks",
+        "assignment",
+        "assignments",
+        "job",
+        "jobs",
+        "contract",
+        "contracts",
+        "work",
+        "targets",
+        "my target",
+        "assigned"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I"
+    },
+    {
+      "hanzi": "不",
+      "pinyin": "bù",
+      "gloss": "not"
+    },
+    {
+      "hanzi": "杀",
+      "pinyin": "shā",
+      "gloss": "to kill"
+    },
+    {
+      "hanzi": "任务",
+      "pinyin": "rènwu",
+      "gloss": "mission, task"
+    },
+    {
+      "hanzi": "以外",
+      "pinyin": "yǐwài",
+      "gloss": "outside of, other than"
+    },
+    {
+      "hanzi": "人",
+      "pinyin": "rén",
+      "gloss": "person, people"
+    }
+  ],
+  "hardest": 4
+}

@@ -1,0 +1,103 @@
+{
+  "id": "overwatch-mei-wakes-up",
+  "date": "2027-01-27",
+  "language": "zh-CN",
+  "source": {
+    "title": "Overwatch",
+    "titleZh": "守望先锋",
+    "kind": "game",
+    "character": "Mei",
+    "url": "https://www.youtube.com/watch?v=oUipiVwEUrI",
+    "start": 172.95,
+    "end": 175.9
+  },
+  "context": "Mei from Overwatch has just woken up in an Antarctic research station, in the animated short about her (2017).",
+  "hanzi": "等等，大家到哪儿去了？",
+  "pinyin": "děngdeng, dàjiā dào nǎr qù le?",
+  "translation": "Wait, where did everybody go?",
+  "chunks": [
+    {
+      "meaning": "wait",
+      "accept": [
+        "wait",
+        "hold on",
+        "hang on",
+        "one moment",
+        "moment",
+        "just second",
+        "one second",
+        "hold up",
+        "one sec",
+        "just sec",
+        "minute"
+      ]
+    },
+    {
+      "meaning": "everyone",
+      "accept": [
+        "everyone",
+        "everybody",
+        "every one",
+        "all",
+        "others",
+        "people",
+        "rest",
+        "they",
+        "guys",
+        "whole team",
+        "you all"
+      ]
+    },
+    {
+      "meaning": "where did they go",
+      "accept": [
+        "where did",
+        "where has",
+        "where have",
+        "where is",
+        "where are",
+        "where they",
+        "where everyone",
+        "where everybody",
+        "where all",
+        "where the others",
+        "where others",
+        "where else",
+        "where",
+        "gone to",
+        "go to",
+        "whered",
+        "where would",
+        "wheres"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "等等",
+      "pinyin": "děngdeng",
+      "gloss": "wait a moment"
+    },
+    {
+      "hanzi": "大家",
+      "pinyin": "dàjiā",
+      "gloss": "everyone"
+    },
+    {
+      "hanzi": "到…去",
+      "pinyin": "dào … qù",
+      "gloss": "to go to …"
+    },
+    {
+      "hanzi": "哪儿",
+      "pinyin": "nǎr",
+      "gloss": "where"
+    },
+    {
+      "hanzi": "了",
+      "pinyin": "le",
+      "gloss": "(has happened)"
+    }
+  ],
+  "hardest": 2
+}

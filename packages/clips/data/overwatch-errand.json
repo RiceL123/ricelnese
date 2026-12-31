@@ -1,0 +1,140 @@
+{
+  "id": "overwatch-errand",
+  "date": "2027-03-01",
+  "language": "zh-CN",
+  "source": {
+    "title": "Overwatch",
+    "titleZh": "守望先锋",
+    "kind": "game",
+    "url": "https://www.youtube.com/watch?v=v9uz2arjwEo",
+    "start": 102.8,
+    "end": 107.1
+  },
+  "context": "In Overwatch's 2016 animated short Hero, a girl on an errand in the town of Dorado is stopped by a street gang who want her to hit something with a bat.",
+  "hanzi": "我要赶快去买东西了，不然我妈会生气。",
+  "pinyin": "wǒ yào gǎnkuài qù mǎi dōngxi le, bùrán wǒ mā huì shēngqì.",
+  "translation": "I have to hurry and go shopping, or my mum will get angry.",
+  "chunks": [
+    {
+      "meaning": "I must go shopping / buy things",
+      "accept": [
+        "shopping",
+        "shop",
+        "shops",
+        "buy",
+        "buying",
+        "store",
+        "stores",
+        "market",
+        "purchase",
+        "get things",
+        "get some things",
+        "get stuff",
+        "get some stuff",
+        "groceries",
+        "grocery",
+        "pick up things",
+        "pick up some things",
+        "pick up stuff",
+        "pick up some stuff",
+        "run errands",
+        "run my errands",
+        "errand",
+        "errands"
+      ]
+    },
+    {
+      "meaning": "or else",
+      "accept": [
+        "or",
+        "otherwise",
+        "or else",
+        "if i do not",
+        "if not",
+        "because",
+        "cause",
+        "cos",
+        "so",
+        "before"
+      ]
+    },
+    {
+      "meaning": "my mum",
+      "accept": [
+        "mum",
+        "mom",
+        "mother",
+        "mama",
+        "moms",
+        "mums",
+        "mothers",
+        "mamas",
+        "mommy",
+        "mummy",
+        "ma",
+        "mam"
+      ]
+    },
+    {
+      "meaning": "will be angry",
+      "accept": [
+        "angry",
+        "mad",
+        "upset",
+        "furious",
+        "annoyed",
+        "cross",
+        "pissed",
+        "pissed off",
+        "angered",
+        "get angry",
+        "be angry",
+        "anger",
+        "lose her temper",
+        "lose it",
+        "kill me",
+        "yell at me",
+        "scold me",
+        "livid"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "赶快",
+      "pinyin": "gǎnkuài",
+      "gloss": "quickly, at once"
+    },
+    {
+      "hanzi": "去",
+      "pinyin": "qù",
+      "gloss": "to go"
+    },
+    {
+      "hanzi": "买东西",
+      "pinyin": "mǎi dōngxi",
+      "gloss": "to shop, to buy things"
+    },
+    {
+      "hanzi": "不然",
+      "pinyin": "bùrán",
+      "gloss": "otherwise, or else"
+    },
+    {
+      "hanzi": "我妈",
+      "pinyin": "wǒ mā",
+      "gloss": "my mum"
+    },
+    {
+      "hanzi": "会",
+      "pinyin": "huì",
+      "gloss": "will"
+    },
+    {
+      "hanzi": "生气",
+      "pinyin": "shēngqì",
+      "gloss": "to get angry"
+    }
+  ],
+  "hardest": 3
+}
