@@ -1,0 +1,142 @@
+{
+  "id": "go-ahead-tiger-pyjamas",
+  "date": "2027-08-01",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "Tang Can",
+    "url": "https://www.youtube.com/watch?v=DeJ9GrxlRek",
+    "start": 1232.2,
+    "end": 1236
+  },
+  "context": "In Go Ahead (2020), Tang Can teases her flatmate Qi Mingyue, whose strict mother has just hung up after a long video chat with them.",
+  "hanzi": "还好我不够优秀，不用接金阿姨电话。",
+  "pinyin": "hái hǎo wǒ bú gòu yōuxiù, bú yòng jiē Jīn āyí diànhuà.",
+  "translation": "Luckily I'm not outstanding enough, so I don't have to take Auntie Jin's calls.",
+  "chunks": [
+    {
+      "meaning": "luckily",
+      "accept": [
+        "luckily",
+        "lucky",
+        "fortunately",
+        "fortunate",
+        "thankfully",
+        "thank god",
+        "thank goodness",
+        "thank heavens",
+        "thank heaven",
+        "good thing",
+        "glad",
+        "just as well",
+        "relieved",
+        "relief",
+        "phew",
+        "at least",
+        "it is good",
+        "it is great",
+        "good that",
+        "blessing"
+      ]
+    },
+    {
+      "meaning": "I'm not outstanding enough",
+      "accept": [
+        "not outstanding",
+        "not excellent",
+        "not good enough",
+        "not great enough",
+        "not brilliant",
+        "not exceptional",
+        "not talented",
+        "not smart enough",
+        "not impressive",
+        "not that good",
+        "not that great",
+        "not so good",
+        "not that excellent",
+        "not that outstanding",
+        "not that talented",
+        "not that brilliant",
+        "not that impressive",
+        "not accomplished",
+        "not amazing",
+        "not special enough",
+        "not worthy enough",
+        "not remarkable",
+        "not gifted",
+        "not successful",
+        "not too good",
+        "not very good",
+        "not perfect",
+        "not top",
+        "not enough of high achiever",
+        "not high achiever",
+        "not overachiever",
+        "not good",
+        "not capable",
+        "not qualified",
+        "not distinguished"
+      ]
+    },
+    {
+      "meaning": "I don't have to take Auntie Jin's calls",
+      "accept": [
+        "call",
+        "calls",
+        "called",
+        "phone",
+        "phones",
+        "phone calls",
+        "telephone",
+        "answer her",
+        "pick up",
+        "talk to",
+        "talking to",
+        "talk with",
+        "speak to",
+        "speaking to"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "还好",
+      "pinyin": "hái hǎo",
+      "gloss": "luckily, good thing"
+    },
+    {
+      "hanzi": "不够",
+      "pinyin": "bú gòu",
+      "gloss": "not enough"
+    },
+    {
+      "hanzi": "优秀",
+      "pinyin": "yōuxiù",
+      "gloss": "outstanding, excellent"
+    },
+    {
+      "hanzi": "不用",
+      "pinyin": "bú yòng",
+      "gloss": "don't have to"
+    },
+    {
+      "hanzi": "接",
+      "pinyin": "jiē",
+      "gloss": "to answer (a call)"
+    },
+    {
+      "hanzi": "金阿姨",
+      "pinyin": "Jīn āyí",
+      "gloss": "Auntie Jin (a friend's mother)"
+    },
+    {
+      "hanzi": "电话",
+      "pinyin": "diànhuà",
+      "gloss": "phone call"
+    }
+  ],
+  "hardest": 2
+}

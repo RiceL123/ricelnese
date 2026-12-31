@@ -1,0 +1,106 @@
+{
+  "id": "go-ahead-tucked-in",
+  "date": "2027-01-15",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "Qi Mingyue",
+    "url": "https://www.youtube.com/watch?v=O_3PKuVPtqI",
+    "start": 1749.15,
+    "end": 1751.55
+  },
+  "context": "In Go Ahead (2020), Qi Mingyue scolds He Ziqiu as they put a very drunk Li Jianjian to bed.",
+  "hanzi": "下次给她耗子药，她也敢喝。",
+  "pinyin": "xià cì gěi tā hàozi yào, tā yě gǎn hē.",
+  "translation": "Next time, give her rat poison and she'd drink that too.",
+  "chunks": [
+    {
+      "meaning": "next time",
+      "accept": [
+        "next time",
+        "next",
+        "another time",
+        "other time",
+        "one day",
+        "someday",
+        "some day",
+        "in future"
+      ]
+    },
+    {
+      "meaning": "give her rat poison",
+      "accept": [
+        "rat poison",
+        "rat killer",
+        "rats poison",
+        "mouse poison",
+        "mice poison",
+        "poison",
+        "rat medicine",
+        "mouse medicine",
+        "poison for rats",
+        "poison for mice",
+        "rodenticide",
+        "pesticide",
+        "rat drug",
+        "rat potion"
+      ]
+    },
+    {
+      "meaning": "she'd drink it too",
+      "accept": [
+        "drink",
+        "drinks",
+        "drank",
+        "drinking",
+        "down it",
+        "swallow",
+        "take it",
+        "gulp",
+        "chug",
+        "sip",
+        "knock it back"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "下次",
+      "pinyin": "xià cì",
+      "gloss": "next time"
+    },
+    {
+      "hanzi": "给",
+      "pinyin": "gěi",
+      "gloss": "to give"
+    },
+    {
+      "hanzi": "耗子",
+      "pinyin": "hàozi",
+      "gloss": "mouse, rat (colloquial)"
+    },
+    {
+      "hanzi": "药",
+      "pinyin": "yào",
+      "gloss": "medicine; here: poison"
+    },
+    {
+      "hanzi": "也",
+      "pinyin": "yě",
+      "gloss": "also, even"
+    },
+    {
+      "hanzi": "敢",
+      "pinyin": "gǎn",
+      "gloss": "to dare"
+    },
+    {
+      "hanzi": "喝",
+      "pinyin": "hē",
+      "gloss": "to drink"
+    }
+  ],
+  "hardest": 2
+}

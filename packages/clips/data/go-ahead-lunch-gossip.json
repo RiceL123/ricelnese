@@ -1,0 +1,146 @@
+{
+  "id": "go-ahead-lunch-gossip",
+  "date": "2027-03-27",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "Li Jianjian",
+    "url": "https://www.youtube.com/watch?v=Ryc6VCjdsr8",
+    "start": 432.15,
+    "end": 435.85
+  },
+  "context": "In Go Ahead (2020), Li Jianjian gossips over lunch about why her father turned down the woman a neighbour found for him.",
+  "hanzi": "我爸是不是个颜控啊？觉得他就喜欢长得漂亮的。",
+  "pinyin": "wǒ bà shì bu shì gè yánkòng a? juéde tā jiù xǐhuan zhǎng de piàoliang de.",
+  "translation": "Is my dad all about looks? I feel like he only likes pretty women.",
+  "chunks": [
+    {
+      "meaning": "my dad",
+      "accept": [
+        "dad",
+        "father",
+        "daddy",
+        "pa",
+        "old man",
+        "papa"
+      ]
+    },
+    {
+      "meaning": "is he all about looks?",
+      "accept": [
+        "looks",
+        "appearance",
+        "appearances",
+        "shallow",
+        "superficial",
+        "face",
+        "faces",
+        "facial",
+        "visual",
+        "visuals",
+        "looksist",
+        "lookist",
+        "vain",
+        "picky",
+        "sucker for",
+        "obsessed"
+      ]
+    },
+    {
+      "meaning": "he only likes",
+      "accept": [
+        "only likes",
+        "only like",
+        "only liked",
+        "just likes",
+        "just like",
+        "likes only",
+        "only loves",
+        "only goes for",
+        "just goes for",
+        "only into",
+        "just into",
+        "only fancies",
+        "only wants",
+        "only cares",
+        "just cares",
+        "only interested",
+        "only attracted",
+        "only falls for",
+        "only has eyes for",
+        "only prefers",
+        "only ever likes",
+        "really likes",
+        "simply likes"
+      ]
+    },
+    {
+      "meaning": "pretty ones",
+      "accept": [
+        "pretty",
+        "beautiful",
+        "good looking",
+        "attractive",
+        "beauty",
+        "beauties",
+        "gorgeous",
+        "lookers",
+        "looker",
+        "handsome",
+        "hot",
+        "cute",
+        "nice looking",
+        "good looks",
+        "great looking",
+        "pretty faces",
+        "lovely",
+        "better looking"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "爸",
+      "pinyin": "bà",
+      "gloss": "dad"
+    },
+    {
+      "hanzi": "是不是",
+      "pinyin": "shì bu shì",
+      "gloss": "is it (that), whether or not"
+    },
+    {
+      "hanzi": "颜控",
+      "pinyin": "yánkòng",
+      "gloss": "someone who is all about looks (slang)"
+    },
+    {
+      "hanzi": "觉得",
+      "pinyin": "juéde",
+      "gloss": "to feel, to think"
+    },
+    {
+      "hanzi": "就",
+      "pinyin": "jiù",
+      "gloss": "only, just"
+    },
+    {
+      "hanzi": "喜欢",
+      "pinyin": "xǐhuan",
+      "gloss": "to like"
+    },
+    {
+      "hanzi": "长得",
+      "pinyin": "zhǎng de",
+      "gloss": "to look (a certain way)"
+    },
+    {
+      "hanzi": "漂亮",
+      "pinyin": "piàoliang",
+      "gloss": "pretty, beautiful"
+    }
+  ],
+  "hardest": 2
+}

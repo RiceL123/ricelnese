@@ -1,0 +1,109 @@
+{
+  "id": "go-ahead-buffet-promise",
+  "date": "2027-01-30",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "Li Jianjian",
+    "url": "https://www.youtube.com/watch?v=Ryc6VCjdsr8",
+    "start": 1589.3,
+    "end": 1592.6
+  },
+  "context": "In Go Ahead (2020), Li Jianjian is caught by her dentist boyfriend Ling Xiao while sneaking bites of dessert at a restaurant.",
+  "hanzi": "我每天就只吃一块蛋糕，真的。",
+  "pinyin": "wǒ měitiān jiù zhǐ chī yí kuài dàngāo, zhēn de.",
+  "translation": "I only eat one piece of cake a day, really.",
+  "chunks": [
+    {
+      "meaning": "every day",
+      "accept": [
+        "day",
+        "days",
+        "daily",
+        "everyday"
+      ]
+    },
+    {
+      "meaning": "I only eat one piece",
+      "accept": [
+        "only",
+        "just",
+        "one",
+        "single",
+        "no more than",
+        "at most"
+      ]
+    },
+    {
+      "meaning": "of cake",
+      "accept": [
+        "cake",
+        "cakes",
+        "gateau",
+        "cheesecake",
+        "cupcake"
+      ]
+    },
+    {
+      "meaning": "really",
+      "accept": [
+        "really",
+        "truly",
+        "honest",
+        "honestly",
+        "seriously",
+        "serious",
+        "i swear",
+        "swear",
+        "promise",
+        "for real",
+        "true",
+        "truth",
+        "truthfully",
+        "no joke",
+        "not lying",
+        "not kidding",
+        "believe me",
+        "trust me",
+        "i mean it",
+        "genuinely",
+        "no lie"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "每天",
+      "pinyin": "měitiān",
+      "gloss": "every day"
+    },
+    {
+      "hanzi": "只",
+      "pinyin": "zhǐ",
+      "gloss": "only"
+    },
+    {
+      "hanzi": "吃",
+      "pinyin": "chī",
+      "gloss": "to eat"
+    },
+    {
+      "hanzi": "一块",
+      "pinyin": "yí kuài",
+      "gloss": "one piece, one slice"
+    },
+    {
+      "hanzi": "蛋糕",
+      "pinyin": "dàngāo",
+      "gloss": "cake"
+    },
+    {
+      "hanzi": "真的",
+      "pinyin": "zhēn de",
+      "gloss": "really, honestly"
+    }
+  ],
+  "hardest": 3
+}

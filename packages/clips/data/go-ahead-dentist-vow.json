@@ -1,0 +1,120 @@
+{
+  "id": "go-ahead-dentist-vow",
+  "date": "2027-06-08",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "Li Jianjian",
+    "url": "https://www.youtube.com/watch?v=DeJ9GrxlRek",
+    "start": 1692.75,
+    "end": 1695.3
+  },
+  "context": "In Go Ahead (2020), Li Jianjian lies in the dentist's chair while her brother Ling Xiao treats her bad teeth.",
+  "hanzi": "再也不在刷牙后吃糖了。",
+  "pinyin": "zài yě bú zài shuāyá hòu chī táng le.",
+  "translation": "I'll never eat candy after brushing my teeth again.",
+  "chunks": [
+    {
+      "meaning": "never again",
+      "accept": [
+        "never",
+        "not ever",
+        "no more",
+        "not anymore",
+        "not any more",
+        "no longer",
+        "not again",
+        "am done",
+        "stop",
+        "stopping",
+        "quit",
+        "quitting",
+        "give up",
+        "giving up",
+        "swear off",
+        "last time",
+        "not going to",
+        "will not",
+        "not eat",
+        "not eating",
+        "anymore",
+        "any more",
+        "not having",
+        "not have"
+      ]
+    },
+    {
+      "meaning": "eat candy",
+      "accept": [
+        "candy",
+        "candies",
+        "sweets",
+        "sweet",
+        "sugar",
+        "sugary",
+        "lollipop",
+        "lollipops",
+        "sweet stuff",
+        "sweet things"
+      ]
+    },
+    {
+      "meaning": "after brushing my teeth",
+      "accept": [
+        "after brushing",
+        "after brush",
+        "after i brush",
+        "after i have brushed",
+        "after i brushed",
+        "after having brushed",
+        "after teeth brushing",
+        "after tooth brushing",
+        "after cleaning my teeth",
+        "after i clean my teeth",
+        "after i have cleaned my teeth",
+        "once i have brushed",
+        "once i brush",
+        "when i have brushed",
+        "when i have already brushed",
+        "post brushing",
+        "after my teeth are brushed",
+        "after teeth are brushed",
+        "once my teeth are brushed",
+        "once i brushed",
+        "when i brushed",
+        "right after i brush",
+        "having brushed my teeth"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "再也不",
+      "pinyin": "zài yě bù",
+      "gloss": "never again"
+    },
+    {
+      "hanzi": "刷牙",
+      "pinyin": "shuāyá",
+      "gloss": "to brush one's teeth"
+    },
+    {
+      "hanzi": "后",
+      "pinyin": "hòu",
+      "gloss": "after"
+    },
+    {
+      "hanzi": "吃",
+      "pinyin": "chī",
+      "gloss": "to eat"
+    },
+    {
+      "hanzi": "糖",
+      "pinyin": "táng",
+      "gloss": "candy, sugar"
+    }
+  ],
+  "hardest": 0
+}

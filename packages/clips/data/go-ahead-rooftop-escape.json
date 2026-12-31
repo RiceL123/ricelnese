@@ -1,0 +1,88 @@
+{
+  "id": "go-ahead-rooftop-escape",
+  "date": "2027-05-03",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "Li Jianjian",
+    "url": "https://www.youtube.com/watch?v=O_3PKuVPtqI",
+    "start": 1372.75,
+    "end": 1375.4
+  },
+  "context": "In Go Ahead (2020), Li Jianjian hides on the roof with He Ziqiu while relatives fill the family's noodle restaurant.",
+  "hanzi": "我脸都笑僵了，出来透口气。",
+  "pinyin": "wǒ liǎn dōu xiào jiāng le, chūlái tòu kǒu qì.",
+  "translation": "I've smiled so much my face has gone stiff. I came out for some air.",
+  "chunks": [
+    {
+      "meaning": "my face",
+      "accept": [
+        "face",
+        "cheeks",
+        "cheek",
+        "jaw",
+        "facial"
+      ]
+    },
+    {
+      "meaning": "is stiff from smiling",
+      "accept": [
+        "smile",
+        "smiling",
+        "smiled",
+        "smiles",
+        "laugh",
+        "laughing",
+        "laughed",
+        "grin",
+        "grinning",
+        "grinned"
+      ]
+    },
+    {
+      "meaning": "I came out for some air",
+      "accept": [
+        "air",
+        "breather",
+        "breathe",
+        "breath",
+        "breathing"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "脸",
+      "pinyin": "liǎn",
+      "gloss": "face"
+    },
+    {
+      "hanzi": "都",
+      "pinyin": "dōu",
+      "gloss": "even, already (stresses how far it went)"
+    },
+    {
+      "hanzi": "笑",
+      "pinyin": "xiào",
+      "gloss": "to smile, to laugh"
+    },
+    {
+      "hanzi": "僵",
+      "pinyin": "jiāng",
+      "gloss": "stiff, frozen"
+    },
+    {
+      "hanzi": "出来",
+      "pinyin": "chūlái",
+      "gloss": "to come out"
+    },
+    {
+      "hanzi": "透口气",
+      "pinyin": "tòu kǒu qì",
+      "gloss": "to get some fresh air, to take a breather"
+    }
+  ],
+  "hardest": 3
+}

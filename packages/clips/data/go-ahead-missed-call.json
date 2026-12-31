@@ -1,0 +1,132 @@
+{
+  "id": "go-ahead-missed-call",
+  "date": "2027-03-06",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "He Ziqiu",
+    "url": "https://www.youtube.com/watch?v=O_3PKuVPtqI",
+    "start": 2399,
+    "end": 2403.3
+  },
+  "context": "In Go Ahead (2020), He Ziqiu explains over breakfast why Ling Xiao could not reach anyone at home while he was changing planes.",
+  "hanzi": "我看到那个特别行政区打来的，我以为是诈骗电话，我就没接。",
+  "pinyin": "wǒ kàndào nàge tèbié xíngzhèngqū dǎ lái de, wǒ yǐwéi shì zhàpiàn diànhuà, wǒ jiù méi jiē.",
+  "translation": "I saw it was from the Special Administrative Region. I thought it was a scam call, so I didn't pick up.",
+  "chunks": [
+    {
+      "meaning": "I saw where the call came from",
+      "accept": [
+        "saw",
+        "see",
+        "seeing",
+        "looked",
+        "noticed",
+        "showed",
+        "said",
+        "from",
+        "region",
+        "special administrative",
+        "sar",
+        "hong kong",
+        "macau",
+        "macao",
+        "number"
+      ]
+    },
+    {
+      "meaning": "I thought it was a scam call",
+      "accept": [
+        "scam",
+        "scams",
+        "scammer",
+        "scammers",
+        "scamming",
+        "fraud",
+        "fraudster",
+        "fraudsters",
+        "fraudulent",
+        "con",
+        "swindle",
+        "swindler",
+        "swindlers",
+        "spam",
+        "phishing",
+        "fake call",
+        "prank call",
+        "trick call"
+      ]
+    },
+    {
+      "meaning": "so I didn't pick up",
+      "accept": [
+        "not pick up",
+        "not pick it up",
+        "not picked up",
+        "not picked it up",
+        "not answer",
+        "not answered",
+        "not take it",
+        "not take call",
+        "not taken it",
+        "never answered",
+        "never picked up",
+        "never picked it up",
+        "never took it",
+        "ignored",
+        "ignore",
+        "hung up",
+        "rejected",
+        "declined",
+        "let it ring",
+        "not pick",
+        "without answering"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "看到",
+      "pinyin": "kàndào",
+      "gloss": "to see"
+    },
+    {
+      "hanzi": "特别行政区",
+      "pinyin": "tèbié xíngzhèngqū",
+      "gloss": "Special Administrative Region (Hong Kong or Macau)"
+    },
+    {
+      "hanzi": "打来",
+      "pinyin": "dǎ lái",
+      "gloss": "to call (in to someone)"
+    },
+    {
+      "hanzi": "以为",
+      "pinyin": "yǐwéi",
+      "gloss": "to think (wrongly)"
+    },
+    {
+      "hanzi": "诈骗",
+      "pinyin": "zhàpiàn",
+      "gloss": "scam, fraud"
+    },
+    {
+      "hanzi": "电话",
+      "pinyin": "diànhuà",
+      "gloss": "phone call"
+    },
+    {
+      "hanzi": "就",
+      "pinyin": "jiù",
+      "gloss": "so, then"
+    },
+    {
+      "hanzi": "没接",
+      "pinyin": "méi jiē",
+      "gloss": "didn't pick up"
+    }
+  ],
+  "hardest": 4
+}

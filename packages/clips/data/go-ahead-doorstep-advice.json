@@ -1,0 +1,146 @@
+{
+  "id": "go-ahead-doorstep-advice",
+  "date": "2027-06-18",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "Li Jianjian",
+    "url": "https://www.youtube.com/watch?v=viQLqM5bSgA",
+    "start": 322.78,
+    "end": 326.6
+  },
+  "context": "In Go Ahead (2020), He Ziqiu is just back from years abroad and planning something special for the family, but Li Jianjian stops him at the door.",
+  "hanzi": "不用不用，你只要正常回去，他们就惊喜得要死啦。",
+  "pinyin": "bú yòng bú yòng, nǐ zhǐyào zhèngcháng huíqù, tāmen jiù jīngxǐ de yào sǐ la.",
+  "translation": "No need, no need. Just go home like normal and they'll be thrilled to death.",
+  "chunks": [
+    {
+      "meaning": "just go home normally",
+      "accept": [
+        "go home",
+        "going home",
+        "go back",
+        "going back",
+        "come home",
+        "coming home",
+        "come back",
+        "coming back",
+        "get home",
+        "getting home",
+        "return",
+        "returning",
+        "show up",
+        "showing up",
+        "turn up",
+        "head home",
+        "head back",
+        "walk in",
+        "be home",
+        "went home",
+        "went back",
+        "came home",
+        "came back"
+      ]
+    },
+    {
+      "meaning": "that alone is enough",
+      "accept": [
+        "just",
+        "normal",
+        "normally",
+        "as long as",
+        "only have to",
+        "only need",
+        "all you have to",
+        "all you need",
+        "simply",
+        "regular",
+        "regularly",
+        "ordinary",
+        "usual",
+        "usually",
+        "enough",
+        "as you are",
+        "if you",
+        "like always",
+        "naturally"
+      ]
+    },
+    {
+      "meaning": "they'll be thrilled to death",
+      "accept": [
+        "surprised",
+        "surprise",
+        "thrilled",
+        "delighted",
+        "overjoyed",
+        "over moon",
+        "ecstatic",
+        "so happy",
+        "very happy",
+        "super happy",
+        "really happy",
+        "happy enough",
+        "extremely happy",
+        "happy to death",
+        "die of happiness",
+        "die of joy",
+        "die of surprise",
+        "die from surprise",
+        "die from happiness",
+        "die from joy",
+        "die from shock",
+        "pleasantly shocked",
+        "shocked",
+        "amazed",
+        "astonished",
+        "excited",
+        "stunned",
+        "blown away",
+        "happily surprised",
+        "death",
+        "dead"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "不用",
+      "pinyin": "bú yòng",
+      "gloss": "no need"
+    },
+    {
+      "hanzi": "只要",
+      "pinyin": "zhǐyào",
+      "gloss": "as long as, just"
+    },
+    {
+      "hanzi": "正常",
+      "pinyin": "zhèngcháng",
+      "gloss": "normal, normally"
+    },
+    {
+      "hanzi": "回去",
+      "pinyin": "huíqù",
+      "gloss": "to go back"
+    },
+    {
+      "hanzi": "他们",
+      "pinyin": "tāmen",
+      "gloss": "they"
+    },
+    {
+      "hanzi": "惊喜",
+      "pinyin": "jīngxǐ",
+      "gloss": "pleasantly surprised"
+    },
+    {
+      "hanzi": "…得要死",
+      "pinyin": "… de yào sǐ",
+      "gloss": "… to death, extremely"
+    }
+  ],
+  "hardest": 5
+}
