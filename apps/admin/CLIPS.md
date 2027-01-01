@@ -15,7 +15,7 @@ ricelnese is a daily game for a few friends: they hear one Mandarin line from a 
 
 - One spoken or sung Mandarin line, a complete thought, about 2 to 8 seconds and 4 to 15 characters. No Cantonese and no English.
 - Everyday words that a learner could know, said clearly, and fun or typical of the character.
-- For songs, choose a line where the voice is well in front of quiet instruments, not a loud chorus. Give only that one line of the lyrics anywhere.
+- Mark songs with `song: true`, give them an id that ends in -song, and keep `kind` as what the song comes from. Choose a line where the voice is well in front of quiet instruments, not a loud chorus. Give only that one line of the lyrics anywhere.
 
 ## The source
 

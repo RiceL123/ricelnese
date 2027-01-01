@@ -67,6 +67,7 @@ export async function check(clip: Clip, media: string, right: string[], wrong: s
   const sameTitle = others.find((c) => c.source.titleZh === clip.source.titleZh && c.source.title !== clip.source.title)
   if (sameTitle) errors.push(`Other clips write the title as "${sameTitle.source.title}". Use the same one, so players see one name for it.`)
   if (clip.chunks.length > 4) warnings.push('More than 4 ideas are hard to hit. Keep only those a fair translation must have.')
+  if (clip.id.includes('song') && !clip.source.song) warnings.push('If the line is sung, mark it with song: true.')
   if (!clip.context.includes(clip.source.title)) warnings.push('The context does not name the title.')
   if (!/\((19|20)\d\d\)/.test(clip.context)) warnings.push('The context has no year in brackets.')
 

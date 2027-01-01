@@ -21,6 +21,8 @@ export interface Clip {
     titleZh: string
     kind: 'show' | 'game' | 'movie'
     character?: string
+    /** The line is sung. `kind` is still what the song comes from. */
+    song?: true
     url: string
     /** Seconds into the video at `url`. */
     start: number

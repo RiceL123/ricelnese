@@ -38,7 +38,7 @@
       <p>{c.pinyin}<br />{c.translation}</p>
       <p>{c.context}</p>
       <p>
-        {c.source.title} (<span lang={c.language}>{c.source.titleZh}</span>), {c.source.kind}{c.source.character ? `, ${c.source.character}` : ''}<br />
+        {c.source.title} (<span lang={c.language}>{c.source.titleZh}</span>), {c.source.kind}{c.source.song ? ', song' : ''}{c.source.character ? `, ${c.source.character}` : ''}<br />
         <a href={original(c.source)} target="_blank" rel="noreferrer">Original video</a>, {c.source.start} to {c.source.end} seconds
       </p>
       <p>Words:</p>

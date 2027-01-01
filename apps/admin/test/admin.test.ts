@@ -12,6 +12,10 @@ test('every clip in the repo could be saved again', () => {
   for (const c of clips) expect(problem(c, clips, NOW)).toBeUndefined()
 })
 
+test('songs keep their mark', () => {
+  expect(clips.filter((c) => c.source.song).length).toBeGreaterThanOrEqual(14)
+})
+
 test('a new clip needs a free day after today', () => {
   expect(nextDate(old, NOW)).toBe('2027-01-01')
   expect(nextDate([...old, clip], NOW)).toBe('2027-01-02')

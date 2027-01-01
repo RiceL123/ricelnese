@@ -12,7 +12,7 @@
   }
 
   const blank = () => ({
-    id: '', date: '', title: '', titleZh: '', kind: 'show' as 'show' | 'game' | 'movie', character: '', url: '', context: '',
+    id: '', date: '', title: '', titleZh: '', kind: 'show' as 'show' | 'game' | 'movie', character: '', song: false, url: '', context: '',
     hanzi: '', pinyin: '', translation: '', chunks: [] as ChunkForm[], words: '', hardest: 0,
   })
 
@@ -60,6 +60,7 @@
       titleZh: form.titleZh.trim(),
       kind: form.kind,
       ...(form.character.trim() && { character: form.character.trim() }),
+      ...(form.song && { song: true }),
       url: form.url.trim(),
       start,
       end,
@@ -185,7 +186,7 @@
     const { source, ...rest } = c
     form = {
       id: rest.id, date: rest.date, context: rest.context, hanzi: rest.hanzi, pinyin: rest.pinyin, translation: rest.translation, hardest: rest.hardest,
-      title: source.title, titleZh: source.titleZh, kind: source.kind, character: source.character ?? '', url: source.url,
+      title: source.title, titleZh: source.titleZh, kind: source.kind, character: source.character ?? '', song: !!source.song, url: source.url,
       chunks: rest.chunks.map((x) => ({ meaning: x.meaning, accept: x.accept.join(', ') })),
       words: rest.words.map((w) => `${w.hanzi} | ${w.pinyin} | ${w.gloss}`).join('\n'),
     }
@@ -327,6 +328,7 @@
   <label>Character, if you like <input class="wide" bind:value={form.character} /></label>
   <label>Source link, for players to watch more <input class="wide" type="url" bind:value={form.url} /></label>
   <label>Kind <select bind:value={form.kind}><option>show</option><option>game</option><option>movie</option></select></label>
+  <label><input type="checkbox" bind:checked={form.song} /> The line is sung</label>
   <label>The line <input class="wide" lang="zh-CN" bind:value={form.hanzi} /></label>
   <label>The scene in a sentence: who, from what (year), doing what. Players see it with the answer <textarea rows="2" bind:value={form.context}></textarea></label>
   <p><button type="button" onclick={draft} disabled={!form.hanzi.trim()}>Draft the rest with Claude</button></p>

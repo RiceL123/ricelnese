@@ -156,13 +156,14 @@ function createServer() {
       titleZh: text,
       kind: z.enum(['show', 'game', 'movie']),
       character: text.optional().describe('Who says it, only if certain'),
+      song: z.boolean().optional().describe('True if the line is sung. kind is still what the song comes from'),
       context: text, hanzi: text, pinyin: text, translation: text, chunks,
       words: z.array(z.object({ hanzi: text, pinyin: text, gloss: text })).min(1),
       hardest: z.number().int().min(0),
       right, wrong,
       evidence: text.describe('How you confirmed the words, the speaker and the channel, and every doubt'),
     }),
-  }, async ({ by, file, title, titleZh, kind, character, right, wrong, evidence, id, ...rest }) => {
+  }, async ({ by, file, title, titleZh, kind, character, song, right, wrong, evidence, id, ...rest }) => {
     const warnings: string[] = []
     let where: Pick<Clip['source'], 'url' | 'start' | 'end'>
     if (file) {
@@ -175,7 +176,7 @@ function createServer() {
       if (!old) throw new Error('Cut the clip first and pass its file.')
       where = { url: old.source.url, start: old.source.start, end: old.source.end }
     }
-    const clip = { id, language: 'zh-CN' as const, source: { title, titleZh, kind, ...(character && { character }), ...where }, ...rest }
+    const clip = { id, language: 'zh-CN' as const, source: { title, titleZh, kind, ...(character && { character }), ...(song && { song: true as const }), ...where }, ...rest }
     warnings.push(...(await submit({ clip, by, evidence, right, wrong }, file && cached(file))))
     return say({ submitted: id, warnings, next: 'Someone else must review it.' })
   })
