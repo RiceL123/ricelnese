@@ -377,6 +377,7 @@
 <h2>Clips</h2>
 <ul>
   {#each clips as c (c.id)}
-    <li>{c.date} {c.source.title}: <span lang="zh-CN">{c.hanzi}</span> <button type="button" onclick={() => edit(c)}>Edit</button></li>
+    <li>{c.date} {c.source.title}: <span lang="zh-CN">{c.hanzi}</span> <button type="button" onclick={() => edit(c)}>Edit</button>
+      <a href="https://ricel123.github.io/ricelnese/{c.date}" target="_blank"><span aria-hidden="true">▶</span> Play this day</a></li>
   {/each}
 </ul>

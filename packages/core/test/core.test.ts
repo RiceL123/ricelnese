@@ -31,7 +31,7 @@ test('five misses lose, each but the last with one more hint', () => {
   }
   expect(status(g)).toBe('lost')
   expect(guess(clip, g, 'why are you still here')).toBe(g)
-  expect(feedback(clip, g.guesses[0]!.hits)).toBe('[ ? ] [you] [ ? ]')
+  expect(feedback(clip, g.guesses[0]!.hits)).toBe('1 of 3 parts right: ❌ missing, ✅ you, ❌ missing')
 })
 
 test('win and share', () => {

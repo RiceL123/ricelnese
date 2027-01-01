@@ -54,7 +54,7 @@
 />
 
 <main>
-  <h1>About ricelnese</h1>
+  <h1>About <a href={resolve('/(game)')}>ricelnese</a></h1>
   <p>
     A daily Mandarin listening game: watch a short clip from a show, game or song, hear one line, and type what it means in English.
   </p>
@@ -64,7 +64,7 @@
   <ul>
     <li>There is one clip a day, and it changes at midnight where you are. You can go back to days you missed.</li>
     <li>You have {MAX_GUESSES} guesses to say in English what the line means. Replay the clip as often as you like.</li>
-    <li>After each guess you see which parts of the meaning you have. A guess wins when it has all of them at once.</li>
+    <li>After each guess you see which parts of the meaning you have: ✅ is right, ❌ is missing or wrong. A guess wins when it has all of them at once.</li>
     <li>After a miss the clip plays again, and your guess stays in the box so you can change it.</li>
     <li>If you are stuck, you can give up and see the answer. It counts as a loss.</li>
     <li>At the end you see the answer and where the clip is from.</li>
@@ -94,7 +94,7 @@
   </p>
   <label for="attempt">Your guess</label>
   <input id="attempt" bind:value={attempt} autocomplete="off" />
-  <p role="status">{feedback(example, hits)} {hits.every(Boolean) ? 'This wins.' : 'Not yet.'}</p>
+  <p role="status">{feedback(example, hits)}. {hits.every(Boolean) ? 'This wins.' : 'Not yet.'}</p>
   <ul>
     {#each example.chunks as chunk (chunk)}
       <li>{chunk.meaning}: {chunk.accept.join(', ')}</li>

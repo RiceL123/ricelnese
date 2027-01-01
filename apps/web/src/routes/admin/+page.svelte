@@ -47,6 +47,7 @@
   {#each some as c (c.id)}
     <details>
       <summary>{c.date}: {c.source.title}, <span lang={c.language}>{c.hanzi}</span></summary>
+      <p><a href={resolve('/(game)/[date=date]', { date: c.date })}><span aria-hidden="true">▶</span> Play this day</a></p>
       <!-- svelte-ignore a11y_media_has_caption -->
       <video src={media(c.id, 'mp4')} poster={media(c.id, 'jpg')} preload="none" controls></video>
       <p>{c.pinyin}<br />{c.translation}</p>
@@ -69,7 +70,6 @@
       <p>
         <button type="button" onclick={() => copy(c)}>Copy details</button>
         <a href={media(c.id, 'mp4')} download>Download clip</a>
-        <a href={resolve('/(game)/[date=date]', { date: c.date })}>Play {c.date}</a>
       </p>
     </details>
   {:else}
@@ -84,7 +84,7 @@
 </svelte:head>
 
 <main>
-  <h1>ricelnese clips</h1>
+  <h1><a href={resolve('/(game)')}>ricelnese</a> clips</h1>
   <p>Every clip with its answer, days to come included. <a href={resolve('/(game)')}>Back to the game</a></p>
   <p><label>Search <input type="search" bind:value={search} /></label></p>
   <p>

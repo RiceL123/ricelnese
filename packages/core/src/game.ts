@@ -55,9 +55,10 @@ export function hints(clip: Clip, misses: number): Hint[] {
   return all.slice(0, misses)
 }
 
-/** The guess's feedback: chunks it has are named, the others are blanks. */
+/** What a guess got right: the chunks it has are named, the others only counted, in the order of the line. */
 export function feedback(clip: Pick<Clip, 'chunks'>, hits: boolean[]): string {
-  return clip.chunks.map((c, i) => (hits[i] ? `[${c.meaning}]` : '[ ? ]')).join(' ')
+  const parts = clip.chunks.map((c, i) => (hits[i] ? `✅ ${c.meaning}` : '❌ missing'))
+  return `${hits.filter(Boolean).length} of ${parts.length} parts right: ${parts.join(', ')}`
 }
 
 /** Spoiler-free result to paste in a chat. */

@@ -16,5 +16,5 @@
 
 <footer>
   <hr />
-  <p><a href={resolve('/about')}>About</a>, <a href={resolve('/feed.xml')}>RSS feed</a>, <a href="https://github.com/RiceL123/ricelnese">source code</a></p>
+  <p><a href={resolve('/(game)')}>Home</a>, <a href={resolve('/about')}>About</a>, <a href={resolve('/feed.xml')}>RSS feed</a>, <a href="https://github.com/RiceL123/ricelnese">source code</a></p>
 </footer>

@@ -1,6 +1,7 @@
 <script lang="ts">
   import Days from '#lib/Days.svelte'
   import { Player, setPlayer } from '#lib/player.svelte.ts'
+  import { resolve } from '$app/paths'
   import { page } from '$app/state'
   import { playableDates } from '@ricelnese/core'
   import { onMount } from 'svelte'
@@ -25,7 +26,7 @@
 <svelte:document onvisibilitychange={() => player.tick()} />
 
 <header>
-  <h1>ricelnese</h1>
+  <h1><a href={resolve('/(game)')}>ricelnese</a></h1>
   <p>Watch the clip, listen to the line, and type what it means in English.</p>
   <p>Streak: {#if player.today}{player.streak} {player.streak === 1 ? 'day' : 'days'}{:else}...{/if}</p>
 </header>
