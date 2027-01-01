@@ -1,0 +1,125 @@
+{
+  "id": "joy-of-life-forest-worry",
+  "date": "2027-02-14",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "Fan Xian",
+    "url": "https://www.youtube.com/watch?v=hk3EtqkUV9k",
+    "start": 49.4,
+    "end": 52.9
+  },
+  "context": "In Joy of Life (2019), Fan Xian talks with his old teacher Fei Jie in the woods after a fight with an assassin, and has just learned which office his attacker belonged to.",
+  "hanzi": "我这杀了自家人，不要紧吗？",
+  "pinyin": "wǒ zhè shā le zìjiā rén, bú yàojǐn ma?",
+  "translation": "I just killed one of our own. Is that okay?",
+  "chunks": [
+    {
+      "meaning": "I killed",
+      "accept": [
+        "kill",
+        "killed",
+        "killing",
+        "murdered",
+        "murder",
+        "murdering",
+        "slew",
+        "slain",
+        "took life",
+        "taken life",
+        "took out",
+        "dead"
+      ]
+    },
+    {
+      "meaning": "one of our own",
+      "accept": [
+        "our own",
+        "one of our",
+        "one of us",
+        "one of ours",
+        "my own",
+        "one of my",
+        "one of mine",
+        "own people",
+        "own person",
+        "own side",
+        "own man",
+        "own men",
+        "own guy",
+        "own kind",
+        "own family",
+        "our people",
+        "our side",
+        "our guy",
+        "our man",
+        "our men",
+        "my people",
+        "my side",
+        "family member",
+        "an ally",
+        "insider",
+        "same side",
+        "someone on our",
+        "fellow member",
+        "colleague",
+        "comrade"
+      ]
+    },
+    {
+      "meaning": "does it not matter?",
+      "accept": [
+        "matter",
+        "matters",
+        "okay",
+        "ok",
+        "alright",
+        "all right",
+        "fine",
+        "problem",
+        "problems",
+        "trouble",
+        "big deal",
+        "serious",
+        "important",
+        "acceptable",
+        "allowed",
+        "bad",
+        "consequences",
+        "get away with",
+        "no issue",
+        "an issue",
+        "issues",
+        "worry",
+        "concern",
+        "safe",
+        "cool"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "杀",
+      "pinyin": "shā",
+      "gloss": "to kill"
+    },
+    {
+      "hanzi": "自家人",
+      "pinyin": "zìjiā rén",
+      "gloss": "one of our own people"
+    },
+    {
+      "hanzi": "不要紧",
+      "pinyin": "bú yàojǐn",
+      "gloss": "it doesn't matter, it's not serious"
+    },
+    {
+      "hanzi": "吗",
+      "pinyin": "ma",
+      "gloss": "(question)"
+    }
+  ],
+  "hardest": 2
+}

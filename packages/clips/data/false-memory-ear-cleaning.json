@@ -1,0 +1,125 @@
+{
+  "id": "false-memory-ear-cleaning",
+  "date": "2027-01-28",
+  "language": "zh-CN",
+  "source": {
+    "title": "False Memory",
+    "titleZh": "记忆管理局",
+    "kind": "show",
+    "character": "Bai Zhong",
+    "url": "https://www.youtube.com/watch?v=8f8iXCwaRXo",
+    "start": 192.02,
+    "end": 193.88
+  },
+  "context": "In False Memory (2026), Bai Zhong sticks a finger in her ear and answers back after a colleague has corrected her in front of Guan Chao.",
+  "hanzi": "我这不是在给他介绍吗？",
+  "pinyin": "wǒ zhè bú shì zài gěi tā jièshào ma?",
+  "translation": "I'm introducing it to him, aren't I?",
+  "chunks": [
+    {
+      "meaning": "I am (obviously) doing it, am I not",
+      "accept": [
+        "not i",
+        "am i not",
+        "was i not",
+        "are not i",
+        "is not that what",
+        "is not this what",
+        "is not it",
+        "is not this me",
+        "is not this",
+        "is not that",
+        "i am introducing",
+        "i was introducing",
+        "i was just",
+        "i am just",
+        "i am explaining",
+        "i was explaining",
+        "i am already",
+        "i am literally",
+        "i am showing",
+        "i was showing",
+        "i am telling",
+        "i was telling",
+        "i am giving",
+        "i was giving",
+        "i am presenting",
+        "i am trying",
+        "what i am doing",
+        "what do you think i am doing",
+        "can not you see",
+        "not you see"
+      ]
+    },
+    {
+      "meaning": "introducing",
+      "accept": [
+        "introducing",
+        "introduce",
+        "introduction",
+        "introduced",
+        "explaining",
+        "explain",
+        "explanation",
+        "presenting",
+        "showing",
+        "telling him about",
+        "telling him",
+        "filling him in",
+        "describing",
+        "show him",
+        "tell him",
+        "briefing",
+        "giving him"
+      ]
+    },
+    {
+      "meaning": "to him",
+      "accept": [
+        "him",
+        "guy",
+        "newcomer",
+        "new guy",
+        "kid"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I"
+    },
+    {
+      "hanzi": "这",
+      "pinyin": "zhè",
+      "gloss": "this, right now (adds emphasis)"
+    },
+    {
+      "hanzi": "不是…吗",
+      "pinyin": "bú shì … ma",
+      "gloss": "isn't it …?"
+    },
+    {
+      "hanzi": "在",
+      "pinyin": "zài",
+      "gloss": "(action in progress)"
+    },
+    {
+      "hanzi": "给",
+      "pinyin": "gěi",
+      "gloss": "to, for"
+    },
+    {
+      "hanzi": "他",
+      "pinyin": "tā",
+      "gloss": "him"
+    },
+    {
+      "hanzi": "介绍",
+      "pinyin": "jièshào",
+      "gloss": "to introduce, to explain"
+    }
+  ],
+  "hardest": 6
+}

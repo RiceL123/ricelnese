@@ -1,0 +1,85 @@
+{
+  "id": "joy-of-life-odd-introduction",
+  "date": "2027-05-08",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "Fan Xian",
+    "url": "https://www.youtube.com/watch?v=YuOAepgy688",
+    "start": 41.8,
+    "end": 44.25
+  },
+  "context": "In Joy of Life (2019), Fan Xian walks up to Fan Sizhe, the second son of the Fan family, with something greasy in his hand and a very serious face.",
+  "hanzi": "这不是鸡腿，这是个姑娘。",
+  "pinyin": "zhè bú shì jītuǐ, zhè shì gè gūniang.",
+  "translation": "This isn't a chicken leg, this is a girl.",
+  "chunks": [
+    {
+      "meaning": "this is not",
+      "accept": [
+        "not",
+        "no chicken"
+      ]
+    },
+    {
+      "meaning": "a chicken leg",
+      "accept": [
+        "chicken leg",
+        "chicken legs",
+        "drumstick",
+        "drumsticks",
+        "chicken thigh",
+        "chicken thighs",
+        "chicken drumstick",
+        "chicken",
+        "leg of chicken"
+      ]
+    },
+    {
+      "meaning": "it is a girl",
+      "accept": [
+        "girl",
+        "girls",
+        "young lady",
+        "lady",
+        "young woman",
+        "woman",
+        "maiden",
+        "lass",
+        "miss",
+        "damsel",
+        "gal"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "这",
+      "pinyin": "zhè",
+      "gloss": "this"
+    },
+    {
+      "hanzi": "不是",
+      "pinyin": "bú shì",
+      "gloss": "is not"
+    },
+    {
+      "hanzi": "鸡腿",
+      "pinyin": "jītuǐ",
+      "gloss": "chicken leg, drumstick"
+    },
+    {
+      "hanzi": "个",
+      "pinyin": "gè",
+      "gloss": "measure word"
+    },
+    {
+      "hanzi": "姑娘",
+      "pinyin": "gūniang",
+      "gloss": "girl, young lady"
+    }
+  ],
+  "hardest": 2
+}

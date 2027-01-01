@@ -1,0 +1,109 @@
+{
+  "id": "all-devouring-whale-teacup",
+  "date": "2027-05-29",
+  "language": "zh-CN",
+  "source": {
+    "title": "The All-devouring Whale: Homecoming",
+    "titleZh": "鲲吞天下之掌门归来",
+    "kind": "show",
+    "character": "Bai Liansu",
+    "url": "https://www.youtube.com/watch?v=vVMRvv-8dWo",
+    "start": 1280.2,
+    "end": 1282.75
+  },
+  "context": "In episode 1 of The All-devouring Whale: Homecoming (2025), Bai Liansu sips tea at night and questions her prisoner, Liu Fengmang.",
+  "hanzi": "知道我为什么留你不杀吗？",
+  "pinyin": "zhīdào wǒ wèishénme liú nǐ bù shā ma?",
+  "translation": "Do you know why I've kept you alive?",
+  "chunks": [
+    {
+      "meaning": "do you know why",
+      "accept": [
+        "know why",
+        "know reason",
+        "any idea why",
+        "idea why",
+        "guess why",
+        "know what reason",
+        "wonder why",
+        "wondering why",
+        "aware why",
+        "understand why",
+        "why do you think",
+        "tell why",
+        "why did i",
+        "why have i",
+        "why i"
+      ]
+    },
+    {
+      "meaning": "kept you alive / didn't kill you",
+      "accept": [
+        "kept you alive",
+        "keep you alive",
+        "keeping you alive",
+        "left you alive",
+        "leave you alive",
+        "leaving you alive",
+        "let you live",
+        "letting you live",
+        "spare you",
+        "spared you",
+        "sparing you",
+        "spare your life",
+        "spared your life",
+        "sparing your life",
+        "not kill you",
+        "not killed you",
+        "not killing you",
+        "not kill",
+        "not killed",
+        "not executed",
+        "not execute",
+        "not have you killed",
+        "not had you killed",
+        "still alive",
+        "kept you around",
+        "keep your life",
+        "kept your life",
+        "not dead",
+        "not end your life",
+        "not taken your life",
+        "not take your life"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "知道",
+      "pinyin": "zhīdào",
+      "gloss": "to know"
+    },
+    {
+      "hanzi": "为什么",
+      "pinyin": "wèishénme",
+      "gloss": "why"
+    },
+    {
+      "hanzi": "留",
+      "pinyin": "liú",
+      "gloss": "to keep"
+    },
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    },
+    {
+      "hanzi": "杀",
+      "pinyin": "shā",
+      "gloss": "to kill"
+    },
+    {
+      "hanzi": "吗",
+      "pinyin": "ma",
+      "gloss": "(question)"
+    }
+  ],
+  "hardest": 2
+}

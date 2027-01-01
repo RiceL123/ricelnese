@@ -1,0 +1,138 @@
+{
+  "id": "all-devouring-whale-eight-bowls",
+  "date": "2027-06-16",
+  "language": "zh-CN",
+  "source": {
+    "title": "The All-devouring Whale: Homecoming",
+    "titleZh": "鲲吞天下之掌门归来",
+    "kind": "show",
+    "character": "Sister Yue",
+    "url": "https://www.youtube.com/watch?v=pGGVwhOEo_8",
+    "start": 4187.8,
+    "end": 4192.4
+  },
+  "context": "In The All-devouring Whale: Homecoming (2025), Sister Yue yells across the desert at Duan Ye, a former disciple of her sect who now leads the enemy group.",
+  "hanzi": "喂，段八碗！你果然是记恨你月姐我给你打饭打少了！",
+  "pinyin": "wèi, Duàn Bā Wǎn! nǐ guǒrán shì jìhèn nǐ Yuè jiě wǒ gěi nǐ dǎfàn dǎ shǎo le!",
+  "translation": "Hey, Eight-Bowls Duan! So you really do hold a grudge because Sister Yue here gave you too little food!",
+  "chunks": [
+    {
+      "meaning": "hold a grudge",
+      "accept": [
+        "grudge",
+        "grudges",
+        "resent",
+        "resents",
+        "resentful",
+        "resented",
+        "hate",
+        "hates",
+        "hated",
+        "hating",
+        "bitter",
+        "mad at",
+        "angry",
+        "mad",
+        "upset",
+        "hold it against",
+        "holding it against",
+        "held it against",
+        "not forgiven",
+        "never forgave",
+        "not forgotten",
+        "begrudge",
+        "sore about",
+        "still sore",
+        "salty",
+        "pissed",
+        "revenge",
+        "getting back at",
+        "get back at",
+        "have it in for",
+        "got it in for",
+        "holding against",
+        "blame"
+      ]
+    },
+    {
+      "meaning": "gave you too little food",
+      "accept": [
+        "little food",
+        "less food",
+        "less rice",
+        "little rice",
+        "not enough food",
+        "not enough rice",
+        "not give you enough",
+        "not giving you enough",
+        "not serve you enough",
+        "not serving you enough",
+        "not feed you enough",
+        "not feeding you enough",
+        "more food",
+        "more rice",
+        "small portion",
+        "small portions",
+        "smaller portion",
+        "smaller portions",
+        "too little",
+        "not enough to eat",
+        "skimped",
+        "skimping",
+        "not fill your bowl",
+        "served you less",
+        "gave you less",
+        "serving you less",
+        "giving you less",
+        "short on food",
+        "so little",
+        "underfed",
+        "underfeeding",
+        "not enough",
+        "stingy",
+        "short changed",
+        "shortchanged",
+        "few portions",
+        "shorted"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "碗",
+      "pinyin": "wǎn",
+      "gloss": "bowl"
+    },
+    {
+      "hanzi": "果然",
+      "pinyin": "guǒrán",
+      "gloss": "just as I thought"
+    },
+    {
+      "hanzi": "记恨",
+      "pinyin": "jìhèn",
+      "gloss": "to bear a grudge"
+    },
+    {
+      "hanzi": "你月姐我",
+      "pinyin": "nǐ Yuè jiě wǒ",
+      "gloss": "me, your Sister Yue"
+    },
+    {
+      "hanzi": "给",
+      "pinyin": "gěi",
+      "gloss": "for, to"
+    },
+    {
+      "hanzi": "打饭",
+      "pinyin": "dǎfàn",
+      "gloss": "to dish out food"
+    },
+    {
+      "hanzi": "少",
+      "pinyin": "shǎo",
+      "gloss": "little, too little"
+    }
+  ],
+  "hardest": 2
+}

@@ -1,0 +1,105 @@
+{
+  "id": "false-memory-broken-glasses",
+  "date": "2027-05-22",
+  "language": "zh-CN",
+  "source": {
+    "title": "False Memory",
+    "titleZh": "记忆管理局",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=006F7EQDBAU",
+    "start": 614.37,
+    "end": 618.05
+  },
+  "context": "In the original False Memory short film (2020), a boy with glasses hangs his head and thinks back after his glasses have been smashed.",
+  "hanzi": "人生最重要的，就是那几次选择。",
+  "pinyin": "rénshēng zuì zhòngyào de, jiù shì nà jǐ cì xuǎnzé.",
+  "translation": "What matters most in life is just those few choices.",
+  "chunks": [
+    {
+      "meaning": "in life",
+      "accept": [
+        "life",
+        "lifes",
+        "life s",
+        "lifetime",
+        "lives",
+        "living"
+      ]
+    },
+    {
+      "meaning": "the most important",
+      "accept": [
+        "most important",
+        "matters most",
+        "matter most",
+        "most crucial",
+        "most vital",
+        "most significant",
+        "importance",
+        "what matters",
+        "really matters",
+        "truly matters",
+        "key",
+        "most essential",
+        "biggest",
+        "most critical",
+        "important thing",
+        "important things",
+        "important part"
+      ]
+    },
+    {
+      "meaning": "those few choices",
+      "accept": [
+        "choice",
+        "choices",
+        "decision",
+        "decisions",
+        "choose",
+        "choosing",
+        "deciding",
+        "chose",
+        "decide",
+        "options"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "人生",
+      "pinyin": "rénshēng",
+      "gloss": "(a person's) life"
+    },
+    {
+      "hanzi": "最",
+      "pinyin": "zuì",
+      "gloss": "most"
+    },
+    {
+      "hanzi": "重要",
+      "pinyin": "zhòngyào",
+      "gloss": "important"
+    },
+    {
+      "hanzi": "就是",
+      "pinyin": "jiù shì",
+      "gloss": "is exactly, is just"
+    },
+    {
+      "hanzi": "那",
+      "pinyin": "nà",
+      "gloss": "those"
+    },
+    {
+      "hanzi": "几次",
+      "pinyin": "jǐ cì",
+      "gloss": "a few (times)"
+    },
+    {
+      "hanzi": "选择",
+      "pinyin": "xuǎnzé",
+      "gloss": "choice, to choose"
+    }
+  ],
+  "hardest": 6
+}

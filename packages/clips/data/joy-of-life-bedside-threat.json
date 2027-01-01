@@ -1,0 +1,98 @@
+{
+  "id": "joy-of-life-bedside-threat",
+  "date": "2027-06-29",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "Lin Wan'er",
+    "url": "https://www.youtube.com/watch?v=m3HuxbifunY",
+    "start": 37.05,
+    "end": 38.9
+  },
+  "context": "In Joy of Life (2019), Fan Xian has sneaked into Lin Wan'er's room at night and flopped down on her bed, and she has run out of patience.",
+  "hanzi": "你不起来，我走了。",
+  "pinyin": "nǐ bù qǐlái, wǒ zǒu le.",
+  "translation": "If you don't get up, I'm leaving.",
+  "chunks": [
+    {
+      "meaning": "if you do not get up",
+      "accept": [
+        "not get up",
+        "not getting up",
+        "not get out of bed",
+        "not stand up",
+        "not rise",
+        "not going to get up",
+        "not wake up",
+        "not sit up",
+        "not stand",
+        "not got up",
+        "not get off",
+        "not get yourself up",
+        "unless you get up",
+        "get up or",
+        "refuse to get up",
+        "get up now or",
+        "get up otherwise",
+        "get up or else",
+        "stay in bed",
+        "stay lying",
+        "stay down",
+        "keep lying"
+      ]
+    },
+    {
+      "meaning": "I am leaving",
+      "accept": [
+        "leave",
+        "leaving",
+        "going",
+        "go",
+        "i am off",
+        "walk out",
+        "walking out",
+        "walk away",
+        "walking away",
+        "i am out",
+        "i am gone",
+        "i will be gone",
+        "will be off",
+        "head out",
+        "heading out",
+        "take off",
+        "taking off",
+        "depart"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    },
+    {
+      "hanzi": "不",
+      "pinyin": "bù",
+      "gloss": "not"
+    },
+    {
+      "hanzi": "起来",
+      "pinyin": "qǐlái",
+      "gloss": "to get up"
+    },
+    {
+      "hanzi": "走",
+      "pinyin": "zǒu",
+      "gloss": "to leave, to go"
+    },
+    {
+      "hanzi": "了",
+      "pinyin": "le",
+      "gloss": "(change of state)"
+    }
+  ],
+  "hardest": 2
+}

@@ -1,0 +1,136 @@
+{
+  "id": "all-devouring-whale-overboard",
+  "date": "2027-07-04",
+  "language": "zh-CN",
+  "source": {
+    "title": "The All-devouring Whale: Homecoming",
+    "titleZh": "鲲吞天下之掌门归来",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=pGGVwhOEo_8",
+    "start": 5452.6,
+    "end": 5457.2
+  },
+  "context": "In The All-devouring Whale: Homecoming (2025), a blond contestant has just come up for air in the sea during a contest and shakes his fist in anger.",
+  "hanzi": "竟敢暗算我们！要是还有储能，看我不一拳打爆你！",
+  "pinyin": "jìng gǎn ànsuàn wǒmen! yàoshi hái yǒu chǔnéng, kàn wǒ bú yì quán dǎbào nǐ!",
+  "translation": "How dare you ambush us! If I had any energy left, I'd smash you with one punch!",
+  "chunks": [
+    {
+      "meaning": "dared to attack us by surprise",
+      "accept": [
+        "how dare",
+        "dare",
+        "dared",
+        "daring",
+        "got nerve",
+        "some nerve",
+        "have nerve",
+        "had nerve",
+        "ambush",
+        "ambushed",
+        "ambushing",
+        "plot against",
+        "plotted against",
+        "plotting against",
+        "scheme against",
+        "schemed against",
+        "scheming against",
+        "sneak attack",
+        "attacked us",
+        "attack us",
+        "tricked us",
+        "trick us",
+        "set us up",
+        "backstab",
+        "backstabbed",
+        "stabbed us in back",
+        "double cross",
+        "play dirty",
+        "played dirty",
+        "attacking us",
+        "attacks us",
+        "jump us",
+        "jumped us",
+        "jumping us",
+        "stab us in back",
+        "conspire against",
+        "conspired against"
+      ]
+    },
+    {
+      "meaning": "if I had energy left",
+      "accept": [
+        "energy",
+        "power",
+        "charge",
+        "charged",
+        "juice",
+        "stored",
+        "reserves",
+        "strength",
+        "battery",
+        "fuel"
+      ]
+    },
+    {
+      "meaning": "I'd smash you with one punch",
+      "accept": [
+        "punch",
+        "fist",
+        "blow you up",
+        "smash you",
+        "knock you out",
+        "blow you to pieces",
+        "blast you",
+        "one hit",
+        "one blow",
+        "beat you up",
+        "pummel you",
+        "crush you",
+        "explode you",
+        "knock your",
+        "punch him",
+        "smash him",
+        "blow him up"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "竟敢",
+      "pinyin": "jìng gǎn",
+      "gloss": "to have the nerve to"
+    },
+    {
+      "hanzi": "暗算",
+      "pinyin": "ànsuàn",
+      "gloss": "to plot against, to ambush"
+    },
+    {
+      "hanzi": "要是",
+      "pinyin": "yàoshi",
+      "gloss": "if"
+    },
+    {
+      "hanzi": "储能",
+      "pinyin": "chǔnéng",
+      "gloss": "stored energy"
+    },
+    {
+      "hanzi": "看我不…",
+      "pinyin": "kàn wǒ bú …",
+      "gloss": "just watch me … (threat)"
+    },
+    {
+      "hanzi": "一拳",
+      "pinyin": "yì quán",
+      "gloss": "one punch"
+    },
+    {
+      "hanzi": "打爆",
+      "pinyin": "dǎbào",
+      "gloss": "to smash, to blow up"
+    }
+  ],
+  "hardest": 1
+}

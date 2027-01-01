@@ -1,0 +1,105 @@
+{
+  "id": "all-devouring-whale-corridor",
+  "date": "2027-09-06",
+  "language": "zh-CN",
+  "source": {
+    "title": "The All-devouring Whale: Homecoming",
+    "titleZh": "鲲吞天下之掌门归来",
+    "kind": "show",
+    "character": "Liu Fengmang",
+    "url": "https://www.youtube.com/watch?v=vVMRvv-8dWo",
+    "start": 1232.4,
+    "end": 1235.95
+  },
+  "context": "In episode 1 of The All-devouring Whale: Homecoming (2025), Liu Fengmang is led down a corridor at night to see Miss Bai and laughs nervously.",
+  "hanzi": "应该不会严刑拷打什么的吧？",
+  "pinyin": "yīnggāi bú huì yánxíng kǎodǎ shénme de ba?",
+  "translation": "They're not going to torture me or anything, right?",
+  "chunks": [
+    {
+      "meaning": "probably not going to (hopeful guess)",
+      "accept": [
+        "not",
+        "will not",
+        "would not",
+        "should not",
+        "not going to",
+        "not gonna",
+        "surely not",
+        "hopefully not",
+        "hope not",
+        "probably not",
+        "no way",
+        "never",
+        "unlikely",
+        "hopefully no",
+        "there will be no",
+        "there should be no",
+        "there would be no",
+        "no torture",
+        "no torturing",
+        "right",
+        "do you think",
+        "is she going to",
+        "is he going to",
+        "are they going to"
+      ]
+    },
+    {
+      "meaning": "torture",
+      "accept": [
+        "torture",
+        "tortured",
+        "torturing",
+        "tortures",
+        "beat me up",
+        "beat me",
+        "beaten up",
+        "beaten",
+        "beating",
+        "beat us",
+        "interrogate",
+        "interrogated",
+        "interrogation",
+        "interrogating",
+        "flog",
+        "flogged",
+        "whip me",
+        "whipped",
+        "cruel punishment",
+        "harsh punishment",
+        "severe punishment",
+        "rough me up",
+        "third degree"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "应该",
+      "pinyin": "yīnggāi",
+      "gloss": "should, probably"
+    },
+    {
+      "hanzi": "不会",
+      "pinyin": "bú huì",
+      "gloss": "will not"
+    },
+    {
+      "hanzi": "严刑拷打",
+      "pinyin": "yánxíng kǎodǎ",
+      "gloss": "to torture, to beat under interrogation"
+    },
+    {
+      "hanzi": "什么的",
+      "pinyin": "shénme de",
+      "gloss": "or something, and so on"
+    },
+    {
+      "hanzi": "吧",
+      "pinyin": "ba",
+      "gloss": "right? (guess)"
+    }
+  ],
+  "hardest": 2
+}

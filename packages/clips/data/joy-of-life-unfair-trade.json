@@ -1,0 +1,114 @@
+{
+  "id": "joy-of-life-unfair-trade",
+  "date": "2027-05-17",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "Fan Xian",
+    "url": "https://www.youtube.com/watch?v=X_xd_ty8ajk",
+    "start": 61.45,
+    "end": 64.5
+  },
+  "context": "In Joy of Life (2019), Fan Xian has snatched a stick of candied fruit from a little boy and now holds out a coin while the boy glares at him.",
+  "hanzi": "这样，这给你，这归我了，好不好？",
+  "pinyin": "zhèyàng, zhè gěi nǐ, zhè guī wǒ le, hǎo bu hǎo?",
+  "translation": "How about this: you get this, and I get this, okay?",
+  "chunks": [
+    {
+      "meaning": "this is for you",
+      "accept": [
+        "give you",
+        "giving you",
+        "for you",
+        "you get",
+        "you can have",
+        "you have",
+        "you take",
+        "you keep",
+        "yours",
+        "to you",
+        "goes to you",
+        "you can take",
+        "you can keep",
+        "take this",
+        "have this one",
+        "here you go",
+        "you got"
+      ]
+    },
+    {
+      "meaning": "this becomes mine",
+      "accept": [
+        "mine",
+        "i get",
+        "i will get",
+        "i take",
+        "i will take",
+        "i am taking",
+        "i keep",
+        "i will keep",
+        "i have",
+        "i will have",
+        "i can have",
+        "for me",
+        "to me",
+        "give me",
+        "belongs to me",
+        "my one",
+        "i can keep",
+        "i can take",
+        "i got"
+      ]
+    },
+    {
+      "meaning": "okay?",
+      "accept": [
+        "ok",
+        "okay",
+        "alright",
+        "all right",
+        "how about",
+        "what about",
+        "what do you say",
+        "deal",
+        "good",
+        "sound good",
+        "sounds good",
+        "fine",
+        "fair",
+        "shall we",
+        "agreed",
+        "right",
+        "yes or no",
+        "what do you think",
+        "is that cool",
+        "you in"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "这样",
+      "pinyin": "zhèyàng",
+      "gloss": "like this, how about this"
+    },
+    {
+      "hanzi": "给",
+      "pinyin": "gěi",
+      "gloss": "to give, for"
+    },
+    {
+      "hanzi": "归",
+      "pinyin": "guī",
+      "gloss": "to belong to, go to"
+    },
+    {
+      "hanzi": "好不好",
+      "pinyin": "hǎo bu hǎo",
+      "gloss": "okay?, how about it?"
+    }
+  ],
+  "hardest": 2
+}

@@ -1,0 +1,115 @@
+{
+  "id": "false-memory-lighter-spark",
+  "date": "2027-05-03",
+  "language": "zh-CN",
+  "source": {
+    "title": "False Memory",
+    "titleZh": "记忆管理局",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=yfz2c9LE6ew",
+    "start": 31.03,
+    "end": 33.71
+  },
+  "context": "In the trailer for False Memory (2026), a voice gives Guan Chao some parting words as a thumb pulls back the hammer of a glowing gun.",
+  "hanzi": "去创造你想要的结局吧。",
+  "pinyin": "qù chuàngzào nǐ xiǎng yào de jiéjú ba.",
+  "translation": "Go and create the ending you want.",
+  "chunks": [
+    {
+      "meaning": "go create",
+      "accept": [
+        "create",
+        "creating",
+        "make",
+        "build",
+        "craft",
+        "write",
+        "forge",
+        "shape",
+        "produce",
+        "bring about",
+        "invent",
+        "making",
+        "realize",
+        "realise",
+        "achieve"
+      ]
+    },
+    {
+      "meaning": "the ending",
+      "accept": [
+        "ending",
+        "endings",
+        "end",
+        "outcome",
+        "conclusion",
+        "finale",
+        "result",
+        "final",
+        "finish"
+      ]
+    },
+    {
+      "meaning": "that you want",
+      "accept": [
+        "you want",
+        "you wanted",
+        "you wish",
+        "you desire",
+        "you would like",
+        "you had like",
+        "you d like",
+        "youd like",
+        "you like",
+        "want to see",
+        "you hope",
+        "of your choice",
+        "you choose",
+        "your own",
+        "you dream",
+        "your desired",
+        "your ideal",
+        "you are after",
+        "you prefer"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "去",
+      "pinyin": "qù",
+      "gloss": "to go (and do)"
+    },
+    {
+      "hanzi": "创造",
+      "pinyin": "chuàngzào",
+      "gloss": "to create"
+    },
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    },
+    {
+      "hanzi": "想要",
+      "pinyin": "xiǎng yào",
+      "gloss": "to want"
+    },
+    {
+      "hanzi": "的",
+      "pinyin": "de",
+      "gloss": "(links 'you want' to 'ending')"
+    },
+    {
+      "hanzi": "结局",
+      "pinyin": "jiéjú",
+      "gloss": "ending, outcome"
+    },
+    {
+      "hanzi": "吧",
+      "pinyin": "ba",
+      "gloss": "(makes it a friendly urging)"
+    }
+  ],
+  "hardest": 5
+}

@@ -1,0 +1,130 @@
+{
+  "id": "wuwa-arcade-friends",
+  "date": "2027-09-01",
+  "language": "zh-CN",
+  "source": {
+    "title": "Wuthering Waves",
+    "titleZh": "鸣潮",
+    "kind": "game",
+    "character": "Denia",
+    "url": "https://www.youtube.com/watch?v=SFJewzi0l3U",
+    "start": 233.5,
+    "end": 236.25
+  },
+  "context": "In a trailer for the game Wuthering Waves (2024), pink-haired Denia is at an arcade with her friends, and one of them has just asked why she is staring into space.",
+  "hanzi": "玩累了，我们去吃饭吧。",
+  "pinyin": "wán lèi le, wǒmen qù chīfàn ba.",
+  "translation": "I'm tired from playing. Let's go eat.",
+  "chunks": [
+    {
+      "meaning": "tired from playing",
+      "accept": [
+        "tired",
+        "exhausted",
+        "worn out",
+        "tuckered out",
+        "wiped out",
+        "wore myself out",
+        "weary",
+        "fatigued",
+        "pooped",
+        "beat",
+        "knackered",
+        "played out",
+        "gamed out",
+        "burned out",
+        "burnt out",
+        "played too much",
+        "played enough",
+        "had enough playing",
+        "had enough gaming",
+        "had enough fun",
+        "played myself out",
+        "drained",
+        "done playing",
+        "spent from playing"
+      ]
+    },
+    {
+      "meaning": "let's go",
+      "accept": [
+        "let us",
+        "lets",
+        "we should",
+        "shall we",
+        "we could",
+        "why do not we",
+        "we can",
+        "how about",
+        "what about",
+        "wanna",
+        "want to",
+        "can we",
+        "should we",
+        "we go",
+        "we will",
+        "we are going",
+        "we are gonna",
+        "come on",
+        "time to",
+        "i say we",
+        "time for",
+        "may we"
+      ]
+    },
+    {
+      "meaning": "eat",
+      "accept": [
+        "eat",
+        "eating",
+        "food",
+        "meal",
+        "lunch",
+        "dinner",
+        "bite",
+        "grab something",
+        "supper",
+        "dine",
+        "something to eat"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "玩",
+      "pinyin": "wán",
+      "gloss": "to play"
+    },
+    {
+      "hanzi": "累",
+      "pinyin": "lèi",
+      "gloss": "tired"
+    },
+    {
+      "hanzi": "了",
+      "pinyin": "le",
+      "gloss": "(shows a change: now)"
+    },
+    {
+      "hanzi": "我们",
+      "pinyin": "wǒmen",
+      "gloss": "we, us"
+    },
+    {
+      "hanzi": "去",
+      "pinyin": "qù",
+      "gloss": "to go"
+    },
+    {
+      "hanzi": "吃饭",
+      "pinyin": "chīfàn",
+      "gloss": "to eat, to have a meal"
+    },
+    {
+      "hanzi": "吧",
+      "pinyin": "ba",
+      "gloss": "(makes a suggestion)"
+    }
+  ],
+  "hardest": 1
+}

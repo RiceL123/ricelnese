@@ -1,0 +1,118 @@
+{
+  "id": "all-devouring-whale-last-island",
+  "date": "2027-06-07",
+  "language": "zh-CN",
+  "source": {
+    "title": "The All-devouring Whale: Homecoming",
+    "titleZh": "鲲吞天下之掌门归来",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=pGGVwhOEo_8",
+    "start": 5623.9,
+    "end": 5630.6
+  },
+  "context": "In The All-devouring Whale: Homecoming (2025), a rival with a giant eyeball on his head faces Liu Fengmang of the Lingxiao Pavilion near the end of a contest.",
+  "hanzi": "那就让我看看，凌霄阁还有什么能耐吧。",
+  "pinyin": "nà jiù ràng wǒ kànkan, Língxiāo Gé hái yǒu shénme néngnai ba.",
+  "translation": "Then let me see what else the Lingxiao Pavilion can do.",
+  "chunks": [
+    {
+      "meaning": "let me see",
+      "accept": [
+        "let me see",
+        "let me take look",
+        "let me have look",
+        "let me look",
+        "show me",
+        "let us see",
+        "i will see",
+        "i want to see",
+        "let me find out",
+        "let me watch",
+        "let me witness",
+        "allow me to see",
+        "i would like to see",
+        "have me see",
+        "let me check",
+        "have look",
+        "take look"
+      ]
+    },
+    {
+      "meaning": "what other abilities",
+      "accept": [
+        "what else",
+        "what other",
+        "what more",
+        "what skills",
+        "what skill",
+        "what abilities",
+        "what ability",
+        "what tricks",
+        "what powers",
+        "what power",
+        "what talents",
+        "what talent",
+        "what capabilities",
+        "what strength",
+        "what kind of skills",
+        "what kind of abilities",
+        "what kind of tricks",
+        "what kind of power",
+        "what sort of",
+        "capable of",
+        "can do",
+        "can still do",
+        "still can do",
+        "has left",
+        "have left",
+        "has to offer",
+        "have to offer",
+        "has got",
+        "is made of",
+        "other tricks",
+        "other skills",
+        "other abilities",
+        "more tricks",
+        "any other",
+        "up its sleeve",
+        "up your sleeve",
+        "up their sleeve",
+        "still has",
+        "still have"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "那就",
+      "pinyin": "nà jiù",
+      "gloss": "then, in that case"
+    },
+    {
+      "hanzi": "让",
+      "pinyin": "ràng",
+      "gloss": "to let"
+    },
+    {
+      "hanzi": "看看",
+      "pinyin": "kànkan",
+      "gloss": "to take a look"
+    },
+    {
+      "hanzi": "凌霄阁",
+      "pinyin": "Língxiāo Gé",
+      "gloss": "Lingxiao Pavilion (a sect)"
+    },
+    {
+      "hanzi": "还有",
+      "pinyin": "hái yǒu",
+      "gloss": "still have, what else"
+    },
+    {
+      "hanzi": "能耐",
+      "pinyin": "néngnai",
+      "gloss": "ability, skill"
+    }
+  ],
+  "hardest": 5
+}

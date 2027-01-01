@@ -1,0 +1,117 @@
+{
+  "id": "all-devouring-whale-tagalong",
+  "date": "2027-07-22",
+  "language": "zh-CN",
+  "source": {
+    "title": "The All-devouring Whale: Homecoming",
+    "titleZh": "鲲吞天下之掌门归来",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=pGGVwhOEo_8",
+    "start": 4015.35,
+    "end": 4017.6
+  },
+  "context": "In The All-devouring Whale: Homecoming (2025), a dark-haired young disciple points at the cocky blond fighter standing behind Liu Fengmang when the group meets up again.",
+  "hanzi": "你怎么把那个讨厌鬼也带回来了？",
+  "pinyin": "nǐ zěnme bǎ nàge tǎoyànguǐ yě dài huílái le?",
+  "translation": "Why did you bring that annoying guy back too?",
+  "chunks": [
+    {
+      "meaning": "why / how come",
+      "accept": [
+        "why",
+        "how come",
+        "how could you",
+        "what made you",
+        "what for",
+        "what are you doing",
+        "what is with",
+        "how did you",
+        "what were you thinking",
+        "for what reason",
+        "why'd",
+        "whyd"
+      ]
+    },
+    {
+      "meaning": "that annoying person",
+      "accept": [
+        "annoying",
+        "nuisance",
+        "pest",
+        "nasty",
+        "jerk",
+        "obnoxious",
+        "irritating",
+        "pain in neck",
+        "pain in ass",
+        "disgusting",
+        "hateful",
+        "detestable",
+        "unpleasant",
+        "loathsome",
+        "creep",
+        "insufferable",
+        "horrible",
+        "bothersome",
+        "unlikable",
+        "dislikable",
+        "brat",
+        "hated",
+        "awful",
+        "asshole",
+        "troublesome",
+        "pesky"
+      ]
+    },
+    {
+      "meaning": "bring back",
+      "accept": [
+        "bring",
+        "brought",
+        "bringing",
+        "take him back",
+        "took him back",
+        "taking him back",
+        "drag",
+        "dragged",
+        "dragging",
+        "come back with",
+        "came back with",
+        "return with",
+        "returned with",
+        "take that",
+        "took that",
+        "let that",
+        "have that"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "怎么",
+      "pinyin": "zěnme",
+      "gloss": "how come, why"
+    },
+    {
+      "hanzi": "把",
+      "pinyin": "bǎ",
+      "gloss": "(puts the object before the verb)"
+    },
+    {
+      "hanzi": "讨厌鬼",
+      "pinyin": "tǎoyànguǐ",
+      "gloss": "annoying person, pest"
+    },
+    {
+      "hanzi": "也",
+      "pinyin": "yě",
+      "gloss": "also, too"
+    },
+    {
+      "hanzi": "带回来",
+      "pinyin": "dài huílái",
+      "gloss": "to bring back"
+    }
+  ],
+  "hardest": 2
+}

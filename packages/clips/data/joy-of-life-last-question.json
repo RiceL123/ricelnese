@@ -1,0 +1,83 @@
+{
+  "id": "joy-of-life-last-question",
+  "date": "2027-04-20",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "Teng Zijing",
+    "url": "https://www.youtube.com/watch?v=82HmJE8rKjA",
+    "start": 106.15,
+    "end": 108.1
+  },
+  "context": "In Joy of Life (2019), the assassin Teng Zijing stands over Fan Xian, sure that the poison on his dagger has already won him the fight.",
+  "hanzi": "你临死前，我问你个事。",
+  "pinyin": "nǐ línsǐ qián, wǒ wèn nǐ gè shì.",
+  "translation": "Before you die, let me ask you something.",
+  "chunks": [
+    {
+      "meaning": "before you die",
+      "accept": [
+        "before you die",
+        "before dying",
+        "before you are dead",
+        "before your death",
+        "before death",
+        "before i kill you",
+        "before you go",
+        "before you pass",
+        "you are about to die",
+        "you are dying",
+        "you die",
+        "on your deathbed",
+        "last moments",
+        "last breath",
+        "final moments",
+        "about to die",
+        "before you kick",
+        "prior to your death",
+        "prior to dying"
+      ]
+    },
+    {
+      "meaning": "I ask you something",
+      "accept": [
+        "ask",
+        "asking",
+        "question",
+        "questions",
+        "inquire",
+        "tell me something",
+        "tell me one thing",
+        "answer me",
+        "want to know something",
+        "want to know one thing",
+        "like to know something"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "临死",
+      "pinyin": "línsǐ",
+      "gloss": "on the point of death"
+    },
+    {
+      "hanzi": "前",
+      "pinyin": "qián",
+      "gloss": "before"
+    },
+    {
+      "hanzi": "问",
+      "pinyin": "wèn",
+      "gloss": "to ask"
+    },
+    {
+      "hanzi": "事",
+      "pinyin": "shì",
+      "gloss": "matter, thing"
+    }
+  ],
+  "hardest": 0
+}

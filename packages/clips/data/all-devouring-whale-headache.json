@@ -1,0 +1,84 @@
+{
+  "id": "all-devouring-whale-headache",
+  "date": "2027-06-25",
+  "language": "zh-CN",
+  "source": {
+    "title": "The All-devouring Whale: Homecoming",
+    "titleZh": "鲲吞天下之掌门归来",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=pGGVwhOEo_8",
+    "start": 3964.42,
+    "end": 3966.15
+  },
+  "context": "In The All-devouring Whale: Homecoming (2025), a pink-haired girl who knows Liu Fengmang from before looks up at him in the desert after he says his head hurts.",
+  "hanzi": "你那个怪病又犯了吗？",
+  "pinyin": "nǐ nàge guàibìng yòu fàn le ma?",
+  "translation": "Is that strange illness of yours acting up again?",
+  "chunks": [
+    {
+      "meaning": "strange illness",
+      "accept": [
+        "illness",
+        "disease",
+        "sickness",
+        "ailment",
+        "condition",
+        "malady",
+        "disorder",
+        "syndrome",
+        "sick",
+        "affliction"
+      ]
+    },
+    {
+      "meaning": "acting up again",
+      "accept": [
+        "again",
+        "back",
+        "returned",
+        "return",
+        "relapse",
+        "relapsed",
+        "relapsing",
+        "flare up",
+        "flaring up",
+        "flared up",
+        "recurring",
+        "recurred",
+        "once more",
+        "another attack",
+        "another episode",
+        "came back",
+        "come back"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "那个",
+      "pinyin": "nàge",
+      "gloss": "that"
+    },
+    {
+      "hanzi": "怪病",
+      "pinyin": "guàibìng",
+      "gloss": "strange illness"
+    },
+    {
+      "hanzi": "又",
+      "pinyin": "yòu",
+      "gloss": "again"
+    },
+    {
+      "hanzi": "犯",
+      "pinyin": "fàn",
+      "gloss": "to have an attack (of an old illness)"
+    },
+    {
+      "hanzi": "吗",
+      "pinyin": "ma",
+      "gloss": "(question)"
+    }
+  ],
+  "hardest": 3
+}

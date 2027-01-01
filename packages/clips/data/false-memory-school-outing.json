@@ -1,0 +1,123 @@
+{
+  "id": "false-memory-school-outing",
+  "date": "2027-02-07",
+  "language": "zh-CN",
+  "source": {
+    "title": "False Memory",
+    "titleZh": "记忆管理局",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=006F7EQDBAU",
+    "start": 635.22,
+    "end": 637.62
+  },
+  "context": "In the original False Memory short film (2020), a boy with glasses remembers how a school trip ended after everyone forgot about him.",
+  "hanzi": "于是只好骑了几十公里回去。",
+  "pinyin": "yúshì zhǐhǎo qí le jǐ shí gōnglǐ huíqù.",
+  "translation": "So I had no choice but to ride dozens of kilometers back.",
+  "chunks": [
+    {
+      "meaning": "had no choice but to",
+      "accept": [
+        "had to",
+        "have to",
+        "no choice",
+        "no other choice",
+        "could only",
+        "can only",
+        "forced to",
+        "only option",
+        "had no option",
+        "no option",
+        "no other option",
+        "must",
+        "needed to",
+        "stuck",
+        "ended up having to",
+        "all i could do",
+        "no alternative",
+        "obliged to",
+        "only thing i could do",
+        "only way"
+      ]
+    },
+    {
+      "meaning": "ride (a bike)",
+      "accept": [
+        "ride",
+        "rode",
+        "riding",
+        "ridden",
+        "cycle",
+        "cycled",
+        "cycling",
+        "bike",
+        "biked",
+        "biking",
+        "bicycle",
+        "pedal",
+        "pedaled",
+        "pedalled"
+      ]
+    },
+    {
+      "meaning": "dozens of kilometers",
+      "accept": [
+        "dozens",
+        "tens of",
+        "several dozen",
+        "few dozen",
+        "kilometers",
+        "kilometres",
+        "kilometer",
+        "kilometre",
+        "km",
+        "kms",
+        "several tens",
+        "miles"
+      ]
+    },
+    {
+      "meaning": "back",
+      "accept": [
+        "back",
+        "home",
+        "return",
+        "returned",
+        "returning"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "于是",
+      "pinyin": "yúshì",
+      "gloss": "so, and then"
+    },
+    {
+      "hanzi": "只好",
+      "pinyin": "zhǐhǎo",
+      "gloss": "to have no choice but to"
+    },
+    {
+      "hanzi": "骑",
+      "pinyin": "qí",
+      "gloss": "to ride (a bike)"
+    },
+    {
+      "hanzi": "几十",
+      "pinyin": "jǐ shí",
+      "gloss": "several tens of, dozens of"
+    },
+    {
+      "hanzi": "公里",
+      "pinyin": "gōnglǐ",
+      "gloss": "kilometer"
+    },
+    {
+      "hanzi": "回去",
+      "pinyin": "huíqù",
+      "gloss": "to go back"
+    }
+  ],
+  "hardest": 1
+}
