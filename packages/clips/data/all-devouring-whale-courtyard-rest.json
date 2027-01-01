@@ -1,0 +1,136 @@
+{
+  "id": "all-devouring-whale-courtyard-rest",
+  "date": "2027-04-22",
+  "language": "zh-CN",
+  "source": {
+    "title": "The All-devouring Whale: Homecoming",
+    "titleZh": "鲲吞天下之掌门归来",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=OB4FEKgItEg",
+    "start": 1287.8,
+    "end": 1291.55
+  },
+  "context": "In The All-devouring Whale: Homecoming (2025), a tired fighter in green is resting on the ground after a night battle, then suddenly sits up.",
+  "hanzi": "对了，物资还没拿呢，差点忘了。",
+  "pinyin": "duì le, wùzī hái méi ná ne, chàdiǎn wàng le.",
+  "translation": "Oh right, we haven't got the supplies yet. I almost forgot.",
+  "chunks": [
+    {
+      "meaning": "the supplies",
+      "accept": [
+        "supplies",
+        "supply",
+        "materials",
+        "material",
+        "goods",
+        "resources",
+        "resource",
+        "stuff",
+        "provisions",
+        "loot",
+        "items",
+        "things",
+        "gear",
+        "equipment"
+      ]
+    },
+    {
+      "meaning": "have not been taken yet",
+      "accept": [
+        "have not",
+        "has not",
+        "had not",
+        "did not",
+        "not yet",
+        "still need",
+        "still have to",
+        "still got to",
+        "need to get",
+        "need to take",
+        "need to grab",
+        "need to pick",
+        "need to collect",
+        "have to get",
+        "have to take",
+        "have to grab",
+        "have to pick",
+        "have to collect",
+        "got to get",
+        "got to take",
+        "got to grab",
+        "should get",
+        "should take",
+        "should grab",
+        "yet to",
+        "forgot to get",
+        "forgot to take",
+        "forgot to grab",
+        "forgot to pick",
+        "forgot to collect",
+        "not taken",
+        "not gotten",
+        "not picked",
+        "not collected",
+        "not grabbed",
+        "without getting",
+        "without taking",
+        "never took",
+        "never got",
+        "still not",
+        "are not"
+      ]
+    },
+    {
+      "meaning": "almost forgot",
+      "accept": [
+        "almost forgot",
+        "nearly forgot",
+        "almost forget",
+        "nearly forget",
+        "almost forgotten",
+        "nearly forgotten",
+        "about to forget",
+        "just about forgot",
+        "almost slipped",
+        "nearly slipped",
+        "practically forgot",
+        "close to forgetting",
+        "almost did not remember",
+        "nearly did not remember"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "对了",
+      "pinyin": "duì le",
+      "gloss": "oh right, by the way"
+    },
+    {
+      "hanzi": "物资",
+      "pinyin": "wùzī",
+      "gloss": "supplies, goods"
+    },
+    {
+      "hanzi": "还没…呢",
+      "pinyin": "hái méi … ne",
+      "gloss": "still haven't"
+    },
+    {
+      "hanzi": "拿",
+      "pinyin": "ná",
+      "gloss": "to take, to get"
+    },
+    {
+      "hanzi": "差点",
+      "pinyin": "chàdiǎn",
+      "gloss": "almost"
+    },
+    {
+      "hanzi": "忘",
+      "pinyin": "wàng",
+      "gloss": "to forget"
+    }
+  ],
+  "hardest": 1
+}

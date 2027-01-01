@@ -1,0 +1,105 @@
+{
+  "id": "all-devouring-whale-heavy-crate",
+  "date": "2027-11-14",
+  "language": "zh-CN",
+  "source": {
+    "title": "The All-devouring Whale: Homecoming",
+    "titleZh": "鲲吞天下之掌门归来",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=OB4FEKgItEg",
+    "start": 1337.45,
+    "end": 1340.75
+  },
+  "context": "In The All-devouring Whale: Homecoming (2025), a fighter in green with a headache has been talked out of his share of the loot and picks up a wooden crate.",
+  "hanzi": "算了，帮忙搬完回去睡觉了。",
+  "pinyin": "suàn le, bāngmáng bān wán huíqù shuìjiào le.",
+  "translation": "Forget it. I'll help carry this, then go back to sleep.",
+  "chunks": [
+    {
+      "meaning": "forget it",
+      "accept": [
+        "forget it",
+        "forget about it",
+        "forget that",
+        "never mind",
+        "nevermind",
+        "whatever",
+        "oh well",
+        "let it go",
+        "drop it",
+        "fine",
+        "it is ok",
+        "it is okay",
+        "it is fine",
+        "does not matter",
+        "leave it",
+        "screw it",
+        "no matter",
+        "enough",
+        "let it be",
+        "not worth it"
+      ]
+    },
+    {
+      "meaning": "help move things",
+      "accept": [
+        "help",
+        "helping",
+        "helped",
+        "move",
+        "moving",
+        "carry",
+        "carrying",
+        "moved",
+        "carried",
+        "haul",
+        "hauling",
+        "lift",
+        "lifting",
+        "transport"
+      ]
+    },
+    {
+      "meaning": "go back to sleep",
+      "accept": [
+        "sleep",
+        "sleeping",
+        "bed",
+        "nap"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "算了",
+      "pinyin": "suàn le",
+      "gloss": "forget it, never mind"
+    },
+    {
+      "hanzi": "帮忙",
+      "pinyin": "bāngmáng",
+      "gloss": "to help"
+    },
+    {
+      "hanzi": "搬",
+      "pinyin": "bān",
+      "gloss": "to move, to carry"
+    },
+    {
+      "hanzi": "完",
+      "pinyin": "wán",
+      "gloss": "to finish (after a verb)"
+    },
+    {
+      "hanzi": "回去",
+      "pinyin": "huíqù",
+      "gloss": "to go back"
+    },
+    {
+      "hanzi": "睡觉",
+      "pinyin": "shuìjiào",
+      "gloss": "to sleep"
+    }
+  ],
+  "hardest": 2
+}

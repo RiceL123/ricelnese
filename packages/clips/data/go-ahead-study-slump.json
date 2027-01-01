@@ -1,0 +1,128 @@
+{
+  "id": "go-ahead-study-slump",
+  "date": "2027-03-06",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "Li Jianjian",
+    "url": "https://www.youtube.com/watch?v=YD6QcLFFjcw",
+    "start": 365.3,
+    "end": 368.78
+  },
+  "context": "In Go Ahead (2020), Li Jianjian is drawing in a cafe while her tired friend Qi Mingyue rests her head on the table.",
+  "hanzi": "你说要是发明一个能帮人写作业的机器就好了。",
+  "pinyin": "nǐ shuō yàoshi fāmíng yí ge néng bāng rén xiě zuòyè de jīqì jiù hǎo le.",
+  "translation": "Wouldn't it be great if someone invented a machine that could do your homework for you?",
+  "chunks": [
+    {
+      "meaning": "it would be great if / I wish",
+      "accept": [
+        "great",
+        "good",
+        "nice",
+        "wonderful",
+        "awesome",
+        "amazing",
+        "cool",
+        "lovely",
+        "perfect",
+        "fantastic",
+        "brilliant",
+        "wish",
+        "if only",
+        "better",
+        "best",
+        "ideal",
+        "imagine",
+        "what if",
+        "how about",
+        "so sweet",
+        "love it if"
+      ]
+    },
+    {
+      "meaning": "invent",
+      "accept": [
+        "invent",
+        "invented",
+        "invents",
+        "inventing",
+        "invention",
+        "create",
+        "created",
+        "creating",
+        "make",
+        "made",
+        "making",
+        "build",
+        "built",
+        "develop",
+        "developed",
+        "design",
+        "designed",
+        "come up with",
+        "came up with",
+        "there was",
+        "there were",
+        "had"
+      ]
+    },
+    {
+      "meaning": "a machine",
+      "accept": [
+        "machine",
+        "machines",
+        "robot",
+        "robots",
+        "device",
+        "gadget",
+        "tool",
+        "contraption"
+      ]
+    },
+    {
+      "meaning": "that does homework",
+      "accept": [
+        "homework",
+        "assignment",
+        "assignments",
+        "schoolwork"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "要是…就好了",
+      "pinyin": "yàoshi … jiù hǎo le",
+      "gloss": "it would be great if …"
+    },
+    {
+      "hanzi": "发明",
+      "pinyin": "fāmíng",
+      "gloss": "to invent"
+    },
+    {
+      "hanzi": "能",
+      "pinyin": "néng",
+      "gloss": "can, be able to"
+    },
+    {
+      "hanzi": "帮",
+      "pinyin": "bāng",
+      "gloss": "to help, to do for"
+    },
+    {
+      "hanzi": "写作业",
+      "pinyin": "xiě zuòyè",
+      "gloss": "to do homework"
+    },
+    {
+      "hanzi": "机器",
+      "pinyin": "jīqì",
+      "gloss": "machine"
+    }
+  ],
+  "hardest": 1
+}

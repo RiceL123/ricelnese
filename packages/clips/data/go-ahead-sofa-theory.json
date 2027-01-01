@@ -1,0 +1,119 @@
+{
+  "id": "go-ahead-sofa-theory",
+  "date": "2027-03-26",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=nUpXyFBUkbs",
+    "start": 1929.2,
+    "end": 1933.95
+  },
+  "context": "In Go Ahead (2020), Li Jianjian and Tang Can lie on the sofa and go over a birthday meal with Tang Can's family that went badly.",
+  "hanzi": "妈这个物种，就是永远对你都抱有期望。",
+  "pinyin": "mā zhège wùzhǒng, jiùshì yǒngyuǎn duì nǐ dōu bàoyǒu qīwàng.",
+  "translation": "Moms, as a species, will always have expectations of you.",
+  "chunks": [
+    {
+      "meaning": "moms as a species",
+      "accept": [
+        "mom",
+        "moms",
+        "mum",
+        "mums",
+        "mother",
+        "mothers",
+        "mama",
+        "mamas",
+        "mommy",
+        "mummy"
+      ]
+    },
+    {
+      "meaning": "always",
+      "accept": [
+        "always",
+        "forever",
+        "eternally",
+        "never stop",
+        "never stops",
+        "never give up",
+        "never gives up",
+        "never cease",
+        "never ceases",
+        "constantly",
+        "no matter what",
+        "permanently",
+        "all time",
+        "till end",
+        "never lose",
+        "never loses",
+        "never not"
+      ]
+    },
+    {
+      "meaning": "have hopes and expectations for you",
+      "accept": [
+        "expectation",
+        "expectations",
+        "expect",
+        "expects",
+        "expecting",
+        "hope",
+        "hopes",
+        "hoping",
+        "hopeful",
+        "high hopes"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "妈",
+      "pinyin": "mā",
+      "gloss": "mom"
+    },
+    {
+      "hanzi": "这个",
+      "pinyin": "zhège",
+      "gloss": "this"
+    },
+    {
+      "hanzi": "物种",
+      "pinyin": "wùzhǒng",
+      "gloss": "species"
+    },
+    {
+      "hanzi": "就是",
+      "pinyin": "jiùshì",
+      "gloss": "simply, just (is like that)"
+    },
+    {
+      "hanzi": "永远",
+      "pinyin": "yǒngyuǎn",
+      "gloss": "always, forever"
+    },
+    {
+      "hanzi": "对",
+      "pinyin": "duì",
+      "gloss": "towards"
+    },
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    },
+    {
+      "hanzi": "抱有",
+      "pinyin": "bàoyǒu",
+      "gloss": "to hold (a hope, a view)"
+    },
+    {
+      "hanzi": "期望",
+      "pinyin": "qīwàng",
+      "gloss": "expectations, hopes"
+    }
+  ],
+  "hardest": 2
+}

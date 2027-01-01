@@ -1,0 +1,106 @@
+{
+  "id": "all-devouring-whale-golden-collar",
+  "date": "2027-06-26",
+  "language": "zh-CN",
+  "source": {
+    "title": "The All-devouring Whale: Homecoming",
+    "titleZh": "鲲吞天下之掌门归来",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=OB4FEKgItEg",
+    "start": 3177.25,
+    "end": 3179.25
+  },
+  "context": "In The All-devouring Whale: Homecoming (2025), a young woman with long black hair has just landed on a grassy cliff by the sea on her giant bird and thinks to herself.",
+  "hanzi": "终于把哥哥支走了。",
+  "pinyin": "zhōngyú bǎ gēge zhī zǒu le.",
+  "translation": "I finally got my brother out of the way.",
+  "chunks": [
+    {
+      "meaning": "finally",
+      "accept": [
+        "finally",
+        "at last",
+        "at long last",
+        "eventually",
+        "about time",
+        "in end"
+      ]
+    },
+    {
+      "meaning": "my brother",
+      "accept": [
+        "brother",
+        "bro",
+        "gege",
+        "big brother",
+        "older brother",
+        "elder brother"
+      ]
+    },
+    {
+      "meaning": "sent away",
+      "accept": [
+        "sent",
+        "send",
+        "sending",
+        "got rid",
+        "get rid",
+        "getting rid",
+        "rid of",
+        "got him to leave",
+        "got him to go",
+        "get him to leave",
+        "got my brother to leave",
+        "got my brother to go",
+        "got my big brother to leave",
+        "got my older brother to leave",
+        "got my elder brother to leave",
+        "got brother to leave",
+        "got my bro to leave",
+        "made him leave",
+        "made my brother leave",
+        "made my brother go",
+        "out of way",
+        "out of here",
+        "out of my hair",
+        "away",
+        "to leave",
+        "to go",
+        "shooed",
+        "gone",
+        "ditched",
+        "drove",
+        "chased",
+        "left",
+        "lured",
+        "tricked",
+        "leave",
+        "make my brother leave",
+        "make him leave"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "终于",
+      "pinyin": "zhōngyú",
+      "gloss": "finally"
+    },
+    {
+      "hanzi": "把",
+      "pinyin": "bǎ",
+      "gloss": "(marks the object that something is done to)"
+    },
+    {
+      "hanzi": "哥哥",
+      "pinyin": "gēge",
+      "gloss": "older brother"
+    },
+    {
+      "hanzi": "支走",
+      "pinyin": "zhī zǒu",
+      "gloss": "to send away on a pretext"
+    }
+  ],
+  "hardest": 3
+}

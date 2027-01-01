@@ -1,0 +1,145 @@
+{
+  "id": "all-devouring-whale-young-stranger",
+  "date": "2027-08-28",
+  "language": "zh-CN",
+  "source": {
+    "title": "The All-devouring Whale: Homecoming",
+    "titleZh": "鲲吞天下之掌门归来",
+    "kind": "show",
+    "character": "Duan Ye",
+    "url": "https://www.youtube.com/watch?v=pDpjs7xxRH0",
+    "start": 386.6,
+    "end": 390.35
+  },
+  "context": "In The All-devouring Whale: Homecoming (2025), Duan Ye arrives with his bag at the gate of Lingxiao Pavilion and finds only one young man there, holding a broom.",
+  "hanzi": "年纪这么小就当掌门，你行不行啊？",
+  "pinyin": "niánjì zhème xiǎo jiù dāng zhǎngmén, nǐ xíng bù xíng a?",
+  "translation": "So young and already a sect leader? Are you up to it?",
+  "chunks": [
+    {
+      "meaning": "so young",
+      "accept": [
+        "so young",
+        "young age",
+        "too young",
+        "very young",
+        "this young",
+        "that young",
+        "such a young",
+        "pretty young",
+        "really young",
+        "quite young",
+        "at your age",
+        "at this age",
+        "your young age",
+        "young like you",
+        "young as you",
+        "are young",
+        "you are just a kid",
+        "being young",
+        "still young",
+        "only young"
+      ]
+    },
+    {
+      "meaning": "being a sect leader",
+      "accept": [
+        "leader",
+        "master",
+        "head",
+        "boss",
+        "chief",
+        "headmaster",
+        "grandmaster",
+        "sect master",
+        "in charge",
+        "running a sect",
+        "run a sect",
+        "running sect",
+        "lead a sect",
+        "leading a sect",
+        "leading sect",
+        "patriarch"
+      ]
+    },
+    {
+      "meaning": "can you do it",
+      "accept": [
+        "can you do it",
+        "can you even do it",
+        "can you really do it",
+        "can you handle",
+        "can you even handle",
+        "can you really handle",
+        "can you manage",
+        "up to it",
+        "up to task",
+        "up for it",
+        "up for this",
+        "up to this",
+        "are you capable",
+        "you capable",
+        "capable enough",
+        "are you able",
+        "can you pull",
+        "sure you can",
+        "are you any good",
+        "good enough",
+        "are you good",
+        "are you qualified",
+        "got what it takes",
+        "have what it takes",
+        "cut out for",
+        "are you ok",
+        "are you okay",
+        "are you fit",
+        "can you or not",
+        "can you or can not you",
+        "can you actually",
+        "you can do it",
+        "can you do this",
+        "can you do that",
+        "you sure about this",
+        "are you sure"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "年纪",
+      "pinyin": "niánjì",
+      "gloss": "age"
+    },
+    {
+      "hanzi": "这么",
+      "pinyin": "zhème",
+      "gloss": "so, this"
+    },
+    {
+      "hanzi": "小",
+      "pinyin": "xiǎo",
+      "gloss": "small, young"
+    },
+    {
+      "hanzi": "就",
+      "pinyin": "jiù",
+      "gloss": "already, as early as"
+    },
+    {
+      "hanzi": "当",
+      "pinyin": "dāng",
+      "gloss": "to be, to serve as"
+    },
+    {
+      "hanzi": "掌门",
+      "pinyin": "zhǎngmén",
+      "gloss": "head of a sect"
+    },
+    {
+      "hanzi": "行不行",
+      "pinyin": "xíng bù xíng",
+      "gloss": "are you up to it, will it do"
+    }
+  ],
+  "hardest": 5
+}

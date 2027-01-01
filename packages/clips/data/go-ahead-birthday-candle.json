@@ -1,0 +1,92 @@
+{
+  "id": "go-ahead-birthday-candle",
+  "date": "2027-04-05",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "Xiao Chengzi",
+    "url": "https://www.youtube.com/watch?v=np_ittQaHyw",
+    "start": 865.5,
+    "end": 867.75
+  },
+  "context": "In Go Ahead (2020), Ling Xiao clasps his hands in front of a birthday candle while his little half-sister, Xiao Chengzi, looks on.",
+  "hanzi": "有在心里许愿很大声吗？",
+  "pinyin": "yǒu zài xīnli xǔyuàn hěn dàshēng ma?",
+  "translation": "Did you make your wish really loudly in your heart?",
+  "chunks": [
+    {
+      "meaning": "make a wish",
+      "accept": [
+        "wish",
+        "wishes",
+        "wished",
+        "wishing"
+      ]
+    },
+    {
+      "meaning": "in your heart",
+      "accept": [
+        "heart",
+        "hearts",
+        "mind",
+        "head",
+        "inside",
+        "silently",
+        "inwardly",
+        "to yourself",
+        "internally",
+        "in your thoughts"
+      ]
+    },
+    {
+      "meaning": "loudly",
+      "accept": [
+        "loud",
+        "loudly",
+        "louder",
+        "aloud",
+        "out loud",
+        "loud enough",
+        "big voice",
+        "loud voice",
+        "at top of",
+        "shout",
+        "shouted",
+        "shouting",
+        "shouts",
+        "shout it",
+        "yell",
+        "yelled",
+        "yelling",
+        "scream",
+        "screamed",
+        "volume"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "心里",
+      "pinyin": "xīnli",
+      "gloss": "in one's heart"
+    },
+    {
+      "hanzi": "许愿",
+      "pinyin": "xǔyuàn",
+      "gloss": "to make a wish"
+    },
+    {
+      "hanzi": "大声",
+      "pinyin": "dàshēng",
+      "gloss": "loud, loudly"
+    },
+    {
+      "hanzi": "有…吗",
+      "pinyin": "yǒu … ma",
+      "gloss": "did you …? (southern and Singapore style)"
+    }
+  ],
+  "hardest": 1
+}

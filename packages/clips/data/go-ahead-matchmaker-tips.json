@@ -1,0 +1,122 @@
+{
+  "id": "go-ahead-matchmaker-tips",
+  "date": "2027-01-30",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=kqxzTZ6Jp-M",
+    "start": 744.95,
+    "end": 749.12
+  },
+  "context": "In Go Ahead (2020), the matchmaking neighbour Granny Qian is fussing over widower Li Haichao's clothes before a blind date.",
+  "hanzi": "哎呦，你说你第一次跟人家见面，总得留个好印象吧。",
+  "pinyin": "āiyōu, nǐ shuō nǐ dì yī cì gēn rénjia jiànmiàn, zǒng děi liú ge hǎo yìnxiàng ba.",
+  "translation": "Oh, come on, it's your first time meeting her. You've got to make a good impression.",
+  "chunks": [
+    {
+      "meaning": "first time meeting",
+      "accept": [
+        "first time",
+        "first meeting",
+        "first date",
+        "first meet",
+        "first met",
+        "meeting for first",
+        "first encounter",
+        "first impression",
+        "never met",
+        "just meeting",
+        "new person",
+        "1st time",
+        "1st meeting",
+        "1st date"
+      ]
+    },
+    {
+      "meaning": "you have to / should",
+      "accept": [
+        "have to",
+        "need to",
+        "must",
+        "should",
+        "got to",
+        "gotta",
+        "ought to",
+        "at least",
+        "had better",
+        "better",
+        "always",
+        "supposed to",
+        "do not you want to",
+        "want to",
+        "you need",
+        "needs to",
+        "has to",
+        "make sure",
+        "at very least"
+      ]
+    },
+    {
+      "meaning": "leave a good impression",
+      "accept": [
+        "good impression",
+        "great impression",
+        "nice impression",
+        "best impression",
+        "better impression",
+        "positive impression",
+        "decent impression",
+        "good first impression",
+        "great first impression",
+        "nice first impression",
+        "decent first impression",
+        "positive first impression",
+        "strong impression",
+        "impress",
+        "look good",
+        "look nice",
+        "good image"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "第一次",
+      "pinyin": "dì yī cì",
+      "gloss": "the first time"
+    },
+    {
+      "hanzi": "跟",
+      "pinyin": "gēn",
+      "gloss": "with"
+    },
+    {
+      "hanzi": "人家",
+      "pinyin": "rénjia",
+      "gloss": "someone, her"
+    },
+    {
+      "hanzi": "见面",
+      "pinyin": "jiànmiàn",
+      "gloss": "to meet"
+    },
+    {
+      "hanzi": "总得",
+      "pinyin": "zǒng děi",
+      "gloss": "have to, in any case"
+    },
+    {
+      "hanzi": "留",
+      "pinyin": "liú",
+      "gloss": "to leave"
+    },
+    {
+      "hanzi": "印象",
+      "pinyin": "yìnxiàng",
+      "gloss": "impression"
+    }
+  ],
+  "hardest": 4
+}

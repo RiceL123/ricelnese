@@ -1,0 +1,129 @@
+{
+  "id": "go-ahead-holiday-boredom",
+  "date": "2027-09-01",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "Li Jianjian",
+    "url": "https://www.youtube.com/watch?v=2F8tDZ1HyM4",
+    "start": 654.9,
+    "end": 660.4
+  },
+  "context": "In Go Ahead (2020), a bored Li Jianjian lies across the homework table and tells her brothers why her friend Qi Mingyue isn't coming over.",
+  "hanzi": "她期末考试考了第三，她妈说她退步了，给她报了个班。",
+  "pinyin": "tā qīmò kǎoshì kǎo le dì sān, tā mā shuō tā tuìbù le, gěi tā bào le ge bān.",
+  "translation": "She came third in her final exams, and her mum said she was slipping and signed her up for a class.",
+  "chunks": [
+    {
+      "meaning": "came third in the exams",
+      "accept": [
+        "third",
+        "3rd",
+        "number three",
+        "number 3",
+        "no 3",
+        "top three",
+        "top 3"
+      ]
+    },
+    {
+      "meaning": "her mum says she got worse",
+      "accept": [
+        "slipping",
+        "slipped",
+        "slip",
+        "slips",
+        "got worse",
+        "getting worse",
+        "gotten worse",
+        "doing worse",
+        "did worse",
+        "done worse",
+        "became worse",
+        "went down",
+        "gone down",
+        "going down",
+        "dropped",
+        "dropping",
+        "falling behind",
+        "fell behind",
+        "fallen behind",
+        "fell back",
+        "regressed",
+        "regressing",
+        "regress",
+        "regression",
+        "declined",
+        "declining",
+        "decline",
+        "went backwards",
+        "gone backwards",
+        "going backwards",
+        "went backward",
+        "moved backwards",
+        "worse",
+        "backsliding",
+        "backslid",
+        "deteriorated",
+        "not improving",
+        "lost ground",
+        "step back",
+        "getting behind",
+        "falling back"
+      ]
+    },
+    {
+      "meaning": "signed her up for a class",
+      "accept": [
+        "class",
+        "classes",
+        "course",
+        "courses",
+        "tutoring",
+        "tutor",
+        "cram school",
+        "lessons",
+        "lesson",
+        "extra school",
+        "prep school",
+        "tuition",
+        "training"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "期末考试",
+      "pinyin": "qīmò kǎoshì",
+      "gloss": "final exam"
+    },
+    {
+      "hanzi": "考",
+      "pinyin": "kǎo",
+      "gloss": "to take a test, to score"
+    },
+    {
+      "hanzi": "第三",
+      "pinyin": "dì sān",
+      "gloss": "third"
+    },
+    {
+      "hanzi": "妈",
+      "pinyin": "mā",
+      "gloss": "mum"
+    },
+    {
+      "hanzi": "退步",
+      "pinyin": "tuìbù",
+      "gloss": "to fall behind, to get worse"
+    },
+    {
+      "hanzi": "报班",
+      "pinyin": "bào bān",
+      "gloss": "to sign up for a class"
+    }
+  ],
+  "hardest": 4
+}

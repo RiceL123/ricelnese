@@ -1,0 +1,145 @@
+{
+  "id": "all-devouring-whale-outstretched-hand",
+  "date": "2027-05-30",
+  "language": "zh-CN",
+  "source": {
+    "title": "The All-devouring Whale: Homecoming",
+    "titleZh": "鲲吞天下之掌门归来",
+    "kind": "show",
+    "character": "Liu Fengmang",
+    "url": "https://www.youtube.com/watch?v=OB4FEKgItEg",
+    "start": 2510.8,
+    "end": 2514.3
+  },
+  "context": "In The All-devouring Whale: Homecoming (2025), Liu Fengmang complains to his catfish spirit pet, nicknamed Xiao Nian, during a hard fight in a burning forest.",
+  "hanzi": "小鲶，我让你给水到我手里，不是直接糊我脸上！",
+  "pinyin": "Xiǎo Nián, wǒ ràng nǐ gěi shuǐ dào wǒ shǒu lǐ, bú shì zhíjiē hū wǒ liǎn shàng!",
+  "translation": "Nian, I told you to put the water in my hand, not splash it right in my face!",
+  "chunks": [
+    {
+      "meaning": "water",
+      "accept": [
+        "water"
+      ]
+    },
+    {
+      "meaning": "in my hand",
+      "accept": [
+        "hand",
+        "hands",
+        "palm",
+        "palms"
+      ]
+    },
+    {
+      "meaning": "not in my face",
+      "accept": [
+        "not in my face",
+        "not on my face",
+        "not my face",
+        "not directly in my face",
+        "not directly on my face",
+        "not directly to my face",
+        "not straight in my face",
+        "not right in my face",
+        "not right on my face",
+        "not all over my face",
+        "not over my face",
+        "not at my face",
+        "not to my face",
+        "not onto my face",
+        "not into my face",
+        "not straight to my face",
+        "not straight onto my face",
+        "not directly onto my face",
+        "not directly into my face",
+        "not directly at my face",
+        "not splash",
+        "not spray",
+        "not slap",
+        "not smear",
+        "not throw",
+        "not pour",
+        "not dump",
+        "not put it on my face",
+        "not put it directly on my face",
+        "not smack",
+        "not plaster",
+        "not shoot",
+        "not squirt",
+        "not just splash",
+        "not just spray",
+        "not directly splash",
+        "not directly spray",
+        "not to splash",
+        "not to spray",
+        "not to throw",
+        "not to pour",
+        "not to dump",
+        "not to smear",
+        "not to slap",
+        "not to put it",
+        "not splashing",
+        "not spraying",
+        "instead of my face",
+        "instead of in my face",
+        "instead of on my face",
+        "instead of splashing",
+        "instead of spraying",
+        "rather than my face",
+        "rather than in my face",
+        "rather than on my face",
+        "not straight on my face",
+        "not straight at my face",
+        "not straight into my face",
+        "not right at my face",
+        "not right into my face",
+        "not in face",
+        "not on face",
+        "not blast",
+        "not directly blast",
+        "not directly throw",
+        "not directly pour",
+        "not directly put"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "让",
+      "pinyin": "ràng",
+      "gloss": "to tell or ask (someone to do something)"
+    },
+    {
+      "hanzi": "给水",
+      "pinyin": "gěi shuǐ",
+      "gloss": "to give water"
+    },
+    {
+      "hanzi": "手里",
+      "pinyin": "shǒu lǐ",
+      "gloss": "in the hand"
+    },
+    {
+      "hanzi": "不是",
+      "pinyin": "bú shì",
+      "gloss": "not"
+    },
+    {
+      "hanzi": "直接",
+      "pinyin": "zhíjiē",
+      "gloss": "directly, straight"
+    },
+    {
+      "hanzi": "糊",
+      "pinyin": "hū",
+      "gloss": "to smear, to plaster (here: to splash all over)"
+    },
+    {
+      "hanzi": "脸上",
+      "pinyin": "liǎn shàng",
+      "gloss": "on the face"
+    }
+  ],
+  "hardest": 5
+}

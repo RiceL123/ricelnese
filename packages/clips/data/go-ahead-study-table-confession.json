@@ -1,0 +1,136 @@
+{
+  "id": "go-ahead-study-table-confession",
+  "date": "2027-07-18",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "Li Jianjian",
+    "url": "https://www.youtube.com/watch?v=VLk7vl75Mu4",
+    "start": 2297.3,
+    "end": 2301.5
+  },
+  "context": "In Go Ahead (2020), Li Jianjian explains to the boy she briefly dated why she has not told her brothers their news.",
+  "hanzi": "我的初恋还没满月呢，就被甩了，多丢人啊！",
+  "pinyin": "wǒ de chūliàn hái méi mǎnyuè ne, jiù bèi shuǎi le, duō diūrén a!",
+  "translation": "My first love wasn't even a month old and I got dumped. How embarrassing!",
+  "chunks": [
+    {
+      "meaning": "my first love",
+      "accept": [
+        "first love",
+        "first relationship",
+        "first romance",
+        "first boyfriend",
+        "first time dating",
+        "first ever relationship",
+        "first crush"
+      ]
+    },
+    {
+      "meaning": "not even a month old",
+      "accept": [
+        "month",
+        "months",
+        "four weeks",
+        "30 days",
+        "thirty days"
+      ]
+    },
+    {
+      "meaning": "got dumped",
+      "accept": [
+        "dumped",
+        "got dumped",
+        "dump",
+        "ditched",
+        "broken up with",
+        "broke up with me",
+        "left me",
+        "was left",
+        "jilted",
+        "thrown away",
+        "tossed",
+        "kicked to the curb",
+        "chucked",
+        "rejected"
+      ]
+    },
+    {
+      "meaning": "how embarrassing",
+      "accept": [
+        "embarrassing",
+        "embarrassed",
+        "embarrassment",
+        "humiliating",
+        "humiliated",
+        "humiliation",
+        "shameful",
+        "ashamed",
+        "shame",
+        "lose face",
+        "losing face",
+        "lost face",
+        "loss of face",
+        "mortifying",
+        "disgraceful",
+        "disgrace",
+        "awkward",
+        "cringe",
+        "lost so much face",
+        "lost all face",
+        "lose so much face",
+        "lost my face"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "我的",
+      "pinyin": "wǒ de",
+      "gloss": "my"
+    },
+    {
+      "hanzi": "初恋",
+      "pinyin": "chūliàn",
+      "gloss": "first love"
+    },
+    {
+      "hanzi": "还没",
+      "pinyin": "hái méi",
+      "gloss": "not yet"
+    },
+    {
+      "hanzi": "满月",
+      "pinyin": "mǎnyuè",
+      "gloss": "to be a full month old (said of babies)"
+    },
+    {
+      "hanzi": "就",
+      "pinyin": "jiù",
+      "gloss": "already, as early as that"
+    },
+    {
+      "hanzi": "被",
+      "pinyin": "bèi",
+      "gloss": "(passive) to get …"
+    },
+    {
+      "hanzi": "甩",
+      "pinyin": "shuǎi",
+      "gloss": "to dump, to throw off"
+    },
+    {
+      "hanzi": "多",
+      "pinyin": "duō",
+      "gloss": "how …!"
+    },
+    {
+      "hanzi": "丢人",
+      "pinyin": "diūrén",
+      "gloss": "embarrassing, to lose face"
+    }
+  ],
+  "hardest": 3
+}

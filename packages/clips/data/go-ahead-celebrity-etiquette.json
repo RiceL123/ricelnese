@@ -1,0 +1,124 @@
+{
+  "id": "go-ahead-celebrity-etiquette",
+  "date": "2027-03-11",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "Li Jianjian",
+    "url": "https://www.youtube.com/watch?v=YD6QcLFFjcw",
+    "start": 536.56,
+    "end": 538.6
+  },
+  "context": "In Go Ahead (2020), Li Jianjian waves a hand at her schoolmate Tang Can, a young actress, who has kept her waiting outside in the heat.",
+  "hanzi": "公众人物不能发火的哟。",
+  "pinyin": "gōngzhòng rénwù bù néng fāhuǒ de yo.",
+  "translation": "Public figures aren't allowed to lose their temper, you know.",
+  "chunks": [
+    {
+      "meaning": "public figures",
+      "accept": [
+        "public figure",
+        "public figures",
+        "public person",
+        "public persons",
+        "public people",
+        "public personality",
+        "public personalities",
+        "celebrity",
+        "celebrities",
+        "celeb",
+        "celebs",
+        "famous",
+        "star",
+        "stars",
+        "public eye",
+        "well known"
+      ]
+    },
+    {
+      "meaning": "can't",
+      "accept": [
+        "can not",
+        "not allowed",
+        "must not",
+        "should not",
+        "may not",
+        "are not supposed",
+        "is not supposed",
+        "not supposed",
+        "do not get to",
+        "not permitted",
+        "could not",
+        "never",
+        "not ok",
+        "not okay",
+        "forbidden",
+        "no getting",
+        "not get",
+        "not lose",
+        "ought not"
+      ]
+    },
+    {
+      "meaning": "get angry",
+      "accept": [
+        "angry",
+        "mad",
+        "temper",
+        "tempers",
+        "anger",
+        "furious",
+        "lash out",
+        "blow up",
+        "blow their top",
+        "lose it",
+        "lose their cool",
+        "lose your cool",
+        "lose her cool",
+        "lose cool",
+        "rage",
+        "throw tantrum",
+        "throw tantrums",
+        "throw fit",
+        "get upset",
+        "be upset",
+        "flare up",
+        "fly off",
+        "explode",
+        "pissed",
+        "pissed off",
+        "snap"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "公众",
+      "pinyin": "gōngzhòng",
+      "gloss": "the public"
+    },
+    {
+      "hanzi": "人物",
+      "pinyin": "rénwù",
+      "gloss": "figure, person"
+    },
+    {
+      "hanzi": "不能",
+      "pinyin": "bù néng",
+      "gloss": "can't, mustn't"
+    },
+    {
+      "hanzi": "发火",
+      "pinyin": "fāhuǒ",
+      "gloss": "to lose one's temper"
+    },
+    {
+      "hanzi": "哟",
+      "pinyin": "yo",
+      "gloss": "(playful reminder)"
+    }
+  ],
+  "hardest": 3
+}

@@ -1,0 +1,113 @@
+{
+  "id": "all-devouring-whale-angry-brother",
+  "date": "2027-08-19",
+  "language": "zh-CN",
+  "source": {
+    "title": "The All-devouring Whale: Homecoming",
+    "titleZh": "鲲吞天下之掌门归来",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=pDpjs7xxRH0",
+    "start": 1006.85,
+    "end": 1009.4
+  },
+  "context": "In The All-devouring Whale: Homecoming (2025), an ally in green wonders why a former member of Lingxiao Pavilion attacks his old friends so fiercely.",
+  "hanzi": "你们凌霄阁是不是欠人家工钱没结啊？",
+  "pinyin": "nǐmen Língxiāo Gé shì bu shì qiàn rénjia gōngqián méi jié a?",
+  "translation": "Does your Lingxiao Pavilion owe him unpaid wages or something?",
+  "chunks": [
+    {
+      "meaning": "you (your sect)",
+      "accept": [
+        "you",
+        "your",
+        "lingxiao",
+        "pavilion",
+        "sect",
+        "guys"
+      ]
+    },
+    {
+      "meaning": "owe or have not paid",
+      "accept": [
+        "owe",
+        "owes",
+        "owed",
+        "owing",
+        "not pay",
+        "not paid",
+        "not paying",
+        "never paid",
+        "unpaid",
+        "forget to pay",
+        "forgot to pay",
+        "fail to pay",
+        "failed to pay",
+        "behind on",
+        "not settle",
+        "not settled",
+        "in debt",
+        "withhold",
+        "withheld",
+        "withholding",
+        "stiff",
+        "stiffed"
+      ]
+    },
+    {
+      "meaning": "wages",
+      "accept": [
+        "wage",
+        "wages",
+        "pay",
+        "paid",
+        "paying",
+        "salary",
+        "salaries",
+        "money",
+        "paycheck",
+        "paychecks",
+        "payment",
+        "unpaid",
+        "back pay"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "你们",
+      "pinyin": "nǐmen",
+      "gloss": "you (plural)"
+    },
+    {
+      "hanzi": "凌霄阁",
+      "pinyin": "Língxiāo Gé",
+      "gloss": "Lingxiao Pavilion (a sect)"
+    },
+    {
+      "hanzi": "是不是",
+      "pinyin": "shì bu shì",
+      "gloss": "is it that …?"
+    },
+    {
+      "hanzi": "欠",
+      "pinyin": "qiàn",
+      "gloss": "to owe"
+    },
+    {
+      "hanzi": "人家",
+      "pinyin": "rénjia",
+      "gloss": "him, that person"
+    },
+    {
+      "hanzi": "工钱",
+      "pinyin": "gōngqián",
+      "gloss": "wages"
+    },
+    {
+      "hanzi": "结",
+      "pinyin": "jié",
+      "gloss": "to settle (a bill)"
+    }
+  ],
+  "hardest": 6
+}

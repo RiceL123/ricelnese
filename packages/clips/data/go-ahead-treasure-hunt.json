@@ -1,0 +1,146 @@
+{
+  "id": "go-ahead-treasure-hunt",
+  "date": "2027-03-21",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "Li Haichao",
+    "url": "https://www.youtube.com/watch?v=kqxzTZ6Jp-M",
+    "start": 607.6,
+    "end": 610.3
+  },
+  "context": "In Go Ahead (2020), Li Haichao is talking with his little daughter Jianjian about something she has carried home.",
+  "hanzi": "这别人扔的东西，咱不能要。",
+  "pinyin": "zhè biéren rēng de dōngxi, zán bù néng yào.",
+  "translation": "We can't keep things that other people have thrown away.",
+  "chunks": [
+    {
+      "meaning": "things others threw away",
+      "accept": [
+        "thrown away",
+        "threw away",
+        "throw away",
+        "throws away",
+        "throwing away",
+        "thrown out",
+        "threw out",
+        "throw out",
+        "throws out",
+        "throwing out",
+        "tossed",
+        "toss",
+        "tosses",
+        "discarded",
+        "discard",
+        "discards",
+        "discarding",
+        "threw it",
+        "threw this",
+        "trash",
+        "garbage",
+        "rubbish",
+        "got rid of",
+        "get rid of",
+        "binned",
+        "chucked",
+        "dumped",
+        "thrown by",
+        "threw",
+        "junk"
+      ]
+    },
+    {
+      "meaning": "other people",
+      "accept": [
+        "other people",
+        "others",
+        "other person",
+        "someone",
+        "somebody",
+        "some one",
+        "people",
+        "another person",
+        "other folks",
+        "else",
+        "they threw",
+        "other families"
+      ]
+    },
+    {
+      "meaning": "we can't keep / take them",
+      "accept": [
+        "can not keep",
+        "can not take",
+        "can not have",
+        "can not want",
+        "can not accept",
+        "can not use",
+        "can not pick",
+        "can not bring",
+        "can not just take",
+        "can not just keep",
+        "should not keep",
+        "should not take",
+        "should not want",
+        "should not have",
+        "should not pick",
+        "should not bring",
+        "should not use",
+        "must not keep",
+        "must not take",
+        "do not keep",
+        "do not take",
+        "do not want",
+        "do not pick",
+        "do not need",
+        "not allowed to",
+        "not ok to",
+        "not okay to",
+        "are not to keep",
+        "not supposed to",
+        "could not keep",
+        "could not take",
+        "may not keep",
+        "may not take",
+        "no taking",
+        "no keeping",
+        "not ours to"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "别人",
+      "pinyin": "biéren",
+      "gloss": "other people"
+    },
+    {
+      "hanzi": "扔",
+      "pinyin": "rēng",
+      "gloss": "to throw away"
+    },
+    {
+      "hanzi": "东西",
+      "pinyin": "dōngxi",
+      "gloss": "thing"
+    },
+    {
+      "hanzi": "咱",
+      "pinyin": "zán",
+      "gloss": "we, us (northern, casual)"
+    },
+    {
+      "hanzi": "不能",
+      "pinyin": "bù néng",
+      "gloss": "can't, mustn't"
+    },
+    {
+      "hanzi": "要",
+      "pinyin": "yào",
+      "gloss": "to want, to take"
+    }
+  ],
+  "hardest": 1
+}

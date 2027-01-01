@@ -1,0 +1,154 @@
+{
+  "id": "go-ahead-family-mystery",
+  "date": "2027-01-20",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "Tang Can",
+    "url": "https://www.youtube.com/watch?v=nUpXyFBUkbs",
+    "start": 647.8,
+    "end": 651.6
+  },
+  "context": "In Go Ahead (2020), Tang Can listens from her desk as Li Jianjian and her two brothers finally clear up something that happened years ago.",
+  "hanzi": "你们家里这事，电视剧都不敢这么写吧？",
+  "pinyin": "nǐmen jiālǐ zhè shì, diànshìjù dōu bù gǎn zhème xiě ba?",
+  "translation": "Even a TV drama wouldn't dare write what goes on in your family.",
+  "chunks": [
+    {
+      "meaning": "your family's affairs",
+      "accept": [
+        "your family",
+        "your families",
+        "your household",
+        "your home",
+        "your house",
+        "you guys",
+        "you all",
+        "your story",
+        "your situation",
+        "your life",
+        "your lives",
+        "family matter",
+        "family matters",
+        "family drama",
+        "family affairs",
+        "family story",
+        "at home"
+      ]
+    },
+    {
+      "meaning": "TV dramas",
+      "accept": [
+        "tv",
+        "television",
+        "drama",
+        "dramas",
+        "soap opera",
+        "soap operas",
+        "soap",
+        "soaps",
+        "series",
+        "show",
+        "shows",
+        "screenwriter",
+        "screenwriters",
+        "scriptwriter",
+        "scriptwriters"
+      ]
+    },
+    {
+      "meaning": "wouldn't dare write it like this",
+      "accept": [
+        "not dare",
+        "not even dare",
+        "never dare",
+        "would dare",
+        "dares",
+        "not have guts",
+        "not have courage",
+        "not have nerve",
+        "afraid to",
+        "too afraid",
+        "too scared",
+        "scared to",
+        "not be brave enough",
+        "not brave enough",
+        "not be bold enough",
+        "not bold enough",
+        "not be able to write",
+        "not even write",
+        "not write",
+        "never write",
+        "not come up with",
+        "not make this up",
+        "not make that up",
+        "too crazy",
+        "too wild",
+        "crazier than",
+        "wilder than",
+        "not go that far",
+        "not go this far",
+        "dare to write",
+        "dare write",
+        "dares to write",
+        "dares write",
+        "even tv dramas dare",
+        "even dramas dare",
+        "even tv shows dare",
+        "have guts to",
+        "have nerve to",
+        "have courage to"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "你们",
+      "pinyin": "nǐmen",
+      "gloss": "you (plural)"
+    },
+    {
+      "hanzi": "家里",
+      "pinyin": "jiālǐ",
+      "gloss": "in the family, at home"
+    },
+    {
+      "hanzi": "这事",
+      "pinyin": "zhè shì",
+      "gloss": "this matter"
+    },
+    {
+      "hanzi": "电视剧",
+      "pinyin": "diànshìjù",
+      "gloss": "TV drama"
+    },
+    {
+      "hanzi": "都",
+      "pinyin": "dōu",
+      "gloss": "even"
+    },
+    {
+      "hanzi": "不敢",
+      "pinyin": "bù gǎn",
+      "gloss": "not dare"
+    },
+    {
+      "hanzi": "这么",
+      "pinyin": "zhème",
+      "gloss": "like this"
+    },
+    {
+      "hanzi": "写",
+      "pinyin": "xiě",
+      "gloss": "to write"
+    },
+    {
+      "hanzi": "吧",
+      "pinyin": "ba",
+      "gloss": "(I suppose)"
+    }
+  ],
+  "hardest": 5
+}

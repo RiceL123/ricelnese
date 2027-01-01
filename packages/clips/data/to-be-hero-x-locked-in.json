@@ -1,0 +1,128 @@
+{
+  "id": "to-be-hero-x-locked-in",
+  "date": "2027-07-16",
+  "language": "zh-CN",
+  "source": {
+    "title": "To Be Hero X",
+    "titleZh": "凸变英雄X",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=r3Gz01_q5I8",
+    "start": 500.4,
+    "end": 505.75
+  },
+  "context": "In To Be Hero X (2025), two fake celebrity lovers have been locked in a luxury apartment for a month, and one of them is complaining on the sofa.",
+  "hanzi": "没电视看，没手机刷，没游戏玩，快无聊死了！",
+  "pinyin": "méi diànshì kàn, méi shǒujī shuā, méi yóuxì wán, kuài wúliáo sǐ le!",
+  "translation": "No TV to watch, no phone to scroll, no games to play. I'm about to die of boredom!",
+  "chunks": [
+    {
+      "meaning": "no TV",
+      "accept": [
+        "no tv",
+        "no television",
+        "no telly",
+        "not any tv",
+        "not have tv",
+        "not watch tv",
+        "not watch television",
+        "not watching tv",
+        "without tv",
+        "without television",
+        "no shows",
+        "nothing on tv",
+        "can not watch tv",
+        "cannot watch tv",
+        "is not tv",
+        "not tv",
+        "nothing to watch on tv",
+        "not any television",
+        "can not watch television"
+      ]
+    },
+    {
+      "meaning": "no phone to scroll",
+      "accept": [
+        "phone",
+        "phones",
+        "cellphone",
+        "cell phone",
+        "smartphone",
+        "mobile",
+        "scroll",
+        "scrolling"
+      ]
+    },
+    {
+      "meaning": "no games",
+      "accept": [
+        "game",
+        "games",
+        "gaming",
+        "video games"
+      ]
+    },
+    {
+      "meaning": "dying of boredom",
+      "accept": [
+        "bored",
+        "boredom",
+        "boring",
+        "so dull",
+        "nothing to do"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "没",
+      "pinyin": "méi",
+      "gloss": "there is no, not have"
+    },
+    {
+      "hanzi": "电视",
+      "pinyin": "diànshì",
+      "gloss": "TV"
+    },
+    {
+      "hanzi": "看",
+      "pinyin": "kàn",
+      "gloss": "to watch"
+    },
+    {
+      "hanzi": "手机",
+      "pinyin": "shǒujī",
+      "gloss": "mobile phone"
+    },
+    {
+      "hanzi": "刷",
+      "pinyin": "shuā",
+      "gloss": "to scroll through (literally: to brush)"
+    },
+    {
+      "hanzi": "游戏",
+      "pinyin": "yóuxì",
+      "gloss": "game"
+    },
+    {
+      "hanzi": "玩",
+      "pinyin": "wán",
+      "gloss": "to play"
+    },
+    {
+      "hanzi": "快…了",
+      "pinyin": "kuài … le",
+      "gloss": "about to, nearly"
+    },
+    {
+      "hanzi": "无聊",
+      "pinyin": "wúliáo",
+      "gloss": "bored, boring"
+    },
+    {
+      "hanzi": "死",
+      "pinyin": "sǐ",
+      "gloss": "to death (extremely)"
+    }
+  ],
+  "hardest": 4
+}

@@ -1,0 +1,124 @@
+{
+  "id": "all-devouring-whale-villain-talk",
+  "date": "2027-11-26",
+  "language": "zh-CN",
+  "source": {
+    "title": "The All-devouring Whale: Homecoming",
+    "titleZh": "鲲吞天下之掌门归来",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=OB4FEKgItEg",
+    "start": 1968.5,
+    "end": 1971.75
+  },
+  "context": "In The All-devouring Whale: Homecoming (2025), a blond boy teases the grown man beside him after their threats to an opponent do not work.",
+  "hanzi": "明明是你长得太憨，装不了坏人吧？",
+  "pinyin": "míngmíng shì nǐ zhǎng de tài hān, zhuāng bu liǎo huàirén ba?",
+  "translation": "It's obviously because you look too goofy to pass for a bad guy.",
+  "chunks": [
+    {
+      "meaning": "you look too simple or goofy",
+      "accept": [
+        "goofy",
+        "silly",
+        "simple",
+        "honest",
+        "naive",
+        "innocent",
+        "dumb",
+        "dopey",
+        "foolish",
+        "stupid",
+        "dorky",
+        "harmless",
+        "nice",
+        "kind",
+        "sweet",
+        "cute",
+        "friendly",
+        "good natured",
+        "goodnatured",
+        "simpleminded",
+        "simple minded",
+        "soft",
+        "derpy",
+        "earnest",
+        "clumsy",
+        "gentle"
+      ]
+    },
+    {
+      "meaning": "cannot pretend",
+      "accept": [
+        "pretend",
+        "pretending",
+        "act",
+        "acting",
+        "play",
+        "playing",
+        "pass",
+        "passing",
+        "pose",
+        "posing",
+        "fake",
+        "faking",
+        "be bad",
+        "be villain",
+        "be a villain",
+        "pull off",
+        "pulling off",
+        "imitate",
+        "impersonate",
+        "look like bad",
+        "look like villain",
+        "convincing"
+      ]
+    },
+    {
+      "meaning": "a bad guy",
+      "accept": [
+        "bad",
+        "villain",
+        "villains",
+        "evil",
+        "baddie",
+        "bad guy",
+        "villainous",
+        "wicked",
+        "criminal"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "明明",
+      "pinyin": "míngmíng",
+      "gloss": "obviously, clearly"
+    },
+    {
+      "hanzi": "长得",
+      "pinyin": "zhǎng de",
+      "gloss": "to look (by nature)"
+    },
+    {
+      "hanzi": "憨",
+      "pinyin": "hān",
+      "gloss": "simple, goofy, naive"
+    },
+    {
+      "hanzi": "装",
+      "pinyin": "zhuāng",
+      "gloss": "to pretend"
+    },
+    {
+      "hanzi": "不了",
+      "pinyin": "bu liǎo",
+      "gloss": "not able to (after a verb)"
+    },
+    {
+      "hanzi": "坏人",
+      "pinyin": "huàirén",
+      "gloss": "bad person"
+    }
+  ],
+  "hardest": 2
+}

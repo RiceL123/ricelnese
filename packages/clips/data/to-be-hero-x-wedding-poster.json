@@ -1,0 +1,136 @@
+{
+  "id": "to-be-hero-x-wedding-poster",
+  "date": "2027-01-12",
+  "language": "zh-CN",
+  "source": {
+    "title": "To Be Hero X",
+    "titleZh": "凸变英雄X",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=r3Gz01_q5I8",
+    "start": 267.37,
+    "end": 271.1
+  },
+  "context": "In To Be Hero X (2025), a manager stands beside a wedding poster and brushes off a star who objects to her new plan.",
+  "hanzi": "反正都是假的，扮情侣跟扮夫妻有什么区别？",
+  "pinyin": "fǎnzhèng dōu shì jiǎ de, bàn qínglǚ gēn bàn fūqī yǒu shénme qūbié?",
+  "translation": "It's all fake anyway. What's the difference between playing a couple and playing husband and wife?",
+  "chunks": [
+    {
+      "meaning": "it is fake anyway",
+      "accept": [
+        "fake",
+        "faked",
+        "faking",
+        "not real",
+        "pretend",
+        "pretending",
+        "false",
+        "an act",
+        "acting",
+        "phony",
+        "make believe",
+        "sham",
+        "for show",
+        "lie",
+        "staged",
+        "bogus",
+        "none of it is real",
+        "none of this is real",
+        "nothing is real"
+      ]
+    },
+    {
+      "meaning": "a couple / lovers",
+      "accept": [
+        "couple",
+        "couples",
+        "lovers",
+        "dating",
+        "boyfriend",
+        "girlfriend",
+        "boyfriend and girlfriend",
+        "sweethearts",
+        "partners",
+        "in relationship",
+        "in love",
+        "romantic",
+        "to date",
+        "going out",
+        "an item",
+        "in a relationship"
+      ]
+    },
+    {
+      "meaning": "husband and wife",
+      "accept": [
+        "husband",
+        "wife",
+        "married",
+        "spouses",
+        "spouse",
+        "marriage",
+        "newlyweds",
+        "being married"
+      ]
+    },
+    {
+      "meaning": "what is the difference",
+      "accept": [
+        "difference",
+        "different",
+        "differ",
+        "differs",
+        "differences",
+        "what does it matter",
+        "does it matter",
+        "who cares",
+        "not matter",
+        "same thing",
+        "same"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "反正",
+      "pinyin": "fǎnzhèng",
+      "gloss": "anyway, in any case"
+    },
+    {
+      "hanzi": "都",
+      "pinyin": "dōu",
+      "gloss": "all"
+    },
+    {
+      "hanzi": "假",
+      "pinyin": "jiǎ",
+      "gloss": "fake"
+    },
+    {
+      "hanzi": "扮",
+      "pinyin": "bàn",
+      "gloss": "to play the part of"
+    },
+    {
+      "hanzi": "情侣",
+      "pinyin": "qínglǚ",
+      "gloss": "couple, lovers"
+    },
+    {
+      "hanzi": "跟",
+      "pinyin": "gēn",
+      "gloss": "and, with"
+    },
+    {
+      "hanzi": "夫妻",
+      "pinyin": "fūqī",
+      "gloss": "husband and wife"
+    },
+    {
+      "hanzi": "区别",
+      "pinyin": "qūbié",
+      "gloss": "difference"
+    }
+  ],
+  "hardest": 3
+}

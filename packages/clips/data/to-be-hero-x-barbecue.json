@@ -1,0 +1,118 @@
+{
+  "id": "to-be-hero-x-barbecue",
+  "date": "2027-03-19",
+  "language": "zh-CN",
+  "source": {
+    "title": "To Be Hero X",
+    "titleZh": "凸变英雄X",
+    "kind": "show",
+    "character": "Xiao Yueqing",
+    "url": "https://www.youtube.com/watch?v=r3Gz01_q5I8",
+    "start": 349.7,
+    "end": 351.75
+  },
+  "context": "In To Be Hero X (2025), Xiao Yueqing is barbecuing in the apartment she is locked in with Lin Ling, and has just hurled some of the food across the room.",
+  "hanzi": "早就看这破雕像不爽了！",
+  "pinyin": "zǎo jiù kàn zhè pò diāoxiàng bù shuǎng le!",
+  "translation": "I've been sick of this stupid statue for ages!",
+  "chunks": [
+    {
+      "meaning": "for a long time",
+      "accept": [
+        "long",
+        "always",
+        "ages",
+        "forever",
+        "for years",
+        "for so long",
+        "a while",
+        "since",
+        "all along",
+        "from start",
+        "already",
+        "years",
+        "from beginning",
+        "never"
+      ]
+    },
+    {
+      "meaning": "not happy with / annoyed by",
+      "accept": [
+        "sick of",
+        "tired of",
+        "hate",
+        "hated",
+        "hating",
+        "annoyed",
+        "annoying",
+        "annoys",
+        "annoy",
+        "annoyed me",
+        "not like",
+        "not liked",
+        "never liked",
+        "not stand",
+        "never stood",
+        "dislike",
+        "disliked",
+        "unhappy",
+        "not happy",
+        "bothered",
+        "bothering",
+        "bugging",
+        "bugged",
+        "irritated",
+        "irritating",
+        "fed up",
+        "pissed",
+        "displeased",
+        "had it with",
+        "had enough",
+        "loathed",
+        "despised",
+        "not pleased",
+        "eyesore",
+        "on my nerves",
+        "wanted to smash",
+        "could not bear",
+        "could not stand",
+        "pissing me off",
+        "pisses me off",
+        "getting on my nerves",
+        "can not stand",
+        "resented",
+        "not a fan"
+      ]
+    },
+    {
+      "meaning": "this lousy statue",
+      "accept": [
+        "statue",
+        "sculpture"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "早就",
+      "pinyin": "zǎo jiù",
+      "gloss": "long ago, for a long time already"
+    },
+    {
+      "hanzi": "看…不爽",
+      "pinyin": "kàn … bù shuǎng",
+      "gloss": "to be annoyed by, to dislike the sight of"
+    },
+    {
+      "hanzi": "破",
+      "pinyin": "pò",
+      "gloss": "lousy, crappy (literally: broken)"
+    },
+    {
+      "hanzi": "雕像",
+      "pinyin": "diāoxiàng",
+      "gloss": "statue"
+    }
+  ],
+  "hardest": 1
+}

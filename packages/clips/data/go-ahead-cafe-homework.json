@@ -1,0 +1,111 @@
+{
+  "id": "go-ahead-cafe-homework",
+  "date": "2027-01-10",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "He Ziqiu",
+    "url": "https://www.youtube.com/watch?v=_Ahf8DxMxcs",
+    "start": 1923.25,
+    "end": 1924.95
+  },
+  "context": "In Go Ahead (2020), He Ziqiu is studying in a cafe beside a distracted Qi Mingyue.",
+  "hanzi": "你喝我的，我怎么喝啊？",
+  "pinyin": "nǐ hē wǒ de, wǒ zěnme hē a?",
+  "translation": "If you drink mine, how am I supposed to drink?",
+  "chunks": [
+    {
+      "meaning": "you're drinking mine",
+      "accept": [
+        "drink mine",
+        "drinking mine",
+        "drank mine",
+        "drunk mine",
+        "drinks mine",
+        "drink my",
+        "drinking my",
+        "drank my",
+        "drunk my",
+        "drink from my",
+        "drinking from my",
+        "drank from my",
+        "drink from mine",
+        "drinking from mine",
+        "have mine",
+        "having mine",
+        "had mine",
+        "take mine",
+        "taking mine",
+        "took mine",
+        "took my",
+        "taking my",
+        "take my",
+        "using mine",
+        "using my",
+        "use mine",
+        "sip mine",
+        "sipping mine",
+        "that is mine",
+        "drinking it",
+        "finish mine",
+        "drink it all"
+      ]
+    },
+    {
+      "meaning": "how / what am I going to drink",
+      "accept": [
+        "how do i",
+        "how am i",
+        "how can i",
+        "how will i",
+        "how should i",
+        "how would i",
+        "how could i",
+        "how i am",
+        "how i will",
+        "what do i",
+        "what am i",
+        "what will i",
+        "what can i",
+        "what should i",
+        "what would i",
+        "what about me",
+        "what is left for me",
+        "what i will",
+        "what i am",
+        "then how",
+        "then what do i",
+        "can i still drink",
+        "i can not drink",
+        "i will not have",
+        "i have nothing",
+        "nothing for me"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "喝",
+      "pinyin": "hē",
+      "gloss": "to drink"
+    },
+    {
+      "hanzi": "我的",
+      "pinyin": "wǒ de",
+      "gloss": "mine"
+    },
+    {
+      "hanzi": "怎么",
+      "pinyin": "zěnme",
+      "gloss": "how"
+    },
+    {
+      "hanzi": "啊",
+      "pinyin": "a",
+      "gloss": "(softens the question)"
+    }
+  ],
+  "hardest": 2
+}

@@ -1,0 +1,152 @@
+{
+  "id": "all-devouring-whale-crossed-arms",
+  "date": "2027-10-23",
+  "language": "zh-CN",
+  "source": {
+    "title": "The All-devouring Whale: Homecoming",
+    "titleZh": "鲲吞天下之掌门归来",
+    "kind": "show",
+    "character": "Long Nitian",
+    "url": "https://www.youtube.com/watch?v=OB4FEKgItEg",
+    "start": 1725.5,
+    "end": 1728.3
+  },
+  "context": "In The All-devouring Whale: Homecoming (2025), the boastful sect leader Long Nitian loses his temper with his huge spirit pet in the middle of a fight.",
+  "hanzi": "蠢龙，离这么近还能跑偏？",
+  "pinyin": "chǔn lóng, lí zhème jìn hái néng pǎo piān?",
+  "translation": "Stupid dragon, how can you miss from this close?",
+  "chunks": [
+    {
+      "meaning": "stupid dragon",
+      "accept": [
+        "stupid dragon",
+        "dumb dragon",
+        "silly dragon",
+        "foolish dragon",
+        "idiot dragon",
+        "idiotic dragon",
+        "dragon you idiot",
+        "dragon you are stupid",
+        "dragon you are so stupid",
+        "stupid loong",
+        "dumb loong",
+        "dragon is stupid",
+        "dragon is so stupid",
+        "moron dragon",
+        "dumbass dragon",
+        "you dumb",
+        "you stupid",
+        "stupid",
+        "dumb",
+        "idiot",
+        "fool",
+        "foolish",
+        "silly"
+      ]
+    },
+    {
+      "meaning": "so close",
+      "accept": [
+        "close",
+        "near",
+        "nearby",
+        "short distance",
+        "short range",
+        "point blank",
+        "right there",
+        "right in front"
+      ]
+    },
+    {
+      "meaning": "went off course",
+      "accept": [
+        "miss",
+        "missed",
+        "missing",
+        "off course",
+        "off target",
+        "off track",
+        "go astray",
+        "went astray",
+        "gone astray",
+        "go off",
+        "went off",
+        "going off",
+        "run off",
+        "ran off",
+        "veer",
+        "veered",
+        "swerve",
+        "swerved",
+        "wrong way",
+        "wrong direction",
+        "wrong place",
+        "go wrong",
+        "went wrong",
+        "stray",
+        "strayed",
+        "drift",
+        "drifted",
+        "run askew",
+        "ran askew",
+        "run crooked",
+        "ran crooked",
+        "off mark",
+        "not hit",
+        "fail to hit",
+        "failed to hit",
+        "sideways",
+        "deviate",
+        "deviated",
+        "lose your way",
+        "lost your way",
+        "run astray",
+        "ran astray",
+        "get it wrong",
+        "not aim",
+        "bad aim",
+        "be off",
+        "were off",
+        "are off"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "蠢",
+      "pinyin": "chǔn",
+      "gloss": "stupid"
+    },
+    {
+      "hanzi": "龙",
+      "pinyin": "lóng",
+      "gloss": "dragon"
+    },
+    {
+      "hanzi": "离",
+      "pinyin": "lí",
+      "gloss": "(distance) from"
+    },
+    {
+      "hanzi": "这么",
+      "pinyin": "zhème",
+      "gloss": "so, this"
+    },
+    {
+      "hanzi": "近",
+      "pinyin": "jìn",
+      "gloss": "near, close"
+    },
+    {
+      "hanzi": "还能",
+      "pinyin": "hái néng",
+      "gloss": "can still, could even"
+    },
+    {
+      "hanzi": "跑偏",
+      "pinyin": "pǎo piān",
+      "gloss": "to go off course"
+    }
+  ],
+  "hardest": 6
+}
