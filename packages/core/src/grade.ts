@@ -1,6 +1,12 @@
 import type { Clip } from './types.ts'
 
 const CONTRACTIONS: [RegExp, string][] = [
+  // Many people type these without the apostrophe.
+  [/\b(is|are|was|were|do|does|did|has|have|had|ca|could|would|should|must|need)nt\b/g, "$1n't"],
+  [/\bwont\b/g, "won't"],
+  [/\b(you|they)(re|ve|ll)\b/g, "$1'$2"],
+  [/\b(i)(m|ve)\b/g, "$1'$2"],
+  [/\b(he|she|it|that|what|who|where|there|here)s\b/g, "$1's"],
   [/\bcan't\b/g, 'can not'],
   [/\bcannot\b/g, 'can not'],
   [/\bwon't\b/g, 'will not'],

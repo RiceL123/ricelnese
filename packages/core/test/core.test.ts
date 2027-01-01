@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest'
-import { clipFor, feedback, giveUp, grade, guess, hints, isPlayable, newGame, playableDates, share, status, streak, type Clip } from '../src/index.ts'
+import { clipFor, feedback, giveUp, grade, guess, hints, isPlayable, newGame, normalize, playableDates, share, status, streak, type Clip } from '../src/index.ts'
 
 const clip: Clip = {
   id: 'x', date: '2026-12-31', language: 'zh-CN',
@@ -16,6 +16,8 @@ const clip: Clip = {
 
 test('grades by meaning, not by wording', () => {
   expect(grade(clip, "why haven't you left yet")).toEqual([true, true, true])
+  expect(grade(clip, 'why havent you left yet')).toEqual([true, true, true])
+  expect(normalize('thats it im sure youre well')).toEqual(normalize("that's it, I'm sure you're well"))
   expect(grade(clip, 'How come you are STILL here?!')).toEqual([true, true, true])
   expect(grade(clip, 'where are your keys')).toEqual([false, false, false])
 })
