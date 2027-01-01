@@ -12,14 +12,16 @@
     "end": 73.75
   },
   "context": "In Everything Everywhere All at Once (2022), Waymond stands beside his wife Evelyn at a cluttered table.",
-  "hanzi": "我知道你没在听，等你有空的时候再说吧。",
-  "pinyin": "wǒ zhīdào nǐ méi zài tīng, děng nǐ yǒu kòng de shíhou zài shuō ba.",
+  "hanzi": "知道你没在听，等你有空的时候再说吧。",
+  "pinyin": "zhīdào nǐ méi zài tīng, děng nǐ yǒu kòng de shíhou zài shuō ba.",
   "translation": "I know you're not listening. Let's talk when you have time.",
   "chunks": [
     {
       "meaning": "I know",
       "accept": [
         "i know",
+        "know you",
+        "know that you",
         "i can tell",
         "i can see",
         "i knew",
