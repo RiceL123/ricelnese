@@ -107,6 +107,86 @@ export const titles: Record<string, Title> = {
     genres: ['Action', 'Role-playing'], tags: ['Free to play', 'Gacha'],
     sources: ['https://en.wikipedia.org/wiki/Honkai_Impact_3rd'],
   },
+  'The Karate Kid': {
+    year: 2010, form: 'Live action', creators: ['Harald Zwart'], studios: ['Columbia Pictures'],
+    genres: ['Drama', 'Martial arts'], tags: ['Kung fu'],
+    sources: ['https://en.wikipedia.org/wiki/The_Karate_Kid_(2010_film)'],
+  },
+  'Tai Chi Zero': {
+    year: 2012, form: 'Live action', creators: ['Stephen Fung'], studios: ['Huayi Brothers', 'Diversion Pictures'],
+    genres: ['Comedy', 'Martial arts'], tags: ['Kung fu', 'Steampunk'],
+    sources: ['https://en.wikipedia.org/wiki/Tai_Chi_0'],
+  },
+  'Crouching Tiger, Hidden Dragon': {
+    year: 2000, form: 'Live action', creators: ['Ang Lee'], studios: ['Columbia Pictures Film Production Asia', 'Edko Films'],
+    genres: ['Wuxia'], tags: ['Based on a novel'],
+    sources: ['https://en.wikipedia.org/wiki/Crouching_Tiger,_Hidden_Dragon'],
+  },
+  'Eye for an Eye: The Blind Swordsman': {
+    year: 2022, form: 'Live action', creators: ['Yang Bingjia'], studios: ['Er Dong Pictures'],
+    genres: ['Action', 'Drama', 'Wuxia'], tags: [],
+    sources: ['https://tv.apple.com/ca/movie/eye-for-an-eye-the-blind-swordsman/umc.cmc.2w5cui5ojraiko7fvjqwidhd3', 'https://windowsonworlds.com/tag/yin-jian', 'https://www.kinoafisha.info/en/movies/8373385/'],
+  },
+  'The Mermaid': {
+    year: 2016, form: 'Live action', creators: ['Stephen Chow'], studios: ['China Film Group', 'Edko Films'],
+    genres: ['Comedy', 'Fantasy', 'Romance'], tags: [],
+    sources: ['https://en.wikipedia.org/wiki/The_Mermaid_(2016_film)'],
+  },
+  'The Island': {
+    year: 2018, form: 'Live action', creators: ['Huang Bo'], studios: ['Shanghai Hanna Film Culture Media'],
+    genres: ['Comedy', 'Fantasy'], tags: [],
+    sources: ['https://en.wikipedia.org/wiki/The_Island_(2018_Chinese_film)'],
+  },
+  YOLO: {
+    year: 2024, form: 'Live action', creators: ['Jia Ling'], studios: ['China Film Group', 'Alibaba Pictures'],
+    genres: ['Comedy', 'Drama'], tags: ['Boxing'],
+    sources: ['https://en.wikipedia.org/wiki/YOLO_(film)'],
+  },
+  'Better Days': {
+    year: 2019, form: 'Live action', creators: ['Derek Tsang'], studios: ['Henan Film Group', 'China Wit Media'],
+    genres: ['Drama'], tags: ['Based on a novel'],
+    sources: ['https://en.wikipedia.org/wiki/Better_Days_(2019_film)'],
+  },
+  'Scare Out': {
+    year: 2026, form: 'Live action', creators: ['Zhang Yimou'], studios: ['China Film Group', 'Wanda Media'],
+    genres: ['Thriller'], tags: ['Spies'],
+    sources: ['https://en.wikipedia.org/wiki/Scare_Out'],
+  },
+  'Pegasus 3': {
+    year: 2026, form: 'Live action', creators: ['Han Han'], studios: ['PMF Pictures'],
+    genres: ['Comedy', 'Sports'], tags: ['Racing'],
+    sources: ['https://en.wikipedia.org/wiki/Pegasus_3_(film)'],
+  },
+  'Deep Sea': {
+    year: 2023, form: 'Donghua', creators: ['Tian Xiaopeng'], studios: ['October Media', 'Coloroom Pictures'],
+    genres: ['Fantasy'], tags: [],
+    sources: ['https://en.wikipedia.org/wiki/Deep_Sea_(film)'],
+  },
+  Nobody: {
+    year: 2025, form: 'Donghua', creators: ['Yu Shui'], studios: ['Shanghai Animation Film Studio'],
+    genres: ['Comedy', 'Fantasy'], tags: ['Chinese mythology'],
+    sources: ['https://en.wikipedia.org/wiki/Nobody_(2025_film)'],
+  },
+  'Green Snake': {
+    year: 2021, form: 'Donghua', creators: ['Amp Wong'], studios: ['Light Chaser Animation Studios'],
+    genres: ['Fantasy'], tags: ['Chinese mythology'],
+    sources: ['https://en.wikipedia.org/wiki/Green_Snake_(2021_film)'],
+  },
+  'Chang An': {
+    year: 2023, form: 'Donghua', creators: ['Xie Junwei', 'Zou Jing'], studios: ['Light Chaser Animation Studios'],
+    genres: ['Drama', 'Historical'], tags: ['Poetry'],
+    sources: ['https://en.wikipedia.org/wiki/Chang%27an_(film)'],
+  },
+  'The Legend of Hei': {
+    year: 2019, form: 'Donghua', creators: ['MTJJ'], studios: ['HMCH'],
+    genres: ['Adventure', 'Drama', 'Fantasy'], tags: [],
+    sources: ['https://myanimelist.net/anime/40211', 'https://en.wikipedia.org/wiki/The_Legend_of_Hei'],
+  },
+  'The Legend of Hei 2': {
+    year: 2025, form: 'Donghua', creators: ['MTJJ', 'Gu Jie'], studios: ['HMCH'],
+    genres: ['Action', 'Adventure', 'Fantasy'], tags: [],
+    sources: ['https://en.wikipedia.org/wiki/The_Legend_of_Hei_II'],
+  },
 }
 
 /** A clip's tags by group. */
