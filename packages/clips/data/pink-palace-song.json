@@ -1,0 +1,162 @@
+{
+  "id": "pink-palace-song",
+  "date": "2027-02-08",
+  "language": "zh-CN",
+  "source": {
+    "title": "Sunshine, Rainbow, White Pony",
+    "titleZh": "阳光彩虹小白马",
+    "kind": "meme",
+    "character": "Wowkie Zhang",
+    "song": true,
+    "url": "https://www.youtube.com/watch?v=YG4iTGjuoKw",
+    "start": 50.42,
+    "end": 55.5
+  },
+  "context": "Wowkie Zhang sings in a pink palace, in the music video of his 2018 song Sunshine, Rainbow, White Pony, whose chorus later became a worldwide meme.",
+  "hanzi": "既然没办法，还恨他干嘛？",
+  "pinyin": "jìrán méi bànfǎ, hái hèn tā gànmá?",
+  "translation": "Since there's nothing you can do, why still hate him?",
+  "chunks": [
+    {
+      "meaning": "since there's nothing you can do",
+      "accept": [
+        "nothing you can do",
+        "nothing can do",
+        "nothing we can do",
+        "nothing i can do",
+        "nothing to do about",
+        "nothing to be done",
+        "nothing can be done",
+        "no way",
+        "no choice",
+        "no solution",
+        "no option",
+        "no other way",
+        "no other choice",
+        "not have choice",
+        "not have any choice",
+        "not have way",
+        "cannot do anything",
+        "can not do anything",
+        "cannot be helped",
+        "can not be helped",
+        "cannot help it",
+        "can not help it",
+        "cannot change",
+        "can not change",
+        "not be changed",
+        "powerless",
+        "helpless",
+        "nothing you could do",
+        "nothing that can be done",
+        "nothing that you can do",
+        "unable to do anything",
+        "no use",
+        "out of options",
+        "hopeless",
+        "no helping it",
+        "nothing for it",
+        "nothing works",
+        "not a way",
+        "not any way",
+        "nothing that could be done",
+        "nothing could be done",
+        "not anything you can do",
+        "not anything we can do",
+        "not anything i can do",
+        "not anything that can be done",
+        "nothing to do",
+        "not much you can do",
+        "not much we can do",
+        "not a choice",
+        "not a solution",
+        "not any solution",
+        "not possible",
+        "impossible"
+      ]
+    },
+    {
+      "meaning": "why",
+      "accept": [
+        "why",
+        "what for",
+        "what is point",
+        "what point",
+        "what is use",
+        "no point",
+        "no reason",
+        "what good",
+        "how come",
+        "pointless",
+        "useless to",
+        "not bother",
+        "no need",
+        "what are you still hating him for",
+        "what are you hating him for",
+        "what do you hate him for",
+        "what do you still hate him for",
+        "what are you still hating it for",
+        "what are you hating it for",
+        "what do you hate it for",
+        "what do you still hate it for"
+      ]
+    },
+    {
+      "meaning": "(still) hate him",
+      "accept": [
+        "hate",
+        "hating",
+        "hatred",
+        "resent",
+        "resenting",
+        "resentment",
+        "bear grudge",
+        "hold grudge",
+        "holding grudge",
+        "bearing grudge",
+        "despise",
+        "despising",
+        "loathe",
+        "loathing",
+        "detest",
+        "detesting",
+        "be mad at",
+        "be angry at",
+        "angry with"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "既然",
+      "pinyin": "jìrán",
+      "gloss": "since, now that"
+    },
+    {
+      "hanzi": "没办法",
+      "pinyin": "méi bànfǎ",
+      "gloss": "there is nothing one can do"
+    },
+    {
+      "hanzi": "还",
+      "pinyin": "hái",
+      "gloss": "still"
+    },
+    {
+      "hanzi": "恨",
+      "pinyin": "hèn",
+      "gloss": "to hate"
+    },
+    {
+      "hanzi": "他",
+      "pinyin": "tā",
+      "gloss": "him"
+    },
+    {
+      "hanzi": "干嘛",
+      "pinyin": "gànmá",
+      "gloss": "why, what for (casual)"
+    }
+  ],
+  "hardest": 0
+}
