@@ -1,6 +1,9 @@
 <script module lang="ts">
   export interface DayInfo {
     date: string
+    /** Of the clip. */
+    id: string
+    hanzi: string
     title: string
     types: string[]
   }
@@ -33,15 +36,19 @@
 
   const days = $derived(
     dates.map((date) => {
-      const play = player.plays[date]
-      const status = player.statusOf(date)
       const about = clipFor(info, date)
+      const saved = player.plays[date]
+      // A saved game on another clip is from before this day got its own.
+      const play = about && saved?.game.clipId !== about.id ? undefined : saved
+      const status = play ? player.statusOf(date) : 'unplayed'
       const guesses = play?.game.guesses.length ?? 0
       return {
         date,
         status,
         // Where today's clip is from comes with its answer.
         title: play?.title ?? (date === player.today ? undefined : about?.title),
+        // The characters are a hint, so they wait for the end of the game.
+        hanzi: status === 'won' || status === 'lost' ? about?.hanzi : undefined,
         types: date === player.today && !play?.title ? [] : (about?.types ?? []),
         result: status === 'won' ? `won ${guesses}/${MAX_GUESSES}` : play?.game.gaveUp ? 'gave up' : status === 'unplayed' ? 'not played' : status,
         /** Fewest guesses first, then lost, then the rest. */
@@ -108,7 +115,7 @@
       {#each shown as day (day.date)}
         <tr>
           <td><a href={resolve('/(game)/[date=date]', { date: day.date })} aria-current={day.date === page.params.date ? 'page' : undefined}>{day.date}</a></td>
-          <td>{day.title ?? 'shown when you finish'}{#if day.types.length}<br />{day.types.join(', ')}{/if}</td>
+          <td>{day.title ?? 'shown when you finish'}{#if day.types.length}<br />{day.types.join(', ')}{/if}{#if day.hanzi}<br /><span lang="zh-CN">{day.hanzi}</span>{/if}</td>
           <td>{day.result}</td>
         </tr>
       {/each}

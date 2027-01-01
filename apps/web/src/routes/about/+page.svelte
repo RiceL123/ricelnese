@@ -69,7 +69,7 @@
     <li>If you are stuck, you can give up and see the answer. It counts as a loss.</li>
     <li>At the end you see the answer and where the clip is from.</li>
     <li>When a game is over you can practise the same clip again as often as you like. Only the first game counts.</li>
-    <li>The list of days says where each past clip is from, and you can sort it or show only some. "Random day" picks from the days shown, so you can practise only the ones you lost, for example.</li>
+    <li>The list of days says where each past clip is from, and shows the line once you have finished it. You can sort it or show only some. "Random day" picks from the days shown, so you can practise only the ones you lost, for example.</li>
     <li>Your streak counts days in a row that you won on the day itself. Playing old days does not change it.</li>
     <li>Games are saved in this browser only, so another device starts from zero.</li>
   </ul>

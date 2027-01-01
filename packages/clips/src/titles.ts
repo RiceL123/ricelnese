@@ -294,6 +294,14 @@ export const titles: Record<string, Title> = {
     creators: ['Danqiu'], studios: [], genres: [], tags: [],
     sources: ['https://www.youtube.com/channel/UCMPHtkIEpaPOHrmP-ILhM6g/about', 'https://www.instagram.com/danqiu2024/'],
   },
+  'IShowSpeed in China': {
+    year: 2025, creators: ['IShowSpeed'], studios: [], genres: [], tags: [],
+    sources: ['https://www.sixthtone.com/news/1017050', 'https://m.gmw.cn/2025-04/15/content_1304015706.htm'],
+  },
+  'The Case of Chen Shimei': {
+    year: 2021, creators: ['Kang Wansheng'], studios: [], genres: ['Peking opera'], tags: [],
+    sources: ['https://www.bilibili.com/video/BV1qS4y197sp', 'https://finance.sina.cn/2022-01-25/detail-ikyamrmz7299470.d.html', 'https://scripts.xikao.com/play/70402102'],
+  },
   'Wang Tianxin Eats Dumplings': {
     year: 2022, creators: ['Wang Tianxin'], studios: [], genres: [], tags: [],
     sources: ['https://www.163.com/dy/article/H8ABH8B20552VFFU.html'],
