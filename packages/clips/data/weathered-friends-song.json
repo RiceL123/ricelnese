@@ -1,0 +1,114 @@
+{
+  "id": "weathered-friends-song",
+  "date": "2027-11-22",
+  "language": "zh-CN",
+  "source": {
+    "title": "Jin Sheng Yuan",
+    "titleZh": "今生缘",
+    "kind": "meme",
+    "character": "Chuan Zi",
+    "song": true,
+    "url": "https://www.youtube.com/watch?v=4v5-532xqY8",
+    "start": 65.15,
+    "end": 72.3
+  },
+  "context": "Chuan Zi sings Jin Sheng Yuan, a 2009 folk song that TikTok users outside China learned to lip-sync in 2024.",
+  "hanzi": "我们今生注定是沧桑。",
+  "pinyin": "wǒmen jīnshēng zhùdìng shì cāngsāng.",
+  "translation": "In this life, we are destined for hardship and change.",
+  "chunks": [
+    {
+      "meaning": "our life, this life",
+      "accept": [
+        "this life",
+        "this lifetime",
+        "our life",
+        "our lives",
+        "our lifetime",
+        "in life",
+        "life is",
+        "life will",
+        "lives are",
+        "this existence",
+        "our present life",
+        "our current life"
+      ]
+    },
+    {
+      "meaning": "is destined",
+      "accept": [
+        "destined",
+        "destiny",
+        "fate",
+        "fated",
+        "doomed",
+        "meant to",
+        "meant for",
+        "bound to",
+        "bound for",
+        "predestined",
+        "predetermined",
+        "sure to",
+        "certain to",
+        "ordained"
+      ]
+    },
+    {
+      "meaning": "hardship, ups and downs",
+      "accept": [
+        "hardship",
+        "hardships",
+        "hard",
+        "change",
+        "changes",
+        "vicissitudes",
+        "ups and downs",
+        "rough",
+        "tough",
+        "difficult",
+        "difficulty",
+        "difficulties",
+        "struggle",
+        "struggles",
+        "suffering",
+        "suffer",
+        "turbulent",
+        "weathered",
+        "trials",
+        "turmoil",
+        "troubled",
+        "bitter",
+        "upheaval",
+        "upheavals",
+        "harsh",
+        "rocky",
+        "bumpy",
+        "adversity",
+        "sorrow"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "我们",
+      "pinyin": "wǒmen",
+      "gloss": "we, our"
+    },
+    {
+      "hanzi": "今生",
+      "pinyin": "jīnshēng",
+      "gloss": "this life, this lifetime"
+    },
+    {
+      "hanzi": "注定",
+      "pinyin": "zhùdìng",
+      "gloss": "to be destined"
+    },
+    {
+      "hanzi": "沧桑",
+      "pinyin": "cāngsāng",
+      "gloss": "great changes, the hardships of life"
+    }
+  ],
+  "hardest": 3
+}

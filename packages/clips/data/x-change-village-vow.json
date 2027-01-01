@@ -1,0 +1,144 @@
+{
+  "id": "x-change-village-vow",
+  "date": "2027-09-25",
+  "language": "zh-CN",
+  "source": {
+    "title": "X-Change",
+    "titleZh": "变形计",
+    "kind": "meme",
+    "character": "Wang Jingze",
+    "url": "https://www.youtube.com/watch?v=RSxxFjY2lq4",
+    "start": 1.6,
+    "end": 7.62
+  },
+  "context": "On the Hunan TV reality show X-Change (2014), the spoiled city boy Wang Jingze sulks in a mountain village, then changes his tune, and people still quote him when someone breaks a vow.",
+  "hanzi": "我王境泽就是饿死，死外边，从这里跳下去，不会吃你们一点东西！真香！",
+  "pinyin": "wǒ Wáng Jìngzé jiùshì è sǐ, sǐ wàibian, cóng zhèlǐ tiào xiàqù, bú huì chī nǐmen yìdiǎn dōngxi! zhēn xiāng!",
+  "translation": "Even if I, Wang Jingze, starve, die out there, jump off from here, I won't eat one bit of your food! ...So tasty!",
+  "chunks": [
+    {
+      "meaning": "even if I starve to death",
+      "accept": [
+        "starve",
+        "starved",
+        "starving",
+        "starvation",
+        "die of hunger",
+        "dying of hunger",
+        "die from hunger",
+        "dead of hunger",
+        "hungry to death",
+        "die hungry",
+        "hunger to death",
+        "rather die",
+        "die before"
+      ]
+    },
+    {
+      "meaning": "I won't eat anything of yours",
+      "accept": [
+        "not eat",
+        "never eat",
+        "not be eating",
+        "not going to eat",
+        "not touch",
+        "never touch",
+        "not have a bite",
+        "not take a bite",
+        "not take one bite",
+        "not eating",
+        "than eat",
+        "before i eat",
+        "before eating",
+        "refuse to eat",
+        "not even eat",
+        "not ever eat",
+        "than touch",
+        "not taste",
+        "not have any of your",
+        "eat nothing"
+      ]
+    },
+    {
+      "meaning": "so tasty",
+      "accept": [
+        "tasty",
+        "delicious",
+        "yummy",
+        "yum",
+        "smells good",
+        "smells great",
+        "smells so good",
+        "smells really good",
+        "smells amazing",
+        "smell good",
+        "so good",
+        "really good",
+        "tastes good",
+        "tastes great",
+        "tastes so good",
+        "fragrant",
+        "delish",
+        "very good",
+        "smells nice",
+        "smells delicious",
+        "tastes amazing",
+        "good food",
+        "amazing"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "就是",
+      "pinyin": "jiùshì",
+      "gloss": "even if (here)"
+    },
+    {
+      "hanzi": "饿死",
+      "pinyin": "è sǐ",
+      "gloss": "to starve to death"
+    },
+    {
+      "hanzi": "外边",
+      "pinyin": "wàibian",
+      "gloss": "outside"
+    },
+    {
+      "hanzi": "从这里",
+      "pinyin": "cóng zhèlǐ",
+      "gloss": "from here"
+    },
+    {
+      "hanzi": "跳下去",
+      "pinyin": "tiào xiàqù",
+      "gloss": "to jump down"
+    },
+    {
+      "hanzi": "不会",
+      "pinyin": "bú huì",
+      "gloss": "will not"
+    },
+    {
+      "hanzi": "吃",
+      "pinyin": "chī",
+      "gloss": "to eat"
+    },
+    {
+      "hanzi": "你们",
+      "pinyin": "nǐmen",
+      "gloss": "you (plural)"
+    },
+    {
+      "hanzi": "一点东西",
+      "pinyin": "yìdiǎn dōngxi",
+      "gloss": "a bit of anything"
+    },
+    {
+      "hanzi": "真香",
+      "pinyin": "zhēn xiāng",
+      "gloss": "so tasty, smells so good (now slang for eating your words)"
+    }
+  ],
+  "hardest": 0
+}

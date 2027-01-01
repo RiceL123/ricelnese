@@ -1,0 +1,136 @@
+{
+  "id": "three-kingdoms-battlefield-insult",
+  "date": "2028-01-25",
+  "language": "zh-CN",
+  "source": {
+    "title": "Romance of the Three Kingdoms",
+    "titleZh": "三国演义",
+    "kind": "meme",
+    "character": "Zhuge Liang",
+    "url": "https://www.youtube.com/watch?v=s5UoM1A89qM",
+    "start": 2406.3,
+    "end": 2411.62
+  },
+  "context": "Zhuge Liang, in CCTV's Romance of the Three Kingdoms (1994), finishes off old Wang Lang in front of both armies, a speech that became a huge hit on Bilibili.",
+  "hanzi": "我从未见过有如此厚颜无耻之人！",
+  "pinyin": "wǒ cóngwèi jiàn guo yǒu rúcǐ hòuyán wúchǐ zhī rén!",
+  "translation": "I have never seen anyone so shameless!",
+  "chunks": [
+    {
+      "meaning": "I have never seen",
+      "accept": [
+        "never seen",
+        "never saw",
+        "never met",
+        "never encountered",
+        "never come across",
+        "never known",
+        "never in my life",
+        "never ever",
+        "not seen",
+        "not ever seen",
+        "not met",
+        "never before",
+        "never once",
+        "never have i",
+        "first time",
+        "never witnessed",
+        "never run into",
+        "never laid eyes"
+      ]
+    },
+    {
+      "meaning": "a person like this",
+      "accept": [
+        "person",
+        "people",
+        "man",
+        "men",
+        "someone",
+        "somebody",
+        "anyone",
+        "anybody",
+        "one",
+        "ones",
+        "human",
+        "guy",
+        "individual",
+        "being",
+        "creature",
+        "scoundrel",
+        "fellow",
+        "who is"
+      ]
+    },
+    {
+      "meaning": "so shameless",
+      "accept": [
+        "shameless",
+        "shamelessly",
+        "shamelessness",
+        "without shame",
+        "no shame",
+        "brazen",
+        "brazenly",
+        "thick skinned",
+        "thick faced",
+        "unashamed",
+        "unabashed",
+        "has no decency",
+        "barefaced",
+        "impudent",
+        "so little shame",
+        "such thick skin",
+        "thick skin",
+        "lacking in shame",
+        "lacks shame",
+        "lacking shame",
+        "devoid of shame",
+        "any shame"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I"
+    },
+    {
+      "hanzi": "从未",
+      "pinyin": "cóngwèi",
+      "gloss": "never (formal)"
+    },
+    {
+      "hanzi": "见过",
+      "pinyin": "jiàn guo",
+      "gloss": "have seen, have met"
+    },
+    {
+      "hanzi": "有",
+      "pinyin": "yǒu",
+      "gloss": "there is"
+    },
+    {
+      "hanzi": "如此",
+      "pinyin": "rúcǐ",
+      "gloss": "so, such (formal)"
+    },
+    {
+      "hanzi": "厚颜无耻",
+      "pinyin": "hòuyán wúchǐ",
+      "gloss": "shameless (literally thick-faced, without shame)"
+    },
+    {
+      "hanzi": "之",
+      "pinyin": "zhī",
+      "gloss": "(formal version of 的)"
+    },
+    {
+      "hanzi": "人",
+      "pinyin": "rén",
+      "gloss": "person"
+    }
+  ],
+  "hardest": 5
+}

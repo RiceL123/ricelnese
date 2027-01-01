@@ -1,0 +1,147 @@
+{
+  "id": "winter-park-song",
+  "date": "2027-03-20",
+  "language": "zh-CN",
+  "source": {
+    "title": "Yi Jian Mei",
+    "titleZh": "一剪梅",
+    "kind": "meme",
+    "character": "Zhang Aiqin",
+    "song": true,
+    "url": "https://www.youtube.com/watch?v=niydoc3B-k0",
+    "start": 0.1,
+    "end": 6.25
+  },
+  "context": "Actor Zhang Aiqin sings a line of Yi Jian Mei while filming himself in a park, a 2020 selfie video that became a worldwide meme.",
+  "hanzi": "雪花飘飘，北风萧萧。",
+  "pinyin": "xuěhuā piāopiāo, běifēng xiāoxiāo.",
+  "translation": "Snowflakes drift and flutter, and the north wind howls.",
+  "chunks": [
+    {
+      "meaning": "snow / snowflakes",
+      "accept": [
+        "snow",
+        "snowflake",
+        "snowflakes",
+        "snowing",
+        "snowfall",
+        "flakes"
+      ]
+    },
+    {
+      "meaning": "drifting, falling",
+      "accept": [
+        "drift",
+        "drifts",
+        "drifting",
+        "flutter",
+        "flutters",
+        "fluttering",
+        "float",
+        "floats",
+        "floating",
+        "fall",
+        "falls",
+        "falling",
+        "fly",
+        "flies",
+        "flying",
+        "flurry",
+        "flurries",
+        "flurrying",
+        "dance",
+        "dances",
+        "dancing",
+        "swirl",
+        "swirls",
+        "swirling",
+        "snowing",
+        "blowing around",
+        "whirl",
+        "whirling",
+        "is coming down",
+        "wafting",
+        "flowing"
+      ]
+    },
+    {
+      "meaning": "the north wind",
+      "accept": [
+        "north wind",
+        "north winds",
+        "northern wind",
+        "northern winds",
+        "northerly wind",
+        "wind from north",
+        "winds from north",
+        "northwind",
+        "cold wind"
+      ]
+    },
+    {
+      "meaning": "howls, blows",
+      "accept": [
+        "howl",
+        "howls",
+        "howling",
+        "whistle",
+        "whistles",
+        "whistling",
+        "blow",
+        "blows",
+        "blowing",
+        "sough",
+        "soughs",
+        "soughing",
+        "sigh",
+        "sighs",
+        "sighing",
+        "rustle",
+        "rustles",
+        "rustling",
+        "moan",
+        "moans",
+        "moaning",
+        "wail",
+        "wails",
+        "wailing",
+        "roar",
+        "roars",
+        "roaring",
+        "whisper",
+        "whispers",
+        "whispering",
+        "is bleak",
+        "is cold",
+        "is rough",
+        "whoosh",
+        "whooshing",
+        "gusting",
+        "rushing"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "雪花",
+      "pinyin": "xuěhuā",
+      "gloss": "snowflake"
+    },
+    {
+      "hanzi": "飘飘",
+      "pinyin": "piāopiāo",
+      "gloss": "drifting, fluttering"
+    },
+    {
+      "hanzi": "北风",
+      "pinyin": "běifēng",
+      "gloss": "north wind"
+    },
+    {
+      "hanzi": "萧萧",
+      "pinyin": "xiāoxiāo",
+      "gloss": "whistling, soughing (of wind)"
+    }
+  ],
+  "hardest": 3
+}

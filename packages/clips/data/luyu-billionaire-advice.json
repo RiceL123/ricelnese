@@ -1,0 +1,137 @@
+{
+  "id": "luyu-billionaire-advice",
+  "date": "2028-01-16",
+  "language": "zh-CN",
+  "source": {
+    "title": "A Date with Luyu",
+    "titleZh": "鲁豫有约",
+    "kind": "meme",
+    "character": "Wang Jianlin",
+    "url": "https://www.youtube.com/watch?v=Iq4JZvEdlpY",
+    "start": 2014.25,
+    "end": 2021.4
+  },
+  "context": "On the talk show A Date with Luyu (2016), billionaire Wang Jianlin advises young people who want to become the richest, in a quote that became one of China's top internet phrases of the year.",
+  "hanzi": "最好先定一个能达到的小目标，比方说我先挣它一个亿。",
+  "pinyin": "zuìhǎo xiān dìng yí gè néng dádào de xiǎo mùbiāo, bǐfang shuō wǒ xiān zhèng tā yí gè yì.",
+  "translation": "It's best to first set a small goal you can reach, like, say, I'll first earn a hundred million.",
+  "chunks": [
+    {
+      "meaning": "set a small goal",
+      "accept": [
+        "small goal",
+        "small target",
+        "little goal",
+        "little target",
+        "small goals",
+        "small targets",
+        "little goals",
+        "smaller goal",
+        "smaller target",
+        "smaller goals",
+        "modest goal",
+        "modest target",
+        "small objective",
+        "small aim",
+        "minor goal",
+        "tiny goal",
+        "small achievable goal",
+        "small attainable goal",
+        "small reachable goal",
+        "small realistic goal",
+        "small and achievable goal",
+        "small feasible goal",
+        "goal that is small",
+        "small achievable target",
+        "small attainable target",
+        "small reachable target",
+        "small doable goal"
+      ]
+    },
+    {
+      "meaning": "one you can reach",
+      "accept": [
+        "reach",
+        "reachable",
+        "achieve",
+        "achievable",
+        "achieved",
+        "attain",
+        "attainable",
+        "accomplish",
+        "meet",
+        "realistic",
+        "hit",
+        "can do",
+        "doable",
+        "manageable",
+        "feasible",
+        "possible",
+        "within reach",
+        "reached",
+        "accomplishable",
+        "obtainable"
+      ]
+    },
+    {
+      "meaning": "earn a hundred million",
+      "accept": [
+        "hundred million",
+        "100 million",
+        "100m",
+        "100000000",
+        "100 000 000",
+        "100 mil",
+        "hundred mil"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "最好",
+      "pinyin": "zuìhǎo",
+      "gloss": "had better, it's best to"
+    },
+    {
+      "hanzi": "先",
+      "pinyin": "xiān",
+      "gloss": "first"
+    },
+    {
+      "hanzi": "定",
+      "pinyin": "dìng",
+      "gloss": "to set, to decide on"
+    },
+    {
+      "hanzi": "能",
+      "pinyin": "néng",
+      "gloss": "can"
+    },
+    {
+      "hanzi": "达到",
+      "pinyin": "dádào",
+      "gloss": "to reach, to achieve"
+    },
+    {
+      "hanzi": "小目标",
+      "pinyin": "xiǎo mùbiāo",
+      "gloss": "small goal"
+    },
+    {
+      "hanzi": "比方说",
+      "pinyin": "bǐfang shuō",
+      "gloss": "for example, say"
+    },
+    {
+      "hanzi": "挣",
+      "pinyin": "zhèng",
+      "gloss": "to earn"
+    },
+    {
+      "hanzi": "一个亿",
+      "pinyin": "yí gè yì",
+      "gloss": "a hundred million"
+    }
+  ],
+  "hardest": 8
+}

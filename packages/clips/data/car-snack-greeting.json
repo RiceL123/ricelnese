@@ -1,0 +1,108 @@
+{
+  "id": "car-snack-greeting",
+  "date": "2027-12-27",
+  "language": "zh-CN",
+  "source": {
+    "title": "Bing Chilling",
+    "titleZh": "早上好中国",
+    "kind": "meme",
+    "character": "John Cena",
+    "url": "https://www.youtube.com/watch?v=iqmaq3SVUcI",
+    "start": 0.3,
+    "end": 5.2
+  },
+  "context": "John Cena speaks Mandarin in a car in a 2021 Weibo video promoting Fast & Furious 9, which became the \"Bing Chilling\" meme.",
+  "hanzi": "早上好中国！现在我有冰淇淋。我很喜欢冰淇淋。",
+  "pinyin": "zǎoshang hǎo Zhōngguó! xiànzài wǒ yǒu bīngqílín. wǒ hěn xǐhuan bīngqílín.",
+  "translation": "Good morning, China! Now I have ice cream. I really like ice cream.",
+  "chunks": [
+    {
+      "meaning": "good morning, China",
+      "accept": [
+        "good morning china",
+        "morning china",
+        "good morning to china",
+        "good morning chinese",
+        "good morning to you china",
+        "china good morning",
+        "good morning everyone in china",
+        "good morning people of china"
+      ]
+    },
+    {
+      "meaning": "now I have ice cream",
+      "accept": [
+        "have ice cream",
+        "have some ice cream",
+        "have icecream",
+        "have got ice cream",
+        "have got some ice cream",
+        "got ice cream",
+        "got some ice cream",
+        "am having ice cream",
+        "having ice cream",
+        "have my ice cream",
+        "have ice creams",
+        "am eating ice cream",
+        "have ice cream now",
+        "have an ice cream",
+        "have ice cream cone"
+      ]
+    },
+    {
+      "meaning": "I like ice cream",
+      "accept": [
+        "like ice cream",
+        "love ice cream",
+        "like icecream",
+        "love icecream",
+        "like it",
+        "love it",
+        "like ice creams",
+        "enjoy ice cream",
+        "fond of ice cream",
+        "like ice cream very much",
+        "adore ice cream",
+        "big fan of ice cream"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "早上好",
+      "pinyin": "zǎoshang hǎo",
+      "gloss": "good morning"
+    },
+    {
+      "hanzi": "中国",
+      "pinyin": "Zhōngguó",
+      "gloss": "China"
+    },
+    {
+      "hanzi": "现在",
+      "pinyin": "xiànzài",
+      "gloss": "now"
+    },
+    {
+      "hanzi": "有",
+      "pinyin": "yǒu",
+      "gloss": "to have"
+    },
+    {
+      "hanzi": "冰淇淋",
+      "pinyin": "bīngqílín",
+      "gloss": "ice cream"
+    },
+    {
+      "hanzi": "很",
+      "pinyin": "hěn",
+      "gloss": "very"
+    },
+    {
+      "hanzi": "喜欢",
+      "pinyin": "xǐhuan",
+      "gloss": "to like"
+    }
+  ],
+  "hardest": 4
+}

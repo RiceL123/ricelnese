@@ -1,0 +1,172 @@
+{
+  "id": "zhang-ya-wu-zhao-pond",
+  "date": "2027-09-26",
+  "language": "zh-CN",
+  "source": {
+    "title": "Zhang Ya Wu Zhao",
+    "titleZh": "张牙舞爪健身操",
+    "kind": "meme",
+    "url": "https://www.youtube.com/watch?v=x8ND53GdJkw",
+    "start": 0.6,
+    "end": 8.74
+  },
+  "context": "Chinese short-video creator Chaoyang Dongyong Guaige (朝阳冬泳怪鸽) shouts at the camera beside a pond, in a clip that was online by January 2021 and spread abroad as the Zhang Ya Wu Zhao meme.",
+  "hanzi": "张牙舞爪健身操，祝您健康步步高！",
+  "pinyin": "zhāng yá wǔ zhǎo jiànshēn cāo, zhù nín jiànkāng bù bù gāo!",
+  "translation": "The fangs-and-claws workout! Wishing you better health with every step!",
+  "chunks": [
+    {
+      "meaning": "baring fangs and waving claws",
+      "accept": [
+        "fang",
+        "fangs",
+        "claw",
+        "claws",
+        "clawing",
+        "teeth",
+        "tooth",
+        "baring",
+        "bared",
+        "menacing",
+        "menacingly",
+        "fierce",
+        "fiercely",
+        "ferocious",
+        "ferociously",
+        "threatening",
+        "wild",
+        "wildly",
+        "savage",
+        "beast",
+        "beastly",
+        "animal",
+        "monster",
+        "flailing",
+        "brandish",
+        "brandishing",
+        "intimidating",
+        "scary",
+        "aggressive"
+      ]
+    },
+    {
+      "meaning": "workout routine",
+      "accept": [
+        "workout",
+        "workouts",
+        "work out",
+        "working out",
+        "exercise",
+        "exercises",
+        "exercising",
+        "aerobic",
+        "aerobics",
+        "fitness",
+        "calisthenics",
+        "gymnastics",
+        "gym",
+        "keep fit",
+        "get fit",
+        "training",
+        "routine"
+      ]
+    },
+    {
+      "meaning": "wishing you health",
+      "accept": [
+        "health",
+        "healthy",
+        "healthier",
+        "wellness",
+        "good shape",
+        "wellbeing",
+        "well being",
+        "be well",
+        "stay well"
+      ]
+    },
+    {
+      "meaning": "rising step by step",
+      "accept": [
+        "step by step",
+        "every step",
+        "each step",
+        "with steps",
+        "step higher",
+        "steps higher",
+        "higher",
+        "rise",
+        "rises",
+        "rising",
+        "climb",
+        "climbing",
+        "climbs",
+        "improve",
+        "improves",
+        "improving",
+        "improvement",
+        "improved",
+        "better and better",
+        "better health",
+        "better every day",
+        "better each day",
+        "get better",
+        "gets better",
+        "getting better",
+        "keep getting",
+        "healthier",
+        "grow",
+        "grows",
+        "growing",
+        "soar",
+        "soaring",
+        "increase",
+        "increasing",
+        "increases",
+        "progress",
+        "upward",
+        "upwards",
+        "going up",
+        "goes up",
+        "go up",
+        "more and more",
+        "steadily",
+        "new heights",
+        "to next level"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "张牙舞爪",
+      "pinyin": "zhāng yá wǔ zhǎo",
+      "gloss": "baring fangs and brandishing claws (idiom)"
+    },
+    {
+      "hanzi": "健身操",
+      "pinyin": "jiànshēn cāo",
+      "gloss": "fitness exercises, aerobics"
+    },
+    {
+      "hanzi": "祝",
+      "pinyin": "zhù",
+      "gloss": "to wish (someone something)"
+    },
+    {
+      "hanzi": "您",
+      "pinyin": "nín",
+      "gloss": "you (polite)"
+    },
+    {
+      "hanzi": "健康",
+      "pinyin": "jiànkāng",
+      "gloss": "health; healthy"
+    },
+    {
+      "hanzi": "步步高",
+      "pinyin": "bù bù gāo",
+      "gloss": "higher with every step"
+    }
+  ],
+  "hardest": 0
+}

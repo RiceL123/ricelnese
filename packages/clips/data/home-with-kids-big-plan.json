@@ -1,0 +1,133 @@
+{
+  "id": "home-with-kids-big-plan",
+  "date": "2027-05-31",
+  "language": "zh-CN",
+  "source": {
+    "title": "Home with Kids",
+    "titleZh": "家有儿女",
+    "kind": "meme",
+    "character": "Liu Xing",
+    "url": "https://www.youtube.com/watch?v=59Hwpi3I2WM",
+    "start": 23.92,
+    "end": 28.8
+  },
+  "context": "Liu Xing, the son in the sitcom Home with Kids (first shown in 2005), pitches a bold plan to his mother, a moment fans still quote and remix online.",
+  "hanzi": "您给点资金成吗？我想把这玩意染成绿的。",
+  "pinyin": "nín gěi diǎn zījīn chéng ma? wǒ xiǎng bǎ zhè wányì rǎn chéng lǜ de.",
+  "translation": "Could you give me some funds? I want to dye this thing green.",
+  "chunks": [
+    {
+      "meaning": "could you give some money",
+      "accept": [
+        "money",
+        "fund",
+        "funds",
+        "funding",
+        "cash",
+        "capital",
+        "finance",
+        "fundings",
+        "finances",
+        "allowance",
+        "sponsor",
+        "bucks",
+        "financial support",
+        "pay for"
+      ]
+    },
+    {
+      "meaning": "I want to dye",
+      "accept": [
+        "dye",
+        "dyed",
+        "dyeing",
+        "dying",
+        "die this",
+        "color",
+        "colour",
+        "colored",
+        "coloured",
+        "coloring",
+        "colouring",
+        "tint",
+        "turn this",
+        "turn it",
+        "make this",
+        "make it",
+        "make my hair",
+        "turn my hair"
+      ]
+    },
+    {
+      "meaning": "this thing (his hair)",
+      "accept": [
+        "this",
+        "it",
+        "hair",
+        "that",
+        "thing",
+        "stuff",
+        "these"
+      ]
+    },
+    {
+      "meaning": "green",
+      "accept": [
+        "green"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "您",
+      "pinyin": "nín",
+      "gloss": "you (polite)"
+    },
+    {
+      "hanzi": "给",
+      "pinyin": "gěi",
+      "gloss": "to give"
+    },
+    {
+      "hanzi": "点",
+      "pinyin": "diǎn",
+      "gloss": "a little, some"
+    },
+    {
+      "hanzi": "资金",
+      "pinyin": "zījīn",
+      "gloss": "funds, money for a project"
+    },
+    {
+      "hanzi": "成吗",
+      "pinyin": "chéng ma",
+      "gloss": "is that okay? (northern, casual)"
+    },
+    {
+      "hanzi": "想",
+      "pinyin": "xiǎng",
+      "gloss": "to want to"
+    },
+    {
+      "hanzi": "把",
+      "pinyin": "bǎ",
+      "gloss": "(puts the object before the verb)"
+    },
+    {
+      "hanzi": "这玩意",
+      "pinyin": "zhè wányì",
+      "gloss": "this thing (casual)"
+    },
+    {
+      "hanzi": "染成",
+      "pinyin": "rǎn chéng",
+      "gloss": "to dye into"
+    },
+    {
+      "hanzi": "绿的",
+      "pinyin": "lǜ de",
+      "gloss": "green (one)"
+    }
+  ],
+  "hardest": 8
+}

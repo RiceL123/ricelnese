@@ -1,0 +1,61 @@
+{
+  "id": "my-own-swordsman-scholar-wins",
+  "date": "2027-05-13",
+  "language": "zh-CN",
+  "source": {
+    "title": "My Own Swordsman",
+    "titleZh": "武林外传",
+    "kind": "meme",
+    "character": "Lü Xiucai",
+    "url": "https://www.youtube.com/watch?v=4JUiAt61SRg",
+    "start": 157.25,
+    "end": 159.28
+  },
+  "context": "In the sitcom My Own Swordsman (2006), the scholar Lü Xiucai has just defeated an escaped master thief with nothing but confusing questions, a scene CCTV's drama channel calls a super classic war of words.",
+  "hanzi": "知识就是力量。",
+  "pinyin": "zhīshi jiù shì lìliàng.",
+  "translation": "Knowledge is power.",
+  "chunks": [
+    {
+      "meaning": "knowledge",
+      "accept": [
+        "knowledge",
+        "knowing",
+        "learning",
+        "wisdom",
+        "education",
+        "to know"
+      ]
+    },
+    {
+      "meaning": "is power",
+      "accept": [
+        "power",
+        "powerful",
+        "strength",
+        "strong",
+        "force",
+        "might",
+        "mighty"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "知识",
+      "pinyin": "zhīshi",
+      "gloss": "knowledge"
+    },
+    {
+      "hanzi": "就是",
+      "pinyin": "jiù shì",
+      "gloss": "is exactly, is simply"
+    },
+    {
+      "hanzi": "力量",
+      "pinyin": "lìliàng",
+      "gloss": "power, strength"
+    }
+  ],
+  "hardest": 2
+}

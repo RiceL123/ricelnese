@@ -1,0 +1,79 @@
+{
+  "id": "empresses-palace-last-plea",
+  "date": "2027-02-21",
+  "language": "zh-CN",
+  "source": {
+    "title": "Empresses in the Palace",
+    "titleZh": "甄嬛传",
+    "kind": "meme",
+    "character": "The Empress",
+    "url": "https://www.youtube.com/watch?v=QdUeORKKOmg",
+    "start": 713.3,
+    "end": 718.58
+  },
+  "context": "In Empresses in the Palace (2011), the tearful Empress kneels before the Emperor after her crimes come to light, in a scene whose line people still quote jokingly in everyday conversation.",
+  "hanzi": "臣妾做不到啊，臣妾做不到啊！",
+  "pinyin": "chénqiè zuò bú dào a, chénqiè zuò bú dào a!",
+  "translation": "I can't do it, Your Majesty! I just can't do it!",
+  "chunks": [
+    {
+      "meaning": "I (a consort speaking of herself)",
+      "accept": [
+        "i",
+        "me",
+        "myself",
+        "this concubine",
+        "your concubine",
+        "this consort",
+        "your consort",
+        "your wife",
+        "this wife",
+        "your servant",
+        "your humble servant",
+        "this servant",
+        "your subject",
+        "this humble one"
+      ]
+    },
+    {
+      "meaning": "cannot do it",
+      "accept": [
+        "can not",
+        "cannot",
+        "could not",
+        "not able",
+        "unable",
+        "impossible",
+        "not capable",
+        "incapable",
+        "not possible",
+        "failed",
+        "not bring myself",
+        "not manage",
+        "beyond me",
+        "no way i can",
+        "not do it",
+        "not do this",
+        "not do that"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "臣妾",
+      "pinyin": "chénqiè",
+      "gloss": "I, your humble wife (a consort speaking to the emperor)"
+    },
+    {
+      "hanzi": "做不到",
+      "pinyin": "zuò bú dào",
+      "gloss": "cannot do, cannot manage"
+    },
+    {
+      "hanzi": "啊",
+      "pinyin": "a",
+      "gloss": "(particle of strong feeling)"
+    }
+  ],
+  "hardest": 0
+}

@@ -1,8 +1,8 @@
 import type { Clip } from '@ricelnese/core'
 
 export interface Title {
-  /** When it first came out. */
-  year: number
+  /** When it first came out. Left out if no page says. */
+  year?: number
   /** Left out for games, and for memes that are not from a show or film. */
   form?: 'Donghua' | 'Live action'
   /** Who directed it. Left empty for games. */
@@ -227,11 +227,65 @@ export const titles: Record<string, Title> = {
     genres: ['Comedy', 'Fantasy', 'Sports'], tags: ['Body swapping'],
     sources: ['https://en.wikipedia.org/wiki/Never_Say_Die_(2017_film)'],
   },
+  'Zhang Ya Wu Zhao': {
+    creators: ['朝阳冬泳怪鸽'], studios: [], genres: ['Comedy'], tags: ['Fitness'],
+    sources: ['https://www.bilibili.com/video/BV1fK4y1W7Qh/', 'https://www.youtube.com/watch?v=-5AIZoWWfmI'],
+  },
+  'Super Idol': {
+    year: 2021, creators: ['Tian Yiming'], studios: [],
+    genres: ['Mandopop'], tags: [],
+    sources: ['https://en.wikipedia.org/wiki/Tian_Yiming'],
+  },
+  'Yi Jian Mei': {
+    year: 2020, creators: ['Zhang Aiqin'], studios: [],
+    genres: ['Mandopop'], tags: [],
+    sources: ['https://en.wikipedia.org/wiki/Yi_Jian_Mei_(song)', 'https://radii.co/article/fei-yu-ching-tiktok-sensation'],
+  },
+  'Jin Sheng Yuan': {
+    year: 2009, creators: ['Chuan Zi'], studios: [],
+    genres: ['Folk'], tags: [],
+    sources: ['https://nextshark.com/mandarin-language-song-this-lifes-fate-tiktok-challenge', 'https://www.ctdsb.net/c1679_202501/2359201.html'],
+  },
+  'Bing Chilling': {
+    year: 2021, creators: ['John Cena'], studios: [],
+    genres: [], tags: [],
+    sources: ['https://uhlibraries.pressbooks.pub/chin3343sp23/chapter/bingchilling/', 'https://dailydot.com/memes/bing-chilling-john-cena/'],
+  },
+  'Romance of the Three Kingdoms': {
+    year: 1994, form: 'Live action', creators: ['Wang Fulin'], studios: ['CCTV'],
+    genres: ['Drama', 'Historical'], tags: ['Based on a novel'],
+    sources: ['https://en.wikipedia.org/wiki/Romance_of_the_Three_Kingdoms_(TV_series)'],
+  },
+  'Empresses in the Palace': {
+    year: 2011, form: 'Live action', creators: ['Zheng Xiaolong'], studios: ['Beijing TV Art Center'],
+    genres: ['Drama', 'Historical'], tags: ['Based on a novel'],
+    sources: ['https://en.wikipedia.org/wiki/Empresses_in_the_Palace'],
+  },
+  'Home with Kids': {
+    year: 2005, form: 'Live action', creators: [], studios: ['Sky Ground People Media'],
+    genres: ['Comedy'], tags: ['Sitcom'],
+    sources: ['https://en.wikipedia.org/wiki/Home_with_Kids'],
+  },
+  'My Own Swordsman': {
+    year: 2006, form: 'Live action', creators: ['Shang Jing', '宁财神'], studios: [],
+    genres: ['Comedy', 'Wuxia'], tags: ['Sitcom'],
+    sources: ['https://zh.wikipedia.org/wiki/武林外传'],
+  },
+  'A Date with Luyu': {
+    year: 1998, form: 'Live action', creators: ['Chen Luyu'], studios: ['Phoenix Television'],
+    genres: ['Talk show'], tags: [],
+    sources: ['https://en.wikipedia.org/wiki/A_Date_with_Luyu'],
+  },
+  'X-Change': {
+    year: 2006, form: 'Live action', creators: ['李泓荔'], studios: ['Hunan TV'],
+    genres: ['Reality show'], tags: [],
+    sources: ['https://m.gelonghui.com/p/196545', 'https://www.jiemian.com/article/1309279.html'],
+  },
 }
 
 /** A clip's tags by group. */
 export function tagsOf({ source: { title, kind, song } }: Pick<Clip, 'source'>) {
   const about = titles[title]
   const type = [kind[0]!.toUpperCase() + kind.slice(1), ...(about?.form ? [about.form] : []), ...(song ? ['Song'] : [])]
-  return { Type: type, Title: [title], Creator: about?.creators ?? [], Studio: about?.studios ?? [], Genre: about?.genres ?? [], Tag: about?.tags ?? [], Year: about ? [String(about.year)] : [] }
+  return { Type: type, Title: [title], Creator: about?.creators ?? [], Studio: about?.studios ?? [], Genre: about?.genres ?? [], Tag: about?.tags ?? [], Year: about?.year ? [String(about.year)] : [] }
 }
