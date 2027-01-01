@@ -1,7 +1,8 @@
 <script lang="ts">
-  import { MAX_GUESSES, feedback, giveUp, guess, hints, newGame, status, today, type Clip, type Game, type Hint } from '@ricelnese/core'
+  import { MAX_GUESSES, giveUp, guess, hints, newGame, status, today, type Clip, type Game, type Hint } from '@ricelnese/core'
   import { page } from '$app/state'
   import { tick, untrack } from 'svelte'
+  import Feedback from './Feedback.svelte'
   import Result from './Result.svelte'
   import { media } from './media.ts'
   import { getPlayer } from './player.svelte.ts'
@@ -29,10 +30,12 @@
   const saved = $derived(player.plays[date])
   const isCurrent = $derived(saved?.game.clipId === clip.id && saved.game.guesses.every((g) => g.hits.length === clip.chunks.length))
   const game = $derived(practice ?? (saved && isCurrent ? saved.game : newGame(clip)))
-  const lastGuess = $derived(game.guesses.at(-1)?.text ?? '')
+  const last = $derived(game.guesses.at(-1))
   // What is being typed. It starts from the last guess, so a miss can be edited.
-  let text = $derived(lastGuess)
+  let text = $derived(last?.text ?? '')
   const over = $derived(status(game) !== 'playing')
+  // The last guess of a running game is shown under the box instead.
+  const listed = $derived(over ? game.guesses : game.guesses.slice(0, -1))
   const left = $derived(MAX_GUESSES - game.guesses.length)
   const allHints = $derived(hints(clip, MAX_GUESSES))
   const given = $derived(hints(clip, game.guesses.length - (status(game) === 'won' ? 1 : 0)))
@@ -62,7 +65,7 @@
     if (status(next) === 'playing') {
       keep(next)
       const hint = hints(clip, next.guesses.length).at(-1)!
-      message = `${feedback(clip, next.guesses.at(-1)!.hits)}. New hint: ${HINT_NAMES[hint.kind]}.`
+      message = `New hint: ${HINT_NAMES[hint.kind]}.`
       replay()
     } else {
       await finish(next)
@@ -154,15 +157,18 @@
     </form>
     <p>Guesses left: {left}</p>
   {/if}
-  <p role="status">{message}</p>
+  <div role="status">
+    {#if !over && last}<Feedback {clip} hits={last.hits} text={last.text} />{/if}
+    <p>{message}</p>
+  </div>
 
   {#if !over}{@render hintList('Hints', given)}{/if}
 
-  {#if game.guesses.length}
-    <h3>Your guesses</h3>
+  {#if listed.length}
+    <h3>{over ? 'Your guesses' : 'Earlier guesses'}</h3>
     <ol>
-      {#each game.guesses as g (g)}
-        <li>{g.text}<br />{feedback(clip, g.hits)}</li>
+      {#each listed as g (g)}
+        <li><Feedback {clip} hits={g.hits} text={g.text} /></li>
       {/each}
     </ol>
   {/if}

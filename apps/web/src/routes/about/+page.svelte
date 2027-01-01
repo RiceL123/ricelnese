@@ -1,7 +1,8 @@
 <script lang="ts">
   import { resolve } from '$app/paths'
+  import Feedback from '#lib/Feedback.svelte'
   import Preview from '#lib/Preview.svelte'
-  import { MAX_GUESSES, feedback, grade } from '@ricelnese/core'
+  import { MAX_GUESSES, grade } from '@ricelnese/core'
 
   // Made up for this page, so it gives no real clip away.
   const example = {
@@ -64,7 +65,7 @@
   <ul>
     <li>There is one clip a day, and it changes at midnight where you are. You can go back to days you missed.</li>
     <li>You have {MAX_GUESSES} guesses to say in English what the line means. Replay the clip as often as you like.</li>
-    <li>After each guess you see which parts of the meaning you have: ✅ is right, ❌ is missing or wrong. A guess wins when it has all of them at once.</li>
+    <li>After each guess you see which parts of the meaning you have, in the order of the line: ✅ is right, ❌ is missing or wrong. A guess wins when it has all of them at once.</li>
     <li>After a miss the clip plays again, and your guess stays in the box so you can change it.</li>
     <li>If you are stuck, you can give up and see the answer. It counts as a loss.</li>
     <li>At the end you see the answer and where the clip is from.</li>
@@ -94,7 +95,10 @@
   </p>
   <label for="attempt">Your guess</label>
   <input id="attempt" bind:value={attempt} autocomplete="off" />
-  <p role="status">{feedback(example, hits)}. {hits.every(Boolean) ? 'This wins.' : 'Not yet.'}</p>
+  <div role="status">
+    <Feedback clip={example} {hits} />
+    <p>{hits.every(Boolean) ? 'This wins.' : 'Not yet.'}</p>
+  </div>
   <ul>
     {#each example.chunks as chunk (chunk)}
       <li>{chunk.meaning}: {chunk.accept.join(', ')}</li>

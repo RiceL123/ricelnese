@@ -55,10 +55,18 @@ export function hints(clip: Clip, misses: number): Hint[] {
   return all.slice(0, misses)
 }
 
-/** What a guess got right: the chunks it has are named, the others only counted, in the order of the line. */
+/** What a guess got right, one text for each chunk in the order of the line. Only the chunks it has are named. */
+export function parts(clip: Pick<Clip, 'chunks'>, hits: boolean[]): string[] {
+  return clip.chunks.map((c, i) => `${hits[i] ? '✅' : '❌'} Part ${i + 1}: ${hits[i] ? c.meaning : 'missing'}`)
+}
+
+export function score(hits: boolean[]): string {
+  return `${hits.filter(Boolean).length} of ${hits.length} parts right`
+}
+
+/** The score and the parts in one line, for front ends with only text. Short, as Discord limits a message's length. */
 export function feedback(clip: Pick<Clip, 'chunks'>, hits: boolean[]): string {
-  const parts = clip.chunks.map((c, i) => (hits[i] ? `✅ ${c.meaning}` : '❌ missing'))
-  return `${hits.filter(Boolean).length} of ${parts.length} parts right: ${parts.join(', ')}`
+  return `${score(hits)}: ${parts(clip, hits).map((part) => part.replace(/Part \d+: /, '')).join(' | ')}`
 }
 
 /** Spoiler-free result to paste in a chat. */

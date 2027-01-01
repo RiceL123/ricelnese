@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest'
-import { clipFor, feedback, giveUp, grade, guess, hints, isPlayable, newGame, normalize, playableDates, share, status, streak, type Clip } from '../src/index.ts'
+import { clipFor, feedback, giveUp, grade, guess, hints, isPlayable, newGame, normalize, parts, playableDates, share, status, streak, type Clip } from '../src/index.ts'
 
 const clip: Clip = {
   id: 'x', date: '2026-12-31', language: 'zh-CN',
@@ -31,7 +31,8 @@ test('five misses lose, each but the last with one more hint', () => {
   }
   expect(status(g)).toBe('lost')
   expect(guess(clip, g, 'why are you still here')).toBe(g)
-  expect(feedback(clip, g.guesses[0]!.hits)).toBe('1 of 3 parts right: ❌ missing, ✅ you, ❌ missing')
+  expect(parts(clip, g.guesses[0]!.hits)).toEqual(['❌ Part 1: missing', '✅ Part 2: you', '❌ Part 3: missing'])
+  expect(feedback(clip, g.guesses[0]!.hits)).toBe('1 of 3 parts right: ❌ missing | ✅ you | ❌ missing')
 })
 
 test('win and share', () => {
