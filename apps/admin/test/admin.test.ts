@@ -5,7 +5,7 @@ import { nextDate, problem } from '../server/save.ts'
 import { cached, parseCues, pickTrack } from '../server/video.ts'
 
 const NOW = '2026-12-31'
-const old = clips.slice(0, 10)
+const old = clips.filter((c) => c.date <= NOW)
 const clip: Clip = { ...old[0]!, id: 'new-one', date: '2027-01-01' }
 
 test('every clip in the repo could be saved again', () => {

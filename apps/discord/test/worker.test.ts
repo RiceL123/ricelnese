@@ -128,10 +128,10 @@ test('/daily takes a previous date, and refuses other ones', async () => {
 
 test('autocompletes dates without titles', async () => {
   const all = (await send(command('', 4))).data.choices
-  expect(all).toHaveLength(10)
+  expect(all).toHaveLength(clips.filter((c) => c.date <= TODAY).length)
   expect(all[0]).toEqual({ name: `${TODAY} (today)`, value: TODAY })
   expect(all[1].name).toBe('2026-12-30 (yesterday)')
-  expect((await send(command('12-22', 4))).data.choices).toEqual([{ name: START, value: START }])
+  expect((await send(command(START.slice(5), 4))).data.choices).toEqual([{ name: START, value: START }])
 })
 
 test('winning on the first guess', async () => {

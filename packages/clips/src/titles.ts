@@ -281,6 +281,10 @@ export const titles: Record<string, Title> = {
     genres: ['Reality show'], tags: [],
     sources: ['https://m.gelonghui.com/p/196545', 'https://www.jiemian.com/article/1309279.html'],
   },
+  'Sunshine, Rainbow, White Pony': {
+    year: 2018, creators: ['Wowkie Zhang'], studios: [], genres: ['Mandopop'], tags: [],
+    sources: ['https://zh.wikipedia.org/wiki/阳光彩虹小白马', 'https://en.wikipedia.org/wiki/Wowkie_Zhang'],
+  },
 }
 
 /** A clip's tags by group. */
