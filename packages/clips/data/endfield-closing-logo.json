@@ -1,0 +1,87 @@
+{
+  "id": "endfield-closing-logo",
+  "date": "2027-06-11",
+  "language": "zh-CN",
+  "source": {
+    "title": "Arknights: Endfield",
+    "titleZh": "明日方舟：终末地",
+    "kind": "game",
+    "character": "Perlica",
+    "url": "https://www.youtube.com/watch?v=G2A5HAJFG7U",
+    "start": 145.75,
+    "end": 149.05
+  },
+  "context": "At the end of an early special film for Arknights: Endfield (2026), set on Talos-II (塔卫二), Perlica greets the Endministrator (管理员).",
+  "hanzi": "欢迎来到塔卫二，管理员。",
+  "pinyin": "huānyíng lái dào Tǎwèi'èr, guǎnlǐyuán.",
+  "translation": "Welcome to Talos-II, Endministrator.",
+  "chunks": [
+    {
+      "meaning": "welcome",
+      "accept": [
+        "welcome",
+        "welcomes",
+        "welcoming",
+        "glad you came",
+        "good to have you",
+        "glad to have you",
+        "greetings"
+      ]
+    },
+    {
+      "meaning": "to Talos-II",
+      "accept": [
+        "talos",
+        "talos ii",
+        "talos 2",
+        "talos two",
+        "talosii",
+        "talos2",
+        "tawei er",
+        "taweier",
+        "tawei",
+        "ta wei er",
+        "tower 2",
+        "tower guard 2",
+        "tower two"
+      ]
+    },
+    {
+      "meaning": "Endministrator",
+      "accept": [
+        "endministrator",
+        "administrator",
+        "admin",
+        "endmin",
+        "manager",
+        "supervisor",
+        "guanliyuan",
+        "director",
+        "chief"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "欢迎",
+      "pinyin": "huānyíng",
+      "gloss": "to welcome"
+    },
+    {
+      "hanzi": "来到",
+      "pinyin": "lái dào",
+      "gloss": "to come to, to arrive at"
+    },
+    {
+      "hanzi": "塔卫二",
+      "pinyin": "Tǎwèi'èr",
+      "gloss": "Talos-II, the world of the game"
+    },
+    {
+      "hanzi": "管理员",
+      "pinyin": "guǎnlǐyuán",
+      "gloss": "administrator; the player's title, \"Endministrator\""
+    }
+  ],
+  "hardest": 3
+}

@@ -1,0 +1,116 @@
+{
+  "id": "lord-of-mysteries-street-find",
+  "date": "2027-03-22",
+  "language": "zh-CN",
+  "source": {
+    "title": "Lord of Mysteries",
+    "titleZh": "诡秘之主",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=J-yvSiHkKdk",
+    "start": 57.4,
+    "end": 61.25
+  },
+  "context": "In Lord of Mysteries (2025), Old Neil has just picked something up off the street, sure that the Goddess sent it, when a gentleman in a carriage holds out his hand.",
+  "hanzi": "抱歉，两位先生，这应该是我的钱包。",
+  "pinyin": "bàoqiàn, liǎng wèi xiānsheng, zhè yīnggāi shì wǒ de qiánbāo.",
+  "translation": "Sorry, gentlemen, I believe this is my wallet.",
+  "chunks": [
+    {
+      "meaning": "sorry",
+      "accept": [
+        "sorry",
+        "apologies",
+        "apologize",
+        "apologise",
+        "my apologies",
+        "excuse me",
+        "pardon",
+        "forgive me",
+        "beg your pardon",
+        "regret"
+      ]
+    },
+    {
+      "meaning": "two gentlemen",
+      "accept": [
+        "gentlemen",
+        "gentleman",
+        "sirs",
+        "sir",
+        "misters",
+        "mister",
+        "you two",
+        "two men",
+        "both of you",
+        "you both",
+        "guys",
+        "fellas",
+        "fellows",
+        "two of you",
+        "good men",
+        "mr"
+      ]
+    },
+    {
+      "meaning": "this should be mine",
+      "accept": [
+        "my",
+        "mine",
+        "belongs to me",
+        "belong to me",
+        "i own"
+      ]
+    },
+    {
+      "meaning": "wallet",
+      "accept": [
+        "wallet",
+        "purse",
+        "billfold",
+        "pocketbook",
+        "money bag",
+        "moneybag",
+        "coin pouch",
+        "money pouch"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "抱歉",
+      "pinyin": "bàoqiàn",
+      "gloss": "sorry, my apologies"
+    },
+    {
+      "hanzi": "两位",
+      "pinyin": "liǎng wèi",
+      "gloss": "two (polite, for people)"
+    },
+    {
+      "hanzi": "先生",
+      "pinyin": "xiānsheng",
+      "gloss": "gentleman, sir"
+    },
+    {
+      "hanzi": "应该",
+      "pinyin": "yīnggāi",
+      "gloss": "should, probably"
+    },
+    {
+      "hanzi": "是",
+      "pinyin": "shì",
+      "gloss": "is"
+    },
+    {
+      "hanzi": "我的",
+      "pinyin": "wǒ de",
+      "gloss": "my"
+    },
+    {
+      "hanzi": "钱包",
+      "pinyin": "qiánbāo",
+      "gloss": "wallet"
+    }
+  ],
+  "hardest": 0
+}

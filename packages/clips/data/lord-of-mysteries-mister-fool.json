@@ -1,0 +1,112 @@
+{
+  "id": "lord-of-mysteries-mister-fool",
+  "date": "2027-08-24",
+  "language": "zh-CN",
+  "source": {
+    "title": "Lord of Mysteries",
+    "titleZh": "诡秘之主",
+    "kind": "show",
+    "character": "Klein Moretti",
+    "url": "https://www.youtube.com/watch?v=beE3U99SJ_M",
+    "start": 7.88,
+    "end": 11.78
+  },
+  "context": "In Lord of Mysteries (2025), Klein Moretti sits above the grey fog as Mr. Fool, playing the great and powerful host, while privately he thinks of himself the way a gamer would.",
+  "hanzi": "你眼前无所不知的愚者，实际段位只有青铜。",
+  "pinyin": "nǐ yǎnqián wúsuǒbùzhī de Yúzhě, shíjì duànwèi zhǐyǒu qīngtóng.",
+  "translation": "The all-knowing Fool in front of you is actually only Bronze rank.",
+  "chunks": [
+    {
+      "meaning": "all-knowing",
+      "accept": [
+        "all knowing",
+        "knows everything",
+        "know everything",
+        "knows all",
+        "know all",
+        "know it all",
+        "omniscient",
+        "knowing everything",
+        "knowing all",
+        "nothing he does not know",
+        "nothing i do not know",
+        "knows it all"
+      ]
+    },
+    {
+      "meaning": "the Fool",
+      "accept": [
+        "fool",
+        "fools"
+      ]
+    },
+    {
+      "meaning": "really just",
+      "accept": [
+        "only",
+        "just",
+        "merely",
+        "actually",
+        "really",
+        "in reality",
+        "in fact",
+        "in truth",
+        "mere",
+        "no more than",
+        "nothing but",
+        "truth is"
+      ]
+    },
+    {
+      "meaning": "Bronze rank",
+      "accept": [
+        "bronze",
+        "copper rank",
+        "copper tier",
+        "copper level",
+        "lowest rank",
+        "lowest tier",
+        "bottom rank",
+        "bottom tier"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "眼前",
+      "pinyin": "yǎnqián",
+      "gloss": "before one's eyes"
+    },
+    {
+      "hanzi": "无所不知",
+      "pinyin": "wúsuǒbùzhī",
+      "gloss": "all-knowing"
+    },
+    {
+      "hanzi": "愚者",
+      "pinyin": "yúzhě",
+      "gloss": "the Fool (tarot card)"
+    },
+    {
+      "hanzi": "实际",
+      "pinyin": "shíjì",
+      "gloss": "actual, in reality"
+    },
+    {
+      "hanzi": "段位",
+      "pinyin": "duànwèi",
+      "gloss": "rank, tier (games)"
+    },
+    {
+      "hanzi": "只有",
+      "pinyin": "zhǐyǒu",
+      "gloss": "only"
+    },
+    {
+      "hanzi": "青铜",
+      "pinyin": "qīngtóng",
+      "gloss": "bronze"
+    }
+  ],
+  "hardest": 4
+}

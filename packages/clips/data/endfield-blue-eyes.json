@@ -1,0 +1,111 @@
+{
+  "id": "endfield-blue-eyes",
+  "date": "2027-06-01",
+  "language": "zh-CN",
+  "source": {
+    "title": "Arknights: Endfield",
+    "titleZh": "明日方舟：终末地",
+    "kind": "game",
+    "character": "Si",
+    "url": "https://www.youtube.com/watch?v=4UDhMfRbFGA",
+    "start": 74.8,
+    "end": 78.4
+  },
+  "context": "In a special film for Arknights: Endfield (2026), the painter Si talks about the people of Hongshan (宏山), a place in the game.",
+  "hanzi": "有时，我也嫌他们死脑筋。",
+  "pinyin": "yǒushí, wǒ yě xián tāmen sǐnǎojīn.",
+  "translation": "Sometimes even I find them too stubborn.",
+  "chunks": [
+    {
+      "meaning": "sometimes",
+      "accept": [
+        "sometimes",
+        "at times",
+        "some times",
+        "occasionally",
+        "from time to time",
+        "now and then",
+        "once in while",
+        "there are times",
+        "every now and then",
+        "every so often"
+      ]
+    },
+    {
+      "meaning": "they / them",
+      "accept": [
+        "them",
+        "they",
+        "their",
+        "those people",
+        "these people",
+        "those guys",
+        "these guys"
+      ]
+    },
+    {
+      "meaning": "too stubborn, narrow-minded",
+      "accept": [
+        "stubborn",
+        "stubbornness",
+        "rigid",
+        "rigidness",
+        "rigidity",
+        "inflexible",
+        "narrow minded",
+        "close minded",
+        "closed minded",
+        "closeminded",
+        "one track",
+        "one track mind",
+        "pigheaded",
+        "pig headed",
+        "hardheaded",
+        "hard headed",
+        "headstrong",
+        "bullheaded",
+        "obstinate",
+        "thickheaded",
+        "thick headed",
+        "blockheads",
+        "blockheaded",
+        "set in their ways",
+        "dogmatic",
+        "unbending",
+        "single minded",
+        "stiff",
+        "old fashioned",
+        "obtuse",
+        "dense"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "有时",
+      "pinyin": "yǒushí",
+      "gloss": "sometimes"
+    },
+    {
+      "hanzi": "也",
+      "pinyin": "yě",
+      "gloss": "also, even"
+    },
+    {
+      "hanzi": "嫌",
+      "pinyin": "xián",
+      "gloss": "to dislike, to find (too ...)"
+    },
+    {
+      "hanzi": "他们",
+      "pinyin": "tāmen",
+      "gloss": "they, them"
+    },
+    {
+      "hanzi": "死脑筋",
+      "pinyin": "sǐnǎojīn",
+      "gloss": "stubborn, one-track mind (literally \"dead brain\")"
+    }
+  ],
+  "hardest": 4
+}

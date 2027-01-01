@@ -1,0 +1,105 @@
+{
+  "id": "to-be-hero-x-guitar-song",
+  "date": "2027-03-03",
+  "language": "zh-CN",
+  "source": {
+    "title": "To Be Hero X",
+    "titleZh": "凸变英雄X",
+    "kind": "show",
+    "character": "Lucky Cyan",
+    "url": "https://www.youtube.com/watch?v=9wHZ5htuQwk",
+    "start": 202.4,
+    "end": 204.43
+  },
+  "context": "In To Be Hero X (2025), a boy with a guitar has just played Lucky Cyan a song and says he wrote it himself.",
+  "hanzi": "你该不会是抄来的吧？",
+  "pinyin": "nǐ gāi bú huì shì chāo lái de ba?",
+  "translation": "You didn't copy it from somewhere, did you?",
+  "chunks": [
+    {
+      "meaning": "surely not / don't tell me",
+      "accept": [
+        "did not",
+        "not",
+        "do not tell me",
+        "tell me",
+        "could you have",
+        "could it be",
+        "could it",
+        "is it possible",
+        "might have",
+        "may have",
+        "maybe",
+        "perhaps",
+        "possibly",
+        "surely",
+        "probably",
+        "did you",
+        "have you",
+        "are you sure",
+        "would not have",
+        "right",
+        "must have",
+        "i bet",
+        "by any chance",
+        "were you",
+        "was it",
+        "is it",
+        "is this",
+        "was this",
+        "no way",
+        "hope"
+      ]
+    },
+    {
+      "meaning": "copied it",
+      "accept": [
+        "copy",
+        "copied",
+        "copying",
+        "plagiarize",
+        "plagiarise",
+        "plagiarized",
+        "plagiarised",
+        "plagiarizing",
+        "plagiarism",
+        "steal",
+        "stole",
+        "stolen",
+        "stealing",
+        "rip off",
+        "ripped off",
+        "rip it off",
+        "ripped it off",
+        "ripped",
+        "lifted",
+        "lift",
+        "cribbed",
+        "cheat",
+        "cheated",
+        "copycat",
+        "took it from",
+        "take it from",
+        "nicked"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "该不会…吧",
+      "pinyin": "gāi bú huì … ba",
+      "gloss": "surely … not …? (a suspicion you hope is wrong)"
+    },
+    {
+      "hanzi": "抄",
+      "pinyin": "chāo",
+      "gloss": "to copy, to plagiarize"
+    },
+    {
+      "hanzi": "抄来的",
+      "pinyin": "chāo lái de",
+      "gloss": "copied from somewhere"
+    }
+  ],
+  "hardest": 0
+}

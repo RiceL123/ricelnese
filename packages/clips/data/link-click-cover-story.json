@@ -1,0 +1,111 @@
+{
+  "id": "link-click-cover-story",
+  "date": "2027-03-15",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "character": "Captain Xiao",
+    "url": "https://www.youtube.com/watch?v=3_JnjIt3D1s",
+    "start": 8220.1,
+    "end": 8222.5
+  },
+  "context": "In Link Click season 2 (2023), a confused policeman asks what Cheng Xiaoshi and Qiao Ling are going on about, and Captain Xiao quickly covers for them.",
+  "hanzi": "他们在讨论科幻小说里的剧情。",
+  "pinyin": "tāmen zài tǎolùn kēhuàn xiǎoshuō lǐ de jùqíng.",
+  "translation": "They're discussing the plot of a science fiction novel.",
+  "chunks": [
+    {
+      "meaning": "they are discussing",
+      "accept": [
+        "discussing",
+        "discuss",
+        "talking",
+        "talk",
+        "debating",
+        "chatting",
+        "conversation",
+        "discussion",
+        "speaking",
+        "going over",
+        "arguing"
+      ]
+    },
+    {
+      "meaning": "science fiction",
+      "accept": [
+        "science fiction",
+        "sci fi",
+        "scifi",
+        "sf",
+        "sci fy",
+        "science fictional",
+        "science novel",
+        "sci-fi"
+      ]
+    },
+    {
+      "meaning": "the plot of a novel",
+      "accept": [
+        "novel",
+        "novels",
+        "book",
+        "books",
+        "story",
+        "stories",
+        "plot",
+        "plots",
+        "storyline",
+        "fiction",
+        "sci fi",
+        "plotline",
+        "scene",
+        "scenes"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "他们",
+      "pinyin": "tāmen",
+      "gloss": "they"
+    },
+    {
+      "hanzi": "在",
+      "pinyin": "zài",
+      "gloss": "(doing) right now"
+    },
+    {
+      "hanzi": "讨论",
+      "pinyin": "tǎolùn",
+      "gloss": "to discuss"
+    },
+    {
+      "hanzi": "科幻",
+      "pinyin": "kēhuàn",
+      "gloss": "science fiction"
+    },
+    {
+      "hanzi": "小说",
+      "pinyin": "xiǎoshuō",
+      "gloss": "novel"
+    },
+    {
+      "hanzi": "里",
+      "pinyin": "lǐ",
+      "gloss": "in"
+    },
+    {
+      "hanzi": "的",
+      "pinyin": "de",
+      "gloss": "particle linking the two nouns"
+    },
+    {
+      "hanzi": "剧情",
+      "pinyin": "jùqíng",
+      "gloss": "plot, storyline"
+    }
+  ],
+  "hardest": 7
+}

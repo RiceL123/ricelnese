@@ -1,0 +1,109 @@
+{
+  "id": "endfield-from-behind",
+  "date": "2027-06-21",
+  "language": "zh-CN",
+  "source": {
+    "title": "Arknights: Endfield",
+    "titleZh": "明日方舟：终末地",
+    "kind": "game",
+    "character": "Perlica",
+    "url": "https://www.youtube.com/watch?v=G2A5HAJFG7U",
+    "start": 119.9,
+    "end": 124.35
+  },
+  "context": "In an early special film for Arknights: Endfield (2026), Perlica is about to introduce herself to the Endministrator, who has just woken from a long sleep.",
+  "hanzi": "或许你已经不记得了，但这不是我们第一次见面。",
+  "pinyin": "huòxǔ nǐ yǐjīng bú jìde le, dàn zhè bú shì wǒmen dì yī cì jiànmiàn.",
+  "translation": "Maybe you don't remember anymore, but this isn't our first time meeting.",
+  "chunks": [
+    {
+      "meaning": "maybe",
+      "accept": [
+        "maybe",
+        "perhaps",
+        "may",
+        "might",
+        "possibly",
+        "probably",
+        "could be",
+        "it is possible",
+        "likely"
+      ]
+    },
+    {
+      "meaning": "you don't remember",
+      "accept": [
+        "not remember",
+        "no longer remember",
+        "not recall",
+        "no longer recall",
+        "forgotten",
+        "forgot",
+        "forget",
+        "dont remember",
+        "not remembered",
+        "no memory",
+        "lost your memory",
+        "lost memory",
+        "cannot remember",
+        "already not remember"
+      ]
+    },
+    {
+      "meaning": "not the first time we meet",
+      "accept": [
+        "not our first",
+        "not first",
+        "not very first",
+        "met before",
+        "already met",
+        "seen each other before",
+        "have met",
+        "is not for first time",
+        "isnt our first",
+        "isnt first",
+        "not actually our first",
+        "not actually first",
+        "met already",
+        "not meeting for first time",
+        "known each other before",
+        "was not our first",
+        "not our 1st",
+        "not 1st"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "或许",
+      "pinyin": "huòxǔ",
+      "gloss": "perhaps"
+    },
+    {
+      "hanzi": "已经",
+      "pinyin": "yǐjīng",
+      "gloss": "already"
+    },
+    {
+      "hanzi": "记得",
+      "pinyin": "jìde",
+      "gloss": "to remember"
+    },
+    {
+      "hanzi": "但",
+      "pinyin": "dàn",
+      "gloss": "but"
+    },
+    {
+      "hanzi": "第一次",
+      "pinyin": "dì yī cì",
+      "gloss": "the first time"
+    },
+    {
+      "hanzi": "见面",
+      "pinyin": "jiànmiàn",
+      "gloss": "to meet"
+    }
+  ],
+  "hardest": 0
+}

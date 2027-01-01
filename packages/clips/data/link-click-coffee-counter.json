@@ -1,0 +1,124 @@
+{
+  "id": "link-click-coffee-counter",
+  "date": "2027-02-28",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "character": "Cheng Xiaoshi",
+    "url": "https://www.youtube.com/watch?v=3_JnjIt3D1s",
+    "start": 2333.15,
+    "end": 2335.75
+  },
+  "context": "In Link Click (2021), Cheng Xiaoshi points at Lu Guang, who is making coffee after turning down a case for the police.",
+  "hanzi": "我可是很少见你有说不行的时候。",
+  "pinyin": "wǒ kěshì hěn shǎo jiàn nǐ yǒu shuō bùxíng de shíhou.",
+  "translation": "I hardly ever see you say something can't be done.",
+  "chunks": [
+    {
+      "meaning": "I rarely see",
+      "accept": [
+        "rarely",
+        "rare",
+        "seldom",
+        "hardly",
+        "not often",
+        "do not often",
+        "not usually",
+        "do not usually",
+        "few times",
+        "scarcely",
+        "barely",
+        "almost never",
+        "unusual",
+        "not common",
+        "uncommon",
+        "not many times",
+        "not see you often",
+        "not normally",
+        "hardly ever",
+        "do not see",
+        "not seen many",
+        "not like you",
+        "unlike you",
+        "not every day",
+        "once in blue moon",
+        "practically never",
+        "have not seen"
+      ]
+    },
+    {
+      "meaning": "you say it won't do",
+      "accept": [
+        "say no",
+        "saying no",
+        "said no",
+        "say it can not",
+        "say it cannot",
+        "can not be done",
+        "cannot be done",
+        "can not do",
+        "cannot do",
+        "can not",
+        "cannot",
+        "not possible",
+        "impossible",
+        "will not work",
+        "does not work",
+        "will not do",
+        "not work",
+        "not ok",
+        "not okay",
+        "not able",
+        "unable",
+        "say you can t",
+        "refuse",
+        "refusing",
+        "refused",
+        "turn down",
+        "turning down",
+        "decline",
+        "give up",
+        "giving up",
+        "no good",
+        "not going to work",
+        "no way",
+        "no can do"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "可是",
+      "pinyin": "kěshì",
+      "gloss": "really (stress)"
+    },
+    {
+      "hanzi": "很少",
+      "pinyin": "hěn shǎo",
+      "gloss": "rarely"
+    },
+    {
+      "hanzi": "见",
+      "pinyin": "jiàn",
+      "gloss": "to see"
+    },
+    {
+      "hanzi": "说",
+      "pinyin": "shuō",
+      "gloss": "to say"
+    },
+    {
+      "hanzi": "不行",
+      "pinyin": "bùxíng",
+      "gloss": "it won't do, can't be done"
+    },
+    {
+      "hanzi": "…的时候",
+      "pinyin": "… de shíhou",
+      "gloss": "the times when …"
+    }
+  ],
+  "hardest": 4
+}

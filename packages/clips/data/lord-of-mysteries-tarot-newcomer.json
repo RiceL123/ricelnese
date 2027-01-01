@@ -1,0 +1,100 @@
+{
+  "id": "lord-of-mysteries-tarot-newcomer",
+  "date": "2027-05-11",
+  "language": "zh-CN",
+  "source": {
+    "title": "Lord of Mysteries",
+    "titleZh": "诡秘之主",
+    "kind": "show",
+    "character": "Klein Moretti",
+    "url": "https://www.youtube.com/watch?v=R9ODLTmhaUM",
+    "start": 68.5,
+    "end": 72.45
+  },
+  "context": "In Lord of Mysteries (2025), Klein Moretti, hidden in the grey fog as the mysterious Mr. Fool, lets tarot cards whirl around the newcomer Derrick Berg.",
+  "hanzi": "选一张吧，作为你的代号。",
+  "pinyin": "xuǎn yì zhāng ba, zuòwéi nǐ de dàihào.",
+  "translation": "Pick one, as your code name.",
+  "chunks": [
+    {
+      "meaning": "choose",
+      "accept": [
+        "choose",
+        "choosing",
+        "pick",
+        "picking",
+        "select",
+        "selecting",
+        "take",
+        "draw",
+        "grab",
+        "go for"
+      ]
+    },
+    {
+      "meaning": "one card",
+      "accept": [
+        "one",
+        "card",
+        "any",
+        "a tarot"
+      ]
+    },
+    {
+      "meaning": "as your code name",
+      "accept": [
+        "code name",
+        "codename",
+        "code names",
+        "alias",
+        "nickname",
+        "code",
+        "handle",
+        "call sign",
+        "callsign",
+        "title",
+        "pseudonym",
+        "moniker",
+        "your name",
+        "username",
+        "designation",
+        "secret name",
+        "identity",
+        "name for yourself"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "选",
+      "pinyin": "xuǎn",
+      "gloss": "to choose"
+    },
+    {
+      "hanzi": "一张",
+      "pinyin": "yì zhāng",
+      "gloss": "one (flat thing, such as a card)"
+    },
+    {
+      "hanzi": "吧",
+      "pinyin": "ba",
+      "gloss": "(makes a suggestion)"
+    },
+    {
+      "hanzi": "作为",
+      "pinyin": "zuòwéi",
+      "gloss": "as, to serve as"
+    },
+    {
+      "hanzi": "你的",
+      "pinyin": "nǐ de",
+      "gloss": "your"
+    },
+    {
+      "hanzi": "代号",
+      "pinyin": "dàihào",
+      "gloss": "code name"
+    }
+  ],
+  "hardest": 5
+}

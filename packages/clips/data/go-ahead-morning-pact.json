@@ -1,0 +1,127 @@
+{
+  "id": "go-ahead-morning-pact",
+  "date": "2027-01-31",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "Tang Can",
+    "url": "https://www.youtube.com/watch?v=nruhURFi8Xw",
+    "start": 651.65,
+    "end": 654.4
+  },
+  "context": "In Go Ahead (2020), three friends lie in bed talking about love when Tang Can turns to Qi Mingyue, whose nickname is Yueliang (Moon), with a plan.",
+  "hanzi": "月亮，咱俩一起做渣女吧！",
+  "pinyin": "Yuèliang, zánliǎ yīqǐ zuò zhānǚ ba!",
+  "translation": "Yueliang, let's be heartbreakers together!",
+  "chunks": [
+    {
+      "meaning": "let's, the two of us, together",
+      "accept": [
+        "let us",
+        "together",
+        "two of us",
+        "both of us",
+        "us both",
+        "you and me",
+        "you and i",
+        "we should",
+        "we can",
+        "we could",
+        "shall we",
+        "why do not we",
+        "we both",
+        "us two"
+      ]
+    },
+    {
+      "meaning": "be bad girls who play with men's hearts",
+      "accept": [
+        "heartbreaker",
+        "heartbreakers",
+        "bad girl",
+        "bad girls",
+        "bad woman",
+        "bad women",
+        "scumbag",
+        "scumbags",
+        "scummy",
+        "scum",
+        "trashy",
+        "trash",
+        "player",
+        "players",
+        "playgirl",
+        "playgirls",
+        "jerk",
+        "jerks",
+        "womanizers",
+        "maneater",
+        "maneaters",
+        "man eater",
+        "man eaters",
+        "toxic",
+        "fuckgirl",
+        "fuckgirls",
+        "fuck girls",
+        "fuckboys",
+        "hoe",
+        "hoes",
+        "slut",
+        "sluts",
+        "bitch",
+        "bitches",
+        "tramps",
+        "terrible women",
+        "terrible girls",
+        "awful women",
+        "awful girls",
+        "break hearts",
+        "breaking hearts",
+        "play with men",
+        "play men",
+        "playing men",
+        "cheaters",
+        "shitty women",
+        "shitty girls",
+        "asshole",
+        "assholes",
+        "femme fatales"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "月亮",
+      "pinyin": "yuèliang",
+      "gloss": "moon (here Qi Mingyue's nickname)"
+    },
+    {
+      "hanzi": "咱俩",
+      "pinyin": "zánliǎ",
+      "gloss": "the two of us"
+    },
+    {
+      "hanzi": "一起",
+      "pinyin": "yīqǐ",
+      "gloss": "together"
+    },
+    {
+      "hanzi": "做",
+      "pinyin": "zuò",
+      "gloss": "to be, to act as"
+    },
+    {
+      "hanzi": "渣女",
+      "pinyin": "zhānǚ",
+      "gloss": "(slang) a woman who treats her lovers badly"
+    },
+    {
+      "hanzi": "吧",
+      "pinyin": "ba",
+      "gloss": "let's"
+    }
+  ],
+  "hardest": 4
+}

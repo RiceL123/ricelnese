@@ -1,0 +1,144 @@
+{
+  "id": "link-click-backhanded-praise",
+  "date": "2027-01-29",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "character": "Qiao Ling",
+    "url": "https://www.youtube.com/watch?v=3_JnjIt3D1s",
+    "start": 5668.85,
+    "end": 5672.95
+  },
+  "context": "In Link Click (2021), Qiao Ling stands grinning in her pink pyjamas and teases Cheng Xiaoshi after his plan has worked.",
+  "hanzi": "程小时，看不出来你还能难得靠谱一回。",
+  "pinyin": "Chéng Xiǎoshí, kàn bu chūlái nǐ hái néng nándé kàopǔ yì huí.",
+  "translation": "Cheng Xiaoshi, who would have thought you could actually be reliable for once.",
+  "chunks": [
+    {
+      "meaning": "I couldn't tell, who'd have thought",
+      "accept": [
+        "could not tell",
+        "can not tell",
+        "cannot tell",
+        "would not have",
+        "would have thought",
+        "would have guessed",
+        "would have known",
+        "who knew",
+        "did not know",
+        "did not think",
+        "did not expect",
+        "did not realize",
+        "did not realise",
+        "did not see",
+        "never knew",
+        "never thought",
+        "never would have",
+        "never expected",
+        "never would",
+        "not expected",
+        "unexpected",
+        "unexpectedly",
+        "surprised",
+        "surprise",
+        "surprising",
+        "surprisingly",
+        "had no idea",
+        "could not see",
+        "not obvious",
+        "turns out",
+        "to think",
+        "can not believe",
+        "cannot believe",
+        "could not have",
+        "hard to believe",
+        "hard to tell",
+        "impressed",
+        "wow"
+      ]
+    },
+    {
+      "meaning": "you can be reliable",
+      "accept": [
+        "reliable",
+        "dependable",
+        "trustworthy",
+        "responsible",
+        "count on you",
+        "counted on",
+        "rely on you",
+        "depend on you",
+        "relied on",
+        "competent",
+        "useful",
+        "sensible",
+        "come through",
+        "came through",
+        "on the ball",
+        "trusted",
+        "solid",
+        "got it right",
+        "get it right",
+        "get something right",
+        "do something right"
+      ]
+    },
+    {
+      "meaning": "for once, a rare time",
+      "accept": [
+        "for once",
+        "once",
+        "one time",
+        "rare",
+        "rarely",
+        "occasionally",
+        "sometimes",
+        "on occasion",
+        "once in while",
+        "now and then",
+        "now and again",
+        "time to time",
+        "every now",
+        "this time",
+        "seldom",
+        "at times",
+        "for change"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "程小时",
+      "pinyin": "Chéng Xiǎoshí",
+      "gloss": "Cheng Xiaoshi (name)"
+    },
+    {
+      "hanzi": "看不出来",
+      "pinyin": "kàn bu chūlái",
+      "gloss": "can't tell by looking, who'd have thought"
+    },
+    {
+      "hanzi": "还能",
+      "pinyin": "hái néng",
+      "gloss": "can even"
+    },
+    {
+      "hanzi": "难得",
+      "pinyin": "nándé",
+      "gloss": "rarely, for once"
+    },
+    {
+      "hanzi": "靠谱",
+      "pinyin": "kàopǔ",
+      "gloss": "reliable"
+    },
+    {
+      "hanzi": "一回",
+      "pinyin": "yì huí",
+      "gloss": "one time"
+    }
+  ],
+  "hardest": 4
+}

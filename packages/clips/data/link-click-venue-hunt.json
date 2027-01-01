@@ -1,0 +1,111 @@
+{
+  "id": "link-click-venue-hunt",
+  "date": "2027-05-29",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=3_JnjIt3D1s",
+    "start": 10826.85,
+    "end": 10829.3
+  },
+  "context": "In Link Click season 2 (2023), a young man at a struggling little theatre answers a colleague who wants him to come and look at a new venue.",
+  "hanzi": "我们又不是老板，瞎操什么心？",
+  "pinyin": "wǒmen yòu bú shì lǎobǎn, xiā cāo shénme xīn?",
+  "translation": "It's not like we're the bosses, so why fret for nothing?",
+  "chunks": [
+    {
+      "meaning": "we aren't the boss",
+      "accept": [
+        "not boss",
+        "not bosses",
+        "not our boss",
+        "we are not in charge",
+        "not in charge",
+        "not owner",
+        "not owners",
+        "not like we are boss",
+        "not like we are bosses",
+        "not as if we are boss",
+        "not as if we are bosses",
+        "not as if we are in charge",
+        "we are not manager",
+        "we are not managers",
+        "neither of us is boss",
+        "not running this place",
+        "not even boss",
+        "not even bosses",
+        "we are no bosses",
+        "not like we are in charge",
+        "not like we run",
+        "we do not run",
+        "we do not own",
+        "not like we own",
+        "who made us boss"
+      ]
+    },
+    {
+      "meaning": "why worry for nothing",
+      "accept": [
+        "worry",
+        "worrying",
+        "worried",
+        "worries",
+        "fret",
+        "fretting",
+        "concern",
+        "concerned",
+        "bother",
+        "bothering",
+        "bothered",
+        "care",
+        "caring",
+        "stress",
+        "stressing",
+        "stressed",
+        "fuss",
+        "fussing",
+        "anxious",
+        "our problem",
+        "our business",
+        "sweat it",
+        "lose sleep",
+        "trouble ourselves"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "我们",
+      "pinyin": "wǒmen",
+      "gloss": "we"
+    },
+    {
+      "hanzi": "又不是",
+      "pinyin": "yòu bú shì",
+      "gloss": "it's not as if … is"
+    },
+    {
+      "hanzi": "老板",
+      "pinyin": "lǎobǎn",
+      "gloss": "boss, owner"
+    },
+    {
+      "hanzi": "瞎",
+      "pinyin": "xiā",
+      "gloss": "blindly, for nothing"
+    },
+    {
+      "hanzi": "操心",
+      "pinyin": "cāo xīn",
+      "gloss": "to worry, to take trouble over"
+    },
+    {
+      "hanzi": "什么",
+      "pinyin": "shénme",
+      "gloss": "what … for?"
+    }
+  ],
+  "hardest": 4
+}

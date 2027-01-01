@@ -1,0 +1,97 @@
+{
+  "id": "link-click-stubborn-kid",
+  "date": "2027-02-13",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "character": "Qiao Ling",
+    "url": "https://www.youtube.com/watch?v=3_JnjIt3D1s",
+    "start": 8609.6,
+    "end": 8612.15
+  },
+  "context": "In a childhood memory in Link Click season 2 (2023), little Qiao Ling tries to push a carton on little Cheng Xiaoshi, who wants none of it.",
+  "hanzi": "大人都说喝牛奶能长高。",
+  "pinyin": "dàren dōu shuō hē niúnǎi néng zhǎng gāo.",
+  "translation": "Grown-ups all say drinking milk makes you grow taller.",
+  "chunks": [
+    {
+      "meaning": "grown-ups all say",
+      "accept": [
+        "adults",
+        "adult",
+        "grown ups",
+        "grown up",
+        "grownups",
+        "grownup",
+        "big people",
+        "parents",
+        "older people",
+        "elders",
+        "everyone says",
+        "they all say",
+        "grown-ups",
+        "grown-up"
+      ]
+    },
+    {
+      "meaning": "drinking milk",
+      "accept": [
+        "milk"
+      ]
+    },
+    {
+      "meaning": "can make you grow tall",
+      "accept": [
+        "grow",
+        "grows",
+        "growing",
+        "taller",
+        "tall",
+        "height",
+        "get big",
+        "get bigger",
+        "become big"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "大人",
+      "pinyin": "dàren",
+      "gloss": "grown-up, adult"
+    },
+    {
+      "hanzi": "都",
+      "pinyin": "dōu",
+      "gloss": "all"
+    },
+    {
+      "hanzi": "说",
+      "pinyin": "shuō",
+      "gloss": "to say"
+    },
+    {
+      "hanzi": "喝",
+      "pinyin": "hē",
+      "gloss": "to drink"
+    },
+    {
+      "hanzi": "牛奶",
+      "pinyin": "niúnǎi",
+      "gloss": "(cow's) milk"
+    },
+    {
+      "hanzi": "能",
+      "pinyin": "néng",
+      "gloss": "can"
+    },
+    {
+      "hanzi": "长高",
+      "pinyin": "zhǎng gāo",
+      "gloss": "to grow taller"
+    }
+  ],
+  "hardest": 6
+}

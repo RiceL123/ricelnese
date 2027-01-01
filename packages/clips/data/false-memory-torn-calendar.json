@@ -1,0 +1,123 @@
+{
+  "id": "false-memory-torn-calendar",
+  "date": "2027-02-26",
+  "language": "zh-CN",
+  "source": {
+    "title": "False Memory",
+    "titleZh": "记忆管理局",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=0924KGDuCA4",
+    "start": 71.95,
+    "end": 76.7
+  },
+  "context": "In False Memory (2026), calendar pages fly about as a memory collector questions what her job really does.",
+  "hanzi": "这样是不是相当于过去的那些人已经永远消失了？",
+  "pinyin": "zhèyàng shì bu shì xiāngdāng yú guòqù de nàxiē rén yǐjīng yǒngyuǎn xiāoshī le?",
+  "translation": "Doesn't that mean those people from the past are already gone forever?",
+  "chunks": [
+    {
+      "meaning": "people from the past",
+      "accept": [
+        "people",
+        "persons",
+        "folks",
+        "everyone",
+        "those who",
+        "humans",
+        "past selves",
+        "ones from past",
+        "individuals"
+      ]
+    },
+    {
+      "meaning": "are gone",
+      "accept": [
+        "disappear",
+        "disappeared",
+        "disappears",
+        "disappearing",
+        "vanish",
+        "vanished",
+        "vanishes",
+        "gone",
+        "no longer exist",
+        "not exist",
+        "ceased to exist",
+        "erased",
+        "lost",
+        "not exist anymore",
+        "died",
+        "dead",
+        "faded away",
+        "not here anymore",
+        "never come back",
+        "never coming back",
+        "never return"
+      ]
+    },
+    {
+      "meaning": "forever",
+      "accept": [
+        "forever",
+        "permanently",
+        "for good",
+        "for ever",
+        "eternally",
+        "permanent",
+        "never come back",
+        "never coming back",
+        "never return",
+        "for all time",
+        "for eternity"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "这样",
+      "pinyin": "zhèyàng",
+      "gloss": "this way, like this"
+    },
+    {
+      "hanzi": "是不是",
+      "pinyin": "shì bu shì",
+      "gloss": "is it or not, doesn't it"
+    },
+    {
+      "hanzi": "相当于",
+      "pinyin": "xiāngdāng yú",
+      "gloss": "to amount to, to be equal to"
+    },
+    {
+      "hanzi": "过去",
+      "pinyin": "guòqù",
+      "gloss": "the past"
+    },
+    {
+      "hanzi": "那些",
+      "pinyin": "nàxiē",
+      "gloss": "those"
+    },
+    {
+      "hanzi": "人",
+      "pinyin": "rén",
+      "gloss": "person, people"
+    },
+    {
+      "hanzi": "已经",
+      "pinyin": "yǐjīng",
+      "gloss": "already"
+    },
+    {
+      "hanzi": "永远",
+      "pinyin": "yǒngyuǎn",
+      "gloss": "forever"
+    },
+    {
+      "hanzi": "消失",
+      "pinyin": "xiāoshī",
+      "gloss": "to disappear"
+    }
+  ],
+  "hardest": 2
+}

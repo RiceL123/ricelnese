@@ -1,0 +1,164 @@
+{
+  "id": "false-memory-four-dials",
+  "date": "2027-01-13",
+  "language": "zh-CN",
+  "source": {
+    "title": "False Memory",
+    "titleZh": "记忆管理局",
+    "kind": "show",
+    "character": "Guan Chao",
+    "url": "https://www.youtube.com/watch?v=giJbgrpmdLM",
+    "start": 115.85,
+    "end": 119.55
+  },
+  "context": "In False Memory (2026), Guan Chao, with blood under his nose, holds a strange gun with number dials and looks back on himself.",
+  "hanzi": "我没有什么目标，也没有什么能做的事。",
+  "pinyin": "wǒ méiyǒu shénme mùbiāo, yě méiyǒu shénme néng zuò de shì.",
+  "translation": "I have no goals, and there's nothing I can do either.",
+  "chunks": [
+    {
+      "meaning": "I have no",
+      "accept": [
+        "not have",
+        "never had",
+        "without",
+        "lack",
+        "lacked",
+        "not got",
+        "not any",
+        "not really have",
+        "goalless",
+        "aimless",
+        "no goal",
+        "no goals",
+        "no aim",
+        "no aims",
+        "no target",
+        "no targets",
+        "no objective",
+        "no objectives",
+        "no purpose",
+        "no ambition",
+        "no ambitions",
+        "no direction",
+        "no real goal",
+        "no real goals",
+        "no particular goal",
+        "no particular goals",
+        "nor goals",
+        "have no",
+        "had no",
+        "got no"
+      ]
+    },
+    {
+      "meaning": "goal",
+      "accept": [
+        "goal",
+        "goals",
+        "aim",
+        "aims",
+        "target",
+        "targets",
+        "objective",
+        "objectives",
+        "purpose",
+        "ambition",
+        "ambitions",
+        "direction",
+        "goalless",
+        "aimless"
+      ]
+    },
+    {
+      "meaning": "nothing I can do",
+      "accept": [
+        "nothing i can do",
+        "nothing that i can do",
+        "nothing i could do",
+        "nothing that i could do",
+        "nothing i am able to do",
+        "nothing i was able to do",
+        "nothing to do",
+        "not anything i can do",
+        "not anything i could do",
+        "not anything that i can do",
+        "not do anything",
+        "cannot do anything",
+        "could not do anything",
+        "can do nothing",
+        "could do nothing",
+        "not have anything i can do",
+        "not have anything i could do",
+        "not have anything that i can do",
+        "not have anything to do",
+        "not much i can do",
+        "not much i could do",
+        "not really anything i can do",
+        "no things i can do",
+        "nothing i am capable of",
+        "nothing i am good at",
+        "not capable of anything",
+        "nor anything i can do",
+        "nor anything i could do",
+        "nor is there anything i can do",
+        "or anything i can do",
+        "or anything i could do",
+        "or anything that i can do",
+        "or things i can do",
+        "or anything to do",
+        "unable to do anything",
+        "not able to do anything",
+        "nor do i have anything i can do",
+        "nor did i have anything i could do",
+        "no things that i can do",
+        "no things i could do",
+        "not have anything that i could do",
+        "nothing for me to do"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I"
+    },
+    {
+      "hanzi": "没有",
+      "pinyin": "méiyǒu",
+      "gloss": "to not have"
+    },
+    {
+      "hanzi": "什么",
+      "pinyin": "shénme",
+      "gloss": "any (after a negative)"
+    },
+    {
+      "hanzi": "目标",
+      "pinyin": "mùbiāo",
+      "gloss": "goal"
+    },
+    {
+      "hanzi": "也",
+      "pinyin": "yě",
+      "gloss": "also, either"
+    },
+    {
+      "hanzi": "能",
+      "pinyin": "néng",
+      "gloss": "can"
+    },
+    {
+      "hanzi": "做",
+      "pinyin": "zuò",
+      "gloss": "to do"
+    },
+    {
+      "hanzi": "事",
+      "pinyin": "shì",
+      "gloss": "thing, matter"
+    }
+  ],
+  "hardest": 3
+}

@@ -1,0 +1,130 @@
+{
+  "id": "go-ahead-nine-year-question",
+  "date": "2027-02-05",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "Qi Mingyue",
+    "url": "https://www.youtube.com/watch?v=6HiYU-GZj84",
+    "start": 1161.75,
+    "end": 1166.35
+  },
+  "context": "In Go Ahead (2020), Qi Mingyue sits on the sofa and tells Tang Can what she has worked out about her feelings for Ling Xiao.",
+  "hanzi": "比起喜欢他，我可能更喜欢暗恋他。",
+  "pinyin": "bǐqǐ xǐhuan tā, wǒ kěnéng gèng xǐhuan ànliàn tā.",
+  "translation": "More than liking him, maybe I like having a secret crush on him.",
+  "chunks": [
+    {
+      "meaning": "compared with liking him",
+      "accept": [
+        "liking him",
+        "like him",
+        "loving him",
+        "love him",
+        "being with him",
+        "him himself",
+        "actually liking",
+        "really liking",
+        "actually like",
+        "than him",
+        "compared to",
+        "compared with",
+        "rather than",
+        "instead of",
+        "being in love with him"
+      ]
+    },
+    {
+      "meaning": "I may like more",
+      "accept": [
+        "more than",
+        "prefer",
+        "like more",
+        "like even more",
+        "enjoy more",
+        "rather",
+        "like having",
+        "like secretly",
+        "like crushing",
+        "like the crush",
+        "like being",
+        "enjoy having",
+        "enjoy secretly",
+        "enjoy crushing",
+        "enjoy the",
+        "love having",
+        "like it more",
+        "like better",
+        "liked having",
+        "preferred",
+        "love the",
+        "like to",
+        "like idea",
+        "like feeling",
+        "love idea",
+        "love feeling",
+        "more in love with"
+      ]
+    },
+    {
+      "meaning": "having a secret crush on him",
+      "accept": [
+        "crush",
+        "crushing",
+        "secretly",
+        "secret",
+        "from afar",
+        "from a distance",
+        "from distance",
+        "unrequited",
+        "pining",
+        "silently",
+        "one sided",
+        "admiring him",
+        "hidden love",
+        "in private",
+        "without telling him"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "比起",
+      "pinyin": "bǐqǐ",
+      "gloss": "compared with"
+    },
+    {
+      "hanzi": "喜欢",
+      "pinyin": "xǐhuan",
+      "gloss": "to like"
+    },
+    {
+      "hanzi": "他",
+      "pinyin": "tā",
+      "gloss": "him"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I"
+    },
+    {
+      "hanzi": "可能",
+      "pinyin": "kěnéng",
+      "gloss": "maybe"
+    },
+    {
+      "hanzi": "更",
+      "pinyin": "gèng",
+      "gloss": "even more"
+    },
+    {
+      "hanzi": "暗恋",
+      "pinyin": "ànliàn",
+      "gloss": "to have a secret crush on"
+    }
+  ],
+  "hardest": 6
+}

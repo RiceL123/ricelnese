@@ -1,0 +1,103 @@
+{
+  "id": "to-be-hero-x-lobby-drunk",
+  "date": "2027-05-26",
+  "language": "zh-CN",
+  "source": {
+    "title": "To Be Hero X",
+    "titleZh": "凸变英雄X",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=08M-YR3Moyk",
+    "start": 99.15,
+    "end": 102.1
+  },
+  "context": "In To Be Hero X (2025), a teenage girl drags her very drunk, shouting friend through the lobby of their lab at night.",
+  "hanzi": "你再喊，保安就要把你当变态了！",
+  "pinyin": "nǐ zài hǎn, bǎo'ān jiù yào bǎ nǐ dàng biàntài le!",
+  "translation": "Keep yelling and security will take you for a creep!",
+  "chunks": [
+    {
+      "meaning": "if you keep shouting",
+      "accept": [
+        "yell",
+        "yelling",
+        "shout",
+        "shouting",
+        "scream",
+        "screaming",
+        "holler",
+        "hollering",
+        "shouts",
+        "yells",
+        "screams",
+        "keep that up",
+        "keep it up",
+        "loud",
+        "call out",
+        "calling out",
+        "noise"
+      ]
+    },
+    {
+      "meaning": "security",
+      "accept": [
+        "security",
+        "guard",
+        "guards",
+        "security guard",
+        "safety officer"
+      ]
+    },
+    {
+      "meaning": "will take you for a pervert",
+      "accept": [
+        "creep",
+        "creeps",
+        "pervert",
+        "perverts",
+        "perv",
+        "weirdo",
+        "weirdos",
+        "freak",
+        "sicko",
+        "stalker",
+        "deviant",
+        "psycho",
+        "creepy",
+        "lunatic"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "再",
+      "pinyin": "zài",
+      "gloss": "again; if you keep on"
+    },
+    {
+      "hanzi": "喊",
+      "pinyin": "hǎn",
+      "gloss": "to shout"
+    },
+    {
+      "hanzi": "保安",
+      "pinyin": "bǎo'ān",
+      "gloss": "security guard"
+    },
+    {
+      "hanzi": "就要…了",
+      "pinyin": "jiù yào … le",
+      "gloss": "be about to"
+    },
+    {
+      "hanzi": "把…当",
+      "pinyin": "bǎ … dàng",
+      "gloss": "to take … for, to treat as"
+    },
+    {
+      "hanzi": "变态",
+      "pinyin": "biàntài",
+      "gloss": "pervert, creep"
+    }
+  ],
+  "hardest": 5
+}

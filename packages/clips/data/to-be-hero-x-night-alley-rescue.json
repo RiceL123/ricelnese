@@ -1,0 +1,111 @@
+{
+  "id": "to-be-hero-x-night-alley-rescue",
+  "date": "2027-08-20",
+  "language": "zh-CN",
+  "source": {
+    "title": "To Be Hero X",
+    "titleZh": "凸变英雄X",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=shukTEgy2Us",
+    "start": 179.5,
+    "end": 182.2
+  },
+  "context": "In To Be Hero X (2025), a young woman stands in a dark alley next to the armoured hero who has just driven off an attacker.",
+  "hanzi": "为什么总是被奇怪的人跟踪？",
+  "pinyin": "wèi shénme zǒngshì bèi qíguài de rén gēnzōng?",
+  "translation": "Why am I always being followed by weird people?",
+  "chunks": [
+    {
+      "meaning": "why always",
+      "accept": [
+        "always",
+        "all the time",
+        "constantly",
+        "keep",
+        "keeps",
+        "forever",
+        "every time",
+        "continually",
+        "never stop",
+        "never stops"
+      ]
+    },
+    {
+      "meaning": "weird people",
+      "accept": [
+        "weird",
+        "strange",
+        "odd",
+        "creepy",
+        "weirdo",
+        "weirdos",
+        "creep",
+        "creeps",
+        "strangers",
+        "freaks",
+        "freak",
+        "oddball",
+        "oddballs",
+        "peculiar",
+        "bizarre",
+        "stranger"
+      ]
+    },
+    {
+      "meaning": "followed",
+      "accept": [
+        "follow",
+        "followed",
+        "following",
+        "follows",
+        "stalk",
+        "stalked",
+        "stalking",
+        "stalks",
+        "tailed",
+        "tailing",
+        "tail",
+        "tracked",
+        "tracking",
+        "track",
+        "stalker",
+        "stalkers",
+        "shadowed",
+        "chased"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "为什么",
+      "pinyin": "wèi shénme",
+      "gloss": "why"
+    },
+    {
+      "hanzi": "总是",
+      "pinyin": "zǒngshì",
+      "gloss": "always"
+    },
+    {
+      "hanzi": "被",
+      "pinyin": "bèi",
+      "gloss": "by (marks the passive)"
+    },
+    {
+      "hanzi": "奇怪",
+      "pinyin": "qíguài",
+      "gloss": "strange, weird"
+    },
+    {
+      "hanzi": "人",
+      "pinyin": "rén",
+      "gloss": "person"
+    },
+    {
+      "hanzi": "跟踪",
+      "pinyin": "gēnzōng",
+      "gloss": "to follow secretly, to stalk"
+    }
+  ],
+  "hardest": 5
+}

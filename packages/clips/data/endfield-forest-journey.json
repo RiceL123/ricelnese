@@ -1,0 +1,130 @@
+{
+  "id": "endfield-forest-journey",
+  "date": "2027-07-01",
+  "language": "zh-CN",
+  "source": {
+    "title": "Arknights: Endfield",
+    "titleZh": "明日方舟：终末地",
+    "kind": "game",
+    "character": "Kay",
+    "url": "https://www.youtube.com/watch?v=LxlrslTwedE",
+    "start": 0.3,
+    "end": 3.25
+  },
+  "context": "In a story film for Arknights: Endfield (2026), Kay sits in a forest with mushrooms and thinks about what people say of Talos-II (塔卫二), where the game is set.",
+  "hanzi": "他们说，塔卫二的旅途充满意外。",
+  "pinyin": "tāmen shuō, Tǎwèi'èr de lǚtú chōngmǎn yìwài.",
+  "translation": "They say journeys on Talos-II are full of surprises.",
+  "chunks": [
+    {
+      "meaning": "they say",
+      "accept": [
+        "they say",
+        "they said",
+        "they all say",
+        "they tell",
+        "they told",
+        "they are saying",
+        "they have said",
+        "people say",
+        "people said",
+        "i hear",
+        "i heard",
+        "i have heard",
+        "i am told",
+        "i was told",
+        "it is said",
+        "everyone says",
+        "everybody says",
+        "some say",
+        "said to be",
+        "supposedly",
+        "according to them",
+        "word is",
+        "they claim"
+      ]
+    },
+    {
+      "meaning": "a journey (there)",
+      "accept": [
+        "journey",
+        "journeys",
+        "trip",
+        "trips",
+        "travel",
+        "travels",
+        "traveling",
+        "travelling",
+        "traveler",
+        "voyage",
+        "voyages",
+        "road",
+        "roads",
+        "route",
+        "adventure",
+        "adventures",
+        "way",
+        "tour",
+        "touring",
+        "path"
+      ]
+    },
+    {
+      "meaning": "is full of surprises",
+      "accept": [
+        "surprise",
+        "surprises",
+        "surprising",
+        "unexpected",
+        "unexpectedly",
+        "unexpectedness",
+        "accident",
+        "accidents",
+        "unforeseen",
+        "unpredictable",
+        "the unknown",
+        "uncertainty",
+        "uncertainties",
+        "mishap",
+        "mishaps",
+        "incidents",
+        "never know what",
+        "anything can happen",
+        "twists"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "他们",
+      "pinyin": "tāmen",
+      "gloss": "they"
+    },
+    {
+      "hanzi": "说",
+      "pinyin": "shuō",
+      "gloss": "to say"
+    },
+    {
+      "hanzi": "塔卫二",
+      "pinyin": "Tǎwèi'èr",
+      "gloss": "Talos-II, the world of the game"
+    },
+    {
+      "hanzi": "旅途",
+      "pinyin": "lǚtú",
+      "gloss": "journey, trip"
+    },
+    {
+      "hanzi": "充满",
+      "pinyin": "chōngmǎn",
+      "gloss": "to be full of"
+    },
+    {
+      "hanzi": "意外",
+      "pinyin": "yìwài",
+      "gloss": "surprise, accident, the unexpected"
+    }
+  ],
+  "hardest": 4
+}

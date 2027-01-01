@@ -1,0 +1,129 @@
+{
+  "id": "link-click-tall-tale",
+  "date": "2027-07-08",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=3_JnjIt3D1s",
+    "start": 7052.5,
+    "end": 7056.4
+  },
+  "context": "In Link Click season 2 (2023), two police officers question Cheng Xiaoshi, who swears that a killer can take control of other people.",
+  "hanzi": "小伙子，你在这里编故事只会浪费时间。",
+  "pinyin": "xiǎohuǒzi, nǐ zài zhèlǐ biān gùshi zhǐ huì làngfèi shíjiān.",
+  "translation": "Young man, making up stories here will only waste time.",
+  "chunks": [
+    {
+      "meaning": "young man",
+      "accept": [
+        "young man",
+        "young fellow",
+        "young guy",
+        "young lad",
+        "lad",
+        "boy",
+        "kid",
+        "son",
+        "buddy",
+        "sonny",
+        "youngster",
+        "young one",
+        "fella",
+        "fellow",
+        "dude",
+        "mate",
+        "pal",
+        "kiddo",
+        "young person",
+        "young"
+      ]
+    },
+    {
+      "meaning": "making up stories",
+      "accept": [
+        "stories",
+        "story",
+        "tales",
+        "tale",
+        "making things up",
+        "making stuff up",
+        "making this up",
+        "making it up",
+        "make things up",
+        "make stuff up",
+        "fairytales",
+        "fabricating",
+        "inventing things",
+        "fiction",
+        "lies",
+        "lying"
+      ]
+    },
+    {
+      "meaning": "only wastes time",
+      "accept": [
+        "waste time",
+        "wastes time",
+        "wasting time",
+        "waste of time",
+        "waste your time",
+        "waste our time",
+        "waste everyone s time",
+        "wasting your time",
+        "wasting our time",
+        "wasting everyone s time",
+        "wastes your time",
+        "wastes our time",
+        "wastes everyone s time",
+        "waste everybody s time",
+        "wasting everybody s time",
+        "waste my time",
+        "wasting my time",
+        "time wasting",
+        "time waster",
+        "wasted time",
+        "waste everyones time",
+        "wasting everyones time",
+        "wastes everyones time",
+        "waste everyone's time",
+        "wasting everyone's time",
+        "wastes everyone's time"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "小伙子",
+      "pinyin": "xiǎohuǒzi",
+      "gloss": "young man"
+    },
+    {
+      "hanzi": "在这里",
+      "pinyin": "zài zhèlǐ",
+      "gloss": "here"
+    },
+    {
+      "hanzi": "编故事",
+      "pinyin": "biān gùshi",
+      "gloss": "to make up stories"
+    },
+    {
+      "hanzi": "只会",
+      "pinyin": "zhǐ huì",
+      "gloss": "will only"
+    },
+    {
+      "hanzi": "浪费",
+      "pinyin": "làngfèi",
+      "gloss": "to waste"
+    },
+    {
+      "hanzi": "时间",
+      "pinyin": "shíjiān",
+      "gloss": "time"
+    }
+  ],
+  "hardest": 2
+}

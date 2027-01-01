@@ -1,0 +1,107 @@
+{
+  "id": "endfield-hooded-drawing",
+  "date": "2027-08-26",
+  "language": "zh-CN",
+  "source": {
+    "title": "Arknights: Endfield",
+    "titleZh": "明日方舟：终末地",
+    "kind": "game",
+    "character": "Perlica",
+    "url": "https://www.youtube.com/watch?v=G2A5HAJFG7U",
+    "start": 57.85,
+    "end": 61
+  },
+  "context": "In an early special film for Arknights: Endfield (2026), Perlica tells the Endministrator, who has lost their memory, about their past.",
+  "hanzi": "当然，你并不总是孤独一人。",
+  "pinyin": "dāngrán, nǐ bìng bù zǒng shì gūdú yì rén.",
+  "translation": "Of course, you weren't always alone.",
+  "chunks": [
+    {
+      "meaning": "of course",
+      "accept": [
+        "of course",
+        "naturally",
+        "certainly",
+        "obviously",
+        "surely",
+        "sure",
+        "needless to say",
+        "to be sure",
+        "granted",
+        "but then",
+        "clearly",
+        "definitely",
+        "course"
+      ]
+    },
+    {
+      "meaning": "not always",
+      "accept": [
+        "not always",
+        "not all time",
+        "never always",
+        "not constantly",
+        "not forever",
+        "not every time",
+        "not necessarily always",
+        "not always been",
+        "not been always",
+        "sometimes",
+        "werent always",
+        "arent always",
+        "not all alone all time",
+        "not alone all time",
+        "not by yourself all time",
+        "not entirely"
+      ]
+    },
+    {
+      "meaning": "alone",
+      "accept": [
+        "alone",
+        "lonely",
+        "by yourself",
+        "on your own",
+        "solitary",
+        "lonesome",
+        "on own",
+        "one person",
+        "single person",
+        "solo",
+        "isolated",
+        "without company",
+        "had company",
+        "had others",
+        "had people"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "当然",
+      "pinyin": "dāngrán",
+      "gloss": "of course"
+    },
+    {
+      "hanzi": "并不",
+      "pinyin": "bìng bù",
+      "gloss": "not at all, actually not"
+    },
+    {
+      "hanzi": "总是",
+      "pinyin": "zǒng shì",
+      "gloss": "always"
+    },
+    {
+      "hanzi": "孤独",
+      "pinyin": "gūdú",
+      "gloss": "lonely, solitary"
+    },
+    {
+      "hanzi": "一人",
+      "pinyin": "yì rén",
+      "gloss": "one person, alone"
+    }
+  ],
+  "hardest": 3
+}

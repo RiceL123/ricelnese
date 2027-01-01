@@ -1,0 +1,109 @@
+{
+  "id": "false-memory-broken-floppy",
+  "date": "2027-09-08",
+  "language": "zh-CN",
+  "source": {
+    "title": "False Memory",
+    "titleZh": "记忆管理局",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=yfz2c9LE6ew",
+    "start": 15.8,
+    "end": 21.56
+  },
+  "context": "In the trailer for False Memory (2026), a quiet voice is heard over a close-up of pale hair and bright green eyes, and then a floppy disk breaking apart.",
+  "hanzi": "不过，我决定一直记得你。",
+  "pinyin": "búguò, wǒ juédìng yìzhí jìde nǐ.",
+  "translation": "But I've decided to always remember you.",
+  "chunks": [
+    {
+      "meaning": "I have decided",
+      "accept": [
+        "decided",
+        "decide",
+        "decision",
+        "deciding",
+        "made up my mind",
+        "chosen",
+        "choose",
+        "chose",
+        "determined",
+        "resolved",
+        "going to",
+        "will",
+        "i shall"
+      ]
+    },
+    {
+      "meaning": "always",
+      "accept": [
+        "always",
+        "forever",
+        "keep",
+        "keep on",
+        "continue",
+        "all time",
+        "never forget",
+        "not forget",
+        "for ever",
+        "permanently",
+        "constantly",
+        "continuously",
+        "rest of my life",
+        "never stop",
+        "still",
+        "not ever forget"
+      ]
+    },
+    {
+      "meaning": "remember you",
+      "accept": [
+        "remember you",
+        "remembering you",
+        "remembered you",
+        "forget you",
+        "forget about you",
+        "forgetting you",
+        "memory of you",
+        "memories of you",
+        "keep you in my memory",
+        "keep you in my heart",
+        "keep you in mind",
+        "keep you in my memories",
+        "keep you in memory"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "不过",
+      "pinyin": "búguò",
+      "gloss": "but, however"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I"
+    },
+    {
+      "hanzi": "决定",
+      "pinyin": "juédìng",
+      "gloss": "to decide"
+    },
+    {
+      "hanzi": "一直",
+      "pinyin": "yìzhí",
+      "gloss": "always, all along"
+    },
+    {
+      "hanzi": "记得",
+      "pinyin": "jìde",
+      "gloss": "to remember"
+    },
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    }
+  ],
+  "hardest": 2
+}

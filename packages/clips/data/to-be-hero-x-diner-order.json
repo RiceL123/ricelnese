@@ -1,0 +1,111 @@
+{
+  "id": "to-be-hero-x-diner-order",
+  "date": "2027-08-29",
+  "language": "zh-CN",
+  "source": {
+    "title": "To Be Hero X",
+    "titleZh": "凸变英雄X",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=08M-YR3Moyk",
+    "start": 7.75,
+    "end": 11.6
+  },
+  "context": "In To Be Hero X (2025), a teenage girl in a dinosaur cap complains to her older friend across the table at a diner.",
+  "hanzi": "我是让你带我来喝酒，为什么只给我点可乐啊？",
+  "pinyin": "wǒ shì ràng nǐ dài wǒ lái hē jiǔ, wèi shénme zhǐ gěi wǒ diǎn kělè a?",
+  "translation": "I asked you to take me out drinking, so why did you only order me a cola?",
+  "chunks": [
+    {
+      "meaning": "I asked you to bring me",
+      "accept": [
+        "ask",
+        "asked",
+        "told",
+        "tell",
+        "wanted you",
+        "want you",
+        "said",
+        "have you",
+        "had you",
+        "got you",
+        "get you",
+        "let you",
+        "bring me",
+        "brought me",
+        "take me",
+        "took me",
+        "taking me",
+        "bringing me",
+        "supposed to"
+      ]
+    },
+    {
+      "meaning": "to drink alcohol",
+      "accept": [
+        "drink",
+        "drinks",
+        "drinking",
+        "alcohol",
+        "booze",
+        "beer",
+        "beers",
+        "wine",
+        "liquor",
+        "bar",
+        "get drunk"
+      ]
+    },
+    {
+      "meaning": "why only a cola",
+      "accept": [
+        "cola",
+        "coke",
+        "coca cola",
+        "cokes",
+        "colas",
+        "pepsi",
+        "soda",
+        "pop",
+        "soft drink"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "让",
+      "pinyin": "ràng",
+      "gloss": "to ask or tell (someone to do something)"
+    },
+    {
+      "hanzi": "带",
+      "pinyin": "dài",
+      "gloss": "to bring, to take along"
+    },
+    {
+      "hanzi": "喝酒",
+      "pinyin": "hē jiǔ",
+      "gloss": "to drink alcohol"
+    },
+    {
+      "hanzi": "为什么",
+      "pinyin": "wèi shénme",
+      "gloss": "why"
+    },
+    {
+      "hanzi": "只",
+      "pinyin": "zhǐ",
+      "gloss": "only"
+    },
+    {
+      "hanzi": "点",
+      "pinyin": "diǎn",
+      "gloss": "to order (food, drinks)"
+    },
+    {
+      "hanzi": "可乐",
+      "pinyin": "kělè",
+      "gloss": "cola"
+    }
+  ],
+  "hardest": 5
+}

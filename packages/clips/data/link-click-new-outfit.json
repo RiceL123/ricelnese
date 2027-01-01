@@ -1,0 +1,141 @@
+{
+  "id": "link-click-new-outfit",
+  "date": "2027-09-22",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "character": "Officer Chen",
+    "url": "https://www.youtube.com/watch?v=3_JnjIt3D1s",
+    "start": 7365,
+    "end": 7367.85
+  },
+  "context": "In Link Click season 2 (2023), Officer Chen has just picked up Cheng Xiaoshi from the police station and hands him a bag on the drive to the hospital.",
+  "hanzi": "你总不能穿成这样去见陆光吧。",
+  "pinyin": "nǐ zǒng bù néng chuān chéng zhèyàng qù jiàn Lù Guāng ba.",
+  "translation": "You can't go see Lu Guang dressed like that.",
+  "chunks": [
+    {
+      "meaning": "you can't very well",
+      "accept": [
+        "can not",
+        "cannot",
+        "could not",
+        "should not",
+        "shouldn t",
+        "surely not",
+        "not going to",
+        "no way",
+        "are not planning",
+        "not supposed",
+        "must not",
+        "do not want to",
+        "not really going",
+        "not be going",
+        "will not go",
+        "are you really going",
+        "better not",
+        "would not",
+        "can not go",
+        "can not seriously",
+        "cant"
+      ]
+    },
+    {
+      "meaning": "dressed like this",
+      "accept": [
+        "dressed like",
+        "dressed as",
+        "dressed this",
+        "dressed that",
+        "dress like",
+        "dressing like",
+        "wearing",
+        "wear this",
+        "wear that",
+        "wear those",
+        "wear these",
+        "wear something like",
+        "in that outfit",
+        "in this outfit",
+        "in those clothes",
+        "in these clothes",
+        "in that",
+        "looking like",
+        "look like this",
+        "look like that",
+        "clothes like",
+        "outfit like",
+        "dressed up like",
+        "lu guang like this",
+        "lu guang like that",
+        "luguang like this",
+        "luguang like that",
+        "go like this",
+        "go like that",
+        "in this",
+        "looking that way",
+        "in that getup",
+        "in this getup"
+      ]
+    },
+    {
+      "meaning": "go to see Lu Guang",
+      "accept": [
+        "see lu guang",
+        "seeing lu guang",
+        "meet lu guang",
+        "meeting lu guang",
+        "visit lu guang",
+        "visiting lu guang",
+        "to lu guang",
+        "see luguang",
+        "meet luguang",
+        "visit luguang",
+        "seeing luguang",
+        "meeting luguang",
+        "front of lu guang",
+        "face lu guang"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "总不能",
+      "pinyin": "zǒng bù néng",
+      "gloss": "can hardly, surely can't"
+    },
+    {
+      "hanzi": "穿",
+      "pinyin": "chuān",
+      "gloss": "to wear"
+    },
+    {
+      "hanzi": "成",
+      "pinyin": "chéng",
+      "gloss": "into (a result)"
+    },
+    {
+      "hanzi": "这样",
+      "pinyin": "zhèyàng",
+      "gloss": "like this"
+    },
+    {
+      "hanzi": "去见",
+      "pinyin": "qù jiàn",
+      "gloss": "to go to see (someone)"
+    },
+    {
+      "hanzi": "陆光",
+      "pinyin": "Lù Guāng",
+      "gloss": "Lu Guang (name)"
+    },
+    {
+      "hanzi": "吧",
+      "pinyin": "ba",
+      "gloss": "particle: surely you agree"
+    }
+  ],
+  "hardest": 0
+}

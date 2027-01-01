@@ -1,0 +1,135 @@
+{
+  "id": "link-click-remote-coach",
+  "date": "2027-01-24",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "character": "Lu Guang",
+    "url": "https://www.youtube.com/watch?v=3_JnjIt3D1s",
+    "start": 4529.55,
+    "end": 4532.75
+  },
+  "context": "In Link Click (2021), Lu Guang sits on the sofa coaching Cheng Xiaoshi, who has gone into a photo and must act out a past scene exactly as it happened.",
+  "hanzi": "能不能专心点？吵架哪有你这样心不在焉的？",
+  "pinyin": "néng bu néng zhuānxīn diǎn? chǎojià nǎ yǒu nǐ zhèyàng xīn bú zài yān de?",
+  "translation": "Can you concentrate? Who argues as absent-mindedly as you?",
+  "chunks": [
+    {
+      "meaning": "can you focus",
+      "accept": [
+        "focus",
+        "focused",
+        "concentrate",
+        "concentrating",
+        "pay attention",
+        "paying attention",
+        "attentive",
+        "be more serious",
+        "take it seriously",
+        "put your mind",
+        "put your heart",
+        "keep your mind",
+        "get your head in"
+      ]
+    },
+    {
+      "meaning": "quarrelling",
+      "accept": [
+        "argue",
+        "argues",
+        "arguing",
+        "argument",
+        "arguments",
+        "quarrel",
+        "quarrels",
+        "quarreling",
+        "quarrelling",
+        "fight",
+        "fights",
+        "fighting",
+        "row",
+        "bicker",
+        "bickers",
+        "bickering",
+        "squabble",
+        "squabbling"
+      ]
+    },
+    {
+      "meaning": "so absent-minded",
+      "accept": [
+        "absent minded",
+        "absent mindedly",
+        "absentminded",
+        "absentmindedly",
+        "absent-minded",
+        "absent-mindedly",
+        "distracted",
+        "distractedly",
+        "half hearted",
+        "half heartedly",
+        "half-hearted",
+        "half-heartedly",
+        "inattentive",
+        "inattentively",
+        "mind elsewhere",
+        "mind is elsewhere",
+        "mind somewhere else",
+        "mind is somewhere else",
+        "spaced out",
+        "spacing out",
+        "zoning out",
+        "zoned out",
+        "daydreaming",
+        "not paying attention",
+        "without paying attention",
+        "unfocused",
+        "your mind wandering",
+        "mind wandering",
+        "head in clouds",
+        "mind is not on it",
+        "mind not on it"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "能不能",
+      "pinyin": "néng bu néng",
+      "gloss": "can you (or not)?"
+    },
+    {
+      "hanzi": "专心",
+      "pinyin": "zhuānxīn",
+      "gloss": "to concentrate"
+    },
+    {
+      "hanzi": "点",
+      "pinyin": "diǎn",
+      "gloss": "a bit more"
+    },
+    {
+      "hanzi": "吵架",
+      "pinyin": "chǎojià",
+      "gloss": "to quarrel"
+    },
+    {
+      "hanzi": "哪有",
+      "pinyin": "nǎ yǒu",
+      "gloss": "since when is there …?"
+    },
+    {
+      "hanzi": "这样",
+      "pinyin": "zhèyàng",
+      "gloss": "like this"
+    },
+    {
+      "hanzi": "心不在焉",
+      "pinyin": "xīn bú zài yān",
+      "gloss": "absent-minded, mind elsewhere"
+    }
+  ],
+  "hardest": 6
+}

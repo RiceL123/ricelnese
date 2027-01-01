@@ -1,0 +1,124 @@
+{
+  "id": "link-click-dressing-room",
+  "date": "2027-08-13",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "character": "Li Tianchen",
+    "url": "https://www.youtube.com/watch?v=3_JnjIt3D1s",
+    "start": 9825.45,
+    "end": 9829
+  },
+  "context": "In Link Click season 2 (2023), Li Tianchen hands a bundle of clothes to Lu Guang, whom he is holding captive.",
+  "hanzi": "等会儿就轮到你上台表演了。",
+  "pinyin": "děng huìr jiù lúndào nǐ shàngtái biǎoyǎn le.",
+  "translation": "In a little while it'll be your turn to go on stage and perform.",
+  "chunks": [
+    {
+      "meaning": "in a little while",
+      "accept": [
+        "in a while",
+        "in a bit",
+        "in a moment",
+        "in a minute",
+        "in while",
+        "in bit",
+        "in moment",
+        "in minute",
+        "little while",
+        "soon",
+        "shortly",
+        "later",
+        "wait",
+        "before long",
+        "next",
+        "about to",
+        "almost",
+        "any minute",
+        "any moment",
+        "in few minutes",
+        "few minutes",
+        "moments",
+        "be a while"
+      ]
+    },
+    {
+      "meaning": "it will be your turn",
+      "accept": [
+        "your turn",
+        "you are up",
+        "you will be up",
+        "turn is",
+        "turn for you",
+        "you are next",
+        "you will be next",
+        "your time",
+        "your show time",
+        "your moment",
+        "it is you",
+        "be you who",
+        "you get to",
+        "you will be on",
+        "you will go",
+        "you will get",
+        "you will perform",
+        "you will have to",
+        "you go on",
+        "you are on",
+        "you are going",
+        "you are about"
+      ]
+    },
+    {
+      "meaning": "perform on stage",
+      "accept": [
+        "perform",
+        "performing",
+        "performance",
+        "on stage",
+        "onstage",
+        "stage",
+        "show",
+        "act",
+        "put on show",
+        "showtime",
+        "play"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "等会儿",
+      "pinyin": "děng huìr",
+      "gloss": "in a little while"
+    },
+    {
+      "hanzi": "就",
+      "pinyin": "jiù",
+      "gloss": "then, already"
+    },
+    {
+      "hanzi": "轮到",
+      "pinyin": "lúndào",
+      "gloss": "to be the turn of"
+    },
+    {
+      "hanzi": "上台",
+      "pinyin": "shàngtái",
+      "gloss": "to go on stage"
+    },
+    {
+      "hanzi": "表演",
+      "pinyin": "biǎoyǎn",
+      "gloss": "to perform"
+    },
+    {
+      "hanzi": "了",
+      "pinyin": "le",
+      "gloss": "marks the coming change"
+    }
+  ],
+  "hardest": 2
+}

@@ -1,0 +1,131 @@
+{
+  "id": "to-be-hero-x-beer-heart-to-heart",
+  "date": "2027-04-06",
+  "language": "zh-CN",
+  "source": {
+    "title": "To Be Hero X",
+    "titleZh": "凸变英雄X",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=Ljq6o8NeGWE",
+    "start": 177.4,
+    "end": 181.98
+  },
+  "context": "In To Be Hero X (2025), a tipsy man in pyjamas does not believe the complaints of the ever-cheerful hero he is having beers with.",
+  "hanzi": "要是心里真那么苦，你怎么可能还笑得出来？",
+  "pinyin": "yàoshi xīnli zhēn nàme kǔ, nǐ zěnme kěnéng hái xiào de chūlái?",
+  "translation": "If you were really hurting that much inside, how could you still smile?",
+  "chunks": [
+    {
+      "meaning": "if",
+      "accept": [
+        "if",
+        "when"
+      ]
+    },
+    {
+      "meaning": "you suffer so much inside",
+      "accept": [
+        "bitter",
+        "bitterness",
+        "pain",
+        "painful",
+        "hurt",
+        "hurts",
+        "hurting",
+        "suffer",
+        "suffering",
+        "sad",
+        "sadness",
+        "miserable",
+        "misery",
+        "unhappy",
+        "in pain",
+        "heartbroken",
+        "awful",
+        "tough",
+        "hard",
+        "bad",
+        "terrible",
+        "sorrow",
+        "depressed",
+        "heavy",
+        "upset",
+        "down",
+        "rough",
+        "tormented"
+      ]
+    },
+    {
+      "meaning": "how could you still",
+      "accept": [
+        "how",
+        "still",
+        "possible",
+        "possibly",
+        "not be able",
+        "could not",
+        "can not",
+        "would not be",
+        "impossible",
+        "no way"
+      ]
+    },
+    {
+      "meaning": "smile",
+      "accept": [
+        "smile",
+        "smiling",
+        "smiles",
+        "laugh",
+        "laughing",
+        "laughs",
+        "grin",
+        "grinning",
+        "grins"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "要是",
+      "pinyin": "yàoshi",
+      "gloss": "if"
+    },
+    {
+      "hanzi": "心里",
+      "pinyin": "xīnli",
+      "gloss": "in one's heart, inside"
+    },
+    {
+      "hanzi": "真",
+      "pinyin": "zhēn",
+      "gloss": "really"
+    },
+    {
+      "hanzi": "那么",
+      "pinyin": "nàme",
+      "gloss": "so, that"
+    },
+    {
+      "hanzi": "苦",
+      "pinyin": "kǔ",
+      "gloss": "bitter; suffering"
+    },
+    {
+      "hanzi": "怎么可能",
+      "pinyin": "zěnme kěnéng",
+      "gloss": "how is it possible"
+    },
+    {
+      "hanzi": "还",
+      "pinyin": "hái",
+      "gloss": "still"
+    },
+    {
+      "hanzi": "笑得出来",
+      "pinyin": "xiào de chūlái",
+      "gloss": "be able to smile or laugh"
+    }
+  ],
+  "hardest": 7
+}

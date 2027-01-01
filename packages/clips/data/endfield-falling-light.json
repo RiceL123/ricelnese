@@ -1,0 +1,104 @@
+{
+  "id": "endfield-falling-light",
+  "date": "2027-05-22",
+  "language": "zh-CN",
+  "source": {
+    "title": "Arknights: Endfield",
+    "titleZh": "明日方舟：终末地",
+    "kind": "game",
+    "character": "Perlica",
+    "url": "https://www.youtube.com/watch?v=KrwqsXtcMVk",
+    "start": 15.85,
+    "end": 19.5
+  },
+  "context": "In a special film for Arknights: Endfield (2026), Perlica walks alone in the dark and tells what people say of her world, Talos-II.",
+  "hanzi": "有人说，此地是我们的摇篮。",
+  "pinyin": "yǒu rén shuō, cǐdì shì wǒmen de yáolán.",
+  "translation": "Some say this place is our cradle.",
+  "chunks": [
+    {
+      "meaning": "some people say",
+      "accept": [
+        "some say",
+        "some people say",
+        "some said",
+        "some people said",
+        "someone says",
+        "someone said",
+        "somebody says",
+        "somebody said",
+        "people say",
+        "people said",
+        "there are people who say",
+        "there are those who say",
+        "they say",
+        "it is said",
+        "some call",
+        "some people call",
+        "some would say",
+        "someone once said",
+        "some have said",
+        "i have heard"
+      ]
+    },
+    {
+      "meaning": "this place",
+      "accept": [
+        "this place",
+        "this land",
+        "here",
+        "this is",
+        "this world",
+        "this planet",
+        "this spot",
+        "it is",
+        "this location",
+        "this ground",
+        "this area",
+        "call this",
+        "call it",
+        "place is"
+      ]
+    },
+    {
+      "meaning": "our cradle",
+      "accept": [
+        "our cradle",
+        "cradle of ours",
+        "cradle for us",
+        "cradle of our",
+        "cradle to us",
+        "our crib",
+        "our birthplace"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "有人",
+      "pinyin": "yǒu rén",
+      "gloss": "someone, some people"
+    },
+    {
+      "hanzi": "说",
+      "pinyin": "shuō",
+      "gloss": "to say"
+    },
+    {
+      "hanzi": "此地",
+      "pinyin": "cǐdì",
+      "gloss": "this place (formal)"
+    },
+    {
+      "hanzi": "我们",
+      "pinyin": "wǒmen",
+      "gloss": "we, us"
+    },
+    {
+      "hanzi": "摇篮",
+      "pinyin": "yáolán",
+      "gloss": "cradle"
+    }
+  ],
+  "hardest": 4
+}

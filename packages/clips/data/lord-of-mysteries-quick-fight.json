@@ -1,0 +1,115 @@
+{
+  "id": "lord-of-mysteries-quick-fight",
+  "date": "2027-07-19",
+  "language": "zh-CN",
+  "source": {
+    "title": "Lord of Mysteries",
+    "titleZh": "诡秘之主",
+    "kind": "show",
+    "character": "Klein Moretti",
+    "url": "https://www.youtube.com/watch?v=hsSSUParxps",
+    "start": 33.1,
+    "end": 36.84
+  },
+  "context": "In Lord of Mysteries (2025), Klein Moretti braces for a hard fight with a monster in an alley, and it drops after a few shots.",
+  "hanzi": "这就完了？我真是好运之王。",
+  "pinyin": "zhè jiù wán le? wǒ zhēnshi hǎoyùn zhī wáng.",
+  "translation": "That's it? I really am the king of good luck.",
+  "chunks": [
+    {
+      "meaning": "it is over already?",
+      "accept": [
+        "that is it",
+        "that is all",
+        "this is it",
+        "is that it",
+        "is that all",
+        "is this it",
+        "that was it",
+        "was that it",
+        "was that all",
+        "over",
+        "done",
+        "finished",
+        "ended",
+        "the end",
+        "it ends",
+        "all over",
+        "dead already",
+        "already",
+        "that quick",
+        "so fast",
+        "that easy"
+      ]
+    },
+    {
+      "meaning": "I really am",
+      "accept": [
+        "i am",
+        "i really am",
+        "i must be",
+        "i truly am",
+        "am i",
+        "i sure am",
+        "me",
+        "call me",
+        "i have got to be",
+        "i have to be",
+        "makes me"
+      ]
+    },
+    {
+      "meaning": "king of good luck",
+      "accept": [
+        "king of luck",
+        "king of good luck",
+        "king of good fortune",
+        "king of fortune",
+        "lucky king",
+        "luck king",
+        "luckiest",
+        "lord of luck",
+        "lord of good luck",
+        "fortune king",
+        "good luck king",
+        "king of lucky",
+        "king of the lucky",
+        "god of luck",
+        "lucky"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "这就",
+      "pinyin": "zhè jiù",
+      "gloss": "just like that, already"
+    },
+    {
+      "hanzi": "完了",
+      "pinyin": "wán le",
+      "gloss": "over, finished"
+    },
+    {
+      "hanzi": "真是",
+      "pinyin": "zhēnshi",
+      "gloss": "really is"
+    },
+    {
+      "hanzi": "好运",
+      "pinyin": "hǎoyùn",
+      "gloss": "good luck"
+    },
+    {
+      "hanzi": "之",
+      "pinyin": "zhī",
+      "gloss": "of (formal)"
+    },
+    {
+      "hanzi": "王",
+      "pinyin": "wáng",
+      "gloss": "king"
+    }
+  ],
+  "hardest": 4
+}

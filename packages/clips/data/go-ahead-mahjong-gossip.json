@@ -1,0 +1,119 @@
+{
+  "id": "go-ahead-mahjong-gossip",
+  "date": "2027-02-25",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=Buek_xOmOUU",
+    "start": 1521.7,
+    "end": 1525.1
+  },
+  "context": "In Go Ahead (2020), a neighbour in the noodle shop jokes to Li Haichao about his daughter, who has been busy trying to set him up.",
+  "hanzi": "她要是开个婚介所啊，保证赚大钱！",
+  "pinyin": "tā yàoshi kāi ge hūnjièsuǒ a, bǎozhèng zhuàn dà qián!",
+  "translation": "If she opened a matchmaking agency, she'd be sure to make big money!",
+  "chunks": [
+    {
+      "meaning": "if she opened",
+      "accept": [
+        "open",
+        "opens",
+        "opened",
+        "opening",
+        "start",
+        "starts",
+        "started",
+        "starting",
+        "set up",
+        "sets up",
+        "ran",
+        "runs",
+        "run",
+        "running",
+        "founded",
+        "had",
+        "owned",
+        "launched"
+      ]
+    },
+    {
+      "meaning": "a matchmaking agency",
+      "accept": [
+        "matchmaking",
+        "matchmaker",
+        "matchmakers",
+        "match making",
+        "match maker",
+        "marriage agency",
+        "marriage bureau",
+        "marriage service",
+        "dating agency",
+        "dating service",
+        "dating company",
+        "dating business",
+        "marriage business",
+        "marriage company",
+        "marriage introduction"
+      ]
+    },
+    {
+      "meaning": "she would surely make big money",
+      "accept": [
+        "money",
+        "rich",
+        "fortune",
+        "bank",
+        "wealthy",
+        "millions",
+        "a killing",
+        "make killing",
+        "profit",
+        "profits",
+        "profitable",
+        "cash",
+        "millionaire",
+        "big bucks"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "她",
+      "pinyin": "tā",
+      "gloss": "she"
+    },
+    {
+      "hanzi": "要是",
+      "pinyin": "yàoshi",
+      "gloss": "if"
+    },
+    {
+      "hanzi": "开",
+      "pinyin": "kāi",
+      "gloss": "to open (a business)"
+    },
+    {
+      "hanzi": "婚介所",
+      "pinyin": "hūnjièsuǒ",
+      "gloss": "matchmaking agency"
+    },
+    {
+      "hanzi": "保证",
+      "pinyin": "bǎozhèng",
+      "gloss": "to guarantee, for sure"
+    },
+    {
+      "hanzi": "赚",
+      "pinyin": "zhuàn",
+      "gloss": "to earn"
+    },
+    {
+      "hanzi": "大钱",
+      "pinyin": "dà qián",
+      "gloss": "big money"
+    }
+  ],
+  "hardest": 3
+}

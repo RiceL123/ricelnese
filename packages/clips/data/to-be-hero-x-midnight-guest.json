@@ -1,0 +1,134 @@
+{
+  "id": "to-be-hero-x-midnight-guest",
+  "date": "2027-04-16",
+  "language": "zh-CN",
+  "source": {
+    "title": "To Be Hero X",
+    "titleZh": "凸变英雄X",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=Ljq6o8NeGWE",
+    "start": 23.3,
+    "end": 28.62
+  },
+  "context": "In To Be Hero X (2025), a man in pyjamas grumbles at the hero who has barged into his flat with a late-night barbecue.",
+  "hanzi": "上次戴个口罩，这次顶个头盔，你能不能每次统一一下装扮？",
+  "pinyin": "shàng cì dài ge kǒuzhào, zhè cì dǐng ge tóukuī, nǐ néng bu néng měi cì tǒngyī yīxià zhuāngbàn?",
+  "translation": "Last time you wore a mask, this time it's a helmet. Can't you stick to one look?",
+  "chunks": [
+    {
+      "meaning": "last time a mask",
+      "accept": [
+        "mask",
+        "face mask",
+        "masks",
+        "facemask",
+        "masked"
+      ]
+    },
+    {
+      "meaning": "this time a helmet",
+      "accept": [
+        "helmet",
+        "helmets",
+        "hard hat"
+      ]
+    },
+    {
+      "meaning": "can't you keep to one outfit",
+      "accept": [
+        "same outfit",
+        "same look",
+        "same costume",
+        "same clothes",
+        "same thing",
+        "same disguise",
+        "same style",
+        "same gear",
+        "same getup",
+        "same one",
+        "same every",
+        "same each",
+        "outfit same",
+        "costume same",
+        "look same",
+        "be same",
+        "it same",
+        "outfits same",
+        "looks same",
+        "consistent",
+        "consistently",
+        "coordinate",
+        "coordinating",
+        "coordinated",
+        "match",
+        "matching",
+        "unify",
+        "unified",
+        "uniform",
+        "standardize",
+        "standardise",
+        "stick to",
+        "stick with",
+        "settle on",
+        "pick one",
+        "choose one",
+        "decide on",
+        "one outfit",
+        "one look",
+        "one costume",
+        "one style",
+        "one disguise",
+        "a single",
+        "keep to one",
+        "stop changing",
+        "make up your mind",
+        "keep your",
+        "unite",
+        "be uniform"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "上次",
+      "pinyin": "shàng cì",
+      "gloss": "last time"
+    },
+    {
+      "hanzi": "戴",
+      "pinyin": "dài",
+      "gloss": "to wear (a hat, mask, glasses)"
+    },
+    {
+      "hanzi": "口罩",
+      "pinyin": "kǒuzhào",
+      "gloss": "face mask"
+    },
+    {
+      "hanzi": "顶",
+      "pinyin": "dǐng",
+      "gloss": "to carry on the head"
+    },
+    {
+      "hanzi": "头盔",
+      "pinyin": "tóukuī",
+      "gloss": "helmet"
+    },
+    {
+      "hanzi": "每次",
+      "pinyin": "měi cì",
+      "gloss": "every time"
+    },
+    {
+      "hanzi": "统一",
+      "pinyin": "tǒngyī",
+      "gloss": "to make the same, to unify"
+    },
+    {
+      "hanzi": "装扮",
+      "pinyin": "zhuāngbàn",
+      "gloss": "outfit, get-up"
+    }
+  ],
+  "hardest": 6
+}

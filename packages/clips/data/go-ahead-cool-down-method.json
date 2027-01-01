@@ -1,0 +1,108 @@
+{
+  "id": "go-ahead-cool-down-method",
+  "date": "2027-06-27",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "He Ziqiu",
+    "url": "https://www.youtube.com/watch?v=6HiYU-GZj84",
+    "start": 566.4,
+    "end": 570.45
+  },
+  "context": "In Go Ahead (2020), Li Jianjian asks He Ziqiu what he would do if she ever lost her cool around him.",
+  "hanzi": "神经病嘛，那我就把你的头塞进冰箱里，让你好好冷静冷静。",
+  "pinyin": "shénjīngbìng ma, nà wǒ jiù bǎ nǐ de tóu sāi jìn bīngxiāng lǐ, ràng nǐ hǎohǎo lěngjìng lěngjìng.",
+  "translation": "You nutcase. Then I'd stuff your head in the fridge and let you cool off properly.",
+  "chunks": [
+    {
+      "meaning": "stuff your head",
+      "accept": [
+        "your head"
+      ]
+    },
+    {
+      "meaning": "into the fridge",
+      "accept": [
+        "fridge",
+        "refrigerator",
+        "freezer",
+        "icebox",
+        "ice box"
+      ]
+    },
+    {
+      "meaning": "so that you calm down",
+      "accept": [
+        "calm",
+        "calms",
+        "calming",
+        "cool down",
+        "cool off",
+        "cool you down",
+        "cool you off",
+        "cool it",
+        "chill",
+        "chill out",
+        "cooled down",
+        "cooled off",
+        "cool your head",
+        "cooling off",
+        "cooling down",
+        "get grip",
+        "settle down",
+        "come to your senses",
+        "collect yourself"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "神经病",
+      "pinyin": "shénjīngbìng",
+      "gloss": "crazy, a nutcase"
+    },
+    {
+      "hanzi": "那",
+      "pinyin": "nà",
+      "gloss": "then"
+    },
+    {
+      "hanzi": "把",
+      "pinyin": "bǎ",
+      "gloss": "(puts the object before the verb)"
+    },
+    {
+      "hanzi": "头",
+      "pinyin": "tóu",
+      "gloss": "head"
+    },
+    {
+      "hanzi": "塞进",
+      "pinyin": "sāi jìn",
+      "gloss": "to stuff into"
+    },
+    {
+      "hanzi": "冰箱",
+      "pinyin": "bīngxiāng",
+      "gloss": "fridge"
+    },
+    {
+      "hanzi": "让",
+      "pinyin": "ràng",
+      "gloss": "to let, to make"
+    },
+    {
+      "hanzi": "好好",
+      "pinyin": "hǎohǎo",
+      "gloss": "properly, well"
+    },
+    {
+      "hanzi": "冷静",
+      "pinyin": "lěngjìng",
+      "gloss": "to calm down, calm"
+    }
+  ],
+  "hardest": 4
+}

@@ -1,0 +1,101 @@
+{
+  "id": "to-be-hero-x-vending-machine",
+  "date": "2027-07-23",
+  "language": "zh-CN",
+  "source": {
+    "title": "To Be Hero X",
+    "titleZh": "凸变英雄X",
+    "kind": "show",
+    "character": "Ahu",
+    "url": "https://www.youtube.com/watch?v=RAzHKb7_Lj0",
+    "start": 166.1,
+    "end": 168.75
+  },
+  "context": "In To Be Hero X (2025), Ahu the dog is running for his life when he passes a man in a black suit that he has seen before.",
+  "hanzi": "怎么又是这个大哥在这儿买汽水？",
+  "pinyin": "zěnme yòu shì zhège dàgē zài zhèr mǎi qìshuǐ?",
+  "translation": "Why is it this guy buying soda here again?",
+  "chunks": [
+    {
+      "meaning": "this guy again",
+      "accept": [
+        "again",
+        "once more",
+        "once again",
+        "still",
+        "back",
+        "same guy",
+        "same man",
+        "same dude",
+        "same bro",
+        "same brother",
+        "same person",
+        "same mister"
+      ]
+    },
+    {
+      "meaning": "buying",
+      "accept": [
+        "buy",
+        "buying",
+        "bought",
+        "buys",
+        "getting",
+        "purchasing",
+        "get",
+        "purchase"
+      ]
+    },
+    {
+      "meaning": "soda",
+      "accept": [
+        "soda",
+        "sodas",
+        "pop",
+        "soft drink",
+        "soft drinks",
+        "drink",
+        "drinks",
+        "fizzy",
+        "cola",
+        "coke",
+        "sparkling",
+        "beverage",
+        "beverages"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "怎么",
+      "pinyin": "zěnme",
+      "gloss": "how come"
+    },
+    {
+      "hanzi": "又",
+      "pinyin": "yòu",
+      "gloss": "again"
+    },
+    {
+      "hanzi": "大哥",
+      "pinyin": "dàgē",
+      "gloss": "big brother; friendly word for a man"
+    },
+    {
+      "hanzi": "这儿",
+      "pinyin": "zhèr",
+      "gloss": "here"
+    },
+    {
+      "hanzi": "买",
+      "pinyin": "mǎi",
+      "gloss": "to buy"
+    },
+    {
+      "hanzi": "汽水",
+      "pinyin": "qìshuǐ",
+      "gloss": "soda, fizzy drink"
+    }
+  ],
+  "hardest": 5
+}
