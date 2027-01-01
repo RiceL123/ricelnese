@@ -31,6 +31,17 @@
       .filter(({ tags, text }) => text.includes(wanted) && GROUPS.every((group) => !chosen[group] || tags[group].includes(chosen[group])))
       .map(({ clip }) => clip),
   )
+  /** Rows drawn at a time. Drawing all of them at once would freeze the search box. */
+  const BATCH = 30
+  /** How many of the found clips are drawn. It starts again when the found clips change. */
+  let drawn = $derived(Math.min(BATCH, found.length))
+  $effect(() => {
+    if (drawn >= found.length) return
+    // The pause lets the browser show the last batch and take key presses first.
+    const timer = setTimeout(() => (drawn += BATCH), 16)
+    return () => clearTimeout(timer)
+  })
+
   const upcoming = $derived(found.filter((c) => c.date > now))
   const past = $derived(found.filter((c) => c.date <= now).reverse())
 
@@ -44,13 +55,12 @@
   }
 </script>
 
-{#snippet list(title: string, some: Clip[])}
+{#snippet list(title: string, some: Clip[], limit: number)}
   <h2>{title} ({some.length})</h2>
-  {#each some as c (c.id)}
+  {#each some.slice(0, Math.max(0, limit)) as c (c.id)}
     <ClipDetails clip={c} oncopy={() => copy(c)} />
-  {:else}
-    <p>None.</p>
   {/each}
+  {#if !some.length}<p>None.</p>{/if}
 {/snippet}
 
 <svelte:head>
@@ -78,6 +88,8 @@
   <p><a href={resolve('/admin/clips.json')} download="ricelnese-clips.json">Download all details</a></p>
   <p role="status">{copied}</p>
 
-  {@render list('Days to come', upcoming)}
-  {@render list('Today and before', past)}
+  <p>{found.length} {found.length === 1 ? 'clip' : 'clips'}{#if drawn < found.length}{' '}<progress max={found.length} value={drawn} aria-label="Loading the list"></progress>{/if}</p>
+
+  {@render list('Days to come', upcoming, drawn)}
+  {@render list('Today and before', past, drawn - upcoming.length)}
 </main>
