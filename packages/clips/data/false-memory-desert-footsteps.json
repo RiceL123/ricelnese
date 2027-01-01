@@ -1,0 +1,93 @@
+{
+  "id": "false-memory-desert-footsteps",
+  "date": "2027-04-18",
+  "language": "zh-CN",
+  "source": {
+    "title": "False Memory",
+    "titleZh": "记忆管理局",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=hS4xDVY5gWQ",
+    "start": 1.6,
+    "end": 3.7
+  },
+  "context": "In a character video for False Memory (2026), an unseen speaker talks about Hui Huo, a red-haired memory collector.",
+  "hanzi": "他不是失踪老久了吗？",
+  "pinyin": "tā bú shì shīzōng lǎo jiǔ le ma?",
+  "translation": "Hasn't he been missing for ages?",
+  "chunks": [
+    {
+      "meaning": "he is missing",
+      "accept": [
+        "missing",
+        "disappeared",
+        "disappear",
+        "vanished",
+        "vanish",
+        "gone",
+        "lost",
+        "disappearing",
+        "disappearance",
+        "mia",
+        "awol",
+        "not been seen",
+        "not seen",
+        "no one has seen",
+        "nobody has seen",
+        "unaccounted for",
+        "went off grid"
+      ]
+    },
+    {
+      "meaning": "for a very long time",
+      "accept": [
+        "long time",
+        "so long",
+        "very long",
+        "really long",
+        "long while",
+        "ages",
+        "forever",
+        "quite some time",
+        "quite a while",
+        "some time",
+        "while",
+        "long ago",
+        "years",
+        "pretty long",
+        "too long",
+        "how long",
+        "super long",
+        "for long",
+        "eternity"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "他",
+      "pinyin": "tā",
+      "gloss": "he"
+    },
+    {
+      "hanzi": "不是…吗",
+      "pinyin": "bú shì … ma",
+      "gloss": "isn't it that …?"
+    },
+    {
+      "hanzi": "失踪",
+      "pinyin": "shīzōng",
+      "gloss": "to go missing"
+    },
+    {
+      "hanzi": "老久",
+      "pinyin": "lǎo jiǔ",
+      "gloss": "very long (casual 很久)"
+    },
+    {
+      "hanzi": "了",
+      "pinyin": "le",
+      "gloss": "(has become, by now)"
+    }
+  ],
+  "hardest": 2
+}

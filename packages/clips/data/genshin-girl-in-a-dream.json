@@ -1,0 +1,164 @@
+{
+  "id": "genshin-girl-in-a-dream",
+  "date": "2027-12-18",
+  "language": "zh-CN",
+  "source": {
+    "title": "Genshin Impact",
+    "titleZh": "原神",
+    "kind": "game",
+    "url": "https://www.youtube.com/watch?v=-rjucJ_CqNY",
+    "start": 66.45,
+    "end": 71.75
+  },
+  "context": "In the game Genshin Impact (2020), a girl curls up inside a dark dream while a psychologist who eats nightmares tries to help her.",
+  "hanzi": "我已经不是小孩子了，不需要别人来哄。",
+  "pinyin": "wǒ yǐjīng bú shì xiǎo háizi le, bù xūyào biéren lái hǒng.",
+  "translation": "I'm not a little kid anymore, I don't need other people to comfort me.",
+  "chunks": [
+    {
+      "meaning": "I'm no longer a child",
+      "accept": [
+        "not child",
+        "not kid",
+        "not little kid",
+        "not little child",
+        "not small child",
+        "not small kid",
+        "not young child",
+        "not baby",
+        "no longer child",
+        "no longer kid",
+        "no longer little",
+        "no longer small child",
+        "no longer baby",
+        "not little girl",
+        "not children",
+        "not kids",
+        "not already child",
+        "stopped being child",
+        "stopped being kid",
+        "not longer child",
+        "not child anymore",
+        "grown up",
+        "not young kid",
+        "longer be child",
+        "not such child",
+        "not just kid",
+        "not just child",
+        "long past being",
+        "no child",
+        "no kid"
+      ]
+    },
+    {
+      "meaning": "I don't need others",
+      "accept": [
+        "not need",
+        "not needing",
+        "no need",
+        "no longer need",
+        "not want",
+        "not require",
+        "without",
+        "need no one",
+        "need nobody",
+        "not have to be",
+        "not gotta",
+        "not necessary",
+        "can do without",
+        "no one needs to",
+        "nobody needs to",
+        "no one has to",
+        "nobody has to",
+        "not needed"
+      ]
+    },
+    {
+      "meaning": "to comfort or coax me",
+      "accept": [
+        "comfort",
+        "comforted",
+        "comforting",
+        "coax",
+        "coaxed",
+        "coaxing",
+        "cheer me up",
+        "cheering me up",
+        "cheered up",
+        "console",
+        "consoled",
+        "consoling",
+        "soothe",
+        "soothed",
+        "soothing",
+        "humor me",
+        "humour me",
+        "humored",
+        "coddle",
+        "coddled",
+        "coddling",
+        "baby me",
+        "babied",
+        "babying",
+        "pamper",
+        "pampered",
+        "pampering",
+        "calm me",
+        "calming me",
+        "cajole",
+        "reassure",
+        "reassured",
+        "reassuring",
+        "placate",
+        "make me feel better",
+        "pacify",
+        "sweet talk",
+        "indulge",
+        "pat me"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I, me"
+    },
+    {
+      "hanzi": "已经",
+      "pinyin": "yǐjīng",
+      "gloss": "already"
+    },
+    {
+      "hanzi": "不是…了",
+      "pinyin": "bú shì … le",
+      "gloss": "not … anymore"
+    },
+    {
+      "hanzi": "小孩子",
+      "pinyin": "xiǎo háizi",
+      "gloss": "little child"
+    },
+    {
+      "hanzi": "不需要",
+      "pinyin": "bù xūyào",
+      "gloss": "don't need"
+    },
+    {
+      "hanzi": "别人",
+      "pinyin": "biéren",
+      "gloss": "other people"
+    },
+    {
+      "hanzi": "来",
+      "pinyin": "lái",
+      "gloss": "to come (and do)"
+    },
+    {
+      "hanzi": "哄",
+      "pinyin": "hǒng",
+      "gloss": "to coax, to comfort (like a child)"
+    }
+  ],
+  "hardest": 7
+}

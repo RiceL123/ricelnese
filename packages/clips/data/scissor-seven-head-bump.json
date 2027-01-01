@@ -1,0 +1,125 @@
+{
+  "id": "scissor-seven-head-bump",
+  "date": "2027-12-26",
+  "language": "zh-CN",
+  "source": {
+    "title": "Scissor Seven",
+    "titleZh": "刺客伍六七",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=xD7Osk5XR3Q",
+    "start": 21.25,
+    "end": 23.6
+  },
+  "context": "In Scissor Seven (first shown in 2018), Seven and Thirteen bicker in a dark field just after she insists on taking the injured Seven with her.",
+  "hanzi": "凭什么帅气的台词都让你说了？",
+  "pinyin": "píng shénme shuàiqì de táicí dōu ràng nǐ shuō le?",
+  "translation": "Why do you get to say all the cool lines?",
+  "chunks": [
+    {
+      "meaning": "why, what right",
+      "accept": [
+        "why",
+        "how come",
+        "what right",
+        "what gives you",
+        "how is it fair",
+        "not fair",
+        "unfair",
+        "who says",
+        "who said",
+        "on what grounds",
+        "says who",
+        "what makes you",
+        "how is it that"
+      ]
+    },
+    {
+      "meaning": "cool lines",
+      "accept": [
+        "lines",
+        "line",
+        "dialogue",
+        "dialog",
+        "script",
+        "words",
+        "things",
+        "quotes",
+        "phrases",
+        "one liners",
+        "speech",
+        "speeches",
+        "stuff",
+        "catchphrases"
+      ]
+    },
+    {
+      "meaning": "all go to you",
+      "accept": [
+        "you get",
+        "you say",
+        "you said",
+        "you saying",
+        "yours",
+        "you have",
+        "you got",
+        "said by you",
+        "to you",
+        "you take",
+        "you took",
+        "you steal",
+        "you stole",
+        "right to say",
+        "right to get",
+        "right to have",
+        "you who",
+        "you be the one",
+        "you always",
+        "you to say",
+        "you deliver",
+        "you are the one",
+        "you speak",
+        "you should",
+        "you keep",
+        "you hog",
+        "you hogging",
+        "lines yours",
+        "your lines only",
+        "all your lines",
+        "you the one"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "凭什么",
+      "pinyin": "píng shénme",
+      "gloss": "why should…, by what right"
+    },
+    {
+      "hanzi": "帅气",
+      "pinyin": "shuàiqì",
+      "gloss": "cool, handsome"
+    },
+    {
+      "hanzi": "台词",
+      "pinyin": "táicí",
+      "gloss": "lines (in a script)"
+    },
+    {
+      "hanzi": "都",
+      "pinyin": "dōu",
+      "gloss": "all"
+    },
+    {
+      "hanzi": "让",
+      "pinyin": "ràng",
+      "gloss": "to let"
+    },
+    {
+      "hanzi": "说",
+      "pinyin": "shuō",
+      "gloss": "to say"
+    }
+  ],
+  "hardest": 2
+}

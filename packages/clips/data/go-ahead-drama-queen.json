@@ -1,0 +1,114 @@
+{
+  "id": "go-ahead-drama-queen",
+  "date": "2027-08-13",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "Tang Can",
+    "url": "https://www.youtube.com/watch?v=q_h0dllnHFo",
+    "start": 1728.4,
+    "end": 1732.75
+  },
+  "context": "In Go Ahead (2020), the actress Tang Can greets Li Jianjian at the door after a rough day, hamming it up with big gestures.",
+  "hanzi": "那只肮脏的土拨鼠，到底对你做了什么？",
+  "pinyin": "nà zhī āngzāng de tǔbōshǔ, dàodǐ duì nǐ zuò le shénme?",
+  "translation": "What on earth did that filthy groundhog do to you?",
+  "chunks": [
+    {
+      "meaning": "filthy",
+      "accept": [
+        "filthy",
+        "dirty",
+        "nasty",
+        "grubby",
+        "unclean",
+        "foul",
+        "disgusting",
+        "gross",
+        "grimy",
+        "sleazy",
+        "vile",
+        "soiled",
+        "mucky",
+        "scummy"
+      ]
+    },
+    {
+      "meaning": "groundhog",
+      "accept": [
+        "groundhog",
+        "groundhogs",
+        "marmot",
+        "marmots",
+        "gopher",
+        "gophers",
+        "prairie dog",
+        "prairie dogs",
+        "woodchuck",
+        "woodchucks",
+        "ground hog",
+        "mole",
+        "rodent"
+      ]
+    },
+    {
+      "meaning": "what did it do to you",
+      "accept": [
+        "do to you",
+        "did to you",
+        "done to you",
+        "does to you",
+        "doing to you",
+        "happened to you",
+        "hurt you",
+        "treat you",
+        "treated you"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "那",
+      "pinyin": "nà",
+      "gloss": "that"
+    },
+    {
+      "hanzi": "只",
+      "pinyin": "zhī",
+      "gloss": "(measure word for animals)"
+    },
+    {
+      "hanzi": "肮脏",
+      "pinyin": "āngzāng",
+      "gloss": "filthy"
+    },
+    {
+      "hanzi": "土拨鼠",
+      "pinyin": "tǔbōshǔ",
+      "gloss": "groundhog, marmot"
+    },
+    {
+      "hanzi": "到底",
+      "pinyin": "dàodǐ",
+      "gloss": "on earth, after all"
+    },
+    {
+      "hanzi": "对",
+      "pinyin": "duì",
+      "gloss": "to, towards"
+    },
+    {
+      "hanzi": "做",
+      "pinyin": "zuò",
+      "gloss": "to do"
+    },
+    {
+      "hanzi": "什么",
+      "pinyin": "shénme",
+      "gloss": "what"
+    }
+  ],
+  "hardest": 3
+}

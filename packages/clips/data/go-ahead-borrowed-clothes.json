@@ -1,0 +1,173 @@
+{
+  "id": "go-ahead-borrowed-clothes",
+  "date": "2027-03-20",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "Ling Xiao",
+    "url": "https://www.youtube.com/watch?v=ajUI50qxkbc",
+    "start": 2152.85,
+    "end": 2158.4
+  },
+  "context": "In Go Ahead (2020), Ling Xiao lounges on the sofa, notices that his flatmate He Ziqiu is wearing his shirt, and sets one limit on what the two of them share.",
+  "hanzi": "所有鞋你都可以穿，但以前李尖尖送我那双你别动。",
+  "pinyin": "suǒyǒu xié nǐ dōu kěyǐ chuān, dàn yǐqián Lǐ Jiānjiān sòng wǒ nà shuāng nǐ bié dòng.",
+  "translation": "You can wear any of my shoes, but don't touch the pair Li Jianjian gave me.",
+  "chunks": [
+    {
+      "meaning": "you can wear any of the shoes",
+      "accept": [
+        "wear all",
+        "wear any",
+        "wear every",
+        "wear my shoes",
+        "wear whatever",
+        "wear whichever",
+        "wear other",
+        "wear others",
+        "wear these shoes",
+        "wear those shoes",
+        "wear shoes",
+        "wear them",
+        "can wear",
+        "can borrow",
+        "can use",
+        "can have",
+        "may wear",
+        "may borrow",
+        "free to wear",
+        "free to borrow",
+        "welcome to wear",
+        "all shoes",
+        "all my shoes",
+        "all of my shoes",
+        "all of shoes",
+        "any shoes",
+        "any of my shoes",
+        "any of shoes",
+        "any pair",
+        "any other pair",
+        "every pair",
+        "every shoe",
+        "whichever shoes",
+        "whatever shoes",
+        "help yourself"
+      ]
+    },
+    {
+      "meaning": "the pair Li Jianjian gave me",
+      "accept": [
+        "gave me",
+        "gave to me",
+        "given me",
+        "given to me",
+        "got me",
+        "got for me",
+        "bought me",
+        "bought for me",
+        "gifted me",
+        "gifted to me",
+        "gift from",
+        "present from",
+        "sent me",
+        "from li jianjian",
+        "from jianjian",
+        "from jian jian",
+        "from li jian jian",
+        "i got from",
+        "i received from",
+        "jianjian gave",
+        "jianjian gifted",
+        "jian jian gave"
+      ]
+    },
+    {
+      "meaning": "don't touch them",
+      "accept": [
+        "not touch",
+        "never touch",
+        "not wear",
+        "not you wear",
+        "not use",
+        "not take",
+        "not borrow",
+        "hands off",
+        "off limits",
+        "stay away",
+        "keep away",
+        "leave alone",
+        "not allowed",
+        "not go near",
+        "keep your hands off",
+        "no touching",
+        "not to touch",
+        "except",
+        "apart from",
+        "other than",
+        "but not",
+        "not pair",
+        "not one",
+        "not ones",
+        "leave those",
+        "leave that",
+        "not move",
+        "not mess with"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "所有",
+      "pinyin": "suǒyǒu",
+      "gloss": "all"
+    },
+    {
+      "hanzi": "鞋",
+      "pinyin": "xié",
+      "gloss": "shoes"
+    },
+    {
+      "hanzi": "可以",
+      "pinyin": "kěyǐ",
+      "gloss": "can, may"
+    },
+    {
+      "hanzi": "穿",
+      "pinyin": "chuān",
+      "gloss": "to wear"
+    },
+    {
+      "hanzi": "以前",
+      "pinyin": "yǐqián",
+      "gloss": "before, in the past"
+    },
+    {
+      "hanzi": "李尖尖",
+      "pinyin": "Lǐ Jiānjiān",
+      "gloss": "Li Jianjian (name)"
+    },
+    {
+      "hanzi": "送",
+      "pinyin": "sòng",
+      "gloss": "to give as a present"
+    },
+    {
+      "hanzi": "双",
+      "pinyin": "shuāng",
+      "gloss": "pair"
+    },
+    {
+      "hanzi": "别",
+      "pinyin": "bié",
+      "gloss": "don't"
+    },
+    {
+      "hanzi": "动",
+      "pinyin": "dòng",
+      "gloss": "to touch, to move"
+    }
+  ],
+  "hardest": 9
+}

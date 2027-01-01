@@ -1,0 +1,132 @@
+{
+  "id": "mermaid-pesticide",
+  "date": "2028-01-25",
+  "language": "zh-CN",
+  "source": {
+    "title": "The Mermaid",
+    "titleZh": "美人鱼",
+    "kind": "movie",
+    "character": "Liu Xuan",
+    "url": "https://www.youtube.com/watch?v=Ookdyu7OKyY",
+    "start": 311.3,
+    "end": 314.65
+  },
+  "context": "In Stephen Chow's The Mermaid (2016), tycoon Liu Xuan sees an angry guest at his mansion strapping a strange red machine with tubes onto his back.",
+  "hanzi": "谈得好好的，干吗突然之间要喷农药呢？",
+  "pinyin": "tán de hǎohǎo de, gànmá tūrán zhījiān yào pēn nóngyào ne?",
+  "translation": "We were having such a nice talk, so why are you suddenly going to spray pesticide?",
+  "chunks": [
+    {
+      "meaning": "the talk was going well",
+      "accept": [
+        "talking",
+        "talk",
+        "talks",
+        "talked",
+        "chat",
+        "chatting",
+        "conversation",
+        "discussion",
+        "discussing",
+        "discussed",
+        "negotiating",
+        "negotiation",
+        "negotiations",
+        "speaking",
+        "going well",
+        "going so well",
+        "going fine",
+        "going great",
+        "getting along",
+        "we were fine",
+        "we were good",
+        "we were okay",
+        "we were ok",
+        "we were doing well",
+        "everything was fine",
+        "everything was good",
+        "having nice",
+        "having good",
+        "having great"
+      ]
+    },
+    {
+      "meaning": "why, all of a sudden",
+      "accept": [
+        "why",
+        "how come",
+        "what for",
+        "what are you doing",
+        "suddenly",
+        "sudden",
+        "out of nowhere",
+        "out of blue",
+        "abruptly",
+        "all at once"
+      ]
+    },
+    {
+      "meaning": "spray pesticide",
+      "accept": [
+        "pesticide",
+        "pesticides",
+        "insecticide",
+        "insecticides",
+        "bug spray",
+        "insect spray",
+        "bug killer",
+        "herbicide",
+        "weed killer",
+        "weedkiller",
+        "crop spray",
+        "crop spraying",
+        "spray crops",
+        "spraying crops",
+        "spray chemicals",
+        "spraying chemicals",
+        "spray poison",
+        "spraying poison",
+        "farm chemicals",
+        "agricultural chemicals"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "谈",
+      "pinyin": "tán",
+      "gloss": "to talk, to discuss"
+    },
+    {
+      "hanzi": "好好的",
+      "pinyin": "hǎohǎo de",
+      "gloss": "perfectly fine, going well"
+    },
+    {
+      "hanzi": "干吗",
+      "pinyin": "gànmá",
+      "gloss": "why, what for"
+    },
+    {
+      "hanzi": "突然之间",
+      "pinyin": "tūrán zhījiān",
+      "gloss": "all of a sudden"
+    },
+    {
+      "hanzi": "要",
+      "pinyin": "yào",
+      "gloss": "to be going to, to want to"
+    },
+    {
+      "hanzi": "喷",
+      "pinyin": "pēn",
+      "gloss": "to spray"
+    },
+    {
+      "hanzi": "农药",
+      "pinyin": "nóngyào",
+      "gloss": "pesticide"
+    }
+  ],
+  "hardest": 6
+}

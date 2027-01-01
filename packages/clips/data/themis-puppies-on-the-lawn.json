@@ -1,0 +1,113 @@
+{
+  "id": "themis-puppies-on-the-lawn",
+  "date": "2028-01-22",
+  "language": "zh-CN",
+  "source": {
+    "title": "Tears of Themis",
+    "titleZh": "未定事件簿",
+    "kind": "game",
+    "character": "Luke Pearce",
+    "url": "https://www.youtube.com/watch?v=alw66Bi_y4A",
+    "start": 42.3,
+    "end": 45.2
+  },
+  "context": "In the romance game Tears of Themis (2020), Luke, drawn here with dog ears, lies on the grass after a workout and smiles at the girl he likes.",
+  "hanzi": "你来了，我就不累了。",
+  "pinyin": "nǐ lái le, wǒ jiù bú lèi le.",
+  "translation": "Now that you're here, I'm not tired anymore.",
+  "chunks": [
+    {
+      "meaning": "you have come",
+      "accept": [
+        "you are here",
+        "you came",
+        "you come",
+        "you have come",
+        "you have arrived",
+        "you arrive",
+        "you arrived",
+        "you being here",
+        "you are with me",
+        "your arrival",
+        "you coming",
+        "you got here",
+        "you get here",
+        "you show up",
+        "you showed up",
+        "you are finally here",
+        "you are now here",
+        "having you here",
+        "seeing you",
+        "see you",
+        "you here"
+      ]
+    },
+    {
+      "meaning": "I'm no longer tired",
+      "accept": [
+        "not tired",
+        "no longer tired",
+        "not feel tired",
+        "not feeling tired",
+        "not exhausted",
+        "no longer exhausted",
+        "not be tired",
+        "not get tired",
+        "not so tired",
+        "not sleepy",
+        "not weary",
+        "no longer feel tired",
+        "never tired",
+        "stopped being tired",
+        "tiredness is gone",
+        "tiredness goes away",
+        "tiredness went away",
+        "tiredness disappears",
+        "not tire",
+        "not worn out",
+        "no more tired",
+        "not tired anymore",
+        "longer weary",
+        "fatigue is gone"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    },
+    {
+      "hanzi": "来",
+      "pinyin": "lái",
+      "gloss": "to come"
+    },
+    {
+      "hanzi": "了",
+      "pinyin": "le",
+      "gloss": "(change: now it is so)"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I, me"
+    },
+    {
+      "hanzi": "就",
+      "pinyin": "jiù",
+      "gloss": "then, right away"
+    },
+    {
+      "hanzi": "不…了",
+      "pinyin": "bù … le",
+      "gloss": "not … anymore"
+    },
+    {
+      "hanzi": "累",
+      "pinyin": "lèi",
+      "gloss": "tired"
+    }
+  ],
+  "hardest": 4
+}

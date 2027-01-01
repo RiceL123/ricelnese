@@ -1,0 +1,101 @@
+{
+  "id": "successor-old-courtyard",
+  "date": "2028-01-11",
+  "language": "zh-CN",
+  "source": {
+    "title": "Successor",
+    "titleZh": "抓娃娃",
+    "kind": "movie",
+    "character": "Chunlan",
+    "url": "https://www.youtube.com/watch?v=QfDXV7yyjxo",
+    "start": 1030.9,
+    "end": 1033.2
+  },
+  "context": "In Successor (2024), Chunlan storms off when her rich husband suggests raising their son in the run-down courtyard where he grew up.",
+  "hanzi": "我嫁给你是渡劫来啦？",
+  "pinyin": "wǒ jià gěi nǐ shì dùjié lái la?",
+  "translation": "Did I marry you just to go through hell?",
+  "chunks": [
+    {
+      "meaning": "I married you",
+      "accept": [
+        "marry you",
+        "married you",
+        "marrying you",
+        "marry to you",
+        "married to you",
+        "marriage to you",
+        "marriage with you",
+        "marriage",
+        "become your wife",
+        "became your wife",
+        "being your wife",
+        "your wife"
+      ]
+    },
+    {
+      "meaning": "to suffer through an ordeal",
+      "accept": [
+        "suffer",
+        "suffering",
+        "suffered",
+        "suffers",
+        "ordeal",
+        "ordeals",
+        "trial",
+        "trials",
+        "tribulation",
+        "tribulations",
+        "calamity",
+        "calamities",
+        "disaster",
+        "disasters",
+        "catastrophe",
+        "hardship",
+        "hardships",
+        "hell",
+        "misery",
+        "miserable",
+        "torture",
+        "tortured",
+        "torment",
+        "tormented",
+        "punishment",
+        "punished",
+        "pain",
+        "tested",
+        "test",
+        "survive",
+        "hard times",
+        "endure",
+        "penance",
+        "bad karma",
+        "struggle",
+        "struggles"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "嫁给",
+      "pinyin": "jià gěi",
+      "gloss": "to marry (a husband)"
+    },
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    },
+    {
+      "hanzi": "渡劫",
+      "pinyin": "dùjié",
+      "gloss": "to go through a great ordeal (like an immortal facing a heavenly trial)"
+    },
+    {
+      "hanzi": "来啦",
+      "pinyin": "lái la",
+      "gloss": "came (here in order to)"
+    }
+  ],
+  "hardest": 2
+}

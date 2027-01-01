@@ -1,0 +1,150 @@
+{
+  "id": "karate-kid-red-gate",
+  "date": "2027-12-22",
+  "language": "zh-CN",
+  "source": {
+    "title": "The Karate Kid",
+    "titleZh": "功夫梦",
+    "kind": "movie",
+    "character": "Dre Parker",
+    "url": "https://www.youtube.com/watch?v=IM_7ein5FLQ",
+    "start": 130.8,
+    "end": 139.3
+  },
+  "context": "In The Karate Kid (2010), Dre, a boy from Detroit, reads out a letter in Chinese to Meiying's father and tells him what she has taught him.",
+  "hanzi": "她让我明白了，一个真正的朋友能让他的生活变得更好。",
+  "pinyin": "tā ràng wǒ míngbai le, yí gè zhēnzhèng de péngyou néng ràng tā de shēnghuó biàn de gèng hǎo.",
+  "translation": "She made me understand that a true friend can make one's life better.",
+  "chunks": [
+    {
+      "meaning": "she made me understand",
+      "accept": [
+        "me understand",
+        "me realize",
+        "me realise",
+        "me see",
+        "me know",
+        "me learn",
+        "me aware",
+        "taught me",
+        "teaches me",
+        "has taught me",
+        "showed me",
+        "shown me",
+        "shows me",
+        "i understand",
+        "i understood",
+        "i realized",
+        "i realised",
+        "i have learned",
+        "i learned",
+        "i learnt",
+        "i have learnt",
+        "helped me",
+        "i know",
+        "i have understood",
+        "i came to understand",
+        "i now understand",
+        "told me",
+        "me get that",
+        "made it clear to me"
+      ]
+    },
+    {
+      "meaning": "a true friend",
+      "accept": [
+        "true friend",
+        "real friend",
+        "genuine friend",
+        "truly good friend",
+        "true friends",
+        "real friends",
+        "genuine friends",
+        "actual friend",
+        "good friend",
+        "authentic friend",
+        "sincere friend",
+        "true friendship",
+        "real friendship"
+      ]
+    },
+    {
+      "meaning": "makes life better",
+      "accept": [
+        "life better",
+        "lives better",
+        "life become better",
+        "lives become better",
+        "life get better",
+        "life gets better",
+        "life becomes better",
+        "life even better",
+        "life much better",
+        "improve your life",
+        "improves your life",
+        "improve his life",
+        "improve her life",
+        "improve their life",
+        "improve ones life",
+        "improves ones life",
+        "improve life",
+        "improves life",
+        "improve lives",
+        "better life",
+        "life to be better",
+        "life be better",
+        "life to become better",
+        "life to get better",
+        "life more wonderful",
+        "life nicer",
+        "life a better",
+        "life turn better",
+        "life change for better",
+        "life changes for better",
+        "life for better",
+        "enrich",
+        "enriches",
+        "life improve",
+        "life improves"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "让",
+      "pinyin": "ràng",
+      "gloss": "to make, to let (someone do something)"
+    },
+    {
+      "hanzi": "明白",
+      "pinyin": "míngbai",
+      "gloss": "to understand"
+    },
+    {
+      "hanzi": "真正",
+      "pinyin": "zhēnzhèng",
+      "gloss": "true, real"
+    },
+    {
+      "hanzi": "朋友",
+      "pinyin": "péngyou",
+      "gloss": "friend"
+    },
+    {
+      "hanzi": "生活",
+      "pinyin": "shēnghuó",
+      "gloss": "life"
+    },
+    {
+      "hanzi": "变得",
+      "pinyin": "biàn de",
+      "gloss": "to become"
+    },
+    {
+      "hanzi": "更好",
+      "pinyin": "gèng hǎo",
+      "gloss": "better"
+    }
+  ],
+  "hardest": 2
+}

@@ -1,0 +1,136 @@
+{
+  "id": "zenless-office-craving",
+  "date": "2028-01-17",
+  "language": "zh-CN",
+  "source": {
+    "title": "Zenless Zone Zero",
+    "titleZh": "绝区零",
+    "kind": "game",
+    "character": "Tsukishiro Yanagi",
+    "url": "https://www.youtube.com/watch?v=BAaJ9mmCXL8",
+    "start": 11.66,
+    "end": 14.98
+  },
+  "context": "In the game Zenless Zone Zero (2024), Yanagi, a busy office worker with an endless to-do list, lets her mind wander for a moment.",
+  "hanzi": "说起来，好久没吃红豆包了。",
+  "pinyin": "shuō qǐlái, hǎojiǔ méi chī hóngdòu bāo le.",
+  "translation": "Come to think of it, I haven't had a red bean bun in ages.",
+  "chunks": [
+    {
+      "meaning": "it has been a long time",
+      "accept": [
+        "long time",
+        "in ages",
+        "for ages",
+        "been ages",
+        "been forever",
+        "in forever",
+        "long while",
+        "in while",
+        "been while",
+        "for while",
+        "quite while",
+        "so long",
+        "too long",
+        "for long",
+        "very long",
+        "age since",
+        "ages since",
+        "forever since"
+      ]
+    },
+    {
+      "meaning": "since I ate",
+      "accept": [
+        "not eaten",
+        "not ate",
+        "not eat",
+        "not had",
+        "not have",
+        "not having",
+        "not tasted",
+        "not gotten",
+        "since i ate",
+        "since i have eaten",
+        "since i had",
+        "since i have had",
+        "since i last ate",
+        "since i last had",
+        "since my last",
+        "since we ate",
+        "since we had",
+        "since eating",
+        "since having",
+        "without eating",
+        "without having",
+        "last ate",
+        "last had",
+        "last time i ate",
+        "last time i had"
+      ]
+    },
+    {
+      "meaning": "red bean buns",
+      "accept": [
+        "red bean bun",
+        "red bean buns",
+        "bean bun",
+        "bean buns",
+        "bean paste bun",
+        "bean paste buns",
+        "red bean bread",
+        "red bean bao",
+        "red bean baos",
+        "bean bao",
+        "red bean baozi",
+        "anpan",
+        "red bean paste",
+        "red bean pastry",
+        "red bean pastries",
+        "red bean steamed bun",
+        "red bean steamed buns",
+        "red beans bun",
+        "red beans buns",
+        "buns with red bean",
+        "bun with red bean",
+        "buns filled with red bean",
+        "buns with red beans",
+        "red bean filled",
+        "red bean stuffed"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "说起来",
+      "pinyin": "shuō qǐlái",
+      "gloss": "come to think of it, speaking of which"
+    },
+    {
+      "hanzi": "好久",
+      "pinyin": "hǎojiǔ",
+      "gloss": "a very long time"
+    },
+    {
+      "hanzi": "没",
+      "pinyin": "méi",
+      "gloss": "have not"
+    },
+    {
+      "hanzi": "吃",
+      "pinyin": "chī",
+      "gloss": "to eat"
+    },
+    {
+      "hanzi": "红豆",
+      "pinyin": "hóngdòu",
+      "gloss": "red bean"
+    },
+    {
+      "hanzi": "包",
+      "pinyin": "bāo",
+      "gloss": "stuffed bun"
+    }
+  ],
+  "hardest": 0
+}

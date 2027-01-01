@@ -1,0 +1,82 @@
+{
+  "id": "johnny-office-plea",
+  "date": "2028-01-06",
+  "language": "zh-CN",
+  "source": {
+    "title": "Johnny Keep Walking!",
+    "titleZh": "年会不能停！",
+    "kind": "movie",
+    "url": "https://www.youtube.com/watch?v=u5pe3owrGgM",
+    "start": 985.5,
+    "end": 987.98
+  },
+  "context": "In Johnny Keep Walking! (2023), HR employee Ma Jie begs his boss not to put him on the list while the big company is laying people off.",
+  "hanzi": "集团给我一个机会，我还集团一个奇迹。",
+  "pinyin": "jítuán gěi wǒ yī gè jīhuì, wǒ huán jítuán yī gè qíjì.",
+  "translation": "If the company gives me a chance, I'll give the company a miracle in return.",
+  "chunks": [
+    {
+      "meaning": "the company gives me a chance",
+      "accept": [
+        "chance",
+        "chances",
+        "opportunity",
+        "opportunities",
+        "shot"
+      ]
+    },
+    {
+      "meaning": "I give the company back",
+      "accept": [
+        "company",
+        "corporation",
+        "group",
+        "firm",
+        "conglomerate",
+        "corporate",
+        "business",
+        "organization",
+        "organisation",
+        "enterprise"
+      ]
+    },
+    {
+      "meaning": "a miracle",
+      "accept": [
+        "miracle",
+        "miracles",
+        "miraculous",
+        "wonder",
+        "wonders"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "集团",
+      "pinyin": "jítuán",
+      "gloss": "corporate group, company"
+    },
+    {
+      "hanzi": "给",
+      "pinyin": "gěi",
+      "gloss": "to give"
+    },
+    {
+      "hanzi": "机会",
+      "pinyin": "jīhuì",
+      "gloss": "chance, opportunity"
+    },
+    {
+      "hanzi": "还",
+      "pinyin": "huán",
+      "gloss": "to give back, to repay"
+    },
+    {
+      "hanzi": "奇迹",
+      "pinyin": "qíjì",
+      "gloss": "miracle"
+    }
+  ],
+  "hardest": 4
+}

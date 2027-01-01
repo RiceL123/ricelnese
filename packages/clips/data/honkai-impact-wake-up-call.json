@@ -1,0 +1,138 @@
+{
+  "id": "honkai-impact-wake-up-call",
+  "date": "2028-01-10",
+  "language": "zh-CN",
+  "source": {
+    "title": "Honkai Impact 3rd",
+    "titleZh": "崩坏3",
+    "kind": "game",
+    "url": "https://www.youtube.com/watch?v=0U3w5R_h3BM",
+    "start": 65.68,
+    "end": 68.9
+  },
+  "context": "In a cooking cartoon made for the game Honkai Impact 3rd (2016), a father stands at the bedroom door of his sleeping daughter.",
+  "hanzi": "再不起来的话，我就把你的吐司披萨吃掉了！",
+  "pinyin": "zài bù qǐlái de huà, wǒ jiù bǎ nǐ de tǔsī pīsà chīdiào le!",
+  "translation": "If you don't get up now, I'm going to eat your toast pizza!",
+  "chunks": [
+    {
+      "meaning": "if you don't get up",
+      "accept": [
+        "not get up",
+        "not getting up",
+        "not got up",
+        "not wake up",
+        "not waking up",
+        "not get out of bed",
+        "not getting out of bed",
+        "not out of bed",
+        "not up",
+        "not rise",
+        "not awake",
+        "not wake",
+        "not stand up",
+        "get up or",
+        "wake up or",
+        "get up now or",
+        "wake up now or",
+        "get out of bed or",
+        "unless you get up",
+        "unless you wake up",
+        "unless you get out of bed",
+        "get up otherwise",
+        "wake up otherwise",
+        "get up right now or",
+        "wake up right now or",
+        "get up soon or",
+        "wake up soon or",
+        "get up already or",
+        "still in bed",
+        "stay in bed",
+        "keep sleeping",
+        "still sleeping"
+      ]
+    },
+    {
+      "meaning": "I will eat it up",
+      "accept": [
+        "eat",
+        "eating",
+        "eat up",
+        "finish",
+        "finishing",
+        "finish off",
+        "devour",
+        "gobble",
+        "i will have",
+        "gonna have",
+        "going to have",
+        "be eaten"
+      ]
+    },
+    {
+      "meaning": "your toast pizza",
+      "accept": [
+        "toast pizza",
+        "pizza toast",
+        "toasted pizza",
+        "pizza",
+        "toast",
+        "pizza bread",
+        "bread pizza"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "再不",
+      "pinyin": "zài bù",
+      "gloss": "if (you) still don't"
+    },
+    {
+      "hanzi": "起来",
+      "pinyin": "qǐlái",
+      "gloss": "to get up"
+    },
+    {
+      "hanzi": "的话",
+      "pinyin": "de huà",
+      "gloss": "if (after the condition)"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I, me"
+    },
+    {
+      "hanzi": "就",
+      "pinyin": "jiù",
+      "gloss": "then"
+    },
+    {
+      "hanzi": "把",
+      "pinyin": "bǎ",
+      "gloss": "(puts the object before the verb)"
+    },
+    {
+      "hanzi": "你的",
+      "pinyin": "nǐ de",
+      "gloss": "your"
+    },
+    {
+      "hanzi": "吐司",
+      "pinyin": "tǔsī",
+      "gloss": "toast"
+    },
+    {
+      "hanzi": "披萨",
+      "pinyin": "pīsà",
+      "gloss": "pizza"
+    },
+    {
+      "hanzi": "吃掉",
+      "pinyin": "chīdiào",
+      "gloss": "to eat up"
+    }
+  ],
+  "hardest": 0
+}

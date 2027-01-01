@@ -1,0 +1,147 @@
+{
+  "id": "go-ahead-late-night-visitors",
+  "date": "2027-08-03",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "Tang Can",
+    "url": "https://www.youtube.com/watch?v=shZ7JWczj5w",
+    "start": 2357.35,
+    "end": 2364.45
+  },
+  "context": "In Go Ahead (2020), Tang Can, in a bunny-ear headband, looks up as her flatmates Li Jianjian and Qi Mingyue shuffle into her room.",
+  "hanzi": "我说大姐们，这都凌晨一点了，你们长得本来就丑，还不睡啊？",
+  "pinyin": "wǒ shuō dàjiěmen, zhè dōu língchén yī diǎn le, nǐmen zhǎng de běnlái jiù chǒu, hái bú shuì a?",
+  "translation": "Ladies, it's already one in the morning. You're ugly enough as it is, and you're still not asleep?",
+  "chunks": [
+    {
+      "meaning": "it's one in the morning",
+      "accept": [
+        "1 am",
+        "one am",
+        "1 a m",
+        "one a m",
+        "1am",
+        "1 in morning",
+        "one in morning",
+        "1 o'clock",
+        "one o'clock",
+        "1 at night",
+        "one at night",
+        "one in middle of night",
+        "1 in middle of night",
+        "1 in early morning",
+        "one in early morning",
+        "1 00 am",
+        "1 00 in morning",
+        "1 00"
+      ]
+    },
+    {
+      "meaning": "you're ugly to begin with",
+      "accept": [
+        "ugly",
+        "uglier",
+        "not pretty",
+        "not good looking",
+        "bad looking",
+        "hideous",
+        "unattractive",
+        "not attractive",
+        "not beautiful",
+        "look bad",
+        "looked bad",
+        "look awful",
+        "look terrible",
+        "looks are bad"
+      ]
+    },
+    {
+      "meaning": "still not asleep",
+      "accept": [
+        "not sleep",
+        "not sleeping",
+        "not asleep",
+        "not slept",
+        "not going to sleep",
+        "not going to bed",
+        "not gone to bed",
+        "not gone to sleep",
+        "not go to sleep",
+        "not go to bed",
+        "not in bed",
+        "not you sleeping",
+        "not you asleep",
+        "not you in bed",
+        "not you going to bed",
+        "not you going to sleep",
+        "not you go to bed",
+        "not you go to sleep",
+        "still up",
+        "still awake",
+        "staying up",
+        "go to sleep",
+        "go to bed",
+        "get to bed",
+        "get some sleep",
+        "need to sleep",
+        "should sleep",
+        "should be sleeping",
+        "should be asleep",
+        "should be in bed",
+        "why are you awake",
+        "why are you up"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "大姐",
+      "pinyin": "dàjiě",
+      "gloss": "big sister, lady"
+    },
+    {
+      "hanzi": "都…了",
+      "pinyin": "dōu … le",
+      "gloss": "already"
+    },
+    {
+      "hanzi": "凌晨",
+      "pinyin": "língchén",
+      "gloss": "early morning hours"
+    },
+    {
+      "hanzi": "一点",
+      "pinyin": "yī diǎn",
+      "gloss": "one o'clock"
+    },
+    {
+      "hanzi": "长得",
+      "pinyin": "zhǎng de",
+      "gloss": "to look (by birth)"
+    },
+    {
+      "hanzi": "本来",
+      "pinyin": "běnlái",
+      "gloss": "originally, to begin with"
+    },
+    {
+      "hanzi": "丑",
+      "pinyin": "chǒu",
+      "gloss": "ugly"
+    },
+    {
+      "hanzi": "还",
+      "pinyin": "hái",
+      "gloss": "still"
+    },
+    {
+      "hanzi": "睡",
+      "pinyin": "shuì",
+      "gloss": "to sleep"
+    }
+  ],
+  "hardest": 2
+}

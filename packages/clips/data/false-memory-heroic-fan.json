@@ -1,0 +1,153 @@
+{
+  "id": "false-memory-heroic-fan",
+  "date": "2027-08-22",
+  "language": "zh-CN",
+  "source": {
+    "title": "False Memory",
+    "titleZh": "记忆管理局",
+    "kind": "show",
+    "character": "Protagonist Halo",
+    "url": "https://www.youtube.com/watch?v=rkwy-gcgTBo",
+    "start": 6.1,
+    "end": 11.15
+  },
+  "context": "In a character video for False Memory (2026), the caped Protagonist Halo leans in, beaming, over someone hunched in a chair.",
+  "hanzi": "我真的很佩服你，你真的很勇敢，能做到别人都做不到的事情。",
+  "pinyin": "wǒ zhēn de hěn pèifú nǐ, nǐ zhēn de hěn yǒnggǎn, néng zuòdào biérén dōu zuò bu dào de shìqing.",
+  "translation": "I really admire you. You're really brave, able to do things nobody else can.",
+  "chunks": [
+    {
+      "meaning": "I admire you",
+      "accept": [
+        "admire",
+        "admiring",
+        "admiration",
+        "respect",
+        "look up to",
+        "in awe",
+        "impressed",
+        "think highly",
+        "hats off",
+        "impress me",
+        "amazed by"
+      ]
+    },
+    {
+      "meaning": "you are brave",
+      "accept": [
+        "brave",
+        "courageous",
+        "courage",
+        "bold",
+        "fearless",
+        "bravery",
+        "daring",
+        "gutsy",
+        "guts",
+        "valiant",
+        "heroic"
+      ]
+    },
+    {
+      "meaning": "you can do things",
+      "accept": [
+        "can do",
+        "able to do",
+        "could do",
+        "you do",
+        "doing",
+        "to do",
+        "can accomplish",
+        "can achieve",
+        "able to accomplish",
+        "able to achieve",
+        "did",
+        "accomplish",
+        "achieve",
+        "manage",
+        "pull off",
+        "capable of",
+        "accomplishing",
+        "achieving",
+        "done"
+      ]
+    },
+    {
+      "meaning": "that others cannot",
+      "accept": [
+        "others cannot",
+        "other people cannot",
+        "others can not",
+        "other people can not",
+        "no one else",
+        "nobody else",
+        "no one can",
+        "nobody can",
+        "no one",
+        "nobody",
+        "others could not",
+        "other people could not",
+        "others are not able",
+        "others are unable",
+        "other people are not able",
+        "other people are unable",
+        "others not",
+        "others do not",
+        "other people do not",
+        "anyone else",
+        "anybody else",
+        "only you",
+        "everyone else cannot",
+        "everybody else cannot",
+        "everyone else can not",
+        "impossible for others",
+        "impossible for other people",
+        "others find impossible",
+        "others fail"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "真的",
+      "pinyin": "zhēn de",
+      "gloss": "really, truly"
+    },
+    {
+      "hanzi": "佩服",
+      "pinyin": "pèifú",
+      "gloss": "to admire"
+    },
+    {
+      "hanzi": "勇敢",
+      "pinyin": "yǒnggǎn",
+      "gloss": "brave"
+    },
+    {
+      "hanzi": "能",
+      "pinyin": "néng",
+      "gloss": "can, to be able to"
+    },
+    {
+      "hanzi": "做到",
+      "pinyin": "zuòdào",
+      "gloss": "to manage to do"
+    },
+    {
+      "hanzi": "别人",
+      "pinyin": "biérén",
+      "gloss": "other people"
+    },
+    {
+      "hanzi": "做不到",
+      "pinyin": "zuò bu dào",
+      "gloss": "cannot do"
+    },
+    {
+      "hanzi": "事情",
+      "pinyin": "shìqing",
+      "gloss": "thing, matter"
+    }
+  ],
+  "hardest": 1
+}

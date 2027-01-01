@@ -1,0 +1,116 @@
+{
+  "id": "go-ahead-corridor-encounter",
+  "date": "2028-01-02",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "Tang Can",
+    "url": "https://www.youtube.com/watch?v=shZ7JWczj5w",
+    "start": 1866.65,
+    "end": 1871.33
+  },
+  "context": "In Go Ahead (2020), Tang Can puts on glasses and a sweet smile to greet a hooded He Ziqiu in the corridor while her flatmates spy from the door.",
+  "hanzi": "真是做梦都没有想到，你居然是我的邻居啊。",
+  "pinyin": "zhēn shi zuòmèng dōu méiyǒu xiǎngdào, nǐ jūrán shì wǒ de línjū a.",
+  "translation": "I never would have dreamed that you'd turn out to be my neighbor.",
+  "chunks": [
+    {
+      "meaning": "I never dreamed / expected",
+      "accept": [
+        "dream",
+        "dreams",
+        "dreamed",
+        "dreamt",
+        "dreaming",
+        "not expect",
+        "not expected",
+        "never expected",
+        "never thought",
+        "never would have thought",
+        "not think",
+        "not thought",
+        "not have thought",
+        "not have guessed",
+        "never guessed",
+        "not imagine",
+        "not imagined",
+        "never imagined",
+        "never have imagined",
+        "not have imagined",
+        "would have thought",
+        "would have guessed",
+        "had no idea",
+        "not believe",
+        "unbelievable",
+        "who knew"
+      ]
+    },
+    {
+      "meaning": "you are my neighbor",
+      "accept": [
+        "you are my neighbor",
+        "you are my neighbour",
+        "you were my neighbor",
+        "you were my neighbour",
+        "you are actually my neighbor",
+        "you are actually my neighbour",
+        "you were actually my neighbor",
+        "you were actually my neighbour",
+        "be my neighbor",
+        "be my neighbour",
+        "being my neighbor",
+        "being my neighbour",
+        "my neighbor",
+        "my neighbour",
+        "neighbors",
+        "neighbours",
+        "live next door",
+        "living next door",
+        "lived next door",
+        "next door to me",
+        "become my neighbor",
+        "became my neighbor"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "真是",
+      "pinyin": "zhēn shi",
+      "gloss": "really"
+    },
+    {
+      "hanzi": "做梦",
+      "pinyin": "zuòmèng",
+      "gloss": "to dream"
+    },
+    {
+      "hanzi": "都",
+      "pinyin": "dōu",
+      "gloss": "even"
+    },
+    {
+      "hanzi": "没有",
+      "pinyin": "méiyǒu",
+      "gloss": "did not"
+    },
+    {
+      "hanzi": "想到",
+      "pinyin": "xiǎngdào",
+      "gloss": "to think of, to expect"
+    },
+    {
+      "hanzi": "居然",
+      "pinyin": "jūrán",
+      "gloss": "unexpectedly, actually"
+    },
+    {
+      "hanzi": "邻居",
+      "pinyin": "línjū",
+      "gloss": "neighbor"
+    }
+  ],
+  "hardest": 5
+}

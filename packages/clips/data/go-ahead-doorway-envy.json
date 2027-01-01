@@ -1,0 +1,108 @@
+{
+  "id": "go-ahead-doorway-envy",
+  "date": "2027-05-24",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "Qi Mingyue",
+    "url": "https://www.youtube.com/watch?v=yIrmmYX3wz8",
+    "start": 271.7,
+    "end": 274.9
+  },
+  "context": "In Go Ahead (2020), Qi Mingyue peeks in from the doorway as Ling Xiao helps the injured He Ziqiu to the bathroom for a wash.",
+  "hanzi": "真好，我也想有个哥。",
+  "pinyin": "zhēn hǎo, wǒ yě xiǎng yǒu ge gē.",
+  "translation": "That's so nice. I want to have a big brother too.",
+  "chunks": [
+    {
+      "meaning": "so nice",
+      "accept": [
+        "nice",
+        "great",
+        "good",
+        "lovely",
+        "sweet",
+        "wonderful",
+        "awesome",
+        "amazing",
+        "cool",
+        "lucky",
+        "how kind",
+        "jealous",
+        "envious",
+        "must be fun",
+        "beautiful",
+        "fantastic",
+        "excellent"
+      ]
+    },
+    {
+      "meaning": "I want too",
+      "accept": [
+        "want",
+        "wanna",
+        "wish",
+        "would like",
+        "would love",
+        "would also like",
+        "would also love",
+        "hope",
+        "like to have",
+        "love to have",
+        "if only",
+        "longing",
+        "could use"
+      ]
+    },
+    {
+      "meaning": "a big brother",
+      "accept": [
+        "brother",
+        "brothers",
+        "bro",
+        "big bro",
+        "sibling"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "真",
+      "pinyin": "zhēn",
+      "gloss": "really, so"
+    },
+    {
+      "hanzi": "好",
+      "pinyin": "hǎo",
+      "gloss": "good, nice"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I"
+    },
+    {
+      "hanzi": "也",
+      "pinyin": "yě",
+      "gloss": "also, too"
+    },
+    {
+      "hanzi": "想",
+      "pinyin": "xiǎng",
+      "gloss": "to want to"
+    },
+    {
+      "hanzi": "有",
+      "pinyin": "yǒu",
+      "gloss": "to have"
+    },
+    {
+      "hanzi": "哥",
+      "pinyin": "gē",
+      "gloss": "older brother"
+    }
+  ],
+  "hardest": 6
+}

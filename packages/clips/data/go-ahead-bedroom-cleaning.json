@@ -1,0 +1,124 @@
+{
+  "id": "go-ahead-bedroom-cleaning",
+  "date": "2027-03-15",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=ajUI50qxkbc",
+    "start": 1552.1,
+    "end": 1556.02
+  },
+  "context": "In Go Ahead (2020), Qi Mingyue's mother has come over to clean her grown daughter's room and has just found something on the floor.",
+  "hanzi": "你工作归工作，不要总熬夜，要不然头也秃了。",
+  "pinyin": "nǐ gōngzuò guī gōngzuò, bú yào zǒng áoyè, yàobùrán tóu yě tū le.",
+  "translation": "Work is work, but don't always stay up late, or you'll go bald too.",
+  "chunks": [
+    {
+      "meaning": "don't always stay up late",
+      "accept": [
+        "stay up",
+        "staying up",
+        "stay up late",
+        "up late",
+        "up all night",
+        "all nighter",
+        "all nighters",
+        "late nights",
+        "late night",
+        "pull all nighters",
+        "burn midnight oil",
+        "burning midnight oil",
+        "sleep late",
+        "sleeping late",
+        "go to bed late",
+        "going to bed late",
+        "to bed so late",
+        "work late",
+        "working late",
+        "work through night",
+        "work all night",
+        "lose sleep",
+        "losing sleep",
+        "sleep earlier",
+        "sleep early",
+        "go to bed early",
+        "go to bed earlier",
+        "get more sleep",
+        "get some sleep"
+      ]
+    },
+    {
+      "meaning": "or you'll go bald",
+      "accept": [
+        "bald",
+        "balding",
+        "baldness",
+        "lose your hair",
+        "losing your hair",
+        "lose all your hair",
+        "losing all your hair",
+        "lose hair",
+        "losing hair",
+        "hair will fall out",
+        "hair falls out",
+        "hair fall out",
+        "hair falling out",
+        "hair loss",
+        "hairless",
+        "no hair",
+        "hair will be gone",
+        "hair left"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "工作",
+      "pinyin": "gōngzuò",
+      "gloss": "work"
+    },
+    {
+      "hanzi": "A归A",
+      "pinyin": "A guī A",
+      "gloss": "A is one thing (but …)"
+    },
+    {
+      "hanzi": "不要",
+      "pinyin": "bú yào",
+      "gloss": "don't"
+    },
+    {
+      "hanzi": "总",
+      "pinyin": "zǒng",
+      "gloss": "always"
+    },
+    {
+      "hanzi": "熬夜",
+      "pinyin": "áoyè",
+      "gloss": "to stay up late"
+    },
+    {
+      "hanzi": "要不然",
+      "pinyin": "yàobùrán",
+      "gloss": "otherwise, or else"
+    },
+    {
+      "hanzi": "头",
+      "pinyin": "tóu",
+      "gloss": "head"
+    },
+    {
+      "hanzi": "也",
+      "pinyin": "yě",
+      "gloss": "also"
+    },
+    {
+      "hanzi": "秃",
+      "pinyin": "tū",
+      "gloss": "bald"
+    }
+  ],
+  "hardest": 8
+}

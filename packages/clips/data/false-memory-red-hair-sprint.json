@@ -1,0 +1,140 @@
+{
+  "id": "false-memory-red-hair-sprint",
+  "date": "2027-07-19",
+  "language": "zh-CN",
+  "source": {
+    "title": "False Memory",
+    "titleZh": "记忆管理局",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=hS4xDVY5gWQ",
+    "start": 9.5,
+    "end": 12.1
+  },
+  "context": "In a character video for False Memory (2026), an unseen speaker talks about Hui Huo, a red-haired memory collector.",
+  "hanzi": "这么久以来，他都一直待在沙漠里。",
+  "pinyin": "zhème jiǔ yǐlái, tā dōu yìzhí dāi zài shāmò lǐ.",
+  "translation": "All this time, he's been staying in the desert.",
+  "chunks": [
+    {
+      "meaning": "for all this time",
+      "accept": [
+        "all this time",
+        "all that time",
+        "whole time",
+        "entire time",
+        "all along",
+        "this whole",
+        "so long",
+        "long time",
+        "long while",
+        "very long",
+        "this long",
+        "that long",
+        "ages",
+        "forever",
+        "always",
+        "constantly",
+        "continuously",
+        "for years",
+        "all these years",
+        "never left",
+        "nonstop",
+        "been a while",
+        "quite a while",
+        "permanently"
+      ]
+    },
+    {
+      "meaning": "he has been staying",
+      "accept": [
+        "stay",
+        "stayed",
+        "staying",
+        "stays",
+        "been in",
+        "been at",
+        "been living",
+        "lived",
+        "living",
+        "lives",
+        "was in",
+        "remained",
+        "remaining",
+        "remains",
+        "stuck",
+        "been inside",
+        "been out in",
+        "hiding",
+        "been hanging",
+        "hanging out",
+        "spent",
+        "he is in",
+        "been there in",
+        "never left",
+        "is been",
+        "was living",
+        "residing",
+        "been stranded",
+        "dwelling"
+      ]
+    },
+    {
+      "meaning": "in the desert",
+      "accept": [
+        "desert",
+        "deserts",
+        "sahara",
+        "sand dunes",
+        "dunes"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "这么",
+      "pinyin": "zhème",
+      "gloss": "so, this (much)"
+    },
+    {
+      "hanzi": "久",
+      "pinyin": "jiǔ",
+      "gloss": "long (time)"
+    },
+    {
+      "hanzi": "以来",
+      "pinyin": "yǐlái",
+      "gloss": "since, over (a past period)"
+    },
+    {
+      "hanzi": "他",
+      "pinyin": "tā",
+      "gloss": "he"
+    },
+    {
+      "hanzi": "都",
+      "pinyin": "dōu",
+      "gloss": "(stresses the whole time)"
+    },
+    {
+      "hanzi": "一直",
+      "pinyin": "yìzhí",
+      "gloss": "continuously, all along"
+    },
+    {
+      "hanzi": "待在",
+      "pinyin": "dāi zài",
+      "gloss": "to stay in"
+    },
+    {
+      "hanzi": "沙漠",
+      "pinyin": "shāmò",
+      "gloss": "desert"
+    },
+    {
+      "hanzi": "里",
+      "pinyin": "lǐ",
+      "gloss": "inside"
+    }
+  ],
+  "hardest": 2
+}

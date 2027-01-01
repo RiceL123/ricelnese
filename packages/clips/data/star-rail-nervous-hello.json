@@ -1,0 +1,117 @@
+{
+  "id": "star-rail-nervous-hello",
+  "date": "2028-01-13",
+  "language": "zh-CN",
+  "source": {
+    "title": "Honkai: Star Rail",
+    "titleZh": "崩坏：星穹铁道",
+    "kind": "game",
+    "character": "Huohuo",
+    "url": "https://www.youtube.com/watch?v=lch4NPLypO8",
+    "start": 16.15,
+    "end": 19.48
+  },
+  "context": "In the game Honkai: Star Rail (2023), Huohuo, a timid girl with fox ears, has just introduced herself by name and is already stuck.",
+  "hanzi": "那个，还要说什么来着？",
+  "pinyin": "nàge, hái yào shuō shénme láizhe?",
+  "translation": "Um, what else was I supposed to say?",
+  "chunks": [
+    {
+      "meaning": "what … to say",
+      "accept": [
+        "what else",
+        "what was",
+        "what were",
+        "what did",
+        "what do i",
+        "what should",
+        "what am i",
+        "what i was",
+        "what i should",
+        "what i am",
+        "what to say",
+        "what more",
+        "what other",
+        "what is it i",
+        "what is there",
+        "what are we",
+        "what do we",
+        "what i have to",
+        "what i need",
+        "what i had",
+        "something else"
+      ]
+    },
+    {
+      "meaning": "to say",
+      "accept": [
+        "say",
+        "saying",
+        "talk about",
+        "mention",
+        "tell",
+        "add",
+        "speak about",
+        "said"
+      ]
+    },
+    {
+      "meaning": "still need to, again",
+      "accept": [
+        "else",
+        "supposed to",
+        "should",
+        "meant to",
+        "have to",
+        "had to",
+        "need to",
+        "needed to",
+        "was i going to",
+        "still",
+        "more",
+        "again",
+        "other",
+        "was i saying",
+        "to say",
+        "i was going to",
+        "also",
+        "want to",
+        "wanted to",
+        "gonna"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "那个",
+      "pinyin": "nàge",
+      "gloss": "um, er (also: that one)"
+    },
+    {
+      "hanzi": "还",
+      "pinyin": "hái",
+      "gloss": "still, in addition"
+    },
+    {
+      "hanzi": "要",
+      "pinyin": "yào",
+      "gloss": "to need to"
+    },
+    {
+      "hanzi": "说",
+      "pinyin": "shuō",
+      "gloss": "to say"
+    },
+    {
+      "hanzi": "什么",
+      "pinyin": "shénme",
+      "gloss": "what"
+    },
+    {
+      "hanzi": "来着",
+      "pinyin": "láizhe",
+      "gloss": "again? (trying to recall something)"
+    }
+  ],
+  "hardest": 5
+}

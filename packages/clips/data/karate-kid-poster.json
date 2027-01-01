@@ -1,0 +1,125 @@
+{
+  "id": "karate-kid-poster",
+  "date": "2027-12-01",
+  "language": "zh-CN",
+  "source": {
+    "title": "The Karate Kid",
+    "titleZh": "功夫梦",
+    "kind": "movie",
+    "character": "Master Li",
+    "url": "https://www.youtube.com/watch?v=H42OzcXAbUg",
+    "start": 536.66,
+    "end": 540.25
+  },
+  "context": "In The Karate Kid (2010), Master Li will not let Mr. Han and Dre walk out of his kung fu school in peace.",
+  "hanzi": "你们两个，一定有一个要参加比武。",
+  "pinyin": "nǐmen liǎng gè, yídìng yǒu yí gè yào cānjiā bǐwǔ.",
+  "translation": "One of you two has to take part in a fight.",
+  "chunks": [
+    {
+      "meaning": "one of you two",
+      "accept": [
+        "one of you",
+        "one of two of you",
+        "one out of you",
+        "one of both of you",
+        "of you two one",
+        "of two of you one",
+        "between you two one",
+        "between two of you one",
+        "either you or him",
+        "either one of you",
+        "one from you two",
+        "you two one",
+        "two of you one",
+        "one person",
+        "one must",
+        "one has to",
+        "at least one",
+        "either of you",
+        "two of you there must be one",
+        "two of you there has to be one"
+      ]
+    },
+    {
+      "meaning": "must",
+      "accept": [
+        "must",
+        "has to",
+        "have to",
+        "definitely",
+        "needs to",
+        "need to",
+        "is going to",
+        "going to",
+        "will",
+        "got to",
+        "gotta",
+        "shall",
+        "should",
+        "certainly",
+        "required",
+        "no matter what",
+        "for sure",
+        "fights",
+        "better"
+      ]
+    },
+    {
+      "meaning": "take part in the fight",
+      "accept": [
+        "fight",
+        "fights",
+        "fighting",
+        "match",
+        "matches",
+        "compete",
+        "competes",
+        "competition",
+        "contest",
+        "duel",
+        "duels",
+        "spar",
+        "sparring",
+        "tournament",
+        "combat",
+        "martial arts",
+        "battle",
+        "bout"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "你们两个",
+      "pinyin": "nǐmen liǎng gè",
+      "gloss": "you two"
+    },
+    {
+      "hanzi": "一定",
+      "pinyin": "yídìng",
+      "gloss": "definitely, must"
+    },
+    {
+      "hanzi": "有一个",
+      "pinyin": "yǒu yí gè",
+      "gloss": "there is one, one (of you)"
+    },
+    {
+      "hanzi": "要",
+      "pinyin": "yào",
+      "gloss": "must, to have to"
+    },
+    {
+      "hanzi": "参加",
+      "pinyin": "cānjiā",
+      "gloss": "to take part in"
+    },
+    {
+      "hanzi": "比武",
+      "pinyin": "bǐwǔ",
+      "gloss": "martial arts match, fight"
+    }
+  ],
+  "hardest": 5
+}

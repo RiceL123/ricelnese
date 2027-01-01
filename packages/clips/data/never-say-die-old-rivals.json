@@ -1,0 +1,116 @@
+{
+  "id": "never-say-die-old-rivals",
+  "date": "2028-01-07",
+  "language": "zh-CN",
+  "source": {
+    "title": "Never Say Die",
+    "titleZh": "羞羞的铁拳",
+    "kind": "movie",
+    "url": "https://www.youtube.com/watch?v=1apNUtxvJdw",
+    "start": 64.24,
+    "end": 67.85
+  },
+  "context": "In Never Say Die (2017), a kung fu master played by Shen Teng greets the older fellow student he has not seen for thirty years.",
+  "hanzi": "你可曾想过，师弟我依旧貌美如花？",
+  "pinyin": "nǐ kě céng xiǎngguo, shīdì wǒ yījiù màoměi rú huā?",
+  "translation": "Did it ever cross your mind that I, your junior brother, would still be as pretty as a flower?",
+  "chunks": [
+    {
+      "meaning": "have you ever thought",
+      "accept": [
+        "ever think",
+        "ever thought",
+        "ever imagine",
+        "ever imagined",
+        "ever consider",
+        "ever considered",
+        "ever wonder",
+        "ever wondered",
+        "ever expect",
+        "ever expected",
+        "ever occur",
+        "ever occurred",
+        "ever cross your mind",
+        "have you thought",
+        "have you considered",
+        "have you imagined",
+        "did you think",
+        "did you imagine",
+        "did you expect",
+        "did you consider",
+        "did you know",
+        "would you have thought",
+        "cross your mind",
+        "crossed your mind",
+        "occur to you",
+        "occurred to you",
+        "never thought",
+        "never imagined"
+      ]
+    },
+    {
+      "meaning": "I am still",
+      "accept": [
+        "still",
+        "as ever",
+        "ever so",
+        "as before",
+        "as always",
+        "remain",
+        "remains",
+        "remained",
+        "just as",
+        "stay",
+        "stayed",
+        "same as before",
+        "like before",
+        "yet"
+      ]
+    },
+    {
+      "meaning": "beautiful as a flower",
+      "accept": [
+        "beautiful",
+        "pretty",
+        "gorgeous",
+        "lovely",
+        "good looking",
+        "handsome",
+        "flower",
+        "flowers",
+        "beauty",
+        "blossom",
+        "stunning",
+        "attractive"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "可曾",
+      "pinyin": "kě céng",
+      "gloss": "have you ever (literary)"
+    },
+    {
+      "hanzi": "想过",
+      "pinyin": "xiǎngguo",
+      "gloss": "to have thought of"
+    },
+    {
+      "hanzi": "师弟",
+      "pinyin": "shīdì",
+      "gloss": "younger fellow student of the same master"
+    },
+    {
+      "hanzi": "依旧",
+      "pinyin": "yījiù",
+      "gloss": "still, as before"
+    },
+    {
+      "hanzi": "貌美如花",
+      "pinyin": "màoměi rú huā",
+      "gloss": "as beautiful as a flower"
+    }
+  ],
+  "hardest": 4
+}

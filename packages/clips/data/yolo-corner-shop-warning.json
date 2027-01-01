@@ -1,0 +1,108 @@
+{
+  "id": "yolo-corner-shop-warning",
+  "date": "2028-01-12",
+  "language": "zh-CN",
+  "source": {
+    "title": "YOLO",
+    "titleZh": "热辣滚烫",
+    "kind": "movie",
+    "url": "https://www.youtube.com/watch?v=td-2XpaHDd4",
+    "start": 171.86,
+    "end": 174.2
+  },
+  "context": "In YOLO (2024), Du Leying's sister stands in the family's shop and warns the cousin who wants Leying on her TV show about finding a job.",
+  "hanzi": "我姐这种懒的，跟别人不一样。",
+  "pinyin": "wǒ jiě zhè zhǒng lǎn de, gēn biérén bù yīyàng.",
+  "translation": "My sister's kind of lazy isn't like other people's.",
+  "chunks": [
+    {
+      "meaning": "my sister",
+      "accept": [
+        "my sister",
+        "my older sister",
+        "my big sister",
+        "my elder sister",
+        "my sis",
+        "my sisters",
+        "sister of mine",
+        "our sister"
+      ]
+    },
+    {
+      "meaning": "lazy",
+      "accept": [
+        "lazy",
+        "laziness",
+        "lazyness",
+        "lazier",
+        "laziest",
+        "lazily",
+        "slacker",
+        "slacking",
+        "idle",
+        "idleness",
+        "couch potato",
+        "sloth",
+        "slothful"
+      ]
+    },
+    {
+      "meaning": "different from other people",
+      "accept": [
+        "different",
+        "differently",
+        "differs",
+        "differ",
+        "not same",
+        "not like",
+        "unlike",
+        "is not same as",
+        "not similar",
+        "special",
+        "unique",
+        "one of kind",
+        "on another level",
+        "on different level",
+        "on whole other level",
+        "another level",
+        "another kind",
+        "different kind",
+        "nobody else",
+        "no one else",
+        "not ordinary",
+        "not normal",
+        "stands out",
+        "not lazy like",
+        "not just lazy like"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "我姐",
+      "pinyin": "wǒ jiě",
+      "gloss": "my older sister"
+    },
+    {
+      "hanzi": "这种",
+      "pinyin": "zhè zhǒng",
+      "gloss": "this kind of"
+    },
+    {
+      "hanzi": "懒",
+      "pinyin": "lǎn",
+      "gloss": "lazy"
+    },
+    {
+      "hanzi": "跟…不一样",
+      "pinyin": "gēn … bù yīyàng",
+      "gloss": "different from …"
+    },
+    {
+      "hanzi": "别人",
+      "pinyin": "biérén",
+      "gloss": "other people"
+    }
+  ],
+  "hardest": 2
+}

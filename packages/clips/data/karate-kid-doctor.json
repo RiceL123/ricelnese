@@ -1,0 +1,94 @@
+{
+  "id": "karate-kid-doctor",
+  "date": "2028-01-27",
+  "language": "zh-CN",
+  "source": {
+    "title": "The Karate Kid",
+    "titleZh": "功夫梦",
+    "kind": "movie",
+    "url": "https://www.youtube.com/watch?v=veypzyTD6tg",
+    "start": 298.25,
+    "end": 301.15
+  },
+  "context": "In The Karate Kid (2010), a doctor speaks kindly to Dre, who has hurt his leg in a kung fu tournament.",
+  "hanzi": "你为你的家人带来了荣誉啊。",
+  "pinyin": "nǐ wèi nǐ de jiārén dàilái le róngyù a.",
+  "translation": "You've brought honor to your family.",
+  "chunks": [
+    {
+      "meaning": "you brought",
+      "accept": [
+        "brought",
+        "bring",
+        "brings",
+        "bringing",
+        "have given",
+        "gave",
+        "given",
+        "giving",
+        "earned",
+        "won",
+        "have done",
+        "made",
+        "did",
+        "honored your",
+        "honoured your",
+        "have honored",
+        "have honoured"
+      ]
+    },
+    {
+      "meaning": "to your family",
+      "accept": [
+        "your family",
+        "your families",
+        "your family members",
+        "your parents",
+        "your relatives",
+        "your folks",
+        "your loved ones",
+        "your household",
+        "your whole family"
+      ]
+    },
+    {
+      "meaning": "honor",
+      "accept": [
+        "honor",
+        "honour",
+        "honors",
+        "honours",
+        "glory",
+        "honored",
+        "honoured",
+        "proud",
+        "pride",
+        "credit",
+        "prestige"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "为",
+      "pinyin": "wèi",
+      "gloss": "for"
+    },
+    {
+      "hanzi": "家人",
+      "pinyin": "jiārén",
+      "gloss": "family, family members"
+    },
+    {
+      "hanzi": "带来",
+      "pinyin": "dàilái",
+      "gloss": "to bring"
+    },
+    {
+      "hanzi": "荣誉",
+      "pinyin": "róngyù",
+      "gloss": "honor, glory"
+    }
+  ],
+  "hardest": 3
+}

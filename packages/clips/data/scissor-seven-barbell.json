@@ -1,0 +1,96 @@
+{
+  "id": "scissor-seven-barbell",
+  "date": "2027-05-22",
+  "language": "zh-CN",
+  "source": {
+    "title": "Scissor Seven",
+    "titleZh": "刺客伍六七",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=CQiHsmxJmr4",
+    "start": 119.98,
+    "end": 123.76
+  },
+  "context": "In a preview for Scissor Seven season 3 (2021), a huge bodybuilder with a barbell meets Seven and his blue-feathered partner Dai Bo in the street.",
+  "hanzi": "这是只鸡，怎么会说话呀？",
+  "pinyin": "zhè shì zhī jī, zěnme huì shuōhuà ya?",
+  "translation": "This is a chicken. How come it can talk?",
+  "chunks": [
+    {
+      "meaning": "it is a chicken",
+      "accept": [
+        "chicken",
+        "chickens",
+        "rooster",
+        "hen",
+        "cock",
+        "chook"
+      ]
+    },
+    {
+      "meaning": "how come / why",
+      "accept": [
+        "how",
+        "why",
+        "how come",
+        "what",
+        "wait",
+        "since when",
+        "strange",
+        "weird",
+        "not supposed to",
+        "should not",
+        "can not believe"
+      ]
+    },
+    {
+      "meaning": "it can talk",
+      "accept": [
+        "talk",
+        "talks",
+        "talking",
+        "speak",
+        "speaks",
+        "speaking",
+        "speech"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "这",
+      "pinyin": "zhè",
+      "gloss": "this"
+    },
+    {
+      "hanzi": "是",
+      "pinyin": "shì",
+      "gloss": "to be"
+    },
+    {
+      "hanzi": "只",
+      "pinyin": "zhī",
+      "gloss": "measure word for birds and animals"
+    },
+    {
+      "hanzi": "鸡",
+      "pinyin": "jī",
+      "gloss": "chicken"
+    },
+    {
+      "hanzi": "怎么",
+      "pinyin": "zěnme",
+      "gloss": "how, how come"
+    },
+    {
+      "hanzi": "会",
+      "pinyin": "huì",
+      "gloss": "can, to know how to"
+    },
+    {
+      "hanzi": "说话",
+      "pinyin": "shuōhuà",
+      "gloss": "to speak, to talk"
+    }
+  ],
+  "hardest": 2
+}

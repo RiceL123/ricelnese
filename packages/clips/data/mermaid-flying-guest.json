@@ -1,0 +1,116 @@
+{
+  "id": "mermaid-flying-guest",
+  "date": "2027-12-20",
+  "language": "zh-CN",
+  "source": {
+    "title": "The Mermaid",
+    "titleZh": "美人鱼",
+    "kind": "movie",
+    "url": "https://www.youtube.com/watch?v=Ookdyu7OKyY",
+    "start": 354.98,
+    "end": 358.15
+  },
+  "context": "In Stephen Chow's The Mermaid (2016), two tycoons chat in a mansion while an offended guest whirls around the hall on a broken jetpack.",
+  "hanzi": "你说话就说呗，为什么发这么大脾气啊？",
+  "pinyin": "nǐ shuōhuà jiù shuō bei, wèishénme fā zhème dà píqi a?",
+  "translation": "If you've got something to say, just say it. Why throw such a big tantrum?",
+  "chunks": [
+    {
+      "meaning": "just talk / just say it",
+      "accept": [
+        "talk",
+        "talking",
+        "say it",
+        "say so",
+        "say what",
+        "say something",
+        "something to say",
+        "saying it",
+        "speak",
+        "speaking",
+        "words",
+        "tell me",
+        "tell us",
+        "spit it out",
+        "have conversation",
+        "just say"
+      ]
+    },
+    {
+      "meaning": "why",
+      "accept": [
+        "why",
+        "what for",
+        "how come",
+        "no need",
+        "what is with",
+        "what is reason",
+        "do you have to",
+        "do you need to",
+        "did you have to",
+        "what are you"
+      ]
+    },
+    {
+      "meaning": "get so angry",
+      "accept": [
+        "temper",
+        "tantrum",
+        "tantrums",
+        "angry",
+        "anger",
+        "mad",
+        "furious",
+        "rage",
+        "fit",
+        "upset",
+        "fuss",
+        "lose it",
+        "losing it",
+        "blow up",
+        "blowing up",
+        "worked up",
+        "pissed",
+        "pissed off",
+        "hissy fit",
+        "outburst",
+        "hot headed",
+        "flip out",
+        "freak out"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    },
+    {
+      "hanzi": "说话",
+      "pinyin": "shuōhuà",
+      "gloss": "to talk, to speak"
+    },
+    {
+      "hanzi": "就…呗",
+      "pinyin": "jiù … bei",
+      "gloss": "then just … (it is that simple)"
+    },
+    {
+      "hanzi": "为什么",
+      "pinyin": "wèishénme",
+      "gloss": "why"
+    },
+    {
+      "hanzi": "发脾气",
+      "pinyin": "fā píqi",
+      "gloss": "to lose one's temper"
+    },
+    {
+      "hanzi": "这么大",
+      "pinyin": "zhème dà",
+      "gloss": "so big, this big"
+    }
+  ],
+  "hardest": 4
+}

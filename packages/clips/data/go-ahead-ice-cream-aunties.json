@@ -1,0 +1,115 @@
+{
+  "id": "go-ahead-ice-cream-aunties",
+  "date": "2028-02-06",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "Li Jianjian",
+    "url": "https://www.youtube.com/watch?v=O_3PKuVPtqI",
+    "start": 1396.85,
+    "end": 1400.5
+  },
+  "context": "In Go Ahead (2020), Li Jianjian slings an arm around He Ziqiu on the roof and explains why the aunts who used to look down on him have become so friendly.",
+  "hanzi": "你现在在她们的眼里，就是一只会下金蛋的鹅。",
+  "pinyin": "nǐ xiànzài zài tāmen de yǎn lǐ, jiù shì yì zhī huì xià jīn dàn de é.",
+  "translation": "In their eyes, you're now a goose that lays golden eggs.",
+  "chunks": [
+    {
+      "meaning": "in their eyes",
+      "accept": [
+        "their eyes",
+        "their eye",
+        "they see you",
+        "they see",
+        "they view you",
+        "they look at you",
+        "they think you",
+        "they think of you",
+        "they consider you",
+        "they regard you",
+        "to them",
+        "for them",
+        "their view",
+        "their opinion",
+        "their minds",
+        "their mind",
+        "they believe you",
+        "you look like",
+        "seen by them",
+        "seen as",
+        "as far as they are concerned",
+        "they treat you"
+      ]
+    },
+    {
+      "meaning": "a goose",
+      "accept": [
+        "goose",
+        "geese",
+        "duck",
+        "swan",
+        "hen",
+        "chicken",
+        "bird"
+      ]
+    },
+    {
+      "meaning": "that lays golden eggs",
+      "accept": [
+        "golden egg",
+        "golden eggs",
+        "gold egg",
+        "gold eggs",
+        "eggs of gold",
+        "egg of gold",
+        "golden goose",
+        "eggs made of gold"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "现在",
+      "pinyin": "xiànzài",
+      "gloss": "now"
+    },
+    {
+      "hanzi": "在…眼里",
+      "pinyin": "zài … yǎn lǐ",
+      "gloss": "in the eyes of …"
+    },
+    {
+      "hanzi": "她们",
+      "pinyin": "tāmen",
+      "gloss": "they (women)"
+    },
+    {
+      "hanzi": "只",
+      "pinyin": "zhī",
+      "gloss": "(measure word for animals)"
+    },
+    {
+      "hanzi": "会",
+      "pinyin": "huì",
+      "gloss": "can, be able to"
+    },
+    {
+      "hanzi": "下蛋",
+      "pinyin": "xià dàn",
+      "gloss": "to lay an egg"
+    },
+    {
+      "hanzi": "金",
+      "pinyin": "jīn",
+      "gloss": "gold"
+    },
+    {
+      "hanzi": "鹅",
+      "pinyin": "é",
+      "gloss": "goose"
+    }
+  ],
+  "hardest": 5
+}

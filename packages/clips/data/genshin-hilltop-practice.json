@@ -1,0 +1,98 @@
+{
+  "id": "genshin-hilltop-practice",
+  "date": "2028-01-23",
+  "language": "zh-CN",
+  "source": {
+    "title": "Genshin Impact",
+    "titleZh": "原神",
+    "kind": "game",
+    "character": "Yaoyao",
+    "url": "https://www.youtube.com/watch?v=SgwJ_hYnGZY",
+    "start": 13.1,
+    "end": 16.95
+  },
+  "context": "In the game Genshin Impact (2020), Yaoyao, a little girl with a basket on her back, swings a long weapon around alone on a green hill.",
+  "hanzi": "哎呀，练枪真的有点枯燥。",
+  "pinyin": "āiyā, liàn qiāng zhēnde yǒudiǎn kūzào.",
+  "translation": "Oh dear, spear practice really is a bit boring.",
+  "chunks": [
+    {
+      "meaning": "practising with the spear",
+      "accept": [
+        "spear",
+        "spears",
+        "spearplay",
+        "lance",
+        "polearm",
+        "practice",
+        "practicing",
+        "practise",
+        "practising",
+        "train",
+        "training",
+        "drill",
+        "drills",
+        "drilling"
+      ]
+    },
+    {
+      "meaning": "is rather boring",
+      "accept": [
+        "boring",
+        "bored",
+        "dull",
+        "tedious",
+        "monotonous",
+        "dry",
+        "bore",
+        "bores",
+        "boredom",
+        "not fun",
+        "no fun",
+        "not much fun",
+        "not very fun",
+        "not that fun",
+        "not interesting",
+        "not very interesting",
+        "not exciting",
+        "uninteresting",
+        "repetitive",
+        "tiresome",
+        "mind numbing"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "哎呀",
+      "pinyin": "āiyā",
+      "gloss": "oh dear, ah"
+    },
+    {
+      "hanzi": "练",
+      "pinyin": "liàn",
+      "gloss": "to practise"
+    },
+    {
+      "hanzi": "枪",
+      "pinyin": "qiāng",
+      "gloss": "spear (today also: gun)"
+    },
+    {
+      "hanzi": "真的",
+      "pinyin": "zhēnde",
+      "gloss": "really"
+    },
+    {
+      "hanzi": "有点",
+      "pinyin": "yǒudiǎn",
+      "gloss": "a bit"
+    },
+    {
+      "hanzi": "枯燥",
+      "pinyin": "kūzào",
+      "gloss": "dull, dry"
+    }
+  ],
+  "hardest": 5
+}

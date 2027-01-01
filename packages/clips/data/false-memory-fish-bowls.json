@@ -1,0 +1,125 @@
+{
+  "id": "false-memory-fish-bowls",
+  "date": "2027-07-28",
+  "language": "zh-CN",
+  "source": {
+    "title": "False Memory",
+    "titleZh": "记忆管理局",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=XzIfoPPwbU8",
+    "start": 76.6,
+    "end": 80
+  },
+  "context": "In an early trailer for False Memory (2026), an unseen speaker sounds gloomy over a close-up of a yellow eye and a wall of old screens and fish tanks.",
+  "hanzi": "它们都会被时间摧毁的。",
+  "pinyin": "tāmen dōu huì bèi shíjiān cuīhuǐ de.",
+  "translation": "They will all be destroyed by time.",
+  "chunks": [
+    {
+      "meaning": "they all",
+      "accept": [
+        "they all",
+        "they will all",
+        "they are all",
+        "all of them",
+        "all of these",
+        "all of those",
+        "all these",
+        "all those",
+        "they will",
+        "they would",
+        "they are going to",
+        "everything",
+        "every one of them",
+        "each of them",
+        "them all",
+        "those things",
+        "these things",
+        "all be",
+        "all get",
+        "them"
+      ]
+    },
+    {
+      "meaning": "will be destroyed",
+      "accept": [
+        "destroyed",
+        "destroy",
+        "destroys",
+        "ruined",
+        "ruin",
+        "wiped out",
+        "wipe out",
+        "wrecked",
+        "crushed",
+        "shattered",
+        "demolished",
+        "annihilated",
+        "ravaged",
+        "devastated",
+        "eradicated",
+        "obliterated",
+        "erased",
+        "broken down",
+        "fall apart",
+        "worn away",
+        "perish",
+        "torn down",
+        "torn apart"
+      ]
+    },
+    {
+      "meaning": "by time",
+      "accept": [
+        "by time",
+        "time will",
+        "time is going to",
+        "time would",
+        "time destroys",
+        "with time",
+        "over time",
+        "in time",
+        "by passage of time",
+        "by passing of time",
+        "through time",
+        "time's",
+        "to time",
+        "time itself",
+        "of time"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "它们",
+      "pinyin": "tāmen",
+      "gloss": "they (things)"
+    },
+    {
+      "hanzi": "都",
+      "pinyin": "dōu",
+      "gloss": "all"
+    },
+    {
+      "hanzi": "会",
+      "pinyin": "huì",
+      "gloss": "will"
+    },
+    {
+      "hanzi": "被",
+      "pinyin": "bèi",
+      "gloss": "by (passive)"
+    },
+    {
+      "hanzi": "时间",
+      "pinyin": "shíjiān",
+      "gloss": "time"
+    },
+    {
+      "hanzi": "摧毁",
+      "pinyin": "cuīhuǐ",
+      "gloss": "to destroy"
+    }
+  ],
+  "hardest": 5
+}

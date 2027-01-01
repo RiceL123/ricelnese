@@ -1,0 +1,87 @@
+{
+  "id": "hi-mom-stage-cleaner",
+  "date": "2028-01-15",
+  "language": "zh-CN",
+  "source": {
+    "title": "Hi, Mom",
+    "titleZh": "你好，李焕英",
+    "kind": "movie",
+    "url": "https://www.youtube.com/watch?v=9hGNmRzZ5Qo",
+    "start": 3660.64,
+    "end": 3662.6
+  },
+  "context": "In Hi, Mom (2021), a man leading a choir rehearsal who keeps showing the singers the same piece asks the cleaner working on the stage what she thinks.",
+  "hanzi": "你唱的不是四首歌吗？",
+  "pinyin": "nǐ chàng de bú shì sì shǒu gē ma?",
+  "translation": "Weren't those four different songs you sang?",
+  "chunks": [
+    {
+      "meaning": "what you sang",
+      "accept": [
+        "sing",
+        "sings",
+        "sang",
+        "sung",
+        "singing",
+        "singer",
+        "performed",
+        "performing",
+        "perform"
+      ]
+    },
+    {
+      "meaning": "four songs",
+      "accept": [
+        "four songs",
+        "4 songs",
+        "four different songs",
+        "4 different songs",
+        "four separate songs",
+        "4 separate songs",
+        "four whole songs",
+        "songs four",
+        "four song",
+        "four pieces",
+        "4 pieces",
+        "four tunes",
+        "4 tunes",
+        "four different tunes",
+        "four different pieces",
+        "four distinct songs"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    },
+    {
+      "hanzi": "唱",
+      "pinyin": "chàng",
+      "gloss": "to sing"
+    },
+    {
+      "hanzi": "不是…吗",
+      "pinyin": "bú shì … ma",
+      "gloss": "isn't it …? (expecting yes)"
+    },
+    {
+      "hanzi": "四",
+      "pinyin": "sì",
+      "gloss": "four"
+    },
+    {
+      "hanzi": "首",
+      "pinyin": "shǒu",
+      "gloss": "measure word for songs and poems"
+    },
+    {
+      "hanzi": "歌",
+      "pinyin": "gē",
+      "gloss": "song"
+    }
+  ],
+  "hardest": 4
+}

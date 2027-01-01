@@ -1,0 +1,126 @@
+{
+  "id": "joy-of-life-gate-goodbye",
+  "date": "2027-03-31",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "Lin Dabao",
+    "url": "https://www.youtube.com/watch?v=UBhvXPMYhbE",
+    "start": 650.33,
+    "end": 652.95
+  },
+  "context": "In Joy of Life (2019), childlike Lin Dabao stands at the gate and calls out advice to his departing friend Fan Xian.",
+  "hanzi": "你记得，出门一定要穿衣服！",
+  "pinyin": "nǐ jìde, chūmén yídìng yào chuān yīfu!",
+  "translation": "Remember, you must wear clothes when you go out!",
+  "chunks": [
+    {
+      "meaning": "remember",
+      "accept": [
+        "remember",
+        "not forget",
+        "do not forget",
+        "dont forget",
+        "never forget",
+        "keep in mind",
+        "bear in mind",
+        "make sure",
+        "be sure",
+        "mind you",
+        "remembering"
+      ]
+    },
+    {
+      "meaning": "when you go out",
+      "accept": [
+        "go out",
+        "going out",
+        "goes out",
+        "went out",
+        "leave home",
+        "leaving home",
+        "leave house",
+        "leaving house",
+        "leave your house",
+        "leaving your house",
+        "outside",
+        "outdoors",
+        "leave your home",
+        "leaving",
+        "leave",
+        "out house",
+        "step out",
+        "stepping out",
+        "head out",
+        "heading out",
+        "out door",
+        "before you go",
+        "in public",
+        "out and about"
+      ]
+    },
+    {
+      "meaning": "wear clothes",
+      "accept": [
+        "wear",
+        "wearing",
+        "dressed",
+        "be clothed",
+        "fully clothed",
+        "are clothed",
+        "naked",
+        "put on",
+        "putting on",
+        "have clothes on",
+        "have your clothes on",
+        "with clothes on",
+        "get dressed",
+        "getting dressed",
+        "dress yourself",
+        "need clothes",
+        "be in clothes",
+        "keep your clothes on",
+        "throw on",
+        "put clothes on",
+        "put some clothes on",
+        "put your clothes on",
+        "got clothes on"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "记得",
+      "pinyin": "jìde",
+      "gloss": "to remember"
+    },
+    {
+      "hanzi": "出门",
+      "pinyin": "chūmén",
+      "gloss": "to go out, to leave home"
+    },
+    {
+      "hanzi": "一定",
+      "pinyin": "yídìng",
+      "gloss": "definitely, surely"
+    },
+    {
+      "hanzi": "要",
+      "pinyin": "yào",
+      "gloss": "must"
+    },
+    {
+      "hanzi": "穿",
+      "pinyin": "chuān",
+      "gloss": "to wear, to put on"
+    },
+    {
+      "hanzi": "衣服",
+      "pinyin": "yīfu",
+      "gloss": "clothes"
+    }
+  ],
+  "hardest": 1
+}

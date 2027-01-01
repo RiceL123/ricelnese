@@ -1,0 +1,114 @@
+{
+  "id": "false-memory-wall-of-screens",
+  "date": "2027-11-02",
+  "language": "zh-CN",
+  "source": {
+    "title": "False Memory",
+    "titleZh": "记忆管理局",
+    "kind": "show",
+    "character": "Yi",
+    "url": "https://www.youtube.com/watch?v=zp5dJNLgPYw",
+    "start": 5.9,
+    "end": 9.8
+  },
+  "context": "In a character video for False Memory (2026), the pale-haired Yi, seen sitting among stacks of old screens, speaks to someone.",
+  "hanzi": "那么，我们明晚六点这里见。",
+  "pinyin": "nàme, wǒmen míngwǎn liù diǎn zhèlǐ jiàn.",
+  "translation": "Then let's meet here tomorrow evening at six.",
+  "chunks": [
+    {
+      "meaning": "meet, see each other",
+      "accept": [
+        "meet",
+        "meeting",
+        "see you",
+        "see each other",
+        "see ya",
+        "see u",
+        "meet up",
+        "rendezvous",
+        "get together",
+        "gather",
+        "catch you",
+        "we will see"
+      ]
+    },
+    {
+      "meaning": "tomorrow evening",
+      "accept": [
+        "tomorrow evening",
+        "tomorrow night",
+        "tomorrow at 6",
+        "tomorrow at six",
+        "tomorrow 6",
+        "tomorrow six",
+        "evening tomorrow",
+        "night tomorrow",
+        "6 tomorrow",
+        "six tomorrow",
+        "pm tomorrow",
+        "6pm tomorrow",
+        "o'clock tomorrow",
+        "clock tomorrow",
+        "here tomorrow",
+        "tomorrow here",
+        "tomorrow"
+      ]
+    },
+    {
+      "meaning": "at six",
+      "accept": [
+        "six",
+        "6",
+        "6pm",
+        "6 pm",
+        "1800",
+        "18 00",
+        "6 00"
+      ]
+    },
+    {
+      "meaning": "here",
+      "accept": [
+        "here",
+        "this place",
+        "this spot",
+        "same place",
+        "this location"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "那么",
+      "pinyin": "nàme",
+      "gloss": "then, in that case"
+    },
+    {
+      "hanzi": "我们",
+      "pinyin": "wǒmen",
+      "gloss": "we"
+    },
+    {
+      "hanzi": "明晚",
+      "pinyin": "míngwǎn",
+      "gloss": "tomorrow evening"
+    },
+    {
+      "hanzi": "六点",
+      "pinyin": "liù diǎn",
+      "gloss": "six o'clock"
+    },
+    {
+      "hanzi": "这里",
+      "pinyin": "zhèlǐ",
+      "gloss": "here"
+    },
+    {
+      "hanzi": "见",
+      "pinyin": "jiàn",
+      "gloss": "to meet, to see"
+    }
+  ],
+  "hardest": 2
+}

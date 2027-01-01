@@ -1,0 +1,107 @@
+{
+  "id": "false-memory-elevated-kick",
+  "date": "2027-10-24",
+  "language": "zh-CN",
+  "source": {
+    "title": "False Memory",
+    "titleZh": "记忆管理局",
+    "kind": "show",
+    "character": "Bai Zhong",
+    "url": "https://www.youtube.com/watch?v=R090rN-4WN0",
+    "start": 2.2,
+    "end": 7.1
+  },
+  "context": "In a character video for False Memory (2026), Bai Zhong, a pink-haired memory collector, speaks over scenes of her fights.",
+  "hanzi": "来都来了，试试看呗，挺有意思的。",
+  "pinyin": "lái dōu lái le, shìshi kàn bei, tǐng yǒu yìsi de.",
+  "translation": "We're already here, so give it a try. It's pretty fun.",
+  "chunks": [
+    {
+      "meaning": "since we've come anyway",
+      "accept": [
+        "already here",
+        "already come",
+        "already came",
+        "here already",
+        "came all this way",
+        "come all this way",
+        "came this far",
+        "come this far",
+        "made it here",
+        "since we are here",
+        "since you are here",
+        "since you came",
+        "since we came",
+        "you came anyway",
+        "now that we are here",
+        "now that you are here",
+        "we are here",
+        "you are here",
+        "we have come",
+        "you have come",
+        "came here",
+        "come here",
+        "being here",
+        "here anyway",
+        "already arrived",
+        "are here now",
+        "here now"
+      ]
+    },
+    {
+      "meaning": "give it a try",
+      "accept": [
+        "try",
+        "trying",
+        "give it a go",
+        "give it a shot",
+        "have a go",
+        "take a shot",
+        "test it",
+        "check it out",
+        "see how it goes",
+        "take a crack"
+      ]
+    },
+    {
+      "meaning": "it's quite fun",
+      "accept": [
+        "fun",
+        "interesting",
+        "enjoyable",
+        "entertaining",
+        "cool",
+        "amusing",
+        "enjoy"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "来都来了",
+      "pinyin": "lái dōu lái le",
+      "gloss": "we've already come, so why not"
+    },
+    {
+      "hanzi": "试试看",
+      "pinyin": "shìshi kàn",
+      "gloss": "to give it a try"
+    },
+    {
+      "hanzi": "呗",
+      "pinyin": "bei",
+      "gloss": "(casual, 'why not, of course')"
+    },
+    {
+      "hanzi": "挺…的",
+      "pinyin": "tǐng … de",
+      "gloss": "quite, pretty"
+    },
+    {
+      "hanzi": "有意思",
+      "pinyin": "yǒu yìsi",
+      "gloss": "interesting, fun"
+    }
+  ],
+  "hardest": 2
+}

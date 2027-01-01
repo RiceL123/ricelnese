@@ -1,0 +1,118 @@
+{
+  "id": "themis-birthday-summer",
+  "date": "2027-12-17",
+  "language": "zh-CN",
+  "source": {
+    "title": "Tears of Themis",
+    "titleZh": "未定事件簿",
+    "kind": "game",
+    "character": "Luke Pearce",
+    "url": "https://www.youtube.com/watch?v=zL2l2N5LNSI",
+    "start": 50.35,
+    "end": 54.05
+  },
+  "context": "In the romance game Tears of Themis (2020), Luke, wearing star-shaped sunglasses, holds the girl he likes in his arms on a summer day.",
+  "hanzi": "因为有你，世界都变得可爱了。",
+  "pinyin": "yīnwèi yǒu nǐ, shìjiè dōu biàn de kě'ài le.",
+  "translation": "Because of you, the whole world has become lovely.",
+  "chunks": [
+    {
+      "meaning": "because I have you",
+      "accept": [
+        "because of you",
+        "because i have you",
+        "because i have got you",
+        "because i had you",
+        "because you",
+        "because there is you",
+        "since i have you",
+        "since you",
+        "having you",
+        "with you",
+        "thanks to you",
+        "you being",
+        "you are here",
+        "you exist",
+        "you are in it",
+        "you make",
+        "you made",
+        "you have made",
+        "due to you",
+        "for having you",
+        "your presence",
+        "your existence",
+        "i have you",
+        "i have got you",
+        "i got you"
+      ]
+    },
+    {
+      "meaning": "the world",
+      "accept": [
+        "world",
+        "worlds"
+      ]
+    },
+    {
+      "meaning": "has become lovely",
+      "accept": [
+        "lovely",
+        "cute",
+        "cuter",
+        "lovelier",
+        "adorable",
+        "charming",
+        "sweet",
+        "sweeter",
+        "lovable",
+        "loveable",
+        "endearing",
+        "beautiful",
+        "more beautiful",
+        "delightful",
+        "pretty",
+        "prettier",
+        "nicer",
+        "wonderful"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "因为",
+      "pinyin": "yīnwèi",
+      "gloss": "because"
+    },
+    {
+      "hanzi": "有",
+      "pinyin": "yǒu",
+      "gloss": "to have"
+    },
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    },
+    {
+      "hanzi": "世界",
+      "pinyin": "shìjiè",
+      "gloss": "world"
+    },
+    {
+      "hanzi": "都",
+      "pinyin": "dōu",
+      "gloss": "even, all"
+    },
+    {
+      "hanzi": "变得",
+      "pinyin": "biàn de",
+      "gloss": "to become"
+    },
+    {
+      "hanzi": "可爱",
+      "pinyin": "kě'ài",
+      "gloss": "cute, lovely"
+    }
+  ],
+  "hardest": 5
+}
