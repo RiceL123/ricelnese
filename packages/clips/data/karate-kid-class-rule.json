@@ -1,0 +1,168 @@
+{
+  "id": "karate-kid-class-rule",
+  "date": "2027-11-19",
+  "language": "zh-CN",
+  "source": {
+    "title": "The Karate Kid",
+    "titleZh": "功夫梦",
+    "kind": "movie",
+    "character": "Master Li",
+    "url": "https://www.youtube.com/watch?v=DTnB2TX8KCc",
+    "start": 74.65,
+    "end": 78.5
+  },
+  "context": "In The Karate Kid (2010), Master Li walks past a row of his kung fu students and teaches them how to treat an opponent.",
+  "hanzi": "就算是对手倒在台上，也不能停手。",
+  "pinyin": "jiùsuàn shì duìshǒu dǎo zài tái shàng, yě bù néng tíng shǒu.",
+  "translation": "Even if your opponent is down on the stage, you can't stop.",
+  "chunks": [
+    {
+      "meaning": "even if",
+      "accept": [
+        "even if",
+        "even when",
+        "even though",
+        "even with",
+        "even after",
+        "even once",
+        "not even if",
+        "not even when",
+        "no matter if",
+        "regardless of whether",
+        "regardless if",
+        "although",
+        "does not matter if"
+      ]
+    },
+    {
+      "meaning": "the opponent is down",
+      "accept": [
+        "opponent is down",
+        "opponent falls",
+        "opponent fell",
+        "opponent has fallen",
+        "opponent is on",
+        "opponent is lying",
+        "opponent lies",
+        "opponent collapses",
+        "opponent has collapsed",
+        "opponent goes down",
+        "opponent is knocked",
+        "opponent gets knocked",
+        "opponent is fallen",
+        "opponent drops",
+        "opponent is already down",
+        "opponent is already on",
+        "opponents are down",
+        "opponents fall",
+        "opponent down",
+        "enemy is down",
+        "enemy falls",
+        "enemy fell",
+        "enemy has fallen",
+        "enemy is on",
+        "enemy is lying",
+        "enemy goes down",
+        "enemy collapses",
+        "enemy is knocked",
+        "rival is down",
+        "rival falls",
+        "rival has fallen",
+        "rival is on",
+        "adversary is down",
+        "adversary falls",
+        "adversary has fallen",
+        "other person is down",
+        "other person falls",
+        "other guy is down",
+        "other guy falls",
+        "competitor falls",
+        "competitor is down",
+        "competitor is on",
+        "falls down",
+        "fallen down",
+        "fell down",
+        "falls on",
+        "fallen on",
+        "knocked down",
+        "opponent collapsed",
+        "on the floor",
+        "on the ground",
+        "enemys down",
+        "opponents down",
+        "they fall",
+        "they are down",
+        "they have fallen",
+        "he is down",
+        "he falls",
+        "he has fallen"
+      ]
+    },
+    {
+      "meaning": "you must not stop",
+      "accept": [
+        "not stop",
+        "never stop",
+        "not be stopping",
+        "not hold back",
+        "not let up",
+        "no stopping",
+        "not quit",
+        "not give up",
+        "not hold off",
+        "not ease up",
+        "keep going",
+        "keep fighting",
+        "keep hitting",
+        "keep attacking",
+        "must continue",
+        "have to continue",
+        "should continue",
+        "need to continue",
+        "not stay your hand",
+        "not stop hitting",
+        "not cease",
+        "not halt",
+        "not back off",
+        "not rest",
+        "not pull back",
+        "continue to attack",
+        "continue attacking",
+        "continue fighting"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "就算",
+      "pinyin": "jiùsuàn",
+      "gloss": "even if"
+    },
+    {
+      "hanzi": "对手",
+      "pinyin": "duìshǒu",
+      "gloss": "opponent"
+    },
+    {
+      "hanzi": "倒",
+      "pinyin": "dǎo",
+      "gloss": "to fall over, to be down"
+    },
+    {
+      "hanzi": "台上",
+      "pinyin": "tái shàng",
+      "gloss": "on the stage, on the platform"
+    },
+    {
+      "hanzi": "不能",
+      "pinyin": "bù néng",
+      "gloss": "cannot, must not"
+    },
+    {
+      "hanzi": "停手",
+      "pinyin": "tíng shǒu",
+      "gloss": "to stop (what one is doing)"
+    }
+  ],
+  "hardest": 0
+}

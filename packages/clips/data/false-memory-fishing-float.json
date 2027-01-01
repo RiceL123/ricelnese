@@ -1,0 +1,125 @@
+{
+  "id": "false-memory-fishing-float",
+  "date": "2027-09-11",
+  "language": "zh-CN",
+  "source": {
+    "title": "False Memory",
+    "titleZh": "记忆管理局",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=XzIfoPPwbU8",
+    "start": 70.4,
+    "end": 74.3
+  },
+  "context": "In an early trailer for False Memory (2026), an unseen speaker sounds surprised by somebody's choice while a fishing float is pulled through the water.",
+  "hanzi": "你竟然选择记忆这么脆弱的东西。",
+  "pinyin": "nǐ jìngrán xuǎnzé jìyì zhème cuìruò de dōngxi.",
+  "translation": "I can't believe you chose something as fragile as memory.",
+  "chunks": [
+    {
+      "meaning": "you chose",
+      "accept": [
+        "you chose",
+        "you choose",
+        "you picked",
+        "you pick",
+        "you selected",
+        "you select",
+        "you went with",
+        "you go with",
+        "you opted",
+        "you would choose",
+        "you would pick",
+        "you have chosen",
+        "you decided on",
+        "you settled on",
+        "you actually chose",
+        "you actually choose",
+        "you actually picked",
+        "you even chose",
+        "you really chose",
+        "you really choose",
+        "you really picked",
+        "you would actually choose",
+        "you would go for",
+        "you went for",
+        "chose",
+        "chosen",
+        "choose",
+        "choosing",
+        "picked",
+        "picking",
+        "choice",
+        "pick",
+        "picks",
+        "went with",
+        "go with",
+        "going with",
+        "chooses"
+      ]
+    },
+    {
+      "meaning": "something so fragile",
+      "accept": [
+        "fragile",
+        "frail",
+        "delicate",
+        "brittle",
+        "weak",
+        "flimsy",
+        "vulnerable",
+        "breakable",
+        "feeble",
+        "easily broken",
+        "easy to break",
+        "easily damaged"
+      ]
+    },
+    {
+      "meaning": "memory",
+      "accept": [
+        "memory",
+        "memories",
+        "remembering",
+        "remembrance"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    },
+    {
+      "hanzi": "竟然",
+      "pinyin": "jìngrán",
+      "gloss": "unexpectedly, actually (surprise)"
+    },
+    {
+      "hanzi": "选择",
+      "pinyin": "xuǎnzé",
+      "gloss": "to choose"
+    },
+    {
+      "hanzi": "记忆",
+      "pinyin": "jìyì",
+      "gloss": "memory"
+    },
+    {
+      "hanzi": "这么",
+      "pinyin": "zhème",
+      "gloss": "so, this"
+    },
+    {
+      "hanzi": "脆弱",
+      "pinyin": "cuìruò",
+      "gloss": "fragile"
+    },
+    {
+      "hanzi": "东西",
+      "pinyin": "dōngxi",
+      "gloss": "thing"
+    }
+  ],
+  "hardest": 5
+}

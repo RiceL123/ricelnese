@@ -1,0 +1,106 @@
+{
+  "id": "ne-zha-red-clouds",
+  "date": "2028-01-23",
+  "language": "zh-CN",
+  "source": {
+    "title": "Ne Zha",
+    "titleZh": "哪吒之魔童降世",
+    "kind": "movie",
+    "character": "Ne Zha",
+    "url": "https://www.youtube.com/watch?v=daoCb8oDf1k",
+    "start": 65.75,
+    "end": 67.8
+  },
+  "context": "In the animated film Ne Zha (2019), the boy Ne Zha hovers among dark clouds and looks up at the sky.",
+  "hanzi": "看来我的时间到了。",
+  "pinyin": "kànlái wǒ de shíjiān dào le.",
+  "translation": "Looks like my time is up.",
+  "chunks": [
+    {
+      "meaning": "my time",
+      "accept": [
+        "my time",
+        "my hour",
+        "my moment",
+        "my times",
+        "time for me",
+        "my turn",
+        "my final hour",
+        "my last hour",
+        "i am out of time",
+        "i have run out of time",
+        "i ran out of time",
+        "i am running out of time",
+        "my clock",
+        "time i have",
+        "time i had",
+        "time is up",
+        "times up",
+        "my times up"
+      ]
+    },
+    {
+      "meaning": "has come / is up",
+      "accept": [
+        "is up",
+        "time up",
+        "was up",
+        "come",
+        "came",
+        "comes",
+        "arrived",
+        "arrives",
+        "is here",
+        "over",
+        "out of time",
+        "run out",
+        "ran out",
+        "running out",
+        "runs out",
+        "has ended",
+        "ended",
+        "is done",
+        "finished",
+        "at end",
+        "reached",
+        "nearly up",
+        "almost up",
+        "is now",
+        "about up",
+        "has expired",
+        "to go",
+        "to die",
+        "times up",
+        "is my time"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "看来",
+      "pinyin": "kànlái",
+      "gloss": "it looks like"
+    },
+    {
+      "hanzi": "我的",
+      "pinyin": "wǒ de",
+      "gloss": "my"
+    },
+    {
+      "hanzi": "时间",
+      "pinyin": "shíjiān",
+      "gloss": "time"
+    },
+    {
+      "hanzi": "到",
+      "pinyin": "dào",
+      "gloss": "to arrive, to be reached"
+    },
+    {
+      "hanzi": "了",
+      "pinyin": "le",
+      "gloss": "(a new situation)"
+    }
+  ],
+  "hardest": 0
+}

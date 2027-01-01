@@ -1,0 +1,148 @@
+{
+  "id": "star-rail-new-sights",
+  "date": "2027-12-25",
+  "language": "zh-CN",
+  "source": {
+    "title": "Honkai: Star Rail",
+    "titleZh": "崩坏：星穹铁道",
+    "kind": "game",
+    "character": "March 7th",
+    "url": "https://www.youtube.com/watch?v=72j1zaI2fg0",
+    "start": 10.5,
+    "end": 16.09
+  },
+  "context": "In the game Honkai: Star Rail (2023), March 7th, a cheerful girl with pink hair, has just been looking out of a big window at a planet.",
+  "hanzi": "所有没见过的东西都要拍下来，这样就不会忘啦！",
+  "pinyin": "suǒyǒu méi jiànguo de dōngxi dōu yào pāi xiàlái, zhèyàng jiù bú huì wàng la!",
+  "translation": "I have to take a photo of everything I've never seen before, that way I won't forget!",
+  "chunks": [
+    {
+      "meaning": "everything I haven't seen before",
+      "accept": [
+        "not seen",
+        "never seen",
+        "not see",
+        "have yet to see",
+        "new things",
+        "new thing",
+        "everything new",
+        "anything new",
+        "all new",
+        "something new",
+        "unseen",
+        "unfamiliar",
+        "first time",
+        "new stuff",
+        "new sights",
+        "never saw",
+        "not saw",
+        "not come across",
+        "never come across",
+        "never encountered"
+      ]
+    },
+    {
+      "meaning": "must be photographed",
+      "accept": [
+        "photo",
+        "photos",
+        "photograph",
+        "photographs",
+        "photographed",
+        "photographing",
+        "picture",
+        "pictures",
+        "pic",
+        "pics",
+        "snap",
+        "snaps",
+        "shoot",
+        "capture",
+        "captured",
+        "film",
+        "on camera",
+        "with my camera",
+        "shot of",
+        "shots of",
+        "take shots"
+      ]
+    },
+    {
+      "meaning": "so I won't forget",
+      "accept": [
+        "not forget",
+        "not be forgotten",
+        "never forget",
+        "not be forgetting",
+        "never be forgotten",
+        "not forgotten",
+        "remember",
+        "remembered",
+        "without forgetting",
+        "to avoid forgetting",
+        "from forgetting",
+        "forget nothing",
+        "not lose memory",
+        "not lose memories"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "所有",
+      "pinyin": "suǒyǒu",
+      "gloss": "all"
+    },
+    {
+      "hanzi": "没",
+      "pinyin": "méi",
+      "gloss": "have not"
+    },
+    {
+      "hanzi": "见过",
+      "pinyin": "jiànguo",
+      "gloss": "have seen before"
+    },
+    {
+      "hanzi": "东西",
+      "pinyin": "dōngxi",
+      "gloss": "thing"
+    },
+    {
+      "hanzi": "都",
+      "pinyin": "dōu",
+      "gloss": "all"
+    },
+    {
+      "hanzi": "要",
+      "pinyin": "yào",
+      "gloss": "must, want to"
+    },
+    {
+      "hanzi": "拍下来",
+      "pinyin": "pāi xiàlái",
+      "gloss": "to capture in a photo"
+    },
+    {
+      "hanzi": "这样",
+      "pinyin": "zhèyàng",
+      "gloss": "this way"
+    },
+    {
+      "hanzi": "就",
+      "pinyin": "jiù",
+      "gloss": "then"
+    },
+    {
+      "hanzi": "不会",
+      "pinyin": "bú huì",
+      "gloss": "won't"
+    },
+    {
+      "hanzi": "忘",
+      "pinyin": "wàng",
+      "gloss": "to forget"
+    }
+  ],
+  "hardest": 6
+}

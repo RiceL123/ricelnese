@@ -1,0 +1,142 @@
+{
+  "id": "go-ahead-late-night-skewers",
+  "date": "2027-04-14",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "Tang Can",
+    "url": "https://www.youtube.com/watch?v=uy8Siz58PsM",
+    "start": 1665.62,
+    "end": 1670.68
+  },
+  "context": "In Go Ahead (2020), Tang Can shares wisdom over late-night skewers while her friends drink beer on the sofa.",
+  "hanzi": "人生十有八九不如意，还有一分要快乐。",
+  "pinyin": "rénshēng shí yǒu bā jiǔ bù rúyì, hái yǒu yì fēn yào kuàilè.",
+  "translation": "Eight or nine things out of ten in life don't go your way, but there's still one part left to be happy.",
+  "chunks": [
+    {
+      "meaning": "in life",
+      "accept": [
+        "life",
+        "lives",
+        "living"
+      ]
+    },
+    {
+      "meaning": "eight or nine times out of ten",
+      "accept": [
+        "eight or nine",
+        "8 or 9",
+        "eight to nine",
+        "8 to 9",
+        "eight nine",
+        "8 9",
+        "nine out of ten",
+        "9 out of 10",
+        "nine times out of ten",
+        "most",
+        "mostly",
+        "90",
+        "80",
+        "almost everything",
+        "nearly everything",
+        "nine tenths",
+        "nine parts",
+        "majority",
+        "usually",
+        "nine in ten",
+        "often",
+        "9 10"
+      ]
+    },
+    {
+      "meaning": "things don't go as you wish",
+      "accept": [
+        "not go",
+        "not as you wish",
+        "not as you want",
+        "not how you want",
+        "not work out",
+        "unsatisfactory",
+        "unsatisfying",
+        "disappointing",
+        "disappointment",
+        "disappointments",
+        "disappoints",
+        "dissatisfying",
+        "unhappy",
+        "wrong",
+        "go badly",
+        "not to your liking",
+        "against you",
+        "not turn out",
+        "not ideal",
+        "sucks",
+        "not satisfying",
+        "not satisfactory",
+        "not what you want",
+        "not like you want",
+        "bad",
+        "not according to",
+        "not good",
+        "not fulfilling",
+        "unpleasant",
+        "frustrating",
+        "not get what you want",
+        "not what you hoped",
+        "not as you hoped",
+        "not as planned",
+        "not go as planned"
+      ]
+    },
+    {
+      "meaning": "still one part to be happy",
+      "accept": [
+        "happy",
+        "happiness",
+        "joy",
+        "joyful",
+        "enjoy",
+        "enjoyed",
+        "be glad",
+        "cheerful",
+        "fun"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "人生",
+      "pinyin": "rénshēng",
+      "gloss": "life"
+    },
+    {
+      "hanzi": "十有八九",
+      "pinyin": "shí yǒu bā jiǔ",
+      "gloss": "eight or nine out of ten; mostly"
+    },
+    {
+      "hanzi": "不如意",
+      "pinyin": "bù rúyì",
+      "gloss": "not as one wishes"
+    },
+    {
+      "hanzi": "还有",
+      "pinyin": "hái yǒu",
+      "gloss": "there is still"
+    },
+    {
+      "hanzi": "一分",
+      "pinyin": "yì fēn",
+      "gloss": "one part (in ten)"
+    },
+    {
+      "hanzi": "快乐",
+      "pinyin": "kuàilè",
+      "gloss": "happy"
+    }
+  ],
+  "hardest": 2
+}

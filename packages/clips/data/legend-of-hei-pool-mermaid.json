@@ -1,0 +1,112 @@
+{
+  "id": "legend-of-hei-pool-mermaid",
+  "date": "2028-01-29",
+  "language": "zh-CN",
+  "source": {
+    "title": "The Legend of Hei",
+    "titleZh": "罗小黑战记",
+    "kind": "movie",
+    "url": "https://www.youtube.com/watch?v=ahrLKpj8b1Y",
+    "start": 11.95,
+    "end": 16
+  },
+  "context": "In a trailer for the animated film The Legend of Hei (2019), a voice off screen asks a question while a mermaid swims past a man by a pool.",
+  "hanzi": "人类城市里，真的有很多妖精吗？",
+  "pinyin": "rénlèi chéngshì lǐ, zhēnde yǒu hěn duō yāojing ma?",
+  "translation": "Are there really a lot of spirits in human cities?",
+  "chunks": [
+    {
+      "meaning": "in human cities",
+      "accept": [
+        "city",
+        "cities",
+        "town",
+        "towns",
+        "urban"
+      ]
+    },
+    {
+      "meaning": "really / a lot",
+      "accept": [
+        "a lot",
+        "lot",
+        "lots",
+        "many",
+        "so much",
+        "plenty",
+        "full of",
+        "loads",
+        "tons",
+        "numerous",
+        "such a number"
+      ]
+    },
+    {
+      "meaning": "spirits / demons",
+      "accept": [
+        "spirit",
+        "spirits",
+        "demon",
+        "demons",
+        "monster",
+        "monsters",
+        "fairy",
+        "fairies",
+        "goblin",
+        "goblins",
+        "yaojing",
+        "yao",
+        "yaoguai",
+        "sprite",
+        "sprites",
+        "elf",
+        "elves",
+        "supernatural",
+        "creatures",
+        "creature",
+        "magical beings",
+        "magical creatures",
+        "yokai",
+        "youkai"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "人类",
+      "pinyin": "rénlèi",
+      "gloss": "humans, mankind"
+    },
+    {
+      "hanzi": "城市",
+      "pinyin": "chéngshì",
+      "gloss": "city"
+    },
+    {
+      "hanzi": "里",
+      "pinyin": "lǐ",
+      "gloss": "in, inside"
+    },
+    {
+      "hanzi": "真的",
+      "pinyin": "zhēnde",
+      "gloss": "really"
+    },
+    {
+      "hanzi": "很多",
+      "pinyin": "hěn duō",
+      "gloss": "many, a lot"
+    },
+    {
+      "hanzi": "妖精",
+      "pinyin": "yāojing",
+      "gloss": "spirit, demon (a creature with magic)"
+    },
+    {
+      "hanzi": "吗",
+      "pinyin": "ma",
+      "gloss": "(makes it a question)"
+    }
+  ],
+  "hardest": 5
+}

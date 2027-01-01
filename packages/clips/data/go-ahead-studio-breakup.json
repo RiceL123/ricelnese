@@ -1,0 +1,105 @@
+{
+  "id": "go-ahead-studio-breakup",
+  "date": "2027-07-08",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "Du Juan",
+    "url": "https://www.youtube.com/watch?v=B3u6cJdww8Q",
+    "start": 1204.5,
+    "end": 1207.9
+  },
+  "context": "In Go Ahead (2020), Du Juan, who runs a wood-carving studio with Li Jianjian, scolds her boyfriend Zhou Miao for wanting to break up the partnership now that Li Jianjian is in trouble.",
+  "hanzi": "就像你这样的人，你遇到麻烦跑得比谁都快。",
+  "pinyin": "jiù xiàng nǐ zhèyàng de rén, nǐ yùdào máfan pǎo de bǐ shéi dōu kuài.",
+  "translation": "Someone like you runs faster than anyone the moment there's trouble.",
+  "chunks": [
+    {
+      "meaning": "someone like you",
+      "accept": [
+        "like you",
+        "your type",
+        "your kind",
+        "such as you",
+        "your sort",
+        "you are type",
+        "you are kind",
+        "guys like you",
+        "you are sort",
+        "as you"
+      ]
+    },
+    {
+      "meaning": "when there is trouble",
+      "accept": [
+        "trouble",
+        "troubles",
+        "problem",
+        "problems",
+        "difficulty",
+        "difficulties",
+        "troublesome",
+        "things get hard",
+        "things get tough",
+        "things get difficult",
+        "things go wrong",
+        "going gets tough"
+      ]
+    },
+    {
+      "meaning": "runs faster than anyone",
+      "accept": [
+        "faster than",
+        "fastest",
+        "quicker than",
+        "quickest",
+        "first to run",
+        "first one to run",
+        "first to flee",
+        "first to leave",
+        "first one out",
+        "first to bolt",
+        "first one to flee",
+        "first to run away",
+        "first one to bolt",
+        "first to escape",
+        "fast as anyone",
+        "outrun",
+        "outruns",
+        "faster",
+        "first out door",
+        "first one out door"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "像…这样的人",
+      "pinyin": "xiàng … zhèyàng de rén",
+      "gloss": "a person like …"
+    },
+    {
+      "hanzi": "遇到",
+      "pinyin": "yùdào",
+      "gloss": "to run into, to meet with"
+    },
+    {
+      "hanzi": "麻烦",
+      "pinyin": "máfan",
+      "gloss": "trouble"
+    },
+    {
+      "hanzi": "跑",
+      "pinyin": "pǎo",
+      "gloss": "to run"
+    },
+    {
+      "hanzi": "比谁都快",
+      "pinyin": "bǐ shéi dōu kuài",
+      "gloss": "faster than anyone"
+    }
+  ],
+  "hardest": 4
+}

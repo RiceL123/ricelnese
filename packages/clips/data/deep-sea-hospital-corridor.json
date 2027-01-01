@@ -1,0 +1,143 @@
+{
+  "id": "deep-sea-hospital-corridor",
+  "date": "2028-01-15",
+  "language": "zh-CN",
+  "source": {
+    "title": "Deep Sea",
+    "titleZh": "深海",
+    "kind": "movie",
+    "url": "https://www.youtube.com/watch?v=LuEQReOXuT0",
+    "start": 32.5,
+    "end": 37
+  },
+  "context": "In the animated film Deep Sea (2023), an adult talks to the sad girl Shenxiu, who sits with her head down in a red hood.",
+  "hanzi": "你没什么事儿，你就多笑笑，自然就会好起来的。",
+  "pinyin": "nǐ méi shénme shìr, nǐ jiù duō xiàoxiao, zìrán jiù huì hǎo qǐlái de.",
+  "translation": "There's nothing wrong with you. Just smile more and you'll naturally get better.",
+  "chunks": [
+    {
+      "meaning": "nothing is wrong with you",
+      "accept": [
+        "nothing wrong",
+        "nothing is wrong",
+        "nothing really wrong",
+        "nothing really",
+        "nothing much",
+        "nothing serious",
+        "nothing the matter",
+        "nothing is matter",
+        "not anything wrong",
+        "not wrong",
+        "you are fine",
+        "you are ok",
+        "you are okay",
+        "you are all right",
+        "you are alright",
+        "you will be fine",
+        "you will be ok",
+        "you will be okay",
+        "it is nothing",
+        "it is fine",
+        "it is ok",
+        "it is okay",
+        "not serious",
+        "not big deal",
+        "no big deal",
+        "no problem",
+        "not worry",
+        "no problems",
+        "not have any problems",
+        "not have any problem",
+        "not sick",
+        "nothing to worry",
+        "nothing happened",
+        "nothing big",
+        "nothing major",
+        "not anything serious",
+        "you are good",
+        "not have anything wrong",
+        "not have anything",
+        "nothing to do",
+        "nothing else to do",
+        "nothing going on",
+        "you are free",
+        "not busy"
+      ]
+    },
+    {
+      "meaning": "just smile more",
+      "accept": [
+        "smile",
+        "smiling",
+        "smiles",
+        "laugh",
+        "laughing"
+      ]
+    },
+    {
+      "meaning": "you will get better naturally",
+      "accept": [
+        "better",
+        "get well",
+        "be well",
+        "improve",
+        "recover",
+        "be fine",
+        "be ok",
+        "be okay",
+        "be all right",
+        "be alright",
+        "work out",
+        "heal",
+        "good again",
+        "be good",
+        "feel good",
+        "turn out",
+        "pick up",
+        "look up",
+        "cheer up",
+        "get good",
+        "become good",
+        "things will"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "没什么事儿",
+      "pinyin": "méi shénme shìr",
+      "gloss": "nothing is the matter"
+    },
+    {
+      "hanzi": "就",
+      "pinyin": "jiù",
+      "gloss": "just"
+    },
+    {
+      "hanzi": "多",
+      "pinyin": "duō",
+      "gloss": "more, a lot"
+    },
+    {
+      "hanzi": "笑笑",
+      "pinyin": "xiàoxiao",
+      "gloss": "to smile a little"
+    },
+    {
+      "hanzi": "自然",
+      "pinyin": "zìrán",
+      "gloss": "naturally"
+    },
+    {
+      "hanzi": "会",
+      "pinyin": "huì",
+      "gloss": "will"
+    },
+    {
+      "hanzi": "好起来",
+      "pinyin": "hǎo qǐlái",
+      "gloss": "to get better"
+    }
+  ],
+  "hardest": 6
+}

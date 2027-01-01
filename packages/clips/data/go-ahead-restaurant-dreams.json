@@ -1,0 +1,123 @@
+{
+  "id": "go-ahead-restaurant-dreams",
+  "date": "2027-06-08",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "Tang Can",
+    "url": "https://www.youtube.com/watch?v=JaYCMq2g7Tk",
+    "start": 1816.6,
+    "end": 1818.5
+  },
+  "context": "In Go Ahead (2020), Tang Can, who has a steady museum job, answers a friend over a meal who says her eyes light up when she talks about acting.",
+  "hanzi": "喜欢也不能当饭吃。",
+  "pinyin": "xǐhuan yě bù néng dàng fàn chī.",
+  "translation": "Loving it won't put food on the table.",
+  "chunks": [
+    {
+      "meaning": "liking it",
+      "accept": [
+        "like",
+        "liking",
+        "love",
+        "loving",
+        "passion",
+        "enjoy",
+        "enjoying",
+        "interest",
+        "hobby",
+        "likes",
+        "fond",
+        "loved",
+        "liked"
+      ]
+    },
+    {
+      "meaning": "can't feed you",
+      "accept": [
+        "put food",
+        "puts food",
+        "putting food",
+        "eat love",
+        "eat passion",
+        "eat it",
+        "eat liking",
+        "eat what",
+        "eat your",
+        "eat my",
+        "as food",
+        "for food",
+        "into food",
+        "not food",
+        "as meal",
+        "for meal",
+        "meal ticket",
+        "as dinner",
+        "feed",
+        "feeds",
+        "eaten",
+        "keep you fed",
+        "fill belly",
+        "pay bills",
+        "pay rent",
+        "pays bills",
+        "pay my bills",
+        "make living",
+        "earn living",
+        "be bread",
+        "be rice",
+        "fill stomach",
+        "fill your stomach",
+        "fill my stomach",
+        "live on",
+        "survive on",
+        "living off",
+        "live off"
+      ]
+    },
+    {
+      "meaning": "not",
+      "accept": [
+        "not",
+        "never",
+        "no",
+        "hardly"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "喜欢",
+      "pinyin": "xǐhuan",
+      "gloss": "to like"
+    },
+    {
+      "hanzi": "也",
+      "pinyin": "yě",
+      "gloss": "even so, still"
+    },
+    {
+      "hanzi": "不能",
+      "pinyin": "bù néng",
+      "gloss": "cannot"
+    },
+    {
+      "hanzi": "当",
+      "pinyin": "dàng",
+      "gloss": "to treat as, to serve as"
+    },
+    {
+      "hanzi": "饭",
+      "pinyin": "fàn",
+      "gloss": "food, a meal"
+    },
+    {
+      "hanzi": "吃",
+      "pinyin": "chī",
+      "gloss": "to eat"
+    }
+  ],
+  "hardest": 3
+}

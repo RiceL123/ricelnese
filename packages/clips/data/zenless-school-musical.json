@@ -1,0 +1,121 @@
+{
+  "id": "zenless-school-musical",
+  "date": "2027-12-30",
+  "language": "zh-CN",
+  "source": {
+    "title": "Zenless Zone Zero",
+    "titleZh": "绝区零",
+    "kind": "game",
+    "character": "Ellen Joe",
+    "url": "https://www.youtube.com/watch?v=2HWYelYfmDQ",
+    "start": 54.95,
+    "end": 57.69
+  },
+  "context": "In the game Zenless Zone Zero (2024), Ellen, a schoolgirl, is being asked to join the drama club for a musical about the sea.",
+  "hanzi": "有不用说话的水母角色吗？",
+  "pinyin": "yǒu bú yòng shuōhuà de shuǐmǔ juésè ma?",
+  "translation": "Is there a jellyfish role that doesn't have to talk?",
+  "chunks": [
+    {
+      "meaning": "is there a role",
+      "accept": [
+        "role",
+        "roles",
+        "part",
+        "parts",
+        "character",
+        "characters",
+        "play jellyfish",
+        "be jellyfish",
+        "playing jellyfish",
+        "as jellyfish"
+      ]
+    },
+    {
+      "meaning": "a jellyfish",
+      "accept": [
+        "jellyfish",
+        "jelly fish",
+        "jellyfishes",
+        "jelly"
+      ]
+    },
+    {
+      "meaning": "that needn't talk",
+      "accept": [
+        "not have to talk",
+        "not have to speak",
+        "not have to say",
+        "not need to talk",
+        "not need to speak",
+        "not need to say",
+        "not need speaking",
+        "not need talking",
+        "not needing to",
+        "need not",
+        "not talk",
+        "not speak",
+        "not speaks",
+        "not talks",
+        "not say",
+        "not involve",
+        "not require",
+        "without talking",
+        "without speaking",
+        "without lines",
+        "without any lines",
+        "without dialogue",
+        "without having to",
+        "without words",
+        "no lines",
+        "no talking",
+        "no speaking",
+        "no dialogue",
+        "no words",
+        "non speaking",
+        "nonspeaking",
+        "non talking",
+        "not speaking",
+        "not talking",
+        "silent",
+        "mute",
+        "speechless",
+        "no need to",
+        "not got to",
+        "not have any lines",
+        "not have lines",
+        "never talks",
+        "never speaks",
+        "zero lines"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "有…吗",
+      "pinyin": "yǒu … ma",
+      "gloss": "is there …?"
+    },
+    {
+      "hanzi": "不用",
+      "pinyin": "bú yòng",
+      "gloss": "need not"
+    },
+    {
+      "hanzi": "说话",
+      "pinyin": "shuōhuà",
+      "gloss": "to speak"
+    },
+    {
+      "hanzi": "水母",
+      "pinyin": "shuǐmǔ",
+      "gloss": "jellyfish"
+    },
+    {
+      "hanzi": "角色",
+      "pinyin": "juésè",
+      "gloss": "role, character"
+    }
+  ],
+  "hardest": 3
+}

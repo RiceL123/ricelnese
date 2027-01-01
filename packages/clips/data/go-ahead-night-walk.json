@@ -1,0 +1,132 @@
+{
+  "id": "go-ahead-night-walk",
+  "date": "2027-11-28",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=FaaA9IRMZy0",
+    "start": 2096.2,
+    "end": 2098.45
+  },
+  "context": "In Go Ahead (2020), Tang Can offers to set her friend up with a cute girl while they walk at night, and he turns her down.",
+  "hanzi": "这长得还没你好看呢。",
+  "pinyin": "zhè zhǎng de hái méi nǐ hǎokàn ne.",
+  "translation": "She's not even as good-looking as you.",
+  "chunks": [
+    {
+      "meaning": "not as good-looking as you",
+      "accept": [
+        "not as pretty as you",
+        "not even as pretty as you",
+        "not nearly as pretty as you",
+        "not as good looking as you",
+        "not even as good looking as you",
+        "not nearly as good looking as you",
+        "not as good as you",
+        "not even as good as you",
+        "not nearly as good as you",
+        "not as beautiful as you",
+        "not even as beautiful as you",
+        "not nearly as beautiful as you",
+        "not as attractive as you",
+        "not even as attractive as you",
+        "not nearly as attractive as you",
+        "not as cute as you",
+        "not even as cute as you",
+        "not nearly as cute as you",
+        "not as nice as you",
+        "not even as nice as you",
+        "not nearly as nice as you",
+        "not as hot as you",
+        "not even as hot as you",
+        "not nearly as hot as you",
+        "not look as good as you",
+        "not even look as good as you",
+        "not look as pretty as you",
+        "not even as nice as yours",
+        "not as good as yours",
+        "less attractive than you",
+        "less pretty than you",
+        "uglier than you",
+        "prettier than her",
+        "prettier than she",
+        "better looking than her",
+        "better looking than she",
+        "look better than she",
+        "look better than her",
+        "cuter than her",
+        "hotter than her",
+        "hotter than she",
+        "cuter than she",
+        "more beautiful than her",
+        "more attractive than her",
+        "not compare to you",
+        "not compare with you",
+        "not prettier than you",
+        "not better looking than you",
+        "more beautiful than she",
+        "more attractive than she",
+        "worse than you"
+      ]
+    },
+    {
+      "meaning": "good-looking",
+      "accept": [
+        "good looking",
+        "pretty",
+        "prettier",
+        "beautiful",
+        "attractive",
+        "better looking",
+        "looks",
+        "look",
+        "cute",
+        "cuter",
+        "gorgeous",
+        "lovely",
+        "hot",
+        "hotter",
+        "handsome",
+        "nicer looking",
+        "uglier",
+        "nice looking",
+        "appearance"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "这",
+      "pinyin": "zhè",
+      "gloss": "this (one)"
+    },
+    {
+      "hanzi": "长得",
+      "pinyin": "zhǎng de",
+      "gloss": "to look (by birth), to have … looks"
+    },
+    {
+      "hanzi": "还",
+      "pinyin": "hái",
+      "gloss": "even, still"
+    },
+    {
+      "hanzi": "没（有）…好看",
+      "pinyin": "méi (yǒu) … hǎokàn",
+      "gloss": "not as good-looking as …"
+    },
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    },
+    {
+      "hanzi": "好看",
+      "pinyin": "hǎokàn",
+      "gloss": "good-looking"
+    }
+  ],
+  "hardest": 3
+}

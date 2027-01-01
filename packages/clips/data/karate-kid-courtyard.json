@@ -1,0 +1,146 @@
+{
+  "id": "karate-kid-courtyard",
+  "date": "2028-01-05",
+  "language": "zh-CN",
+  "source": {
+    "title": "The Karate Kid",
+    "titleZh": "功夫梦",
+    "kind": "movie",
+    "character": "Cheng",
+    "url": "https://www.youtube.com/watch?v=kl4qO0jO89M",
+    "start": 250.87,
+    "end": 254.95
+  },
+  "context": "In The Karate Kid (2010), Cheng reminds a friend, who wants him to stop, of what they learned in kung fu class.",
+  "hanzi": "不能软弱，不能痛苦，不能心软！",
+  "pinyin": "bù néng ruǎnruò, bù néng tòngkǔ, bù néng xīnruǎn!",
+  "translation": "No weakness, no pain, no mercy!",
+  "chunks": [
+    {
+      "meaning": "no weakness",
+      "accept": [
+        "no weakness",
+        "no weaknesses",
+        "not be weak",
+        "not weak",
+        "never be weak",
+        "never weak",
+        "no being weak",
+        "not show weakness",
+        "never show weakness",
+        "not show any weakness",
+        "without weakness",
+        "not have weakness",
+        "not allowed to be weak",
+        "not be feeble",
+        "not be fragile",
+        "not be frail",
+        "not be a weakling",
+        "zero weakness",
+        "do not be weak",
+        "not act weak"
+      ]
+    },
+    {
+      "meaning": "no pain",
+      "accept": [
+        "no pain",
+        "not pain",
+        "not feel pain",
+        "never feel pain",
+        "not be in pain",
+        "not suffer",
+        "no suffering",
+        "never suffer",
+        "not hurt",
+        "not feel hurt",
+        "not show pain",
+        "never show pain",
+        "without pain",
+        "not be pained",
+        "not have pain",
+        "no hurting",
+        "zero pain",
+        "not feel any pain",
+        "no agony",
+        "not be miserable",
+        "not be hurt",
+        "not be suffering",
+        "or pain",
+        "or in pain",
+        "or suffer",
+        "nor pain",
+        "weakness pain",
+        "weakness or pain"
+      ]
+    },
+    {
+      "meaning": "no mercy",
+      "accept": [
+        "no mercy",
+        "not mercy",
+        "not show mercy",
+        "never show mercy",
+        "without mercy",
+        "not have mercy",
+        "not be merciful",
+        "merciless",
+        "not be soft hearted",
+        "not be softhearted",
+        "never be soft hearted",
+        "not soft hearted",
+        "not be soft",
+        "not go soft",
+        "not get soft",
+        "no soft heart",
+        "not have a soft heart",
+        "no softness",
+        "no soft hearts",
+        "not be tender hearted",
+        "no compassion",
+        "not be lenient",
+        "no pity",
+        "not take pity",
+        "not show pity",
+        "not relent",
+        "or mercy",
+        "or soft hearted",
+        "or softhearted",
+        "nor mercy",
+        "or go soft",
+        "no soft heartedness",
+        "no softheartedness",
+        "zero mercy",
+        "not be kind hearted",
+        "not have soft heart",
+        "not be sympathetic",
+        "no sympathy",
+        "soft heart is not allowed",
+        "not show compassion"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "不能",
+      "pinyin": "bù néng",
+      "gloss": "cannot, must not"
+    },
+    {
+      "hanzi": "软弱",
+      "pinyin": "ruǎnruò",
+      "gloss": "weak"
+    },
+    {
+      "hanzi": "痛苦",
+      "pinyin": "tòngkǔ",
+      "gloss": "pain, suffering"
+    },
+    {
+      "hanzi": "心软",
+      "pinyin": "xīnruǎn",
+      "gloss": "soft-hearted, merciful"
+    }
+  ],
+  "hardest": 3
+}

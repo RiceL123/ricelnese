@@ -1,0 +1,123 @@
+{
+  "id": "qing-yu-nian-throne-room-chat",
+  "date": "2027-08-18",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "The Qing Emperor",
+    "url": "https://www.youtube.com/watch?v=YHlP2a2r5rw",
+    "start": 75.78,
+    "end": 79.25
+  },
+  "context": "In Joy of Life season 2 (2024), the Qing Emperor chats with Chancellor Lin, who has just thanked him in very dramatic words.",
+  "hanzi": "好端端的，说什么生死啊？",
+  "pinyin": "hǎoduānduān de, shuō shénme shēngsǐ a?",
+  "translation": "Everything's fine, so why talk about life and death?",
+  "chunks": [
+    {
+      "meaning": "everything is fine",
+      "accept": [
+        "fine",
+        "perfectly good",
+        "all good",
+        "all is well",
+        "is well",
+        "are well",
+        "going well",
+        "so well",
+        "perfectly well",
+        "doing well",
+        "okay",
+        "ok",
+        "good",
+        "all right",
+        "alright",
+        "no reason",
+        "out of nowhere",
+        "out of blue",
+        "for nothing",
+        "nothing wrong",
+        "nothing is wrong",
+        "suddenly",
+        "all of sudden"
+      ]
+    },
+    {
+      "meaning": "why talk about it?",
+      "accept": [
+        "why",
+        "what are you",
+        "what is with",
+        "what is this",
+        "what is all this",
+        "how come",
+        "no need to",
+        "do not",
+        "stop",
+        "what do you mean",
+        "what are we",
+        "what talk",
+        "what kind of",
+        "not talk",
+        "not speak",
+        "what nonsense",
+        "need to",
+        "no reason to",
+        "who said",
+        "where is this",
+        "let us not",
+        "enough about",
+        "enough of",
+        "no point",
+        "not discuss",
+        "not mention",
+        "not bring up"
+      ]
+    },
+    {
+      "meaning": "life and death",
+      "accept": [
+        "life and death",
+        "death and life",
+        "life or death",
+        "living and dying",
+        "dying",
+        "death",
+        "die",
+        "living or dying",
+        "live or die",
+        "live and die"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "好端端的",
+      "pinyin": "hǎoduānduān de",
+      "gloss": "perfectly fine, for no reason"
+    },
+    {
+      "hanzi": "说",
+      "pinyin": "shuō",
+      "gloss": "to talk about"
+    },
+    {
+      "hanzi": "什么",
+      "pinyin": "shénme",
+      "gloss": "what (here: why…?)"
+    },
+    {
+      "hanzi": "生死",
+      "pinyin": "shēngsǐ",
+      "gloss": "life and death"
+    },
+    {
+      "hanzi": "啊",
+      "pinyin": "a",
+      "gloss": "(adds feeling)"
+    }
+  ],
+  "hardest": 0
+}

@@ -1,0 +1,139 @@
+{
+  "id": "karate-kid-school-door",
+  "date": "2027-12-13",
+  "language": "zh-CN",
+  "source": {
+    "title": "The Karate Kid",
+    "titleZh": "功夫梦",
+    "kind": "movie",
+    "character": "Master Li",
+    "url": "https://www.youtube.com/watch?v=H42OzcXAbUg",
+    "start": 523.1,
+    "end": 525.65
+  },
+  "context": "In The Karate Kid (2010), Master Li catches up with Mr. Han and Dre as they walk away through his kung fu school, and puts his arm across Mr. Han's chest.",
+  "hanzi": "想走？哪那么容易！",
+  "pinyin": "xiǎng zǒu? nǎ nàme róngyì!",
+  "translation": "You want to leave? Not so easy!",
+  "chunks": [
+    {
+      "meaning": "you want to leave",
+      "accept": [
+        "want to leave",
+        "want to go",
+        "wanna leave",
+        "wanna go",
+        "want to walk",
+        "trying to leave",
+        "try to leave",
+        "trying to go",
+        "thinking of leaving",
+        "think of leaving",
+        "thinking about leaving",
+        "think you can leave",
+        "think you can go",
+        "think you can just leave",
+        "think you can just go",
+        "think you can walk",
+        "think you are leaving",
+        "think you are going",
+        "want to get away",
+        "want out",
+        "wish to leave",
+        "would like to leave",
+        "hoping to leave",
+        "hope to leave",
+        "planning to leave",
+        "want to run",
+        "want to escape",
+        "going to leave",
+        "leaving",
+        "leave",
+        "going somewhere",
+        "you thought you could go",
+        "get away",
+        "walk out",
+        "walk away"
+      ]
+    },
+    {
+      "meaning": "it is not that easy",
+      "accept": [
+        "not so easy",
+        "not that easy",
+        "not so fast",
+        "not this easy",
+        "not as easy",
+        "not going to be easy",
+        "not going to be that easy",
+        "not going to be so easy",
+        "will not be easy",
+        "will not be that easy",
+        "will not be so easy",
+        "is not easy",
+        "not easy",
+        "not so simple",
+        "not that simple",
+        "how could it be so easy",
+        "how could it be that easy",
+        "how can it be so easy",
+        "how can it be that easy",
+        "how is it so easy",
+        "how is it that easy",
+        "where is it so easy",
+        "where is it that easy",
+        "since when is it that easy",
+        "since when is it so easy",
+        "as if it is that easy",
+        "as if it were that easy",
+        "as if it was that easy",
+        "you wish it was that easy",
+        "you wish it were that easy",
+        "never that easy",
+        "never so easy",
+        "no way it is that easy",
+        "no way it is so easy",
+        "not get off that easily",
+        "not get off so easily",
+        "not that easily",
+        "not so easily",
+        "hardly that easy",
+        "think it is that easy",
+        "think it is so easy",
+        "how is that so easy",
+        "how is that easy",
+        "how could that be so easy",
+        "how could that be that easy",
+        "where is that so easy"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "想",
+      "pinyin": "xiǎng",
+      "gloss": "to want to"
+    },
+    {
+      "hanzi": "走",
+      "pinyin": "zǒu",
+      "gloss": "to leave, to go"
+    },
+    {
+      "hanzi": "哪",
+      "pinyin": "nǎ",
+      "gloss": "how could it be (literally: where)"
+    },
+    {
+      "hanzi": "那么",
+      "pinyin": "nàme",
+      "gloss": "so, that"
+    },
+    {
+      "hanzi": "容易",
+      "pinyin": "róngyì",
+      "gloss": "easy"
+    }
+  ],
+  "hardest": 2
+}

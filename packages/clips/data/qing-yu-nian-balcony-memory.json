@@ -1,0 +1,140 @@
+{
+  "id": "qing-yu-nian-balcony-memory",
+  "date": "2027-06-19",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "The Qing Emperor",
+    "url": "https://www.youtube.com/watch?v=v6wzrkYeuOU",
+    "start": 69.65,
+    "end": 75.25
+  },
+  "context": "In Joy of Life season 2 (2024), the Qing Emperor tells Fan Xian something he remembers about Fan Xian's late mother.",
+  "hanzi": "记得当年她跟朕说过，皇帝这个差事不好当。",
+  "pinyin": "jìde dāngnián tā gēn zhèn shuō guo, huángdì zhège chāishi bù hǎo dāng.",
+  "translation": "I remember she once told me that being emperor is no easy job.",
+  "chunks": [
+    {
+      "meaning": "she told me",
+      "accept": [
+        "she told",
+        "she said",
+        "she once told",
+        "she once said",
+        "she had told",
+        "she had once told",
+        "she used to say",
+        "she used to tell",
+        "she also told",
+        "she has told",
+        "she mentioned",
+        "she tell",
+        "her saying",
+        "her telling",
+        "her words",
+        "she did say",
+        "she did tell",
+        "she always said",
+        "she warned",
+        "she'd told",
+        "she'd said",
+        "she'd once told",
+        "she'd once said",
+        "she'd tell",
+        "she'd say"
+      ]
+    },
+    {
+      "meaning": "the emperor's job",
+      "accept": [
+        "emperor",
+        "emperors",
+        "emperor's",
+        "king",
+        "ruler",
+        "throne",
+        "emperorship"
+      ]
+    },
+    {
+      "meaning": "is hard to do",
+      "accept": [
+        "not easy",
+        "no easy",
+        "never easy",
+        "hard",
+        "difficult",
+        "tough",
+        "not easily",
+        "not simple",
+        "challenging",
+        "not fun",
+        "no fun",
+        "tricky",
+        "not easiest",
+        "is easy not",
+        "demanding"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "记得",
+      "pinyin": "jìde",
+      "gloss": "to remember"
+    },
+    {
+      "hanzi": "当年",
+      "pinyin": "dāngnián",
+      "gloss": "back then, in those years"
+    },
+    {
+      "hanzi": "她",
+      "pinyin": "tā",
+      "gloss": "she"
+    },
+    {
+      "hanzi": "跟",
+      "pinyin": "gēn",
+      "gloss": "to, with"
+    },
+    {
+      "hanzi": "朕",
+      "pinyin": "zhèn",
+      "gloss": "I, me (only an emperor says it)"
+    },
+    {
+      "hanzi": "说过",
+      "pinyin": "shuō guo",
+      "gloss": "once said"
+    },
+    {
+      "hanzi": "皇帝",
+      "pinyin": "huángdì",
+      "gloss": "emperor"
+    },
+    {
+      "hanzi": "这个",
+      "pinyin": "zhège",
+      "gloss": "this"
+    },
+    {
+      "hanzi": "差事",
+      "pinyin": "chāishi",
+      "gloss": "job, assignment"
+    },
+    {
+      "hanzi": "不好",
+      "pinyin": "bù hǎo",
+      "gloss": "not easy to"
+    },
+    {
+      "hanzi": "当",
+      "pinyin": "dāng",
+      "gloss": "to serve as, to be"
+    }
+  ],
+  "hardest": 4
+}
