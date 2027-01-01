@@ -20,6 +20,7 @@ ricelnese is a daily game for a few friends: they hear one Mandarin line from a 
 ## The source
 
 - An official upload: the channel of the studio, publisher, platform or a licensed distributor. Players get a link to it. A trailer is ideal. Not a fan upload, not age-restricted.
+- Use kind `meme` when the line itself is famous online. Its title is the show or film it is from, or else the name the meme is known by. Use the creator's or broadcaster's own upload. Only if there is none, use an unedited copy of the original video, and say so in the evidence.
 - Make sure it really is the title, and the character if you name one. Leave `character` out when unsure.
 
 ## The edges

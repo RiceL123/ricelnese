@@ -154,7 +154,7 @@ function createServer() {
       id: z.string().describe('Lowercase words with dashes, such as scissor-seven-song'),
       title: text.describe('In English, spelled as in list_clips if it is there'),
       titleZh: text,
-      kind: z.enum(['show', 'game', 'movie']),
+      kind: z.enum(['show', 'game', 'movie', 'meme']).describe('meme: the line itself is famous online'),
       character: text.optional().describe('Who says it, only if certain'),
       song: z.boolean().optional().describe('True if the line is sung. kind is still what the song comes from'),
       context: text, hanzi: text, pinyin: text, translation: text, chunks,

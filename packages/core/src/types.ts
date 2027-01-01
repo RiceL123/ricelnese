@@ -19,7 +19,8 @@ export interface Clip {
   source: {
     title: string
     titleZh: string
-    kind: 'show' | 'game' | 'movie'
+    /** A meme's `title` is the show or film it is from, or else the name it is known by. */
+    kind: 'show' | 'game' | 'movie' | 'meme'
     character?: string
     /** The line is sung. `kind` is still what the song comes from. */
     song?: true

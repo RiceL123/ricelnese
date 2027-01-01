@@ -4,7 +4,7 @@ import { expect, test } from 'vitest'
 
 test('every title has tags: add new ones to packages/clips/src/titles.ts', () => {
   expect(clips.map((c) => c.source.title).filter((title) => !titles[title])).toEqual([])
-  for (const { source } of clips) expect(!titles[source.title]!.form).toBe(source.kind === 'game')
+  for (const { source } of clips) if (source.kind !== 'meme') expect(!titles[source.title]!.form).toBe(source.kind === 'game')
 })
 
 test('every title says where its facts come from', () => {
