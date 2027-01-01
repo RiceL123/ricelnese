@@ -17,9 +17,9 @@ export async function publish(): Promise<string> {
   await run(process.execPath, [`${ROOT}/node_modules/vitest/vitest.mjs`, 'run'], { cwd: ROOT, maxBuffer: 1 << 26 }).catch((e) => {
     throw new Error(`The tests fail, so nothing was published.\n${String(e.stdout).slice(-2000)}`)
   })
-  const ids = [...new Set([...changes.matchAll(/data\/([a-z0-9-]+)\.json/g)].map((m) => m[1]))]
+  const added = [...changes.matchAll(/^\?\? .*data\/([a-z0-9-]+)\.json$/gm)].map((m) => m[1]).join(', ')
   await git('add', '--', 'packages/clips')
-  await git('commit', '-q', '-m', `Clips: ${ids.join(', ') || 'update'}`, '--', 'packages/clips')
+  await git('commit', '-q', '-m', added ? `Add clips: ${added}` : 'Update clips', '--', 'packages/clips')
   await git('push', '-q', 'origin', 'main')
-  return `Published ${ids.join(', ')} in ${await git('rev-parse', '--short', 'HEAD')}. The site updates in about a minute.`
+  return `Published ${added || 'the changes'} in ${await git('rev-parse', '--short', 'HEAD')}. The site updates in about a minute.`
 }
