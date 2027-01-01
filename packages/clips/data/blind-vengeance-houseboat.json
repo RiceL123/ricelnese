@@ -1,0 +1,113 @@
+{
+  "id": "blind-vengeance-houseboat",
+  "date": "2027-12-11",
+  "language": "zh-CN",
+  "source": {
+    "title": "Eye for an Eye 2: Blind Vengeance",
+    "titleZh": "目中无人2：以眼还眼",
+    "kind": "movie",
+    "url": "https://www.youtube.com/watch?v=wJf8D1r0cfM",
+    "start": 5749.82,
+    "end": 5754
+  },
+  "context": "In Eye for an Eye 2: Blind Vengeance (2024), the blind swordsman turns up at a houseboat to look for a wanted man.",
+  "hanzi": "你这人有意思，出来做事还带个孩子。",
+  "pinyin": "nǐ zhè rén yǒu yìsi, chūlái zuò shì hái dài ge háizi.",
+  "translation": "You're an interesting one, bringing a kid along when you're out on a job.",
+  "chunks": [
+    {
+      "meaning": "you are interesting",
+      "accept": [
+        "interesting",
+        "funny",
+        "amusing",
+        "fun",
+        "peculiar",
+        "strange",
+        "odd",
+        "curious",
+        "entertaining",
+        "something else",
+        "intriguing",
+        "weird",
+        "character",
+        "fascinating"
+      ]
+    },
+    {
+      "meaning": "out on a job",
+      "accept": [
+        "work",
+        "working",
+        "job",
+        "jobs",
+        "business",
+        "do things",
+        "doing things",
+        "get things done",
+        "getting things done",
+        "task",
+        "tasks",
+        "mission",
+        "errand",
+        "errands",
+        "do stuff",
+        "doing stuff",
+        "out doing something",
+        "do something",
+        "on duty",
+        "gig"
+      ]
+    },
+    {
+      "meaning": "bringing a child",
+      "accept": [
+        "kid",
+        "kids",
+        "child",
+        "children",
+        "little one",
+        "little girl",
+        "youngster"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "这人",
+      "pinyin": "zhè rén",
+      "gloss": "this person"
+    },
+    {
+      "hanzi": "有意思",
+      "pinyin": "yǒu yìsi",
+      "gloss": "interesting, funny"
+    },
+    {
+      "hanzi": "出来",
+      "pinyin": "chūlái",
+      "gloss": "to come out"
+    },
+    {
+      "hanzi": "做事",
+      "pinyin": "zuò shì",
+      "gloss": "to do a job, handle matters"
+    },
+    {
+      "hanzi": "还",
+      "pinyin": "hái",
+      "gloss": "even, still"
+    },
+    {
+      "hanzi": "带",
+      "pinyin": "dài",
+      "gloss": "to bring along"
+    },
+    {
+      "hanzi": "孩子",
+      "pinyin": "háizi",
+      "gloss": "child"
+    }
+  ],
+  "hardest": 3
+}

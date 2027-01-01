@@ -1,0 +1,128 @@
+{
+  "id": "lychee-road-rooftop",
+  "date": "2027-11-26",
+  "language": "zh-CN",
+  "source": {
+    "title": "The Lychee Road",
+    "titleZh": "长安的荔枝",
+    "kind": "movie",
+    "character": "Du Fu",
+    "url": "https://www.youtube.com/watch?v=2l43DsYZjlQ",
+    "start": 929.35,
+    "end": 932.15
+  },
+  "context": "In The Lychee Road (2025), set in the Tang dynasty, Du Fu sits on a roof with Li Shande and explains how things work with the emperor.",
+  "hanzi": "他定的事，谁敢说不啊？",
+  "pinyin": "tā dìng de shì, shéi gǎn shuō bù a?",
+  "translation": "Once he's decided something, who would dare say no?",
+  "chunks": [
+    {
+      "meaning": "what he's decided",
+      "accept": [
+        "decided",
+        "decides",
+        "decide",
+        "decision",
+        "decisions",
+        "he set",
+        "sets",
+        "settled",
+        "settles",
+        "he orders",
+        "ordered",
+        "he determined",
+        "determines",
+        "his mind",
+        "he fixed",
+        "he wants",
+        "his orders",
+        "his order",
+        "he says goes",
+        "he chose",
+        "he chooses",
+        "he made the call",
+        "he ruled",
+        "he arranged",
+        "his rules",
+        "he determined"
+      ]
+    },
+    {
+      "meaning": "who would dare",
+      "accept": [
+        "who dares",
+        "who would dare",
+        "who dare",
+        "who is brave enough",
+        "who has the guts",
+        "who has the courage",
+        "who can",
+        "who could",
+        "nobody dares",
+        "no one dares",
+        "no one would dare",
+        "nobody would dare",
+        "who will dare",
+        "dare to",
+        "dares to",
+        "dare say",
+        "who is going to",
+        "who would"
+      ]
+    },
+    {
+      "meaning": "say no",
+      "accept": [
+        "say no",
+        "says no",
+        "saying no",
+        "refuse",
+        "object",
+        "disagree",
+        "reject",
+        "oppose",
+        "argue",
+        "tell him no",
+        "go against",
+        "turn him down",
+        "turn it down",
+        "contradict",
+        "defy",
+        "challenge"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "定",
+      "pinyin": "dìng",
+      "gloss": "to decide, to set"
+    },
+    {
+      "hanzi": "事",
+      "pinyin": "shì",
+      "gloss": "matter, thing"
+    },
+    {
+      "hanzi": "谁",
+      "pinyin": "shéi",
+      "gloss": "who"
+    },
+    {
+      "hanzi": "敢",
+      "pinyin": "gǎn",
+      "gloss": "to dare"
+    },
+    {
+      "hanzi": "说不",
+      "pinyin": "shuō bù",
+      "gloss": "to say no"
+    },
+    {
+      "hanzi": "啊",
+      "pinyin": "a",
+      "gloss": "(softens the question)"
+    }
+  ],
+  "hardest": 0
+}

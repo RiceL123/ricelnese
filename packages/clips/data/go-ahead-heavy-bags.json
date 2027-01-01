@@ -1,0 +1,99 @@
+{
+  "id": "go-ahead-heavy-bags",
+  "date": "2027-04-19",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "Tang Can",
+    "url": "https://www.youtube.com/watch?v=o2E3ze7ctCs",
+    "start": 2116.5,
+    "end": 2118.64
+  },
+  "context": "In Go Ahead (2020), Tang Can and her flatmates are about to carry out big bags of old clothes when Li Jianjian says she will ask her brothers for help.",
+  "hanzi": "真是单身久了变蠢了。",
+  "pinyin": "zhēn shi dānshēn jiǔ le biàn chǔn le.",
+  "translation": "We've really been single so long that we've gone stupid.",
+  "chunks": [
+    {
+      "meaning": "being single",
+      "accept": [
+        "single",
+        "singles",
+        "without boyfriend",
+        "no boyfriend",
+        "without partner",
+        "without man",
+        "unattached",
+        "bachelor",
+        "bachelorette"
+      ]
+    },
+    {
+      "meaning": "for a long time",
+      "accept": [
+        "long",
+        "too long",
+        "so long",
+        "long time",
+        "ages",
+        "forever",
+        "a while",
+        "while",
+        "years"
+      ]
+    },
+    {
+      "meaning": "got stupid",
+      "accept": [
+        "stupid",
+        "dumb",
+        "dumber",
+        "stupider",
+        "silly",
+        "foolish",
+        "idiot",
+        "idiots",
+        "dense",
+        "fool",
+        "fools",
+        "dim",
+        "thick",
+        "brain dead",
+        "less smart",
+        "slow witted",
+        "lost my brain",
+        "moron"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "真是",
+      "pinyin": "zhēn shi",
+      "gloss": "really, indeed"
+    },
+    {
+      "hanzi": "单身",
+      "pinyin": "dānshēn",
+      "gloss": "single, unmarried"
+    },
+    {
+      "hanzi": "久",
+      "pinyin": "jiǔ",
+      "gloss": "for a long time"
+    },
+    {
+      "hanzi": "变",
+      "pinyin": "biàn",
+      "gloss": "to become"
+    },
+    {
+      "hanzi": "蠢",
+      "pinyin": "chǔn",
+      "gloss": "stupid"
+    }
+  ],
+  "hardest": 4
+}

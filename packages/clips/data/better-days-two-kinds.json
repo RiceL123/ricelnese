@@ -1,0 +1,152 @@
+{
+  "id": "better-days-two-kinds",
+  "date": "2027-12-10",
+  "language": "zh-CN",
+  "source": {
+    "title": "Better Days",
+    "titleZh": "少年的你",
+    "kind": "movie",
+    "url": "https://www.youtube.com/watch?v=mXYifqtNj38",
+    "start": 5.65,
+    "end": 11.5
+  },
+  "context": "In Better Days (2019), two teenagers, one of them with a bruised face, sit outside at night and talk about how the world works.",
+  "hanzi": "这世界上就两种人，没本事被欺负的人，和有本事的坏人。",
+  "pinyin": "zhè shìjiè shàng jiù liǎng zhǒng rén, méi běnshi bèi qīfu de rén, hé yǒu běnshi de huàirén.",
+  "translation": "There are only two kinds of people in this world: weak people who get bullied, and bad people who are capable.",
+  "chunks": [
+    {
+      "meaning": "two kinds of people",
+      "accept": [
+        "two kinds",
+        "two types",
+        "two sorts",
+        "2 kinds",
+        "2 types",
+        "2 sorts",
+        "two kind",
+        "two type",
+        "two categories",
+        "two people",
+        "two groups"
+      ]
+    },
+    {
+      "meaning": "those who get bullied",
+      "accept": [
+        "bullied",
+        "get bullied",
+        "picked on",
+        "pushed around",
+        "victims",
+        "mistreated",
+        "get abused",
+        "tormented",
+        "bully victims",
+        "harassed"
+      ]
+    },
+    {
+      "meaning": "those without ability",
+      "accept": [
+        "weak",
+        "no ability",
+        "without ability",
+        "without abilities",
+        "no abilities",
+        "without skill",
+        "without skills",
+        "no skill",
+        "no skills",
+        "unskilled",
+        "no talent",
+        "without talent",
+        "incapable",
+        "not capable",
+        "useless",
+        "powerless",
+        "no power",
+        "without power",
+        "not able",
+        "cannot do anything",
+        "incompetent",
+        "no capability",
+        "without capability",
+        "without capabilities",
+        "not strong",
+        "helpless",
+        "not have ability",
+        "not have abilities",
+        "not have skills",
+        "not have any ability",
+        "not have any skills",
+        "not have skill",
+        "lack ability",
+        "losers",
+        "not good at anything"
+      ]
+    },
+    {
+      "meaning": "capable bad people",
+      "accept": [
+        "bad people",
+        "bad guys",
+        "bad person",
+        "bad ones",
+        "villains",
+        "evil people",
+        "evil ones",
+        "bullies",
+        "baddies",
+        "bad men",
+        "bad folks",
+        "evil",
+        "bully others",
+        "bad"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "世界",
+      "pinyin": "shìjiè",
+      "gloss": "world"
+    },
+    {
+      "hanzi": "就",
+      "pinyin": "jiù",
+      "gloss": "only, just"
+    },
+    {
+      "hanzi": "两种",
+      "pinyin": "liǎng zhǒng",
+      "gloss": "two kinds"
+    },
+    {
+      "hanzi": "没",
+      "pinyin": "méi",
+      "gloss": "to not have"
+    },
+    {
+      "hanzi": "本事",
+      "pinyin": "běnshi",
+      "gloss": "ability, skill"
+    },
+    {
+      "hanzi": "被",
+      "pinyin": "bèi",
+      "gloss": "(passive) by, to get …-ed"
+    },
+    {
+      "hanzi": "欺负",
+      "pinyin": "qīfu",
+      "gloss": "to bully"
+    },
+    {
+      "hanzi": "坏人",
+      "pinyin": "huàirén",
+      "gloss": "bad person"
+    }
+  ],
+  "hardest": 6
+}

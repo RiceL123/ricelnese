@@ -1,0 +1,134 @@
+{
+  "id": "qing-yu-nian-crooked-stitches",
+  "date": "2027-07-16",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "Fan Xian",
+    "url": "https://www.youtube.com/watch?v=gIiAxHU0iQU",
+    "start": 19.6,
+    "end": 24.1
+  },
+  "context": "In Joy of Life season 2 (2024), Fan Xian sits beside his fiancée Lin Wan'er, who is busy at her needlework.",
+  "hanzi": "我这看了半天了，你绣了个什么啊？",
+  "pinyin": "wǒ zhè kàn le bàntiān le, nǐ xiù le ge shénme a?",
+  "translation": "I've been looking at this for ages. What is it you've embroidered?",
+  "chunks": [
+    {
+      "meaning": "I've been looking",
+      "accept": [
+        "look",
+        "looked",
+        "looking",
+        "staring",
+        "stared",
+        "stare",
+        "watching",
+        "watched",
+        "watch",
+        "studying",
+        "studied",
+        "seen",
+        "gazing",
+        "gazed",
+        "examining",
+        "examined"
+      ]
+    },
+    {
+      "meaning": "for a long time",
+      "accept": [
+        "long",
+        "long time",
+        "ages",
+        "forever",
+        "while",
+        "half day",
+        "half a day",
+        "hours",
+        "so long",
+        "all day",
+        "quite some time",
+        "some time",
+        "for awhile",
+        "awhile",
+        "whole time",
+        "long while",
+        "half an hour",
+        "eternity"
+      ]
+    },
+    {
+      "meaning": "what did you embroider?",
+      "accept": [
+        "embroider",
+        "embroidered",
+        "embroidering",
+        "embroidery",
+        "sew",
+        "sewed",
+        "sewn",
+        "sewing",
+        "stitch",
+        "stitched",
+        "stitching",
+        "needlework"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I"
+    },
+    {
+      "hanzi": "这",
+      "pinyin": "zhè",
+      "gloss": "this; here, right now"
+    },
+    {
+      "hanzi": "看",
+      "pinyin": "kàn",
+      "gloss": "to look"
+    },
+    {
+      "hanzi": "半天",
+      "pinyin": "bàntiān",
+      "gloss": "ages, a long while (half a day)"
+    },
+    {
+      "hanzi": "了",
+      "pinyin": "le",
+      "gloss": "(done, and up to now)"
+    },
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    },
+    {
+      "hanzi": "绣",
+      "pinyin": "xiù",
+      "gloss": "to embroider"
+    },
+    {
+      "hanzi": "个",
+      "pinyin": "ge",
+      "gloss": "(measure word)"
+    },
+    {
+      "hanzi": "什么",
+      "pinyin": "shénme",
+      "gloss": "what"
+    },
+    {
+      "hanzi": "啊",
+      "pinyin": "a",
+      "gloss": "(softens a question)"
+    }
+  ],
+  "hardest": 6
+}

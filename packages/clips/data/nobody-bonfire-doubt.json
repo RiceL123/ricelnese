@@ -1,0 +1,110 @@
+{
+  "id": "nobody-bonfire-doubt",
+  "date": "2027-12-18",
+  "language": "zh-CN",
+  "source": {
+    "title": "Nobody",
+    "titleZh": "浪浪山小妖怪",
+    "kind": "movie",
+    "url": "https://www.youtube.com/watch?v=59WTgd35QyQ",
+    "start": 5.3,
+    "end": 8.04
+  },
+  "context": "In the animated film Nobody (2025), a little pig monster who keeps failing the entrance test for a job stares into a fire.",
+  "hanzi": "我这辈子是不是就这样了？",
+  "pinyin": "wǒ zhè bèizi shì bu shì jiù zhèyàng le?",
+  "translation": "Is this all my life is ever going to be?",
+  "chunks": [
+    {
+      "meaning": "my (whole) life",
+      "accept": [
+        "my life",
+        "my life is",
+        "my lifes",
+        "my life us",
+        "my whole life",
+        "my entire life",
+        "this life",
+        "my lifetime",
+        "rest of my days",
+        "this lifetime",
+        "life for me",
+        "life of mine",
+        "i live",
+        "forever",
+        "for life",
+        "rest of my life"
+      ]
+    },
+    {
+      "meaning": "is just like this / this is it",
+      "accept": [
+        "like this",
+        "like that",
+        "this is it",
+        "is this it",
+        "this it",
+        "this is all",
+        "is this all",
+        "that is it",
+        "that it",
+        "that is all",
+        "all there is",
+        "this way",
+        "that way",
+        "this just how",
+        "this how",
+        "this is how",
+        "just how",
+        "be this",
+        "just this",
+        "only this",
+        "nothing more",
+        "no more than this",
+        "stuck",
+        "what my life",
+        "all my life is",
+        "all my life will",
+        "all it is",
+        "all it will",
+        "as good as it gets",
+        "same as this",
+        "going nowhere",
+        "over",
+        "this what",
+        "this is what",
+        "all i will",
+        "all i am",
+        "amount to"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "这辈子",
+      "pinyin": "zhè bèizi",
+      "gloss": "this (whole) lifetime"
+    },
+    {
+      "hanzi": "是不是",
+      "pinyin": "shì bu shì",
+      "gloss": "is it or isn't it"
+    },
+    {
+      "hanzi": "就",
+      "pinyin": "jiù",
+      "gloss": "just, simply"
+    },
+    {
+      "hanzi": "这样",
+      "pinyin": "zhèyàng",
+      "gloss": "like this"
+    },
+    {
+      "hanzi": "了",
+      "pinyin": "le",
+      "gloss": "(that is how it is now)"
+    }
+  ],
+  "hardest": 0
+}

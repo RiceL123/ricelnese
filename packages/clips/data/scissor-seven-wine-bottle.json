@@ -1,0 +1,102 @@
+{
+  "id": "scissor-seven-wine-bottle",
+  "date": "2027-07-21",
+  "language": "zh-CN",
+  "source": {
+    "title": "Scissor Seven",
+    "titleZh": "刺客伍六七",
+    "kind": "show",
+    "character": "Seven",
+    "url": "https://www.youtube.com/watch?v=ZWry4jYMfkc",
+    "start": 20.3,
+    "end": 22.9
+  },
+  "context": "In Scissor Seven (first shown in 2018), Seven, disguised as a wine bottle, surprises a guitar-playing dog who was sure he had seen through his trick.",
+  "hanzi": "你都猜得到，观众就不用看了。",
+  "pinyin": "nǐ dōu cāi de dào, guānzhòng jiù búyòng kàn le.",
+  "translation": "If even you could guess it, the audience wouldn't need to watch.",
+  "chunks": [
+    {
+      "meaning": "you can guess it",
+      "accept": [
+        "guess",
+        "guessed",
+        "guessing",
+        "figure it out",
+        "figured it out",
+        "figure this out",
+        "figured this out",
+        "figure out",
+        "predict",
+        "predicted",
+        "predictable",
+        "see it coming",
+        "saw it coming",
+        "work it out",
+        "worked it out"
+      ]
+    },
+    {
+      "meaning": "the audience, viewers",
+      "accept": [
+        "audience",
+        "audiences",
+        "viewer",
+        "viewers",
+        "spectators",
+        "people watching",
+        "fans",
+        "everyone watching",
+        "crowd",
+        "public",
+        "watchers"
+      ]
+    },
+    {
+      "meaning": "no need to watch",
+      "accept": [
+        "watch",
+        "watching",
+        "see it",
+        "keep viewing",
+        "look",
+        "tune in",
+        "stop watching",
+        "seeing"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "都",
+      "pinyin": "dōu",
+      "gloss": "even"
+    },
+    {
+      "hanzi": "猜得到",
+      "pinyin": "cāi de dào",
+      "gloss": "can guess (it)"
+    },
+    {
+      "hanzi": "观众",
+      "pinyin": "guānzhòng",
+      "gloss": "audience, viewers"
+    },
+    {
+      "hanzi": "就",
+      "pinyin": "jiù",
+      "gloss": "then"
+    },
+    {
+      "hanzi": "不用",
+      "pinyin": "búyòng",
+      "gloss": "no need to"
+    },
+    {
+      "hanzi": "看",
+      "pinyin": "kàn",
+      "gloss": "to watch"
+    }
+  ],
+  "hardest": 2
+}

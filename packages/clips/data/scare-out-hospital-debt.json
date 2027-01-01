@@ -1,0 +1,122 @@
+{
+  "id": "scare-out-hospital-debt",
+  "date": "2027-12-21",
+  "language": "zh-CN",
+  "source": {
+    "title": "Scare Out",
+    "titleZh": "惊蛰无声",
+    "kind": "movie",
+    "url": "https://www.youtube.com/watch?v=5SHHs3oy5Xk",
+    "start": 559.25,
+    "end": 563.35
+  },
+  "context": "In the spy film Scare Out (2026), a young agent talks to his colleague, whose wound has just been stitched up at the hospital.",
+  "hanzi": "又替我挡了一箭，加上上次，我欠你两条命。",
+  "pinyin": "yòu tì wǒ dǎng le yī jiàn, jiāshàng shàng cì, wǒ qiàn nǐ liǎng tiáo mìng.",
+  "translation": "You took another arrow for me. Counting last time, I owe you two lives.",
+  "chunks": [
+    {
+      "meaning": "you took an arrow for me",
+      "accept": [
+        "arrow",
+        "arrows",
+        "took one for me",
+        "take one for me",
+        "blocked a shot for me",
+        "took a shot for me",
+        "blocked a hit for me",
+        "took a hit for me",
+        "shielded me",
+        "took a bullet for me",
+        "blocked another shot for me",
+        "took another hit for me",
+        "took another shot for me"
+      ]
+    },
+    {
+      "meaning": "counting last time / again",
+      "accept": [
+        "last time",
+        "again",
+        "time before",
+        "another",
+        "previous time",
+        "second time",
+        "twice",
+        "before",
+        "that makes two",
+        "that makes it two",
+        "two times",
+        "previous one",
+        "last one"
+      ]
+    },
+    {
+      "meaning": "I owe you two lives",
+      "accept": [
+        "owe you two lives",
+        "owe you 2 lives",
+        "owe you my life",
+        "owe you my life twice",
+        "owe you twice",
+        "owe you two",
+        "owe you 2",
+        "owe two lives",
+        "owe you both lives",
+        "owe you for two lives",
+        "indebted to you",
+        "saved my life twice",
+        "in your debt",
+        "i owe you"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "又",
+      "pinyin": "yòu",
+      "gloss": "again"
+    },
+    {
+      "hanzi": "替",
+      "pinyin": "tì",
+      "gloss": "for, in place of"
+    },
+    {
+      "hanzi": "挡",
+      "pinyin": "dǎng",
+      "gloss": "to block, to shield from"
+    },
+    {
+      "hanzi": "箭",
+      "pinyin": "jiàn",
+      "gloss": "arrow"
+    },
+    {
+      "hanzi": "加上",
+      "pinyin": "jiāshàng",
+      "gloss": "adding, plus"
+    },
+    {
+      "hanzi": "上次",
+      "pinyin": "shàng cì",
+      "gloss": "last time"
+    },
+    {
+      "hanzi": "欠",
+      "pinyin": "qiàn",
+      "gloss": "to owe"
+    },
+    {
+      "hanzi": "条",
+      "pinyin": "tiáo",
+      "gloss": "measure word (here for lives)"
+    },
+    {
+      "hanzi": "命",
+      "pinyin": "mìng",
+      "gloss": "life"
+    }
+  ],
+  "hardest": 2
+}

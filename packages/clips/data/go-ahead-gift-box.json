@@ -1,0 +1,99 @@
+{
+  "id": "go-ahead-gift-box",
+  "date": "2027-01-19",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "Li Jianjian",
+    "url": "https://www.youtube.com/watch?v=FaaA9IRMZy0",
+    "start": 311.42,
+    "end": 314.07
+  },
+  "context": "In Go Ahead (2020), Li Jianjian turns a present from Ling Xiao's half-sister over in her hands and makes a small confession.",
+  "hanzi": "其实我不太喜欢粉红色。",
+  "pinyin": "qíshí wǒ bú tài xǐhuan fěnhóngsè.",
+  "translation": "Actually, I don't really like pink.",
+  "chunks": [
+    {
+      "meaning": "I don't really like",
+      "accept": [
+        "not like",
+        "not really like",
+        "not much like",
+        "not like it",
+        "not too fond",
+        "not very fond",
+        "not fond",
+        "not so fond",
+        "not big fan",
+        "not fan",
+        "not really fan",
+        "not huge fan",
+        "dislike",
+        "not really into",
+        "not into",
+        "not that into",
+        "not love",
+        "not really love",
+        "not particularly like",
+        "not especially like",
+        "not care for",
+        "not really care for",
+        "not much of fan",
+        "not too keen",
+        "not keen",
+        "not really enjoy",
+        "never liked",
+        "never really liked",
+        "not quite like",
+        "hate",
+        "not too into",
+        "not actually like",
+        "not like color",
+        "not my favorite",
+        "not my favourite",
+        "not my thing",
+        "not my color",
+        "not my colour",
+        "not really my color",
+        "not really my colour"
+      ]
+    },
+    {
+      "meaning": "pink",
+      "accept": [
+        "pink"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "其实",
+      "pinyin": "qíshí",
+      "gloss": "actually, in fact"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I, me"
+    },
+    {
+      "hanzi": "不太",
+      "pinyin": "bú tài",
+      "gloss": "not very, not really"
+    },
+    {
+      "hanzi": "喜欢",
+      "pinyin": "xǐhuan",
+      "gloss": "to like"
+    },
+    {
+      "hanzi": "粉红色",
+      "pinyin": "fěnhóngsè",
+      "gloss": "pink"
+    }
+  ],
+  "hardest": 0
+}

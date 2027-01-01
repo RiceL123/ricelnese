@@ -1,0 +1,102 @@
+{
+  "id": "scare-out-breakup-question",
+  "date": "2027-11-28",
+  "language": "zh-CN",
+  "source": {
+    "title": "Scare Out",
+    "titleZh": "惊蛰无声",
+    "kind": "movie",
+    "url": "https://www.youtube.com/watch?v=5SHHs3oy5Xk",
+    "start": 1075.8,
+    "end": 1077.6
+  },
+  "context": "In Scare Out (2026), a man being questioned about an old relationship answers 'We weren't compatible' and nothing else. His questioner replies.",
+  "hanzi": "能再多说几个字吗？",
+  "pinyin": "néng zài duō shuō jǐ gè zì ma?",
+  "translation": "Could you say a few more words?",
+  "chunks": [
+    {
+      "meaning": "could you say",
+      "accept": [
+        "say",
+        "tell",
+        "speak",
+        "talk",
+        "elaborate",
+        "expand",
+        "explain",
+        "be more specific",
+        "go into",
+        "give me",
+        "use",
+        "add"
+      ]
+    },
+    {
+      "meaning": "a few more words",
+      "accept": [
+        "few more words",
+        "more words",
+        "some more",
+        "bit more",
+        "little more",
+        "more than that",
+        "a few words more",
+        "more detail",
+        "more details",
+        "say more",
+        "tell me more",
+        "elaborate",
+        "expand",
+        "several more words",
+        "couple more words",
+        "more specific",
+        "few extra words",
+        "anything more",
+        "speak a bit more",
+        "talk a bit more",
+        "explain more",
+        "couple of words more",
+        "few more characters"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "能",
+      "pinyin": "néng",
+      "gloss": "can, could"
+    },
+    {
+      "hanzi": "再",
+      "pinyin": "zài",
+      "gloss": "further, again"
+    },
+    {
+      "hanzi": "多",
+      "pinyin": "duō",
+      "gloss": "more"
+    },
+    {
+      "hanzi": "说",
+      "pinyin": "shuō",
+      "gloss": "to say"
+    },
+    {
+      "hanzi": "几个",
+      "pinyin": "jǐ gè",
+      "gloss": "a few"
+    },
+    {
+      "hanzi": "字",
+      "pinyin": "zì",
+      "gloss": "word, character"
+    },
+    {
+      "hanzi": "吗",
+      "pinyin": "ma",
+      "gloss": "(question word)"
+    }
+  ],
+  "hardest": 1
+}

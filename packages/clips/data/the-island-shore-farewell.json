@@ -1,0 +1,89 @@
+{
+  "id": "the-island-shore-farewell",
+  "date": "2027-12-22",
+  "language": "zh-CN",
+  "source": {
+    "title": "The Island",
+    "titleZh": "一出好戏",
+    "kind": "movie",
+    "character": "Xiao Xing",
+    "url": "https://www.youtube.com/watch?v=dTN7JhVLPJI",
+    "start": 1928.35,
+    "end": 1930.4
+  },
+  "context": "In The Island (2018), Xiao Xing catches up with his cousin Ma Jin on the rocky shore and asks him to think again.",
+  "hanzi": "你一个人走，我实在是不放心。",
+  "pinyin": "nǐ yí gè rén zǒu, wǒ shízài shì bú fàngxīn.",
+  "translation": "I'm really worried about you leaving on your own.",
+  "chunks": [
+    {
+      "meaning": "you leaving on your own",
+      "accept": [
+        "alone",
+        "on your own",
+        "by yourself",
+        "all by yourself",
+        "solo",
+        "just you",
+        "without anyone",
+        "without me",
+        "one person",
+        "yourself",
+        "without company",
+        "unaccompanied"
+      ]
+    },
+    {
+      "meaning": "I'm really worried",
+      "accept": [
+        "worried",
+        "worry",
+        "worries",
+        "worrying",
+        "concerned",
+        "not at ease",
+        "uneasy",
+        "not feel at ease",
+        "anxious",
+        "not comfortable",
+        "uncomfortable",
+        "not feel comfortable",
+        "cannot relax",
+        "can not relax",
+        "cant relax",
+        "not rest easy",
+        "not feel good about",
+        "not reassured",
+        "nervous",
+        "not feel right",
+        "concerns me",
+        "not okay with",
+        "not trust",
+        "not feel safe"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "一个人",
+      "pinyin": "yí gè rén",
+      "gloss": "alone, by oneself"
+    },
+    {
+      "hanzi": "走",
+      "pinyin": "zǒu",
+      "gloss": "to leave, to go"
+    },
+    {
+      "hanzi": "实在",
+      "pinyin": "shízài",
+      "gloss": "really, truly"
+    },
+    {
+      "hanzi": "不放心",
+      "pinyin": "bú fàngxīn",
+      "gloss": "to be worried, not at ease"
+    }
+  ],
+  "hardest": 1
+}

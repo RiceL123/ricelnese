@@ -1,0 +1,112 @@
+{
+  "id": "chang-an-sunset-ride",
+  "date": "2027-12-14",
+  "language": "zh-CN",
+  "source": {
+    "title": "Chang An",
+    "titleZh": "长安三万里",
+    "kind": "movie",
+    "character": "Li Bai",
+    "url": "https://www.youtube.com/watch?v=yAtz02Gxdp0",
+    "start": 30.85,
+    "end": 34.86
+  },
+  "context": "In the animated film Chang An (2023), the famous poet Li Bai says how he wants to spend his life.",
+  "hanzi": "我李白到这世间走一回，要做就要做最难的事。",
+  "pinyin": "wǒ Lǐ Bái dào zhè shìjiān zǒu yì huí, yào zuò jiù yào zuò zuì nán de shì.",
+  "translation": "I, Li Bai, only walk this world once. If I do something, it will be the hardest thing there is.",
+  "chunks": [
+    {
+      "meaning": "I came into this world / live once",
+      "accept": [
+        "world",
+        "earth",
+        "life",
+        "live",
+        "lifetime",
+        "living",
+        "born",
+        "alive",
+        "lives",
+        "lived",
+        "exist"
+      ]
+    },
+    {
+      "meaning": "do / want to do",
+      "accept": [
+        "do",
+        "doing",
+        "done",
+        "does",
+        "did",
+        "take on",
+        "tackle",
+        "attempt",
+        "try",
+        "achieve",
+        "accomplish",
+        "pursue",
+        "choose",
+        "pick",
+        "seek",
+        "aim"
+      ]
+    },
+    {
+      "meaning": "the hardest things",
+      "accept": [
+        "hardest",
+        "most difficult",
+        "toughest",
+        "most challenging",
+        "most hard",
+        "greatest challenge",
+        "biggest challenge",
+        "greatest challenges",
+        "biggest challenges",
+        "difficultest",
+        "harder than",
+        "most arduous"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "世间",
+      "pinyin": "shìjiān",
+      "gloss": "this world"
+    },
+    {
+      "hanzi": "走一回",
+      "pinyin": "zǒu yì huí",
+      "gloss": "to walk through once, to make one trip"
+    },
+    {
+      "hanzi": "要…就要…",
+      "pinyin": "yào … jiù yào …",
+      "gloss": "if it is to be …, then it must be …"
+    },
+    {
+      "hanzi": "做",
+      "pinyin": "zuò",
+      "gloss": "to do"
+    },
+    {
+      "hanzi": "最",
+      "pinyin": "zuì",
+      "gloss": "most"
+    },
+    {
+      "hanzi": "难",
+      "pinyin": "nán",
+      "gloss": "hard, difficult"
+    },
+    {
+      "hanzi": "事",
+      "pinyin": "shì",
+      "gloss": "thing, matter"
+    }
+  ],
+  "hardest": 2
+}

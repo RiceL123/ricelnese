@@ -1,0 +1,121 @@
+{
+  "id": "blind-swordsman-old-man",
+  "date": "2027-11-27",
+  "language": "zh-CN",
+  "source": {
+    "title": "Eye for an Eye: The Blind Swordsman",
+    "titleZh": "目中无人",
+    "kind": "movie",
+    "character": "Blind Cheng",
+    "url": "https://www.youtube.com/watch?v=wJf8D1r0cfM",
+    "start": 413.27,
+    "end": 416.42
+  },
+  "context": "In Eye for an Eye: The Blind Swordsman (2022), a bride has just called out politely to the blind swordsman at her gate, who is wearing a big straw hat.",
+  "hanzi": "你看我像老丈吗？你比我还瞎。",
+  "pinyin": "nǐ kàn wǒ xiàng lǎozhàng ma? nǐ bǐ wǒ hái xiā.",
+  "translation": "Do I look like an old man to you? You're even blinder than me.",
+  "chunks": [
+    {
+      "meaning": "do I look like an old man",
+      "accept": [
+        "old man",
+        "old guy",
+        "old gentleman",
+        "elderly man",
+        "elderly",
+        "elder",
+        "old sir",
+        "old person",
+        "old fellow",
+        "old timer",
+        "old dude",
+        "old geezer",
+        "geezer",
+        "old grandpa",
+        "grandpa",
+        "grandfather",
+        "old uncle",
+        "old master",
+        "old folk",
+        "old bloke",
+        "look old",
+        "look that old",
+        "look so old",
+        "look like old",
+        "seem old",
+        "oldie",
+        "aged man",
+        "senior",
+        "old chap"
+      ]
+    },
+    {
+      "meaning": "even blinder than me",
+      "accept": [
+        "blinder",
+        "more blind",
+        "as blind as",
+        "blind than",
+        "blind even more",
+        "worse eyesight",
+        "worse sight",
+        "worse vision",
+        "eyes are worse",
+        "eyes are even worse",
+        "eyesight is worse",
+        "eyesight is even worse",
+        "vision is worse",
+        "see worse",
+        "see even worse",
+        "see less than",
+        "see even less",
+        "you are blind one",
+        "blind compared to me"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "看",
+      "pinyin": "kàn",
+      "gloss": "to look; (here) to think, judge"
+    },
+    {
+      "hanzi": "像",
+      "pinyin": "xiàng",
+      "gloss": "to look like, be like"
+    },
+    {
+      "hanzi": "老丈",
+      "pinyin": "lǎozhàng",
+      "gloss": "old sir (old-fashioned address)"
+    },
+    {
+      "hanzi": "吗",
+      "pinyin": "ma",
+      "gloss": "(question word)"
+    },
+    {
+      "hanzi": "比",
+      "pinyin": "bǐ",
+      "gloss": "than, compared with"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "me"
+    },
+    {
+      "hanzi": "还",
+      "pinyin": "hái",
+      "gloss": "even more"
+    },
+    {
+      "hanzi": "瞎",
+      "pinyin": "xiā",
+      "gloss": "blind"
+    }
+  ],
+  "hardest": 2
+}

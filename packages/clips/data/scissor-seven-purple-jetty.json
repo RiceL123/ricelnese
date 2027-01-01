@@ -1,0 +1,108 @@
+{
+  "id": "scissor-seven-purple-jetty",
+  "date": "2027-01-28",
+  "language": "zh-CN",
+  "source": {
+    "title": "Scissor Seven",
+    "titleZh": "刺客伍六七",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=fMPS-Y0nsjg",
+    "start": 1.4,
+    "end": 6.3
+  },
+  "context": "On a jetty in Scissor Seven (first shown in 2018), Seven's partner Dai Bo scolds the little chick Xiao Fei, who has just come back from a rescue.",
+  "hanzi": "我叫你带阿七回来，你救这个保安做什么？",
+  "pinyin": "wǒ jiào nǐ dài Ā Qī huílái, nǐ jiù zhège bǎo'ān zuò shénme?",
+  "translation": "I told you to bring Seven back. What did you save this security guard for?",
+  "chunks": [
+    {
+      "meaning": "I told you to",
+      "accept": [
+        "told you",
+        "tell you",
+        "asked you",
+        "ask you",
+        "telling you",
+        "asking you",
+        "said to",
+        "said bring",
+        "sent you",
+        "wanted you",
+        "ordered you",
+        "supposed to",
+        "i said"
+      ]
+    },
+    {
+      "meaning": "bring Seven back",
+      "accept": [
+        "seven",
+        "ah qi",
+        "a qi",
+        "aqi",
+        "qi back",
+        "7"
+      ]
+    },
+    {
+      "meaning": "why save",
+      "accept": [
+        "save",
+        "saved",
+        "saving",
+        "rescue",
+        "rescued",
+        "rescuing"
+      ]
+    },
+    {
+      "meaning": "this guard",
+      "accept": [
+        "guard",
+        "guards",
+        "bodyguard",
+        "security",
+        "security guy",
+        "bouncer"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "叫",
+      "pinyin": "jiào",
+      "gloss": "to tell (someone to do)"
+    },
+    {
+      "hanzi": "带…回来",
+      "pinyin": "dài … huílái",
+      "gloss": "to bring back"
+    },
+    {
+      "hanzi": "阿七",
+      "pinyin": "Ā Qī",
+      "gloss": "Seven (nickname)"
+    },
+    {
+      "hanzi": "救",
+      "pinyin": "jiù",
+      "gloss": "to save, to rescue"
+    },
+    {
+      "hanzi": "这个",
+      "pinyin": "zhège",
+      "gloss": "this"
+    },
+    {
+      "hanzi": "保安",
+      "pinyin": "bǎo'ān",
+      "gloss": "security guard"
+    },
+    {
+      "hanzi": "做什么",
+      "pinyin": "zuò shénme",
+      "gloss": "what for"
+    }
+  ],
+  "hardest": 5
+}

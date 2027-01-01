@@ -1,0 +1,131 @@
+{
+  "id": "tai-chi-zero-fallen-stranger",
+  "date": "2027-12-13",
+  "language": "zh-CN",
+  "source": {
+    "title": "Tai Chi Zero",
+    "titleZh": "太极1：从零开始",
+    "kind": "movie",
+    "character": "Chen Yuniang",
+    "url": "https://www.youtube.com/watch?v=ysSE-e-cQtg",
+    "start": 86.68,
+    "end": 89.25
+  },
+  "context": "In the kung fu film Tai Chi Zero (2012), Chen Yuniang crouches beside a stranger who has just been thrown to the ground in her village.",
+  "hanzi": "如果你觉得哪儿不舒服的话，尽管来找我。",
+  "pinyin": "rúguǒ nǐ juéde nǎr bù shūfu dehuà, jǐnguǎn lái zhǎo wǒ.",
+  "translation": "If you feel unwell anywhere, feel free to come and find me.",
+  "chunks": [
+    {
+      "meaning": "if you feel unwell",
+      "accept": [
+        "unwell",
+        "not well",
+        "not feel well",
+        "not feeling well",
+        "not feel good",
+        "not feeling good",
+        "not feel right",
+        "not feeling right",
+        "not feel ok",
+        "not feel okay",
+        "uncomfortable",
+        "not comfortable",
+        "discomfort",
+        "sick",
+        "ill",
+        "hurt",
+        "hurts",
+        "hurting",
+        "pain",
+        "sore",
+        "aches",
+        "feel bad",
+        "feeling bad",
+        "feels bad",
+        "feel off",
+        "feels off",
+        "feel wrong",
+        "feels wrong",
+        "something is wrong",
+        "anything is wrong",
+        "feel any pain",
+        "unpleasant",
+        "not feeling great",
+        "not feel great",
+        "feel worse",
+        "feel poorly",
+        "under weather"
+      ]
+    },
+    {
+      "meaning": "come and find me",
+      "accept": [
+        "find me",
+        "see me",
+        "look for me",
+        "come to me",
+        "come me",
+        "visit me",
+        "seek me",
+        "look me up",
+        "ask for me",
+        "get me",
+        "call me",
+        "call on me",
+        "talk to me",
+        "tell me",
+        "let me know",
+        "go to me",
+        "reach out to me",
+        "contact me",
+        "come over to me",
+        "come over and see me",
+        "ask me"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "如果…的话",
+      "pinyin": "rúguǒ … dehuà",
+      "gloss": "if …"
+    },
+    {
+      "hanzi": "觉得",
+      "pinyin": "juéde",
+      "gloss": "to feel, to think"
+    },
+    {
+      "hanzi": "哪儿",
+      "pinyin": "nǎr",
+      "gloss": "anywhere, where"
+    },
+    {
+      "hanzi": "不舒服",
+      "pinyin": "bù shūfu",
+      "gloss": "unwell, uncomfortable"
+    },
+    {
+      "hanzi": "尽管",
+      "pinyin": "jǐnguǎn",
+      "gloss": "feel free to, don't hesitate to"
+    },
+    {
+      "hanzi": "来",
+      "pinyin": "lái",
+      "gloss": "to come"
+    },
+    {
+      "hanzi": "找",
+      "pinyin": "zhǎo",
+      "gloss": "to look for"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "me"
+    }
+  ],
+  "hardest": 4
+}

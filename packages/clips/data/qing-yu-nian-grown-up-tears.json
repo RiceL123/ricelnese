@@ -1,0 +1,117 @@
+{
+  "id": "qing-yu-nian-grown-up-tears",
+  "date": "2027-09-26",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "Fan Xian",
+    "url": "https://www.youtube.com/watch?v=RXFmTsHKYtI",
+    "start": 44.22,
+    "end": 47.75
+  },
+  "context": "In Joy of Life season 2 (2024), Fan Xian sits with his younger brother Fan Sizhe, who insists that he is too old for tears.",
+  "hanzi": "有的时候长大了，想哭的时候更多。",
+  "pinyin": "yǒu de shíhou zhǎngdà le, xiǎng kū de shíhou gèng duō.",
+  "translation": "Sometimes, once you've grown up, there are even more times you want to cry.",
+  "chunks": [
+    {
+      "meaning": "when you grow up",
+      "accept": [
+        "grow up",
+        "grown up",
+        "growing up",
+        "grew up",
+        "grows up",
+        "grown",
+        "grownup",
+        "grownups",
+        "grown ups",
+        "adult",
+        "adults",
+        "adulthood",
+        "older",
+        "get old",
+        "getting old",
+        "become big",
+        "get big",
+        "grow older",
+        "mature"
+      ]
+    },
+    {
+      "meaning": "want to cry",
+      "accept": [
+        "cry",
+        "crying",
+        "cried",
+        "cries",
+        "weep",
+        "weeping",
+        "tears",
+        "tear up",
+        "sob",
+        "sobbing",
+        "bawl"
+      ]
+    },
+    {
+      "meaning": "more often",
+      "accept": [
+        "more",
+        "more often",
+        "even more",
+        "more times",
+        "more frequently",
+        "more moments",
+        "increase",
+        "increases",
+        "often"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "有的时候",
+      "pinyin": "yǒu de shíhou",
+      "gloss": "sometimes"
+    },
+    {
+      "hanzi": "长大",
+      "pinyin": "zhǎngdà",
+      "gloss": "to grow up"
+    },
+    {
+      "hanzi": "了",
+      "pinyin": "le",
+      "gloss": "(marks a change)"
+    },
+    {
+      "hanzi": "想",
+      "pinyin": "xiǎng",
+      "gloss": "to want to, to feel like"
+    },
+    {
+      "hanzi": "哭",
+      "pinyin": "kū",
+      "gloss": "to cry"
+    },
+    {
+      "hanzi": "的时候",
+      "pinyin": "de shíhou",
+      "gloss": "times when…"
+    },
+    {
+      "hanzi": "更",
+      "pinyin": "gèng",
+      "gloss": "even more"
+    },
+    {
+      "hanzi": "多",
+      "pinyin": "duō",
+      "gloss": "many, much"
+    }
+  ],
+  "hardest": 1
+}

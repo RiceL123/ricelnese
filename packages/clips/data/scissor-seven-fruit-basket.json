@@ -1,0 +1,94 @@
+{
+  "id": "scissor-seven-fruit-basket",
+  "date": "2027-08-17",
+  "language": "zh-CN",
+  "source": {
+    "title": "Scissor Seven",
+    "titleZh": "刺客伍六七",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=V1ORI3RYPj4",
+    "start": 13.3,
+    "end": 15.32
+  },
+  "context": "In Scissor Seven (first shown in 2018), a long-haired man pushes a basket of fruit on Seven, who is on his way to Thirteen's family home.",
+  "hanzi": "怎么可以两手空空呢？",
+  "pinyin": "zěnme kěyǐ liǎng shǒu kōngkōng ne?",
+  "translation": "How can you go empty-handed?",
+  "chunks": [
+    {
+      "meaning": "how can you",
+      "accept": [
+        "how can",
+        "how could",
+        "can not",
+        "could not",
+        "should not",
+        "must not",
+        "not okay",
+        "not ok",
+        "how is it okay",
+        "not allowed",
+        "how do you",
+        "how are you",
+        "not right",
+        "why would you",
+        "why are you",
+        "how dare",
+        "not supposed to",
+        "no way",
+        "do not",
+        "surely not"
+      ]
+    },
+    {
+      "meaning": "empty-handed",
+      "accept": [
+        "empty handed",
+        "empty hands",
+        "hands empty",
+        "hands are empty",
+        "hands be empty",
+        "both hands empty",
+        "with nothing",
+        "bring nothing",
+        "bringing nothing",
+        "without anything",
+        "without bringing",
+        "not bring anything",
+        "not bringing anything",
+        "nothing in your hands",
+        "without a gift",
+        "without gift",
+        "without present",
+        "without gifts",
+        "no gift",
+        "no gifts",
+        "not bring a gift",
+        "with no"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "怎么",
+      "pinyin": "zěnme",
+      "gloss": "how"
+    },
+    {
+      "hanzi": "可以",
+      "pinyin": "kěyǐ",
+      "gloss": "may, to be all right to"
+    },
+    {
+      "hanzi": "两手空空",
+      "pinyin": "liǎng shǒu kōngkōng",
+      "gloss": "empty-handed (both hands empty)"
+    },
+    {
+      "hanzi": "呢",
+      "pinyin": "ne",
+      "gloss": "(softens a question)"
+    }
+  ],
+  "hardest": 2
+}

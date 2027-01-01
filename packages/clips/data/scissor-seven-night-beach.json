@@ -1,0 +1,126 @@
+{
+  "id": "scissor-seven-night-beach",
+  "date": "2027-10-10",
+  "language": "zh-CN",
+  "source": {
+    "title": "Scissor Seven",
+    "titleZh": "刺客伍六七",
+    "kind": "show",
+    "character": "He Dachun",
+    "url": "https://www.youtube.com/watch?v=uInqOCNJ548",
+    "start": 17.3,
+    "end": 21.55
+  },
+  "context": "In a beach scene of Scissor Seven season 2 (2019), the assassin Eleven has been flirting with the stone-faced bodyguard He Dachun, who finally turns to her.",
+  "hanzi": "你刚刚叫我吗？我又不帅，我以为你在叫别人。",
+  "pinyin": "nǐ gānggāng jiào wǒ ma? wǒ yòu bú shuài, wǒ yǐwéi nǐ zài jiào biérén.",
+  "translation": "Were you calling me just now? I'm not handsome, so I thought you were calling someone else.",
+  "chunks": [
+    {
+      "meaning": "were you calling me",
+      "accept": [
+        "calling me",
+        "call me",
+        "called me",
+        "calling for me",
+        "talking to me",
+        "speaking to me",
+        "talk to me",
+        "mean me",
+        "shouting me",
+        "shouting at me",
+        "referring to me",
+        "you meant me",
+        "addressing me",
+        "calling out to me",
+        "me you were calling",
+        "me you called",
+        "me you are calling"
+      ]
+    },
+    {
+      "meaning": "I am not handsome",
+      "accept": [
+        "not handsome",
+        "not good looking",
+        "not hot",
+        "not attractive",
+        "not cute",
+        "not pretty",
+        "not even handsome",
+        "not that handsome",
+        "not exactly handsome",
+        "not particularly handsome",
+        "not really handsome",
+        "not very handsome",
+        "not a handsome",
+        "not hunk",
+        "not cool",
+        "ugly",
+        "not even good looking",
+        "not that good looking",
+        "not like i am handsome"
+      ]
+    },
+    {
+      "meaning": "I thought you were calling someone else",
+      "accept": [
+        "someone else",
+        "somebody else",
+        "another person",
+        "other people",
+        "other person",
+        "another guy",
+        "another man",
+        "other guy",
+        "others",
+        "some other",
+        "someone other",
+        "different person"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "刚刚",
+      "pinyin": "gānggāng",
+      "gloss": "just now"
+    },
+    {
+      "hanzi": "叫",
+      "pinyin": "jiào",
+      "gloss": "to call"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I, me"
+    },
+    {
+      "hanzi": "又",
+      "pinyin": "yòu",
+      "gloss": "(stresses the \"not\") after all"
+    },
+    {
+      "hanzi": "帅",
+      "pinyin": "shuài",
+      "gloss": "handsome"
+    },
+    {
+      "hanzi": "以为",
+      "pinyin": "yǐwéi",
+      "gloss": "to think (wrongly)"
+    },
+    {
+      "hanzi": "在",
+      "pinyin": "zài",
+      "gloss": "(action in progress)"
+    },
+    {
+      "hanzi": "别人",
+      "pinyin": "biérén",
+      "gloss": "someone else"
+    }
+  ],
+  "hardest": 5
+}

@@ -1,0 +1,99 @@
+{
+  "id": "go-ahead-pickled-radish",
+  "date": "2027-08-04",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "Li Jianjian",
+    "url": "https://www.youtube.com/watch?v=o2E3ze7ctCs",
+    "start": 2019.6,
+    "end": 2021.52
+  },
+  "context": "In Go Ahead (2020), Li Jianjian is caught late at night at the kitchen table with a bowl of pickled radish.",
+  "hanzi": "再吃三根我就不吃了。",
+  "pinyin": "zài chī sān gēn wǒ jiù bù chī le.",
+  "translation": "Three more pieces and then I'll stop eating.",
+  "chunks": [
+    {
+      "meaning": "three more",
+      "accept": [
+        "three more",
+        "3 more",
+        "another three",
+        "another 3",
+        "three pieces more",
+        "3 pieces more",
+        "three sticks",
+        "3 sticks",
+        "three pieces",
+        "3 pieces",
+        "three strips",
+        "3 strips",
+        "after three",
+        "after 3",
+        "last three",
+        "last 3",
+        "three extra",
+        "eat three and",
+        "eat three then",
+        "eat 3 and",
+        "eat 3 then",
+        "only three",
+        "just three"
+      ]
+    },
+    {
+      "meaning": "then I'll stop eating",
+      "accept": [
+        "stop",
+        "stopping",
+        "stopped",
+        "not eat",
+        "not eating",
+        "not eat any more",
+        "done",
+        "quit",
+        "finished",
+        "will finish",
+        "that is it",
+        "no more",
+        "be it",
+        "enough",
+        "last three",
+        "last 3",
+        "call it day",
+        "call it night"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "再",
+      "pinyin": "zài",
+      "gloss": "again, more"
+    },
+    {
+      "hanzi": "吃",
+      "pinyin": "chī",
+      "gloss": "to eat"
+    },
+    {
+      "hanzi": "三根",
+      "pinyin": "sān gēn",
+      "gloss": "three (long thin pieces)"
+    },
+    {
+      "hanzi": "就",
+      "pinyin": "jiù",
+      "gloss": "then"
+    },
+    {
+      "hanzi": "不…了",
+      "pinyin": "bù … le",
+      "gloss": "not any more"
+    }
+  ],
+  "hardest": 2
+}

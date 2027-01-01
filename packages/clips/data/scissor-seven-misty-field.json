@@ -1,0 +1,122 @@
+{
+  "id": "scissor-seven-misty-field",
+  "date": "2027-04-13",
+  "language": "zh-CN",
+  "source": {
+    "title": "Scissor Seven",
+    "titleZh": "刺客伍六七",
+    "kind": "show",
+    "character": "Thirteen",
+    "url": "https://www.youtube.com/watch?v=xD7Osk5XR3Q",
+    "start": 25.15,
+    "end": 29.45
+  },
+  "context": "In Scissor Seven (first shown in 2018), Thirteen keeps her back to the battered Seven and brings up a present he once gave her.",
+  "hanzi": "上次你送的泳衣太丑了，我自己买了一条白色的裙子。",
+  "pinyin": "shàng cì nǐ sòng de yǒngyī tài chǒu le, wǒ zìjǐ mǎi le yì tiáo báisè de qúnzi.",
+  "translation": "The swimsuit you gave me last time was too ugly. I bought myself a white skirt.",
+  "chunks": [
+    {
+      "meaning": "the swimsuit you gave me",
+      "accept": [
+        "swimsuit",
+        "swimwear",
+        "swim suit",
+        "bathing suit",
+        "bikini",
+        "swimming suit",
+        "swimming costume",
+        "bathers",
+        "togs",
+        "swimmers"
+      ]
+    },
+    {
+      "meaning": "was too ugly",
+      "accept": [
+        "ugly",
+        "hideous",
+        "horrible",
+        "awful",
+        "ugliest",
+        "terrible",
+        "not pretty",
+        "unattractive",
+        "horrendous",
+        "not look good",
+        "looks bad",
+        "looked bad",
+        "atrocious"
+      ]
+    },
+    {
+      "meaning": "I bought myself",
+      "accept": [
+        "bought",
+        "buy",
+        "buying",
+        "purchased",
+        "got myself",
+        "went and got",
+        "got my own",
+        "picked up",
+        "i got"
+      ]
+    },
+    {
+      "meaning": "a white skirt",
+      "accept": [
+        "white skirt",
+        "white dress",
+        "skirt that is white",
+        "dress that is white",
+        "skirt in white",
+        "dress in white",
+        "white one piece dress"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "上次",
+      "pinyin": "shàng cì",
+      "gloss": "last time"
+    },
+    {
+      "hanzi": "送",
+      "pinyin": "sòng",
+      "gloss": "to give as a present"
+    },
+    {
+      "hanzi": "泳衣",
+      "pinyin": "yǒngyī",
+      "gloss": "swimsuit"
+    },
+    {
+      "hanzi": "丑",
+      "pinyin": "chǒu",
+      "gloss": "ugly"
+    },
+    {
+      "hanzi": "自己",
+      "pinyin": "zìjǐ",
+      "gloss": "oneself"
+    },
+    {
+      "hanzi": "买",
+      "pinyin": "mǎi",
+      "gloss": "to buy"
+    },
+    {
+      "hanzi": "白色",
+      "pinyin": "báisè",
+      "gloss": "white"
+    },
+    {
+      "hanzi": "裙子",
+      "pinyin": "qúnzi",
+      "gloss": "skirt, dress"
+    }
+  ],
+  "hardest": 2
+}

@@ -1,0 +1,130 @@
+{
+  "id": "scissor-seven-purple-coat",
+  "date": "2027-09-04",
+  "language": "zh-CN",
+  "source": {
+    "title": "Scissor Seven",
+    "titleZh": "刺客伍六七",
+    "kind": "show",
+    "character": "Seven",
+    "url": "https://www.youtube.com/watch?v=CQiHsmxJmr4",
+    "start": 175.72,
+    "end": 180.9
+  },
+  "context": "In a joke preview for Scissor Seven season 3 (2021), Seven has just changed into a purple costume when Thirteen turns up beside him.",
+  "hanzi": "诶，这…这么快就来啊？这…第三季还没做完喔。",
+  "pinyin": "éi, zhè… zhème kuài jiù lái a? zhè… dì sān jì hái méi zuò wán o.",
+  "translation": "Huh, you're here so soon? Season three isn't finished yet.",
+  "chunks": [
+    {
+      "meaning": "came so soon",
+      "accept": [
+        "so soon",
+        "so fast",
+        "so quick",
+        "so quickly",
+        "so early",
+        "too soon",
+        "too early",
+        "too fast",
+        "already",
+        "that fast",
+        "that soon",
+        "that quickly",
+        "that quick",
+        "this soon",
+        "this fast",
+        "this early",
+        "this quickly",
+        "this quick",
+        "early",
+        "quickly",
+        "fast",
+        "soon",
+        "quick"
+      ]
+    },
+    {
+      "meaning": "season three",
+      "accept": [
+        "season three",
+        "season 3",
+        "third season",
+        "3rd season",
+        "s3",
+        "series three",
+        "series 3",
+        "third series"
+      ]
+    },
+    {
+      "meaning": "not finished yet",
+      "accept": [
+        "not finished",
+        "not done",
+        "not complete",
+        "not completed",
+        "not ready",
+        "not been finished",
+        "not been completed",
+        "unfinished",
+        "not finish",
+        "not made yet",
+        "not finished making",
+        "not been made",
+        "still being made",
+        "still making",
+        "still working on",
+        "still in production",
+        "still not done",
+        "still not finished",
+        "not over",
+        "incomplete",
+        "not wrapped up"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "这么",
+      "pinyin": "zhème",
+      "gloss": "so, this"
+    },
+    {
+      "hanzi": "快",
+      "pinyin": "kuài",
+      "gloss": "fast, soon"
+    },
+    {
+      "hanzi": "就",
+      "pinyin": "jiù",
+      "gloss": "already, as early as that"
+    },
+    {
+      "hanzi": "来",
+      "pinyin": "lái",
+      "gloss": "to come"
+    },
+    {
+      "hanzi": "第三",
+      "pinyin": "dì sān",
+      "gloss": "third"
+    },
+    {
+      "hanzi": "季",
+      "pinyin": "jì",
+      "gloss": "season"
+    },
+    {
+      "hanzi": "还没",
+      "pinyin": "hái méi",
+      "gloss": "not yet"
+    },
+    {
+      "hanzi": "做完",
+      "pinyin": "zuò wán",
+      "gloss": "to finish making"
+    }
+  ],
+  "hardest": 5
+}

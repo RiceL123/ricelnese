@@ -3,7 +3,7 @@ import type { Clip } from '@ricelnese/core'
 export interface Title {
   /** When it first came out. */
   year: number
-  /** Left out for games. */
+  /** Left out for games, and for memes that are not from a show or film. */
   form?: 'Donghua' | 'Live action'
   /** Who directed it. Left empty for games. */
   creators: string[]
@@ -221,6 +221,11 @@ export const titles: Record<string, Title> = {
     year: 2020, creators: [], studios: ['miHoYo'],
     genres: ['Adventure', 'Visual novel'], tags: ['Detectives', 'Free to play', 'Gacha', 'Otome'],
     sources: ['https://en.wikipedia.org/wiki/Tears_of_Themis'],
+  },
+  'Never Say Die': {
+    year: 2017, form: 'Live action', creators: ['Song Yang', 'Zhang Chiyu'], studios: ['Fun Age Pictures', 'New Classics Media'],
+    genres: ['Comedy', 'Fantasy', 'Sports'], tags: ['Body swapping'],
+    sources: ['https://en.wikipedia.org/wiki/Never_Say_Die_(2017_film)'],
   },
 }
 

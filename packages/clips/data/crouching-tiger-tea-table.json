@@ -1,0 +1,118 @@
+{
+  "id": "crouching-tiger-tea-table",
+  "date": "2027-12-12",
+  "language": "zh-CN",
+  "source": {
+    "title": "Crouching Tiger, Hidden Dragon",
+    "titleZh": "卧虎藏龙",
+    "kind": "movie",
+    "character": "Yu Shu Lien",
+    "url": "https://www.youtube.com/watch?v=noLAdkr7WzY",
+    "start": 54.15,
+    "end": 57.95
+  },
+  "context": "In Crouching Tiger, Hidden Dragon (2000), Yu Shu Lien talks with Li Mu Bai over tea beside a bamboo grove.",
+  "hanzi": "刚才你握着我的手，你能感觉到它的真实吗？",
+  "pinyin": "gāngcái nǐ wòzhe wǒ de shǒu, nǐ néng gǎnjué dào tā de zhēnshí ma?",
+  "translation": "When you held my hand just now, could you feel that it was real?",
+  "chunks": [
+    {
+      "meaning": "you held my hand just now",
+      "accept": [
+        "held my hand",
+        "hold my hand",
+        "holding my hand",
+        "held my hands",
+        "holding my hands",
+        "hold my hands",
+        "held onto my hand",
+        "grasped my hand",
+        "grasping my hand",
+        "gripped my hand",
+        "gripping my hand",
+        "grabbed my hand",
+        "took my hand",
+        "touched my hand",
+        "my hand was in yours",
+        "clasped my hand",
+        "holding on to my hand",
+        "holding onto my hand"
+      ]
+    },
+    {
+      "meaning": "could you feel",
+      "accept": [
+        "feel",
+        "felt",
+        "sense",
+        "sensed",
+        "feeling",
+        "feels",
+        "was not that real",
+        "was not it real",
+        "notice",
+        "perceive",
+        "did it seem"
+      ]
+    },
+    {
+      "meaning": "it was real",
+      "accept": [
+        "real",
+        "reality",
+        "realness",
+        "truth",
+        "true",
+        "authentic",
+        "genuine",
+        "realism",
+        "authenticity",
+        "truly there",
+        "really there"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "刚才",
+      "pinyin": "gāngcái",
+      "gloss": "just now"
+    },
+    {
+      "hanzi": "握",
+      "pinyin": "wò",
+      "gloss": "to hold, to grip"
+    },
+    {
+      "hanzi": "着",
+      "pinyin": "zhe",
+      "gloss": "(ongoing action) -ing"
+    },
+    {
+      "hanzi": "手",
+      "pinyin": "shǒu",
+      "gloss": "hand"
+    },
+    {
+      "hanzi": "能",
+      "pinyin": "néng",
+      "gloss": "can"
+    },
+    {
+      "hanzi": "感觉到",
+      "pinyin": "gǎnjué dào",
+      "gloss": "to feel, to sense"
+    },
+    {
+      "hanzi": "它",
+      "pinyin": "tā",
+      "gloss": "it"
+    },
+    {
+      "hanzi": "真实",
+      "pinyin": "zhēnshí",
+      "gloss": "real; realness"
+    }
+  ],
+  "hardest": 1
+}

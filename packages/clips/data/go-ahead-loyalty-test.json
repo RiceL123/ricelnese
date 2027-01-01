@@ -1,0 +1,108 @@
+{
+  "id": "go-ahead-loyalty-test",
+  "date": "2027-10-15",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "character": "Tang Can",
+    "url": "https://www.youtube.com/watch?v=JaYCMq2g7Tk",
+    "start": 2139.15,
+    "end": 2143.3
+  },
+  "context": "In Go Ahead (2020), Tang Can teases her friend, who is sure that he is He Ziqiu's best buddy, and compares him with Ling Xiao.",
+  "hanzi": "你想想，你跟凌霄同时掉在水里边，贺子秋会救谁？",
+  "pinyin": "nǐ xiǎngxiang, nǐ gēn Líng Xiāo tóngshí diào zài shuǐ lǐbian, Hè Zǐqiū huì jiù shéi?",
+  "translation": "Think about it: if you and Ling Xiao fell in the water at the same time, who would He Ziqiu save?",
+  "chunks": [
+    {
+      "meaning": "you and Ling Xiao",
+      "accept": [
+        "you and ling",
+        "you and lin",
+        "you and xiao",
+        "you and him",
+        "you with ling",
+        "you with lin",
+        "ling xiao and you",
+        "lin xiao and you",
+        "both of you",
+        "you both",
+        "you two",
+        "you and"
+      ]
+    },
+    {
+      "meaning": "fell into the water at the same time",
+      "accept": [
+        "fall in",
+        "fell in",
+        "falling in",
+        "fall into",
+        "fell into",
+        "falling into",
+        "fallen in",
+        "fallen into",
+        "drown",
+        "drowning",
+        "drowned",
+        "drop in",
+        "dropped in",
+        "dropped into",
+        "drop into",
+        "in water",
+        "into water",
+        "in river",
+        "in lake",
+        "in sea"
+      ]
+    },
+    {
+      "meaning": "who would he save",
+      "accept": [
+        "save",
+        "saves",
+        "rescue",
+        "rescues",
+        "saving",
+        "rescuing",
+        "help first",
+        "pull out"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "想想",
+      "pinyin": "xiǎngxiang",
+      "gloss": "to think about it"
+    },
+    {
+      "hanzi": "同时",
+      "pinyin": "tóngshí",
+      "gloss": "at the same time"
+    },
+    {
+      "hanzi": "掉",
+      "pinyin": "diào",
+      "gloss": "to fall"
+    },
+    {
+      "hanzi": "水里边",
+      "pinyin": "shuǐ lǐbian",
+      "gloss": "in the water"
+    },
+    {
+      "hanzi": "救",
+      "pinyin": "jiù",
+      "gloss": "to save, to rescue"
+    },
+    {
+      "hanzi": "谁",
+      "pinyin": "shéi",
+      "gloss": "who"
+    }
+  ],
+  "hardest": 1
+}

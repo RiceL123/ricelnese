@@ -1,0 +1,132 @@
+{
+  "id": "scissor-seven-wooden-bars",
+  "date": "2027-04-27",
+  "language": "zh-CN",
+  "source": {
+    "title": "Scissor Seven",
+    "titleZh": "刺客伍六七",
+    "kind": "show",
+    "character": "Seven",
+    "url": "https://www.youtube.com/watch?v=CQiHsmxJmr4",
+    "start": 153.25,
+    "end": 156.4
+  },
+  "context": "In a preview for Scissor Seven season 3 (2021), Seven is behind bars when he is offered a beautiful bride in return for stealing something.",
+  "hanzi": "这怎么行啊！我对梅小姐是很专一的。",
+  "pinyin": "zhè zěnme xíng a! wǒ duì Méi xiǎojiě shì hěn zhuānyī de.",
+  "translation": "No way! I'm completely devoted to Miss Mei.",
+  "chunks": [
+    {
+      "meaning": "that will not do",
+      "accept": [
+        "how can",
+        "how could",
+        "no way",
+        "not do",
+        "not okay",
+        "not ok",
+        "not work",
+        "not possible",
+        "impossible",
+        "not acceptable",
+        "unacceptable",
+        "not right",
+        "can not",
+        "not going to work",
+        "out of question",
+        "not happening",
+        "how would",
+        "how is that",
+        "not allowed",
+        "absolutely not",
+        "never",
+        "not fly",
+        "that is no good",
+        "not good",
+        "not fine",
+        "that is wrong",
+        "no no",
+        "i refuse",
+        "not go"
+      ]
+    },
+    {
+      "meaning": "Miss Mei",
+      "accept": [
+        "miss mei",
+        "ms mei",
+        "mei",
+        "miss plum",
+        "ms plum",
+        "lady mei",
+        "miss may",
+        "ms may",
+        "miss plum blossom",
+        "thirteen"
+      ]
+    },
+    {
+      "meaning": "I am devoted to",
+      "accept": [
+        "devoted",
+        "faithful",
+        "loyal",
+        "committed",
+        "dedicated",
+        "true to",
+        "only love",
+        "only loves",
+        "only have eyes",
+        "only have feelings",
+        "only one for me",
+        "single minded",
+        "single mindedly",
+        "exclusive",
+        "exclusively",
+        "one woman man",
+        "wholehearted",
+        "wholeheartedly",
+        "only like",
+        "only want",
+        "only into",
+        "devotion",
+        "heart belongs",
+        "love only",
+        "monogamous"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "怎么",
+      "pinyin": "zěnme",
+      "gloss": "how"
+    },
+    {
+      "hanzi": "行",
+      "pinyin": "xíng",
+      "gloss": "to be okay, will do"
+    },
+    {
+      "hanzi": "对",
+      "pinyin": "duì",
+      "gloss": "towards"
+    },
+    {
+      "hanzi": "梅小姐",
+      "pinyin": "Méi xiǎojiě",
+      "gloss": "Miss Mei (Plum Blossom Thirteen)"
+    },
+    {
+      "hanzi": "很",
+      "pinyin": "hěn",
+      "gloss": "very"
+    },
+    {
+      "hanzi": "专一",
+      "pinyin": "zhuānyī",
+      "gloss": "devoted, faithful to one person"
+    }
+  ],
+  "hardest": 5
+}

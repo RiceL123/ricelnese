@@ -1,0 +1,127 @@
+{
+  "id": "nobody-late-dinner",
+  "date": "2027-11-25",
+  "language": "zh-CN",
+  "source": {
+    "title": "Nobody",
+    "titleZh": "浪浪山小妖怪",
+    "kind": "movie",
+    "url": "https://www.youtube.com/watch?v=59WTgd35QyQ",
+    "start": 61.47,
+    "end": 64.82
+  },
+  "context": "In the animated film Nobody (2025), an old monk watches a toad monster, disguised as a famous travelling monk, gulp down a bowl of food.",
+  "hanzi": "这是多长时间没吃饭了？脸都绿了。",
+  "pinyin": "zhè shì duō cháng shíjiān méi chīfàn le? liǎn dōu lǜ le.",
+  "translation": "How long has it been since you last ate? Your face has gone green.",
+  "chunks": [
+    {
+      "meaning": "how long",
+      "accept": [
+        "how long",
+        "how many days",
+        "how much time",
+        "when was last time",
+        "when did you last",
+        "when is last time",
+        "when last did",
+        "been long time",
+        "been a long time",
+        "been so long",
+        "been ages",
+        "been a while",
+        "such long time",
+        "so long",
+        "how many hours"
+      ]
+    },
+    {
+      "meaning": "without eating",
+      "accept": [
+        "not eat",
+        "not eaten",
+        "not eating",
+        "not had food",
+        "not had meal",
+        "not had any food",
+        "not had anything to eat",
+        "without eating",
+        "without food",
+        "without meal",
+        "without a meal",
+        "since you ate",
+        "since you last ate",
+        "since you have eaten",
+        "since you had",
+        "since your last meal",
+        "since he ate",
+        "since he last ate",
+        "since he has eaten",
+        "since his last meal",
+        "last time you ate",
+        "last time you had",
+        "last time you have eaten",
+        "last time he ate",
+        "last ate",
+        "last eat",
+        "last eaten",
+        "last have meal",
+        "last have food",
+        "last had food",
+        "last had meal",
+        "last meal",
+        "gone hungry",
+        "been hungry",
+        "starving",
+        "starved",
+        "go hungry",
+        "since eating",
+        "since last eating",
+        "since you have had",
+        "since eaten",
+        "not you eaten",
+        "not he eaten",
+        "have you not eaten"
+      ]
+    },
+    {
+      "meaning": "face is green",
+      "accept": [
+        "green"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "多长时间",
+      "pinyin": "duō cháng shíjiān",
+      "gloss": "how long"
+    },
+    {
+      "hanzi": "没",
+      "pinyin": "méi",
+      "gloss": "have not"
+    },
+    {
+      "hanzi": "吃饭",
+      "pinyin": "chīfàn",
+      "gloss": "to eat, to have a meal"
+    },
+    {
+      "hanzi": "脸",
+      "pinyin": "liǎn",
+      "gloss": "face"
+    },
+    {
+      "hanzi": "都",
+      "pinyin": "dōu",
+      "gloss": "even (here: it has gone so far that …)"
+    },
+    {
+      "hanzi": "绿",
+      "pinyin": "lǜ",
+      "gloss": "green"
+    }
+  ],
+  "hardest": 4
+}

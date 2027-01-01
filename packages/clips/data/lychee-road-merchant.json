@@ -1,0 +1,100 @@
+{
+  "id": "lychee-road-merchant",
+  "date": "2027-12-19",
+  "language": "zh-CN",
+  "source": {
+    "title": "The Lychee Road",
+    "titleZh": "长安的荔枝",
+    "kind": "movie",
+    "character": "Su Liang",
+    "url": "https://www.youtube.com/watch?v=2l43DsYZjlQ",
+    "start": 1803.45,
+    "end": 1806.1
+  },
+  "context": "In The Lychee Road (2025), merchant Su Liang has just agreed a price with Li Shande over a table of food.",
+  "hanzi": "跟先生做生意真是开心！",
+  "pinyin": "gēn xiānsheng zuò shēngyi zhēnshi kāixīn!",
+  "translation": "It's a real pleasure doing business with you, sir!",
+  "chunks": [
+    {
+      "meaning": "doing business with you, sir",
+      "accept": [
+        "do business",
+        "doing business",
+        "trade with you",
+        "trading with you",
+        "make a deal",
+        "making a deal",
+        "making deals",
+        "dealing with you",
+        "deal with you",
+        "work with you",
+        "working with you",
+        "business with you",
+        "business with sir",
+        "business with mister",
+        "business with mr",
+        "business with him",
+        "business together",
+        "did business",
+        "done business",
+        "conduct business",
+        "conducting business"
+      ]
+    },
+    {
+      "meaning": "it's a real pleasure",
+      "accept": [
+        "pleasure",
+        "happy",
+        "pleased",
+        "joy",
+        "joyful",
+        "fun",
+        "delight",
+        "delightful",
+        "enjoy",
+        "enjoyable",
+        "glad",
+        "pleasant",
+        "great",
+        "nice",
+        "wonderful",
+        "enjoyed",
+        "love",
+        "makes me so happy",
+        "delighted",
+        "good time",
+        "cheerful"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "跟",
+      "pinyin": "gēn",
+      "gloss": "with"
+    },
+    {
+      "hanzi": "先生",
+      "pinyin": "xiānsheng",
+      "gloss": "sir, Mr. (here: you)"
+    },
+    {
+      "hanzi": "做生意",
+      "pinyin": "zuò shēngyi",
+      "gloss": "to do business"
+    },
+    {
+      "hanzi": "真是",
+      "pinyin": "zhēnshi",
+      "gloss": "really, truly"
+    },
+    {
+      "hanzi": "开心",
+      "pinyin": "kāixīn",
+      "gloss": "happy"
+    }
+  ],
+  "hardest": 0
+}

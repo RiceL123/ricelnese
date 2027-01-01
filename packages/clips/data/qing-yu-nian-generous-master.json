@@ -1,0 +1,117 @@
+{
+  "id": "qing-yu-nian-generous-master",
+  "date": "2027-02-19",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "Fan Xian",
+    "url": "https://www.youtube.com/watch?v=gusKWxNw5kQ",
+    "start": 82.2,
+    "end": 84.55
+  },
+  "context": "In Joy of Life season 2 (2024), Fan Xian is stunned by the priceless book that a grandmaster has sent him for his wedding.",
+  "hanzi": "这大师随礼都这么重的吗？",
+  "pinyin": "zhè dàshī suílǐ dōu zhème zhòng de ma?",
+  "translation": "Do grandmasters always give such generous gifts?",
+  "chunks": [
+    {
+      "meaning": "the master",
+      "accept": [
+        "master",
+        "masters",
+        "grandmaster",
+        "grandmasters",
+        "grand master",
+        "grand masters",
+        "great master",
+        "guru",
+        "expert",
+        "experts"
+      ]
+    },
+    {
+      "meaning": "giving gifts",
+      "accept": [
+        "gift",
+        "gifts",
+        "present",
+        "presents",
+        "gifting",
+        "giving",
+        "gives",
+        "give",
+        "gave",
+        "wedding money"
+      ]
+    },
+    {
+      "meaning": "so generous",
+      "accept": [
+        "generous",
+        "generously",
+        "generosity",
+        "heavy",
+        "big",
+        "expensive",
+        "lavish",
+        "extravagant",
+        "valuable",
+        "so much",
+        "hefty",
+        "precious",
+        "huge",
+        "large",
+        "grand",
+        "weighty",
+        "pricey",
+        "costly",
+        "substantial",
+        "great",
+        "priceless",
+        "luxurious",
+        "fancy",
+        "good"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "这",
+      "pinyin": "zhè",
+      "gloss": "this"
+    },
+    {
+      "hanzi": "大师",
+      "pinyin": "dàshī",
+      "gloss": "great master"
+    },
+    {
+      "hanzi": "随礼",
+      "pinyin": "suílǐ",
+      "gloss": "to give a gift (at a wedding)"
+    },
+    {
+      "hanzi": "都",
+      "pinyin": "dōu",
+      "gloss": "all, always"
+    },
+    {
+      "hanzi": "这么",
+      "pinyin": "zhème",
+      "gloss": "so, this"
+    },
+    {
+      "hanzi": "重",
+      "pinyin": "zhòng",
+      "gloss": "heavy; generous (of a gift)"
+    },
+    {
+      "hanzi": "吗",
+      "pinyin": "ma",
+      "gloss": "(question)"
+    }
+  ],
+  "hardest": 2
+}

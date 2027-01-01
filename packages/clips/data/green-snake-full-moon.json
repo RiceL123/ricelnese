@@ -1,0 +1,92 @@
+{
+  "id": "green-snake-full-moon",
+  "date": "2027-12-15",
+  "language": "zh-CN",
+  "source": {
+    "title": "Green Snake",
+    "titleZh": "白蛇2：青蛇劫起",
+    "kind": "movie",
+    "character": "Xiaoqing",
+    "url": "https://www.youtube.com/watch?v=4A9CUs5AMjM",
+    "start": 53.6,
+    "end": 55.4
+  },
+  "context": "In the animated film Green Snake (2021), Xiaoqing is trapped in a strange ruined city and swears what she will do once she gets out.",
+  "hanzi": "我要去救我姐姐。",
+  "pinyin": "wǒ yào qù jiù wǒ jiějie.",
+  "translation": "I'm going to save my sister.",
+  "chunks": [
+    {
+      "meaning": "I want to / am going to",
+      "accept": [
+        "i want",
+        "i will",
+        "i am",
+        "i need",
+        "i have to",
+        "i must",
+        "i have got to",
+        "i got to",
+        "i shall",
+        "i would",
+        "let me",
+        "i wanna",
+        "i gotta",
+        "i plan",
+        "i intend",
+        "i should",
+        "going to",
+        "gonna",
+        "gotta",
+        "want to",
+        "need to"
+      ]
+    },
+    {
+      "meaning": "save / rescue",
+      "accept": [
+        "save",
+        "saving",
+        "rescue",
+        "rescuing",
+        "help",
+        "helping",
+        "free",
+        "freeing"
+      ]
+    },
+    {
+      "meaning": "my (older) sister",
+      "accept": [
+        "sister",
+        "sis",
+        "sister's",
+        "big sister",
+        "jiejie"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "要",
+      "pinyin": "yào",
+      "gloss": "to want to, will"
+    },
+    {
+      "hanzi": "去",
+      "pinyin": "qù",
+      "gloss": "to go"
+    },
+    {
+      "hanzi": "救",
+      "pinyin": "jiù",
+      "gloss": "to save, to rescue"
+    },
+    {
+      "hanzi": "姐姐",
+      "pinyin": "jiějie",
+      "gloss": "older sister"
+    }
+  ],
+  "hardest": 2
+}

@@ -1,0 +1,115 @@
+{
+  "id": "the-island-net-fishing",
+  "date": "2027-11-29",
+  "language": "zh-CN",
+  "source": {
+    "title": "The Island",
+    "titleZh": "一出好戏",
+    "kind": "movie",
+    "character": "Xiao Xing",
+    "url": "https://www.youtube.com/watch?v=dTN7JhVLPJI",
+    "start": 3005.3,
+    "end": 3007.12
+  },
+  "context": "In The Island (2018), castaway Xiao Xing bargains with his cousin Ma Jin while they gather a fishing net by the sea.",
+  "hanzi": "我不要喝汤，我也要吃肉！",
+  "pinyin": "wǒ bú yào hē tāng, wǒ yě yào chī ròu!",
+  "translation": "I don't want to drink soup, I want to eat meat too!",
+  "chunks": [
+    {
+      "meaning": "I don't want soup",
+      "accept": [
+        "not want to drink soup",
+        "not want soup",
+        "not want to drink the soup",
+        "not want to have soup",
+        "not want to eat soup",
+        "not want any soup",
+        "not wanna drink soup",
+        "not wanna have soup",
+        "not wanna eat soup",
+        "not want broth",
+        "not want to drink broth",
+        "no soup",
+        "not soup",
+        "not want to drink any soup",
+        "not want to just drink soup",
+        "not want just soup",
+        "not drinking soup",
+        "not going to drink soup",
+        "not want to only drink soup",
+        "not want your soup",
+        "not drink soup",
+        "not wanna drink the soup",
+        "instead of soup",
+        "sick of soup",
+        "dont want to drink soup",
+        "dont want soup",
+        "dont wanna drink soup"
+      ]
+    },
+    {
+      "meaning": "I want to eat meat too",
+      "accept": [
+        "want to eat meat",
+        "want meat",
+        "want to have meat",
+        "wanna eat meat",
+        "want some meat",
+        "want to eat some meat",
+        "also want to eat meat",
+        "want to eat the meat",
+        "also want meat",
+        "want the meat",
+        "wanna have meat",
+        "eat meat too",
+        "meat too",
+        "eat meat also",
+        "eat meat as well",
+        "meat as well",
+        "need meat",
+        "have meat too",
+        "meat also",
+        "also eat meat"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "不要",
+      "pinyin": "bú yào",
+      "gloss": "to not want"
+    },
+    {
+      "hanzi": "喝",
+      "pinyin": "hē",
+      "gloss": "to drink"
+    },
+    {
+      "hanzi": "汤",
+      "pinyin": "tāng",
+      "gloss": "soup"
+    },
+    {
+      "hanzi": "也",
+      "pinyin": "yě",
+      "gloss": "also, too"
+    },
+    {
+      "hanzi": "要",
+      "pinyin": "yào",
+      "gloss": "to want"
+    },
+    {
+      "hanzi": "吃",
+      "pinyin": "chī",
+      "gloss": "to eat"
+    },
+    {
+      "hanzi": "肉",
+      "pinyin": "ròu",
+      "gloss": "meat"
+    }
+  ],
+  "hardest": 2
+}

@@ -1,0 +1,106 @@
+{
+  "id": "qing-yu-nian-family-rumour",
+  "date": "2027-12-31",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "Fan Jian",
+    "url": "https://www.youtube.com/watch?v=VNhT4HbECik",
+    "start": 78.8,
+    "end": 81.25
+  },
+  "context": "In Joy of Life season 2 (2024), Fan Jian reacts to his wife's wild idea for dealing with the rumours about his son.",
+  "hanzi": "这都什么乱七八糟的呀！",
+  "pinyin": "zhè dōu shénme luànqībāzāo de ya!",
+  "translation": "What kind of nonsense is all this!",
+  "chunks": [
+    {
+      "meaning": "what is all this",
+      "accept": [
+        "what",
+        "this is",
+        "this is all",
+        "it is all",
+        "that is all",
+        "these are",
+        "all this",
+        "all of this",
+        "how",
+        "such",
+        "everything is"
+      ]
+    },
+    {
+      "meaning": "a mess, nonsense",
+      "accept": [
+        "mess",
+        "messy",
+        "messed up",
+        "nonsense",
+        "chaos",
+        "chaotic",
+        "crazy",
+        "craziness",
+        "rubbish",
+        "garbage",
+        "ridiculous",
+        "absurd",
+        "gibberish",
+        "jumble",
+        "jumbled",
+        "muddle",
+        "muddled",
+        "at sixes and sevens",
+        "crap",
+        "bullshit",
+        "baloney",
+        "madness",
+        "hodgepodge",
+        "disorder",
+        "disorderly",
+        "all over place",
+        "insane",
+        "insanity",
+        "balderdash",
+        "hogwash",
+        "bonkers",
+        "mad"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "这",
+      "pinyin": "zhè",
+      "gloss": "this"
+    },
+    {
+      "hanzi": "都",
+      "pinyin": "dōu",
+      "gloss": "all (adds force)"
+    },
+    {
+      "hanzi": "什么",
+      "pinyin": "shénme",
+      "gloss": "what"
+    },
+    {
+      "hanzi": "乱七八糟",
+      "pinyin": "luànqībāzāo",
+      "gloss": "a complete mess, nonsense"
+    },
+    {
+      "hanzi": "的",
+      "pinyin": "de",
+      "gloss": "(makes a description)"
+    },
+    {
+      "hanzi": "呀",
+      "pinyin": "ya",
+      "gloss": "(adds feeling)"
+    }
+  ],
+  "hardest": 3
+}

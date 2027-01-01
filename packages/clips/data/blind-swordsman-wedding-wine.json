@@ -1,0 +1,136 @@
+{
+  "id": "blind-swordsman-wedding-wine",
+  "date": "2027-12-20",
+  "language": "zh-CN",
+  "source": {
+    "title": "Eye for an Eye: The Blind Swordsman",
+    "titleZh": "目中无人",
+    "kind": "movie",
+    "character": "Ni Yan",
+    "url": "https://www.youtube.com/watch?v=wJf8D1r0cfM",
+    "start": 446.7,
+    "end": 451.8
+  },
+  "context": "In Eye for an Eye: The Blind Swordsman (2022), the bride Ni Yan calls after a blind swordsman who wanted to buy wine on her wedding day and is leaving with an empty bottle.",
+  "hanzi": "要是想喝两口，就多留一会儿吧。喜酒管够，不要钱。",
+  "pinyin": "yàoshi xiǎng hē liǎng kǒu, jiù duō liú yíhuìr ba. xǐjiǔ guǎn gòu, bú yào qián.",
+  "translation": "If you want a drink or two, stay a little longer. There's plenty of wedding wine, and it's free.",
+  "chunks": [
+    {
+      "meaning": "if you want a drink",
+      "accept": [
+        "drink",
+        "drinks",
+        "drinking",
+        "sip",
+        "sips",
+        "have some",
+        "have few",
+        "taste",
+        "mouthful",
+        "mouthfuls",
+        "try some"
+      ]
+    },
+    {
+      "meaning": "stay a little longer",
+      "accept": [
+        "stay",
+        "stick around",
+        "stick about",
+        "hang around",
+        "hang about",
+        "linger",
+        "remain",
+        "wait",
+        "do not leave",
+        "do not go",
+        "do not rush off",
+        "hang on",
+        "stay longer"
+      ]
+    },
+    {
+      "meaning": "the wine is free",
+      "accept": [
+        "free",
+        "free of charge",
+        "no charge",
+        "no cost",
+        "not cost",
+        "not charge",
+        "will not charge",
+        "not pay",
+        "not have to pay",
+        "no need to pay",
+        "no money",
+        "not need money",
+        "not want money",
+        "not want your money",
+        "not asking for money",
+        "not ask for money",
+        "not take money",
+        "without paying",
+        "on house",
+        "no payment",
+        "on me",
+        "on us",
+        "costs nothing",
+        "not need to pay"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "要是",
+      "pinyin": "yàoshi",
+      "gloss": "if"
+    },
+    {
+      "hanzi": "想",
+      "pinyin": "xiǎng",
+      "gloss": "to want to"
+    },
+    {
+      "hanzi": "喝",
+      "pinyin": "hē",
+      "gloss": "to drink"
+    },
+    {
+      "hanzi": "两口",
+      "pinyin": "liǎng kǒu",
+      "gloss": "a couple of sips"
+    },
+    {
+      "hanzi": "多",
+      "pinyin": "duō",
+      "gloss": "more"
+    },
+    {
+      "hanzi": "留",
+      "pinyin": "liú",
+      "gloss": "to stay"
+    },
+    {
+      "hanzi": "一会儿",
+      "pinyin": "yíhuìr",
+      "gloss": "a little while"
+    },
+    {
+      "hanzi": "喜酒",
+      "pinyin": "xǐjiǔ",
+      "gloss": "wedding wine"
+    },
+    {
+      "hanzi": "管够",
+      "pinyin": "guǎn gòu",
+      "gloss": "as much as you like"
+    },
+    {
+      "hanzi": "不要钱",
+      "pinyin": "bú yào qián",
+      "gloss": "free of charge"
+    }
+  ],
+  "hardest": 8
+}

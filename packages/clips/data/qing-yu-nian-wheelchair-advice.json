@@ -1,0 +1,117 @@
+{
+  "id": "qing-yu-nian-wheelchair-advice",
+  "date": "2027-04-10",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "Chen Pingping",
+    "url": "https://www.youtube.com/watch?v=vwo1wa3vPsU",
+    "start": 76.9,
+    "end": 79.2
+  },
+  "context": "In Joy of Life season 2 (2024), Chen Pingping explains to an upset Fan Xian that a man's fate was never up to him.",
+  "hanzi": "你答不答应都无所谓。",
+  "pinyin": "nǐ dā bù dāyìng dōu wúsuǒwèi.",
+  "translation": "Whether you agree or not makes no difference.",
+  "chunks": [
+    {
+      "meaning": "whether you agree or not",
+      "accept": [
+        "agree or not",
+        "agreed or not",
+        "agree or disagree",
+        "agreeing or not",
+        "say yes or no",
+        "said yes or no",
+        "yes or no",
+        "promise or not",
+        "promised or not",
+        "accept or not",
+        "accepted or not",
+        "accept or refuse",
+        "accept or reject",
+        "whether you agree",
+        "whether you agreed",
+        "whether or not you agree",
+        "whether or not you agreed",
+        "if you agree",
+        "if you agreed",
+        "whether you say yes",
+        "whether or not you say yes",
+        "whether you promise",
+        "whether or not you promise",
+        "whether you promised",
+        "whether you accept",
+        "whether or not you accept",
+        "whether you consent",
+        "whether or not you consent",
+        "consent or not",
+        "your consent",
+        "your agreement",
+        "your answer",
+        "if you say yes",
+        "if you accept",
+        "if you promise",
+        "agreeing",
+        "your approval",
+        "whether you said yes",
+        "whether you accepted"
+      ]
+    },
+    {
+      "meaning": "it doesn't matter",
+      "accept": [
+        "not matter",
+        "not really matter",
+        "never mattered",
+        "not mattered",
+        "no difference",
+        "not make difference",
+        "not make any difference",
+        "irrelevant",
+        "not important",
+        "unimportant",
+        "not care",
+        "no matter",
+        "who cares",
+        "all same",
+        "nobody cares",
+        "not relevant",
+        "does not change anything",
+        "changes nothing",
+        "not change anything",
+        "fine either way",
+        "whatever",
+        "makes little difference",
+        "of no consequence",
+        "not change thing",
+        "either way"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    },
+    {
+      "hanzi": "答不答应",
+      "pinyin": "dā bù dāyìng",
+      "gloss": "agree or not (答应: to agree, to promise)"
+    },
+    {
+      "hanzi": "都",
+      "pinyin": "dōu",
+      "gloss": "either way, in all cases"
+    },
+    {
+      "hanzi": "无所谓",
+      "pinyin": "wúsuǒwèi",
+      "gloss": "doesn't matter"
+    }
+  ],
+  "hardest": 3
+}
