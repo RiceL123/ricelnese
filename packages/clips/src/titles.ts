@@ -82,6 +82,31 @@ export const titles: Record<string, Title> = {
     genres: ['Action', 'Role-playing', 'Wuxia'], tags: ['Free to play', 'Open world'],
     sources: ['https://en.wikipedia.org/wiki/Where_Winds_Meet', 'https://store.steampowered.com/app/3564740', 'https://www.gematsu.com/2024/12/where-winds-meet-pc-launches-december-27-for-pc-in-china-in-early-2025-for-ios-and-android'],
   },
+  'Wuthering Waves': {
+    year: 2024, creators: [], studios: ['Kuro Games'],
+    genres: ['Action', 'Role-playing'], tags: ['Free to play', 'Gacha', 'Open world'],
+    sources: ['https://en.wikipedia.org/wiki/Wuthering_Waves'],
+  },
+  'Genshin Impact': {
+    year: 2020, creators: [], studios: ['miHoYo'],
+    genres: ['Action', 'Fantasy', 'Role-playing'], tags: ['Free to play', 'Gacha', 'Open world'],
+    sources: ['https://en.wikipedia.org/wiki/Genshin_Impact'],
+  },
+  'Honkai: Star Rail': {
+    year: 2023, creators: [], studios: ['miHoYo'],
+    genres: ['Role-playing'], tags: ['Free to play', 'Gacha', 'Turn-based'],
+    sources: ['https://en.wikipedia.org/wiki/Honkai:_Star_Rail'],
+  },
+  'Zenless Zone Zero': {
+    year: 2024, creators: [], studios: ['miHoYo'],
+    genres: ['Action', 'Role-playing'], tags: ['Free to play', 'Gacha', 'Post-apocalyptic'],
+    sources: ['https://en.wikipedia.org/wiki/Zenless_Zone_Zero'],
+  },
+  'Honkai Impact 3rd': {
+    year: 2016, creators: [], studios: ['miHoYo'],
+    genres: ['Action', 'Role-playing'], tags: ['Free to play', 'Gacha'],
+    sources: ['https://en.wikipedia.org/wiki/Honkai_Impact_3rd'],
+  },
 }
 
 /** A clip's tags by group. */
