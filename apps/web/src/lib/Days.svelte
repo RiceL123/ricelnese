@@ -3,8 +3,8 @@
     date: string
     /** Of the clip. */
     id: string
-    hanzi: string
     title: string
+    titleZh: string
     types: string[]
   }
 </script>
@@ -47,8 +47,7 @@
         status,
         // Where today's clip is from comes with its answer.
         title: play?.title ?? (date === player.today ? undefined : about?.title),
-        // The characters are a hint, so they wait for the end of the game.
-        hanzi: status === 'won' || status === 'lost' ? about?.hanzi : undefined,
+        titleZh: date === player.today && !play?.title ? undefined : about?.titleZh,
         types: date === player.today && !play?.title ? [] : (about?.types ?? []),
         result: status === 'won' ? `won ${guesses}/${MAX_GUESSES}` : play?.game.gaveUp ? 'gave up' : status === 'unplayed' ? 'not played' : status,
         /** Fewest guesses first, then lost, then the rest. */
@@ -115,7 +114,7 @@
       {#each shown as day (day.date)}
         <tr>
           <td><a href={resolve('/(game)/[date=date]', { date: day.date })} aria-current={day.date === page.params.date ? 'page' : undefined}>{day.date}</a></td>
-          <td>{day.title ?? 'shown when you finish'}{#if day.types.length}<br />{day.types.join(', ')}{/if}{#if day.hanzi}<br /><span lang="zh-CN">{day.hanzi}</span>{/if}</td>
+          <td>{day.title ?? 'shown when you finish'}{#if day.titleZh && day.titleZh !== day.title}{' '}<span lang="zh-CN">{day.titleZh}</span>{/if}{#if day.types.length}<br />{day.types.join(', ')}{/if}</td>
           <td>{day.result}</td>
         </tr>
       {/each}

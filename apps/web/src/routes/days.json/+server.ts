@@ -11,6 +11,6 @@ export const GET = () =>
     clips.map((clip): DayInfo => {
       const types = tagsOf(clip).Type
       // "Show" says nothing that "Donghua" or "Live action" does not.
-      return { date: clip.date, id: clip.id, hanzi: clip.hanzi, title: clip.source.title, types: types.length > 1 ? types.filter((type) => type !== 'Show') : types }
+      return { date: clip.date, id: clip.id, title: clip.source.title, titleZh: clip.source.titleZh, types: types.length > 1 ? types.filter((type) => type !== 'Show') : types }
     }),
   )
