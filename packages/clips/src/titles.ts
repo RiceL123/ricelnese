@@ -9,7 +9,7 @@ export interface Title {
   creators: string[]
   studios: string[]
   genres: string[]
-  /** Anything else worth finding it by. Reuse a tag that is here before making a new one. */
+  /** Anything else worth finding it by. Reuse a tag that is here before making a new one. "Non-Chinese studio" is for shows, films and games by one, co-productions included. */
   tags: string[]
   /** The pages that state all of the above. */
   sources: string[]
@@ -64,13 +64,13 @@ export const titles: Record<string, Title> = {
   },
   VALORANT: {
     year: 2020, creators: [], studios: ['Riot Games'],
-    genres: ['Shooter'], tags: ['Esports', 'FPS', 'Free to play', 'Hero shooter'],
-    sources: ['https://en.wikipedia.org/wiki/Valorant'],
+    genres: ['Shooter'], tags: ['Esports', 'FPS', 'Free to play', 'Hero shooter', 'Non-Chinese studio'],
+    sources: ['https://en.wikipedia.org/wiki/Valorant', 'https://en.wikipedia.org/wiki/Riot_Games'],
   },
   Overwatch: {
     year: 2016, creators: [], studios: ['Blizzard Entertainment'],
-    genres: ['Shooter'], tags: ['Esports', 'FPS', 'Free to play', 'Hero shooter'],
-    sources: ['https://en.wikipedia.org/wiki/Overwatch', 'https://store.steampowered.com/app/2357570'],
+    genres: ['Shooter'], tags: ['Esports', 'FPS', 'Free to play', 'Hero shooter', 'Non-Chinese studio'],
+    sources: ['https://en.wikipedia.org/wiki/Overwatch', 'https://store.steampowered.com/app/2357570', 'https://en.wikipedia.org/wiki/Blizzard_Entertainment'],
   },
   'Black Myth: Wukong': {
     year: 2024, creators: [], studios: ['Game Science'],
@@ -109,7 +109,7 @@ export const titles: Record<string, Title> = {
   },
   'The Karate Kid': {
     year: 2010, form: 'Live action', creators: ['Harald Zwart'], studios: ['Columbia Pictures'],
-    genres: ['Drama', 'Martial arts'], tags: ['Kung fu'],
+    genres: ['Drama', 'Martial arts'], tags: ['Kung fu', 'Non-Chinese studio'],
     sources: ['https://en.wikipedia.org/wiki/The_Karate_Kid_(2010_film)'],
   },
   'Tai Chi Zero': {
@@ -284,6 +284,19 @@ export const titles: Record<string, Title> = {
   'Sunshine, Rainbow, White Pony': {
     year: 2018, creators: ['Wowkie Zhang'], studios: [], genres: ['Mandopop'], tags: [],
     sources: ['https://zh.wikipedia.org/wiki/阳光彩虹小白马', 'https://en.wikipedia.org/wiki/Wowkie_Zhang'],
+  },
+  'Fresh Off the Boat': {
+    year: 2015, form: 'Live action', creators: ['Nahnatchka Khan'], studios: ['Fierce Baby Productions', 'The Detective Agency', '20th Century Fox Television'],
+    genres: ['Comedy'], tags: ['Sitcom', 'Non-Chinese studio'],
+    sources: ['https://en.wikipedia.org/wiki/Fresh_Off_the_Boat'],
+  },
+  'Danqiu Chinese': {
+    creators: ['Danqiu'], studios: [], genres: [], tags: [],
+    sources: ['https://www.youtube.com/channel/UCMPHtkIEpaPOHrmP-ILhM6g/about', 'https://www.instagram.com/danqiu2024/'],
+  },
+  'Wang Tianxin Eats Dumplings': {
+    year: 2022, creators: ['Wang Tianxin'], studios: [], genres: [], tags: [],
+    sources: ['https://www.163.com/dy/article/H8ABH8B20552VFFU.html'],
   },
 }
 

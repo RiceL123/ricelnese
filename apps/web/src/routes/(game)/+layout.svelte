@@ -1,5 +1,5 @@
 <script lang="ts">
-  import Days from '#lib/Days.svelte'
+  import Days, { type DayInfo } from '#lib/Days.svelte'
   import { Player, setPlayer } from '#lib/player.svelte.ts'
   import { resolve } from '$app/paths'
   import { page } from '$app/state'
@@ -11,11 +11,18 @@
 
   const player = setPlayer(new Player())
   const dates = $derived(player.today ? playableDates(data.start, player.today) : [])
-  /** The saved games are loaded and the home page has moved on to a day. */
-  const ready = $derived(!!player.today && !!page.params.date)
+  /** Loaded once, for the list of days. */
+  let info = $state.raw<DayInfo[]>()
+  /** The saved games and the list are loaded, and the home page has moved on to a day. */
+  const ready = $derived(!!player.today && !!page.params.date && !!info)
 
   onMount(() => {
     player.load()
+    // Without it the list still has every day and result.
+    fetch(resolve('/days.json'))
+      .then((res) => (res.ok ? res.json() : []))
+      .catch(() => [])
+      .then((days: DayInfo[]) => (info = days))
     const timer = setInterval(() => player.tick(), 30_000)
     return () => clearInterval(timer)
   })
@@ -36,6 +43,6 @@
   {@render children()}
 </main>
 
-{#if ready}
-  <Days {dates} />
+{#if ready && info}
+  <Days {dates} {info} />
 {/if}

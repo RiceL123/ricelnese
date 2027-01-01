@@ -7,19 +7,21 @@
 
   let { data }: PageProps = $props()
 
+  type Group = keyof ReturnType<typeof tagsOf>
+  const GROUPS: Group[] = ['Type', 'Title', 'Genre', 'Tag', 'Creator', 'Studio', 'Year']
+
   const now = today()
 
   let search = $state('')
-  let tag = $state('')
+  /** The chosen name in each group, such as Genre: Comedy. */
+  let chosen = $state<Partial<Record<Group, string>>>({})
   let copied = $state('')
 
-  // Each tag as `group:name`, since a studio and a genre could share a name.
   const tagged = $derived(data.clips.map((clip) => ({ clip, tags: tagsOf(clip) })))
-  const keys = (tags: ReturnType<typeof tagsOf>) => Object.entries(tags).flatMap(([group, names]) => names.map((name) => `${group}:${name}`))
-  const groups = $derived(Object.entries(Object.groupBy(new Set(tagged.flatMap(({ tags }) => keys(tags))), (key) => key.split(':')[0]!)))
+  const namesIn = (group: Group) => [...new Set(tagged.flatMap(({ tags }) => tags[group]))].sort((a, b) => a.localeCompare(b))
   const found = $derived(
     tagged
-      .filter(({ clip: c, tags }) => (!tag || keys(tags).includes(tag)) && JSON.stringify([c.id, c.date, c.source, c.context, c.hanzi, c.translation, tags]).toLowerCase().includes(search.trim().toLowerCase()))
+      .filter(({ clip: c, tags }) => GROUPS.every((group) => !chosen[group] || tags[group].includes(chosen[group])) && JSON.stringify([c.id, c.date, c.source, c.context, c.hanzi, c.translation, tags]).toLowerCase().includes(search.trim().toLowerCase()))
       .map(({ clip }) => clip),
   )
   const upcoming = $derived(found.filter((c) => c.date > now))
@@ -87,18 +89,18 @@
   <h1><a href={resolve('/(game)')}>ricelnese</a> clips</h1>
   <p>Every clip with its answer, days to come included. <a href={resolve('/(game)')}>Back to the game</a></p>
   <p><label>Search <input type="search" bind:value={search} /></label></p>
-  <p>
-    <label>Show
-      <select bind:value={tag}>
-        <option value="">everything</option>
-        {#each groups as [group, options = []] (group)}
-          <optgroup label={group}>
-            {#each options.toSorted() as key (key)}<option value={key}>{key.slice(group.length + 1)}</option>{/each}
-          </optgroup>
-        {/each}
-      </select>
-    </label>
-  </p>
+  <div class="filters">
+    {#each GROUPS as group (group)}
+      <label>
+        {group}
+        <select bind:value={() => chosen[group] ?? '', (name) => (chosen[group] = name)}>
+          <option value="">all</option>
+          {#each namesIn(group) as name (name)}<option>{name}</option>{/each}
+        </select>
+      </label>
+    {/each}
+  </div>
+  <p><button type="button" onclick={() => { chosen = {}; search = '' }}>Clear filters</button></p>
   <p><a href={resolve('/admin/clips.json')} download="ricelnese-clips.json">Download all details</a></p>
   <p role="status">{copied}</p>
 
