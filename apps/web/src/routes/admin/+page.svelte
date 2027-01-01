@@ -86,8 +86,8 @@
 <main>
   <h1>ricelnese clips</h1>
   <p>Every clip with its answer, days to come included. <a href={resolve('/(game)')}>Back to the game</a></p>
+  <p><label>Search <input type="search" bind:value={search} /></label></p>
   <p>
-    <label>Search <input type="search" bind:value={search} /></label>
     <label>Show
       <select bind:value={tag}>
         <option value="">everything</option>
