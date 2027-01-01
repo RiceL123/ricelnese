@@ -7,6 +7,10 @@ test('every title has tags: add new ones to packages/clips/src/titles.ts', () =>
   for (const { source } of clips) expect(!titles[source.title]!.form).toBe(source.kind === 'game')
 })
 
+test('every title says where its facts come from', () => {
+  for (const [title, { sources }] of Object.entries(titles)) expect([title, sources.every((s) => s.startsWith('https://')) && sources.length > 0]).toEqual([title, true])
+})
+
 test('tags come from the title and the clip', () => {
   const song = clips.find((c) => c.source.song && c.source.title === 'Link Click')!
   expect(tagsOf(song)).toEqual({
@@ -14,6 +18,8 @@ test('tags come from the title and the clip', () => {
     Title: ['Link Click'],
     Creator: ['Li Haoling'],
     Studio: ['LAN Studio'],
-    Genre: ['Drama', 'Mystery', 'Supernatural'],
+    Genre: ['Drama', 'Mystery', 'Suspense'],
+    Tag: ['Time travel'],
+    Year: ['2021'],
   })
 })

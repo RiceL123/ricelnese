@@ -26,8 +26,8 @@
   const past = $derived(found.filter((c) => c.date <= now).reverse())
 
   const tagLine = (clip: Clip) => {
-    const { Type, Creator, Studio, Genre } = tagsOf(clip)
-    return [Type, Genre, Creator, Studio].map((names) => names.join(', ')).filter(Boolean).join('. ')
+    const { Type, Creator, Studio, Genre, Tag, Year } = tagsOf(clip)
+    return [Type, Genre, Tag, Creator, Studio, Year].map((names) => names.join(', ')).filter(Boolean).join('. ')
   }
 
   const original = ({ url, start }: Clip['source']) => `${url}${url.includes('?') ? '&' : '?'}t=${Math.floor(start)}`
