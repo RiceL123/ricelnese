@@ -1,0 +1,101 @@
+{
+  "id": "link-click-wrong-client",
+  "date": "2027-04-24",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "character": "Vein",
+    "url": "https://www.youtube.com/watch?v=uHEaeSwblG0",
+    "start": 4218.5,
+    "end": 4221.15
+  },
+  "context": "In Link Click season 3 (2026), Vein has met a man on a city street and decides, after hearing him talk, that he invited the wrong person.",
+  "hanzi": "你才是应该去心理咨询的那个。",
+  "pinyin": "nǐ cái shì yīnggāi qù xīnlǐ zīxún de nàge.",
+  "translation": "You're the one who should be going to counselling.",
+  "chunks": [
+    {
+      "meaning": "you are the one who should",
+      "accept": [
+        "you are one",
+        "one who should",
+        "one that should",
+        "one who needs",
+        "one that needs",
+        "you should",
+        "you need",
+        "it is you",
+        "you who should",
+        "you who needs",
+        "you who need",
+        "you ought to",
+        "you who ought",
+        "you are person",
+        "you are guy",
+        "supposed to",
+        "you yourself should",
+        "you are actually one"
+      ]
+    },
+    {
+      "meaning": "go to psychological counselling",
+      "accept": [
+        "counseling",
+        "counselling",
+        "counselor",
+        "counsellor",
+        "therapy",
+        "therapist",
+        "psychologist",
+        "psychiatrist",
+        "shrink",
+        "psychological consultation",
+        "psychological consulting",
+        "psychological help",
+        "psychological advice",
+        "mental health",
+        "psychiatric help",
+        "psychotherapy",
+        "psych consultation",
+        "psychology consultation",
+        "psychology consult",
+        "psychological consult"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    },
+    {
+      "hanzi": "才是",
+      "pinyin": "cái shì",
+      "gloss": "is the one who really is"
+    },
+    {
+      "hanzi": "应该",
+      "pinyin": "yīnggāi",
+      "gloss": "should"
+    },
+    {
+      "hanzi": "去",
+      "pinyin": "qù",
+      "gloss": "to go"
+    },
+    {
+      "hanzi": "心理咨询",
+      "pinyin": "xīnlǐ zīxún",
+      "gloss": "psychological counselling"
+    },
+    {
+      "hanzi": "那个",
+      "pinyin": "nàge",
+      "gloss": "that one"
+    }
+  ],
+  "hardest": 4
+}

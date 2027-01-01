@@ -1,0 +1,117 @@
+{
+  "id": "go-ahead-restaurant-question",
+  "date": "2027-08-24",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=FaaA9IRMZy0",
+    "start": 810.15,
+    "end": 812.35
+  },
+  "context": "In Go Ahead (2020), Qi Mingyue's mother faces her husband at a restaurant table after he has asked for a divorce.",
+  "hanzi": "你是不是在外面有人了？",
+  "pinyin": "nǐ shì bu shì zài wàimiàn yǒu rén le?",
+  "translation": "Are you seeing someone else?",
+  "chunks": [
+    {
+      "meaning": "are you (asking him)",
+      "accept": [
+        "you",
+        "your",
+        "youre",
+        "is there someone else",
+        "is there somebody else",
+        "is there anyone else",
+        "is there another",
+        "is there other woman",
+        "there is someone else",
+        "there is another woman"
+      ]
+    },
+    {
+      "meaning": "having an affair, someone else",
+      "accept": [
+        "someone else",
+        "somebody else",
+        "anyone else",
+        "anybody else",
+        "another woman",
+        "other woman",
+        "another person",
+        "another lover",
+        "another girl",
+        "other women",
+        "other people",
+        "someone new",
+        "someone on side",
+        "somebody on side",
+        "outside person",
+        "affair",
+        "affairs",
+        "cheating",
+        "cheat",
+        "cheated",
+        "mistress",
+        "lover",
+        "girlfriend",
+        "unfaithful",
+        "seeing someone",
+        "seeing somebody",
+        "seeing anyone",
+        "found someone",
+        "found somebody",
+        "met someone",
+        "got someone",
+        "have someone",
+        "someone out there",
+        "stepping out",
+        "two timing",
+        "sleeping around",
+        "infidelity",
+        "have somebody",
+        "have anyone",
+        "have anybody",
+        "got somebody",
+        "got anyone",
+        "have woman outside",
+        "have people outside",
+        "have person outside"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    },
+    {
+      "hanzi": "是不是",
+      "pinyin": "shì bu shì",
+      "gloss": "is it that…?"
+    },
+    {
+      "hanzi": "在",
+      "pinyin": "zài",
+      "gloss": "at, in"
+    },
+    {
+      "hanzi": "外面",
+      "pinyin": "wàimiàn",
+      "gloss": "outside (here: outside the marriage)"
+    },
+    {
+      "hanzi": "有人",
+      "pinyin": "yǒu rén",
+      "gloss": "to have someone"
+    },
+    {
+      "hanzi": "了",
+      "pinyin": "le",
+      "gloss": "(shows a change)"
+    }
+  ],
+  "hardest": 4
+}

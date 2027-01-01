@@ -1,0 +1,192 @@
+{
+  "id": "go-ahead-couch-wisdom",
+  "date": "2027-04-18",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=gJrrieoWFdU",
+    "start": 465.5,
+    "end": 469.3
+  },
+  "context": "In Go Ahead (2020), Tang Can sits on the couch and talks with Qi Mingyue, whose parents are splitting up.",
+  "hanzi": "你看，这到关键的时候，听话的老公靠不住。",
+  "pinyin": "nǐ kàn, zhè dào guānjiàn de shíhou, tīnghuà de lǎogōng kào bu zhù.",
+  "translation": "See? When it really counts, an obedient husband can't be relied on.",
+  "chunks": [
+    {
+      "meaning": "when it really counts",
+      "accept": [
+        "critical",
+        "crucial",
+        "key moment",
+        "key moments",
+        "key time",
+        "key times",
+        "key point",
+        "counts",
+        "matters",
+        "crunch time",
+        "crunch",
+        "comes down to it",
+        "push comes to shove",
+        "important moment",
+        "important moments",
+        "important time",
+        "important times",
+        "most important",
+        "decisive",
+        "in a pinch",
+        "when needed",
+        "when you need",
+        "when it is important",
+        "pivotal",
+        "vital",
+        "chips are down",
+        "essential moment",
+        "turning point",
+        "moment of truth",
+        "crisis",
+        "when time comes",
+        "things get serious",
+        "things get tough",
+        "things get hard",
+        "when you really need",
+        "when you actually need",
+        "when really needed",
+        "really important",
+        "crucial point",
+        "critical point",
+        "critical time",
+        "when it really matters"
+      ]
+    },
+    {
+      "meaning": "an obedient husband",
+      "accept": [
+        "obedient",
+        "well behaved",
+        "good",
+        "compliant",
+        "submissive",
+        "docile",
+        "who listens",
+        "who listen",
+        "that listens",
+        "that listen",
+        "who obeys",
+        "who obey",
+        "that obeys",
+        "that obey",
+        "listening husband",
+        "listens to you",
+        "listens to his wife",
+        "listen to their wives",
+        "does as he is told",
+        "do as they are told",
+        "does what he is told",
+        "do what they are told",
+        "dutiful",
+        "henpecked",
+        "yes man",
+        "who just listens",
+        "who always listens",
+        "who does what he is told",
+        "who does as he is told",
+        "who does what you say",
+        "does what you say",
+        "who does what she says",
+        "does as you say"
+      ]
+    },
+    {
+      "meaning": "can't be relied on",
+      "accept": [
+        "unreliable",
+        "not reliable",
+        "not rely",
+        "not be relied",
+        "not relied",
+        "not depend",
+        "not be depended",
+        "not dependable",
+        "undependable",
+        "not count on",
+        "not be counted",
+        "not trust",
+        "not be trusted",
+        "not trustworthy",
+        "untrustworthy",
+        "let you down",
+        "lets you down",
+        "fail you",
+        "fails you",
+        "no good",
+        "useless",
+        "not there for you",
+        "not to be relied",
+        "not to be trusted",
+        "never rely",
+        "never trust",
+        "not lean on"
+      ]
+    },
+    {
+      "meaning": "husband",
+      "accept": [
+        "husband",
+        "husbands",
+        "hubby",
+        "hubbies",
+        "man",
+        "men",
+        "spouse",
+        "spouses",
+        "partner",
+        "partners",
+        "guy",
+        "guys",
+        "yes man"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "你看",
+      "pinyin": "nǐ kàn",
+      "gloss": "you see, look"
+    },
+    {
+      "hanzi": "到",
+      "pinyin": "dào",
+      "gloss": "to reach, when it comes to"
+    },
+    {
+      "hanzi": "关键",
+      "pinyin": "guānjiàn",
+      "gloss": "crucial, key"
+    },
+    {
+      "hanzi": "时候",
+      "pinyin": "shíhou",
+      "gloss": "moment, time"
+    },
+    {
+      "hanzi": "听话",
+      "pinyin": "tīnghuà",
+      "gloss": "obedient, doing as told"
+    },
+    {
+      "hanzi": "老公",
+      "pinyin": "lǎogōng",
+      "gloss": "husband"
+    },
+    {
+      "hanzi": "靠不住",
+      "pinyin": "kào bu zhù",
+      "gloss": "unreliable, can't be relied on"
+    }
+  ],
+  "hardest": 6
+}

@@ -1,0 +1,80 @@
+{
+  "id": "link-click-ultimate-move",
+  "date": "2027-02-08",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "character": "Cheng Xiaoshi",
+    "url": "https://www.youtube.com/watch?v=uHEaeSwblG0",
+    "start": 2751.1,
+    "end": 2754.2
+  },
+  "context": "In Link Click season 3 (2026), Cheng Xiaoshi, who is in Xia Fei's body, does not know where he is and tries one last harmless question on a silent stranger in a dim room.",
+  "hanzi": "请问，厕所在哪儿啊？",
+  "pinyin": "qǐngwèn, cèsuǒ zài nǎr a?",
+  "translation": "Excuse me, where is the toilet?",
+  "chunks": [
+    {
+      "meaning": "where is",
+      "accept": [
+        "where",
+        "how do i get to",
+        "how do i find",
+        "which way",
+        "can you point me",
+        "could you point me",
+        "direct me to",
+        "show me to",
+        "tell me way",
+        "find"
+      ]
+    },
+    {
+      "meaning": "the toilet",
+      "accept": [
+        "toilet",
+        "toilets",
+        "bathroom",
+        "bathrooms",
+        "restroom",
+        "restrooms",
+        "rest room",
+        "washroom",
+        "washrooms",
+        "loo",
+        "lavatory",
+        "wc",
+        "men s room",
+        "john",
+        "lav",
+        "bog",
+        "little boys room"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "请问",
+      "pinyin": "qǐngwèn",
+      "gloss": "excuse me, may I ask"
+    },
+    {
+      "hanzi": "厕所",
+      "pinyin": "cèsuǒ",
+      "gloss": "toilet"
+    },
+    {
+      "hanzi": "在",
+      "pinyin": "zài",
+      "gloss": "to be at"
+    },
+    {
+      "hanzi": "哪儿",
+      "pinyin": "nǎr",
+      "gloss": "where"
+    }
+  ],
+  "hardest": 1
+}

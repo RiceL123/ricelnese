@@ -1,0 +1,136 @@
+{
+  "id": "link-click-poker-face",
+  "date": "2027-02-23",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "character": "Xia Fei",
+    "url": "https://www.youtube.com/watch?v=uHEaeSwblG0",
+    "start": 6419.5,
+    "end": 6424.1
+  },
+  "context": "In Link Click season 3 (2026), Xia Fei grins at the always serious Lu Guang as the two talk in a quiet street.",
+  "hanzi": "没想到在冰冷的外表下，有一颗这么八卦的内心。",
+  "pinyin": "méi xiǎngdào zài bīnglěng de wàibiǎo xià, yǒu yī kē zhème bāguà de nèixīn.",
+  "translation": "I didn't expect such a gossipy heart under that icy exterior.",
+  "chunks": [
+    {
+      "meaning": "I did not expect",
+      "accept": [
+        "not expect",
+        "not expected",
+        "not expecting",
+        "never expected",
+        "not think",
+        "never thought",
+        "not thought",
+        "not imagine",
+        "not imagined",
+        "never imagined",
+        "never would have",
+        "would have thought",
+        "would have guessed",
+        "not guess",
+        "not guessed",
+        "never guessed",
+        "not have guessed",
+        "not realize",
+        "not realise",
+        "never realized",
+        "not know",
+        "never knew",
+        "had no idea",
+        "who knew",
+        "surprised",
+        "surprising",
+        "surprise",
+        "surprisingly",
+        "unexpected",
+        "unexpectedly",
+        "to think",
+        "turns out",
+        "not believe"
+      ]
+    },
+    {
+      "meaning": "under the cold exterior",
+      "accept": [
+        "cold",
+        "icy",
+        "ice cold",
+        "ice",
+        "frosty",
+        "frozen",
+        "chilly",
+        "poker face",
+        "aloof",
+        "cool exterior",
+        "cool appearance",
+        "cool outside",
+        "cool surface",
+        "cool facade"
+      ]
+    },
+    {
+      "meaning": "is such a gossipy heart",
+      "accept": [
+        "gossip",
+        "gossipy",
+        "gossiping",
+        "gossips",
+        "gossiper",
+        "nosy",
+        "nosey",
+        "nosiness",
+        "busybody",
+        "curious about other",
+        "love of drama"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "没想到",
+      "pinyin": "méi xiǎngdào",
+      "gloss": "didn’t expect"
+    },
+    {
+      "hanzi": "冰冷",
+      "pinyin": "bīnglěng",
+      "gloss": "ice-cold"
+    },
+    {
+      "hanzi": "外表",
+      "pinyin": "wàibiǎo",
+      "gloss": "outward appearance"
+    },
+    {
+      "hanzi": "在…下",
+      "pinyin": "zài … xià",
+      "gloss": "under …"
+    },
+    {
+      "hanzi": "颗",
+      "pinyin": "kē",
+      "gloss": "(measure word for hearts, small round things)"
+    },
+    {
+      "hanzi": "这么",
+      "pinyin": "zhème",
+      "gloss": "so, such"
+    },
+    {
+      "hanzi": "八卦",
+      "pinyin": "bāguà",
+      "gloss": "gossip; gossipy"
+    },
+    {
+      "hanzi": "内心",
+      "pinyin": "nèixīn",
+      "gloss": "heart, inner self"
+    }
+  ],
+  "hardest": 6
+}

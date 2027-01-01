@@ -1,0 +1,118 @@
+{
+  "id": "link-click-quiet-table",
+  "date": "2027-01-14",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "character": "Xia Fei",
+    "url": "https://www.youtube.com/watch?v=uHEaeSwblG0",
+    "start": 5239.85,
+    "end": 5243.75
+  },
+  "context": "In Link Click season 3 (2026), Xia Fei looks up with his chopsticks in his hand and notices how the others around the table are behaving.",
+  "hanzi": "怎么就我一个人在干饭啊？你们为什么不吃啊？",
+  "pinyin": "zěnme jiù wǒ yī ge rén zài gànfàn a? nǐmen wèishénme bù chī a?",
+  "translation": "How come I'm the only one eating? Why aren't you guys eating?",
+  "chunks": [
+    {
+      "meaning": "only I am eating",
+      "accept": [
+        "only one eating",
+        "only one who is eating",
+        "only one chowing",
+        "only one digging in",
+        "only one having",
+        "only me eating",
+        "only i am eating",
+        "only person eating",
+        "only one who eats",
+        "only one that is eating",
+        "just me eating",
+        "eating alone",
+        "eating by myself",
+        "eating all alone",
+        "eating on my own",
+        "i am eating alone",
+        "only one stuffing",
+        "only one here eating",
+        "alone eating",
+        "only one chomping",
+        "only one scoffing",
+        "only one munching",
+        "only one wolfing",
+        "only one tucking in"
+      ]
+    },
+    {
+      "meaning": "why are you not eating",
+      "accept": [
+        "are not you",
+        "are not you all",
+        "you not eating",
+        "you are not eating",
+        "not you eating",
+        "not you guys",
+        "not you all eating",
+        "do not you eat",
+        "do not you guys",
+        "do not you all",
+        "you all not eating",
+        "you guys not eating",
+        "will not you eat",
+        "will not you guys",
+        "not everyone eating",
+        "not anyone else eating",
+        "no one else eating",
+        "none of you",
+        "you do not eat",
+        "not eat",
+        "not eating"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "怎么",
+      "pinyin": "zěnme",
+      "gloss": "how come"
+    },
+    {
+      "hanzi": "就",
+      "pinyin": "jiù",
+      "gloss": "only, just"
+    },
+    {
+      "hanzi": "一个人",
+      "pinyin": "yī ge rén",
+      "gloss": "one person, alone"
+    },
+    {
+      "hanzi": "干饭",
+      "pinyin": "gànfàn",
+      "gloss": "(slang) to chow down"
+    },
+    {
+      "hanzi": "你们",
+      "pinyin": "nǐmen",
+      "gloss": "you (plural)"
+    },
+    {
+      "hanzi": "为什么",
+      "pinyin": "wèishénme",
+      "gloss": "why"
+    },
+    {
+      "hanzi": "不",
+      "pinyin": "bù",
+      "gloss": "not"
+    },
+    {
+      "hanzi": "吃",
+      "pinyin": "chī",
+      "gloss": "to eat"
+    }
+  ],
+  "hardest": 3
+}

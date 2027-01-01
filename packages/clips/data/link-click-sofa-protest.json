@@ -1,0 +1,137 @@
+{
+  "id": "link-click-sofa-protest",
+  "date": "2027-01-19",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "character": "Cheng Xiaoshi",
+    "url": "https://www.youtube.com/watch?v=jPc8iGmuSvs",
+    "start": 262.17,
+    "end": 264.6
+  },
+  "context": "In Link Click (2021), Cheng Xiaoshi throws his head back on the sofa when Lu Guang puts the same kind of meal in front of him once more.",
+  "hanzi": "我这一辈子都不想再吃面了。",
+  "pinyin": "wǒ zhè yíbèizi dōu bù xiǎng zài chī miàn le.",
+  "translation": "I never want to eat noodles again in my whole life.",
+  "chunks": [
+    {
+      "meaning": "I don't want to … again",
+      "accept": [
+        "never in my",
+        "never in this",
+        "never want",
+        "not want",
+        "not ever want",
+        "never wanna",
+        "not wanna",
+        "never eat",
+        "never eating",
+        "not eat",
+        "not eating",
+        "never going to eat",
+        "not going to eat",
+        "never have",
+        "never touch",
+        "not touch",
+        "no more",
+        "not feel like",
+        "not wish",
+        "never wish",
+        "sick of",
+        "done with",
+        "done eating",
+        "had enough",
+        "never again",
+        "not have any more",
+        "would rather not",
+        "dont want",
+        "dont wanna",
+        "dont ever want",
+        "never having",
+        "not have noodles",
+        "not having",
+        "not ever eat"
+      ]
+    },
+    {
+      "meaning": "eat noodles",
+      "accept": [
+        "noodle",
+        "noodles",
+        "ramen"
+      ]
+    },
+    {
+      "meaning": "in this whole life",
+      "accept": [
+        "life",
+        "lifetime",
+        "live",
+        "lives",
+        "living",
+        "forever",
+        "ever again",
+        "for good",
+        "never ever",
+        "until i die",
+        "till i die",
+        "never again",
+        "days",
+        "never want to eat noodles again",
+        "never wanna eat noodles again",
+        "never eat noodles again",
+        "never eating noodles again",
+        "never want noodles again",
+        "never have noodles again",
+        "never want to have noodles again",
+        "never touch noodles again",
+        "not ever",
+        "dont ever",
+        "ever eat noodles again",
+        "never having noodles again",
+        "never want to eat another",
+        "never eat another"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I, me"
+    },
+    {
+      "hanzi": "这一辈子",
+      "pinyin": "zhè yíbèizi",
+      "gloss": "this whole life"
+    },
+    {
+      "hanzi": "都不",
+      "pinyin": "dōu bù",
+      "gloss": "not at all"
+    },
+    {
+      "hanzi": "想",
+      "pinyin": "xiǎng",
+      "gloss": "to want to"
+    },
+    {
+      "hanzi": "再",
+      "pinyin": "zài",
+      "gloss": "again"
+    },
+    {
+      "hanzi": "吃",
+      "pinyin": "chī",
+      "gloss": "to eat"
+    },
+    {
+      "hanzi": "面",
+      "pinyin": "miàn",
+      "gloss": "noodles"
+    }
+  ],
+  "hardest": 1
+}

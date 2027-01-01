@@ -1,0 +1,189 @@
+{
+  "id": "scissor-seven-book-quote",
+  "date": "2027-02-01",
+  "language": "zh-CN",
+  "source": {
+    "title": "Scissor Seven",
+    "titleZh": "刺客伍六七",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=8cQDMaYnjQk",
+    "start": 2.8,
+    "end": 8.35
+  },
+  "context": "In a trailer for Scissor Seven season 5 (2024), a voice speaks over Seven under a stormy sky and then a long-haired man at sunset.",
+  "hanzi": "我在书上看过这样一句话，是过去的经历组成了现在的你。",
+  "pinyin": "wǒ zài shū shàng kàn guo zhèyàng yī jù huà, shì guòqù de jīnglì zǔchéng le xiànzài de nǐ.",
+  "translation": "I read a line in a book once: it's your past experiences that made you who you are now.",
+  "chunks": [
+    {
+      "meaning": "I read in a book",
+      "accept": [
+        "book",
+        "books",
+        "read",
+        "novel"
+      ]
+    },
+    {
+      "meaning": "a sentence like this",
+      "accept": [
+        "sentence",
+        "line",
+        "saying",
+        "quote",
+        "phrase",
+        "words",
+        "something",
+        "that said",
+        "that says",
+        "said that",
+        "says that",
+        "it said",
+        "it says",
+        "once read",
+        "read once",
+        "read that",
+        "saw that",
+        "read this",
+        "read in book that",
+        "saw in book that",
+        "read somewhere",
+        "in book it",
+        "passage",
+        "said in book",
+        "written",
+        "wrote",
+        "read in some book",
+        "read in one book",
+        "in some book",
+        "says our",
+        "says your",
+        "said",
+        "says",
+        "told me"
+      ]
+    },
+    {
+      "meaning": "past experiences",
+      "accept": [
+        "past",
+        "experience",
+        "experiences",
+        "experienced",
+        "have been through",
+        "went through",
+        "gone through",
+        "history",
+        "lived through"
+      ]
+    },
+    {
+      "meaning": "make up who you are now",
+      "accept": [
+        "who you are",
+        "what you are",
+        "you are now",
+        "you are today",
+        "present you",
+        "current you",
+        "you of today",
+        "you of now",
+        "you now",
+        "you today",
+        "make you",
+        "makes you",
+        "made you",
+        "make up you",
+        "makes up you",
+        "made up you",
+        "shape you",
+        "shapes you",
+        "shaped you",
+        "form you",
+        "forms you",
+        "formed you",
+        "who you become",
+        "who you have become",
+        "who you became",
+        "present self",
+        "current self",
+        "your present",
+        "person you are",
+        "compose you",
+        "composed you",
+        "creates you",
+        "created you",
+        "create you",
+        "define you",
+        "defines you",
+        "defined you",
+        "made up current you",
+        "turned you into",
+        "built you",
+        "build you",
+        "who we are",
+        "what we are",
+        "we are now",
+        "we are today",
+        "make us",
+        "makes us",
+        "made us",
+        "shape us",
+        "shapes us",
+        "shaped us",
+        "present us",
+        "sum of",
+        "product of",
+        "result of"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "在书上",
+      "pinyin": "zài shū shàng",
+      "gloss": "in a book"
+    },
+    {
+      "hanzi": "看过",
+      "pinyin": "kàn guo",
+      "gloss": "have read, have seen"
+    },
+    {
+      "hanzi": "这样",
+      "pinyin": "zhèyàng",
+      "gloss": "like this, such"
+    },
+    {
+      "hanzi": "一句话",
+      "pinyin": "yī jù huà",
+      "gloss": "a sentence, a line"
+    },
+    {
+      "hanzi": "过去",
+      "pinyin": "guòqù",
+      "gloss": "the past"
+    },
+    {
+      "hanzi": "经历",
+      "pinyin": "jīnglì",
+      "gloss": "experience(s)"
+    },
+    {
+      "hanzi": "组成",
+      "pinyin": "zǔchéng",
+      "gloss": "to make up, to form"
+    },
+    {
+      "hanzi": "现在",
+      "pinyin": "xiànzài",
+      "gloss": "now, present"
+    },
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    }
+  ],
+  "hardest": 6
+}

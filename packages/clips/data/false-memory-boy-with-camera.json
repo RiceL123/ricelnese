@@ -1,0 +1,138 @@
+{
+  "id": "false-memory-boy-with-camera",
+  "date": "2027-08-21",
+  "language": "zh-CN",
+  "source": {
+    "title": "False Memory",
+    "titleZh": "记忆管理局",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=006F7EQDBAU",
+    "start": 670,
+    "end": 673.15
+  },
+  "context": "In the original False Memory short film (2020), a boy with glasses talks about the hobby he took up after a spring outing.",
+  "hanzi": "而相片则比人的记忆靠谱多了。",
+  "pinyin": "ér xiàngpiàn zé bǐ rén de jìyì kàopǔ duō le.",
+  "translation": "And photos are far more reliable than human memory.",
+  "chunks": [
+    {
+      "meaning": "photos",
+      "accept": [
+        "photo",
+        "photos",
+        "photograph",
+        "photographs",
+        "picture",
+        "pictures",
+        "pics",
+        "pic",
+        "snapshots",
+        "images"
+      ]
+    },
+    {
+      "meaning": "much more reliable",
+      "accept": [
+        "reliable",
+        "more dependable",
+        "dependable",
+        "trustworthy",
+        "more trusted",
+        "trust",
+        "trusted",
+        "rely",
+        "safer",
+        "accurate",
+        "solid",
+        "sound",
+        "credible",
+        "count on",
+        "sturdier",
+        "better than",
+        "much better",
+        "way better",
+        "far better",
+        "beat",
+        "beats"
+      ]
+    },
+    {
+      "meaning": "than people's memory",
+      "accept": [
+        "than memory",
+        "than memories",
+        "than human memory",
+        "than human memories",
+        "than human mind",
+        "than human brain",
+        "than peoples memory",
+        "than peoples memories",
+        "than persons memory",
+        "than persons memories",
+        "than our",
+        "than your",
+        "than my",
+        "than what people",
+        "than what we",
+        "than what you",
+        "than remembering",
+        "over memory",
+        "over memories",
+        "compared to memory",
+        "compared to human memory",
+        "compared to peoples memory",
+        "compared to persons memory",
+        "beat memory",
+        "beats memory",
+        "beat human memory",
+        "beats human memory",
+        "memory is less",
+        "memory is much less",
+        "memory is way less"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "而",
+      "pinyin": "ér",
+      "gloss": "and, whereas"
+    },
+    {
+      "hanzi": "相片",
+      "pinyin": "xiàngpiàn",
+      "gloss": "photo"
+    },
+    {
+      "hanzi": "则",
+      "pinyin": "zé",
+      "gloss": "(marks a contrast)"
+    },
+    {
+      "hanzi": "比",
+      "pinyin": "bǐ",
+      "gloss": "than, compared to"
+    },
+    {
+      "hanzi": "人",
+      "pinyin": "rén",
+      "gloss": "person, people"
+    },
+    {
+      "hanzi": "记忆",
+      "pinyin": "jìyì",
+      "gloss": "memory"
+    },
+    {
+      "hanzi": "靠谱",
+      "pinyin": "kàopǔ",
+      "gloss": "reliable (casual)"
+    },
+    {
+      "hanzi": "多了",
+      "pinyin": "duō le",
+      "gloss": "much more"
+    }
+  ],
+  "hardest": 6
+}

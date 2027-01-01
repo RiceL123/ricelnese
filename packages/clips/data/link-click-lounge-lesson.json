@@ -1,0 +1,115 @@
+{
+  "id": "link-click-lounge-lesson",
+  "date": "2027-05-29",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=uHEaeSwblG0",
+    "start": 2151.35,
+    "end": 2154.7
+  },
+  "context": "In Link Click season 3 (2026), a woman addressed as Ms. Liu coolly answers Cheng Xiaoshi, who is in Xia Fei's body and has just accused her of lying to him.",
+  "hanzi": "大家来这儿不都是逢场作戏？",
+  "pinyin": "dàjiā lái zhèr bù dōu shì féngchǎng-zuòxì?",
+  "translation": "Isn't everyone who comes here just putting on an act?",
+  "chunks": [
+    {
+      "meaning": "everyone who comes here",
+      "accept": [
+        "everyone",
+        "everybody",
+        "all of us",
+        "we all",
+        "all here",
+        "they all",
+        "people",
+        "all people",
+        "you all",
+        "all come",
+        "all who come",
+        "anyone",
+        "all those"
+      ]
+    },
+    {
+      "meaning": "is only playing along, not serious",
+      "accept": [
+        "act",
+        "acts",
+        "acting",
+        "acted",
+        "play along",
+        "plays along",
+        "playing along",
+        "just for fun",
+        "for fun",
+        "having fun",
+        "have fun",
+        "pretend",
+        "pretends",
+        "pretending",
+        "playing around",
+        "play around",
+        "just playing",
+        "only playing",
+        "playing games",
+        "play games",
+        "playing game",
+        "put on show",
+        "putting on show",
+        "puts on show",
+        "performance",
+        "performing",
+        "perform",
+        "role",
+        "roles",
+        "part",
+        "roleplaying",
+        "not serious",
+        "not being serious",
+        "nothing serious",
+        "going through motions",
+        "go through motions",
+        "fake",
+        "faking",
+        "faking it",
+        "show",
+        "charade",
+        "make believe",
+        "not real",
+        "not genuine",
+        "not sincere"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "大家",
+      "pinyin": "dàjiā",
+      "gloss": "everyone"
+    },
+    {
+      "hanzi": "来",
+      "pinyin": "lái",
+      "gloss": "to come"
+    },
+    {
+      "hanzi": "这儿",
+      "pinyin": "zhèr",
+      "gloss": "here"
+    },
+    {
+      "hanzi": "不都是",
+      "pinyin": "bù dōu shì",
+      "gloss": "aren’t they all …? (rhetorical)"
+    },
+    {
+      "hanzi": "逢场作戏",
+      "pinyin": "féngchǎng-zuòxì",
+      "gloss": "to play along for the occasion, nothing serious"
+    }
+  ],
+  "hardest": 4
+}

@@ -1,0 +1,116 @@
+{
+  "id": "link-click-hotpot-taunt",
+  "date": "2027-08-25",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "character": "Vein",
+    "url": "https://www.youtube.com/watch?v=uHEaeSwblG0",
+    "start": 4927.45,
+    "end": 4931.3
+  },
+  "context": "In Link Click season 3 (2026), Vein smirks over a hotpot meal at a pink-haired man who has just made a dig about his lack of friends.",
+  "hanzi": "你是在针对我，还是担心你自己啊？",
+  "pinyin": "nǐ shì zài zhēnduì wǒ, háishi dānxīn nǐ zìjǐ a?",
+  "translation": "Are you targeting me, or are you worried about yourself?",
+  "chunks": [
+    {
+      "meaning": "are you going after me",
+      "accept": [
+        "targeting me",
+        "target me",
+        "coming at me",
+        "come at me",
+        "going after me",
+        "go after me",
+        "after me",
+        "against me",
+        "attacking me",
+        "attack me",
+        "picking on me",
+        "pick on me",
+        "aiming at me",
+        "aimed at me",
+        "directed at me",
+        "criticizing me",
+        "criticising me",
+        "singling me out",
+        "provoking me",
+        "picking fight with me",
+        "having go at me",
+        "out to get me",
+        "getting at me",
+        "opposing me",
+        "confronting me",
+        "challenging me",
+        "taking shot at me",
+        "taking shots at me",
+        "mocking me",
+        "dissing me",
+        "hostile to me",
+        "hostile towards me",
+        "have problem with me",
+        "got problem with me",
+        "taking aim at me"
+      ]
+    },
+    {
+      "meaning": "or worried about yourself",
+      "accept": [
+        "worried about yourself",
+        "worried for yourself",
+        "worry about yourself",
+        "worrying about yourself",
+        "worrying for yourself",
+        "concerned about yourself",
+        "concerned for yourself",
+        "afraid for yourself",
+        "scared for yourself",
+        "anxious about yourself",
+        "nervous about yourself",
+        "fear for yourself",
+        "fearing for yourself",
+        "worried about you yourself",
+        "worried about your own",
+        "concerned about your own",
+        "worried about your self",
+        "worried over yourself"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "在",
+      "pinyin": "zài",
+      "gloss": "(action in progress)"
+    },
+    {
+      "hanzi": "针对",
+      "pinyin": "zhēnduì",
+      "gloss": "to target, be aimed at"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "me"
+    },
+    {
+      "hanzi": "还是",
+      "pinyin": "háishi",
+      "gloss": "or (in questions)"
+    },
+    {
+      "hanzi": "担心",
+      "pinyin": "dānxīn",
+      "gloss": "to worry"
+    },
+    {
+      "hanzi": "自己",
+      "pinyin": "zìjǐ",
+      "gloss": "oneself"
+    }
+  ],
+  "hardest": 1
+}

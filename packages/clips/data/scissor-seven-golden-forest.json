@@ -1,0 +1,127 @@
+{
+  "id": "scissor-seven-golden-forest",
+  "date": "2027-03-27",
+  "language": "zh-CN",
+  "source": {
+    "title": "Scissor Seven",
+    "titleZh": "刺客伍六七",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=8cQDMaYnjQk",
+    "start": 43.6,
+    "end": 47.95
+  },
+  "context": "In a trailer for Scissor Seven season 5 (2024), a young fighter with a long green braid lowers his fist among sunlit trees, ashamed of how angrily he fought.",
+  "hanzi": "如果师父看到的话，一定会对我很失望吧。",
+  "pinyin": "rúguǒ shīfu kàndào dehuà, yīdìng huì duì wǒ hěn shīwàng ba.",
+  "translation": "If my master saw this, he'd surely be very disappointed in me.",
+  "chunks": [
+    {
+      "meaning": "if master saw",
+      "accept": [
+        "if master",
+        "if my master",
+        "if the master",
+        "if teacher",
+        "if my teacher",
+        "if the teacher",
+        "if sifu",
+        "if my sifu",
+        "if shifu",
+        "if my shifu",
+        "if my mentor",
+        "were master",
+        "were my master",
+        "master saw",
+        "master sees",
+        "master had seen",
+        "teacher saw",
+        "teacher sees",
+        "teacher had seen",
+        "sifu saw",
+        "shifu saw",
+        "mentor saw",
+        "had my master",
+        "had master",
+        "master would",
+        "master will",
+        "master'd",
+        "teacher would",
+        "teacher will",
+        "shifu would",
+        "shifu will",
+        "sifu would",
+        "sifu will",
+        "mentor would",
+        "mentor will"
+      ]
+    },
+    {
+      "meaning": "saw it",
+      "accept": [
+        "saw",
+        "sees",
+        "see",
+        "seen",
+        "seeing",
+        "watching",
+        "witnessed",
+        "were to see",
+        "found out"
+      ]
+    },
+    {
+      "meaning": "would be disappointed in me",
+      "accept": [
+        "disappointed",
+        "disappoint",
+        "disappointing",
+        "disappointment",
+        "let down",
+        "ashamed of me"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "如果",
+      "pinyin": "rúguǒ",
+      "gloss": "if"
+    },
+    {
+      "hanzi": "师父",
+      "pinyin": "shīfu",
+      "gloss": "master, teacher of a craft"
+    },
+    {
+      "hanzi": "看到",
+      "pinyin": "kàndào",
+      "gloss": "to see"
+    },
+    {
+      "hanzi": "的话",
+      "pinyin": "dehuà",
+      "gloss": "if, in case (goes with 如果)"
+    },
+    {
+      "hanzi": "一定",
+      "pinyin": "yīdìng",
+      "gloss": "surely"
+    },
+    {
+      "hanzi": "会",
+      "pinyin": "huì",
+      "gloss": "will, would"
+    },
+    {
+      "hanzi": "对",
+      "pinyin": "duì",
+      "gloss": "towards"
+    },
+    {
+      "hanzi": "失望",
+      "pinyin": "shīwàng",
+      "gloss": "disappointed"
+    }
+  ],
+  "hardest": 7
+}

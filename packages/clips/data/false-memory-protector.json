@@ -1,0 +1,127 @@
+{
+  "id": "false-memory-protector",
+  "date": "2027-07-30",
+  "language": "zh-CN",
+  "source": {
+    "title": "False Memory",
+    "titleZh": "记忆管理局",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=8euZXzAwou4",
+    "start": 100.9,
+    "end": 106.3
+  },
+  "context": "In False Memory (2026), a red-haired boy confronts Randeng, the Bureau's strongest administrator, for shielding a BUG being.",
+  "hanzi": "为什么啊？因为它太可怜了。",
+  "pinyin": "wèishénme a? yīnwèi tā tài kělián le.",
+  "translation": "Why? Because it's just so pitiful.",
+  "chunks": [
+    {
+      "meaning": "why (the question)",
+      "accept": [
+        "why",
+        "how come",
+        "what for",
+        "for what reason",
+        "what reason",
+        "what is reason",
+        "why is",
+        "whys",
+        "why s",
+        "for what",
+        "what is this for"
+      ]
+    },
+    {
+      "meaning": "because it is so",
+      "accept": [
+        "because",
+        "cause",
+        "cuz",
+        "it is",
+        "it was",
+        "it just",
+        "it looked",
+        "it looks",
+        "it seemed",
+        "it seems",
+        "he is",
+        "he was",
+        "she is",
+        "she was",
+        "they are",
+        "they were",
+        "i felt",
+        "i feel",
+        "i pity",
+        "i pitied",
+        "its",
+        "since",
+        "cos",
+        "coz",
+        "i just feel",
+        "i just felt"
+      ]
+    },
+    {
+      "meaning": "pitiful, to be felt sorry for",
+      "accept": [
+        "pitiful",
+        "pitiable",
+        "pity",
+        "pitied",
+        "pathetic",
+        "poor thing",
+        "poor creature",
+        "poor guy",
+        "poor",
+        "sad",
+        "sorry for",
+        "sorry about",
+        "miserable",
+        "wretched",
+        "unfortunate",
+        "tragic",
+        "helpless",
+        "heartbreaking",
+        "sympathy",
+        "compassion",
+        "feel bad for",
+        "felt bad for",
+        "feeling bad for",
+        "feel sorry",
+        "felt sorry",
+        "so bad for",
+        "too bad for",
+        "really bad for"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "为什么",
+      "pinyin": "wèishénme",
+      "gloss": "why"
+    },
+    {
+      "hanzi": "因为",
+      "pinyin": "yīnwèi",
+      "gloss": "because"
+    },
+    {
+      "hanzi": "它",
+      "pinyin": "tā",
+      "gloss": "it"
+    },
+    {
+      "hanzi": "太…了",
+      "pinyin": "tài … le",
+      "gloss": "too, so …"
+    },
+    {
+      "hanzi": "可怜",
+      "pinyin": "kělián",
+      "gloss": "pitiful, poor"
+    }
+  ],
+  "hardest": 4
+}

@@ -1,0 +1,139 @@
+{
+  "id": "scissor-seven-snow-hood",
+  "date": "2027-01-12",
+  "language": "zh-CN",
+  "source": {
+    "title": "Scissor Seven",
+    "titleZh": "刺客伍六七",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=x76eB-6F5KI",
+    "start": 10.2,
+    "end": 13.45
+  },
+  "context": "In Scissor Seven season 5 (2024), a masked figure in a dark hood stands alone in a snowy forest.",
+  "hanzi": "我自己的事，我自己会解决。",
+  "pinyin": "wǒ zìjǐ de shì, wǒ zìjǐ huì jiějué.",
+  "translation": "My own business, I'll take care of it myself.",
+  "chunks": [
+    {
+      "meaning": "my own matter",
+      "accept": [
+        "my own",
+        "my problem",
+        "my problems",
+        "my business",
+        "my matter",
+        "my matters",
+        "my affair",
+        "my affairs",
+        "my issue",
+        "my issues",
+        "my stuff",
+        "my thing",
+        "my things",
+        "my trouble",
+        "my troubles",
+        "my personal",
+        "my mess",
+        "my fight",
+        "problems of mine",
+        "problem is mine",
+        "business is mine",
+        "own problems",
+        "own business",
+        "own matters",
+        "own affairs",
+        "own issues",
+        "concerns me"
+      ]
+    },
+    {
+      "meaning": "I will solve it",
+      "accept": [
+        "solve",
+        "solved",
+        "resolve",
+        "resolved",
+        "handle",
+        "handling",
+        "deal with",
+        "deal",
+        "take care",
+        "taking care",
+        "settle",
+        "fix",
+        "sort",
+        "work it out",
+        "work them out",
+        "figure it out",
+        "figure them out",
+        "manage",
+        "see to it",
+        "see to them"
+      ]
+    },
+    {
+      "meaning": "by myself",
+      "accept": [
+        "myself",
+        "on my own",
+        "alone",
+        "by my own",
+        "my own way",
+        "without help",
+        "without your help",
+        "i will",
+        "i can solve",
+        "i can handle",
+        "i can deal",
+        "i can fix",
+        "i can take care",
+        "i can sort",
+        "i can manage",
+        "i can resolve",
+        "i can settle",
+        "i got",
+        "i have got",
+        "i am going to",
+        "i shall",
+        "i would",
+        "let me",
+        "ill",
+        "mine to"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "自己",
+      "pinyin": "zìjǐ",
+      "gloss": "oneself; own"
+    },
+    {
+      "hanzi": "的",
+      "pinyin": "de",
+      "gloss": "(possessive)"
+    },
+    {
+      "hanzi": "事",
+      "pinyin": "shì",
+      "gloss": "matter, business"
+    },
+    {
+      "hanzi": "会",
+      "pinyin": "huì",
+      "gloss": "will"
+    },
+    {
+      "hanzi": "解决",
+      "pinyin": "jiějué",
+      "gloss": "to solve, to settle"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I, me"
+    }
+  ],
+  "hardest": 4
+}

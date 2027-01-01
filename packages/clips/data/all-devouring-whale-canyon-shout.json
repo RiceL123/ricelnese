@@ -1,0 +1,142 @@
+{
+  "id": "all-devouring-whale-canyon-shout",
+  "date": "2027-06-17",
+  "language": "zh-CN",
+  "source": {
+    "title": "The All-devouring Whale: Homecoming",
+    "titleZh": "鲲吞天下之掌门归来",
+    "kind": "show",
+    "character": "Liu Fengmang",
+    "url": "https://www.youtube.com/watch?v=pGGVwhOEo_8",
+    "start": 4365.85,
+    "end": 4369.4
+  },
+  "context": "In The All-devouring Whale: Homecoming (2025), Liu Fengmang stands on a cliff and shouts to a grey-haired man on his side in the canyon below, who has just given a very long and heroic speech.",
+  "hanzi": "喂！你说什么？风太大了，刚刚没听清。",
+  "pinyin": "wèi! nǐ shuō shénme? fēng tài dà le, gānggāng méi tīngqīng.",
+  "translation": "Hey! What did you say? The wind's too strong, I didn't catch that.",
+  "chunks": [
+    {
+      "meaning": "what did you say?",
+      "accept": [
+        "what did you say",
+        "what did you just say",
+        "what are you saying",
+        "what were you saying",
+        "what you said",
+        "what you say",
+        "what you just said",
+        "what you are saying",
+        "what you were saying",
+        "what do you say",
+        "what was that",
+        "what is that",
+        "say what",
+        "what'd you say",
+        "whatd you say",
+        "say that again",
+        "say it again",
+        "said what",
+        "come again",
+        "pardon",
+        "sorry what",
+        "what",
+        "huh",
+        "say again"
+      ]
+    },
+    {
+      "meaning": "the wind is too strong",
+      "accept": [
+        "wind",
+        "winds",
+        "windy",
+        "breeze",
+        "gale"
+      ]
+    },
+    {
+      "meaning": "I didn't hear it clearly",
+      "accept": [
+        "not hear",
+        "not heard",
+        "did not catch",
+        "not catch",
+        "not make out",
+        "not make it out",
+        "not make you out",
+        "not make that out",
+        "not quite catch",
+        "not quite hear",
+        "not really hear",
+        "not clearly hear",
+        "not able to hear",
+        "not understand",
+        "not get that",
+        "not get it",
+        "could not get",
+        "couldnt hear",
+        "didnt hear",
+        "cant hear",
+        "didnt catch",
+        "couldnt catch",
+        "cannot hear",
+        "hard to hear",
+        "unable to hear",
+        "missed that",
+        "missed it",
+        "missed what",
+        "i missed",
+        "never heard",
+        "not audible",
+        "barely hear",
+        "barely heard",
+        "hardly hear",
+        "hear nothing"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "喂",
+      "pinyin": "wèi",
+      "gloss": "hey! (calling out)"
+    },
+    {
+      "hanzi": "说",
+      "pinyin": "shuō",
+      "gloss": "to say"
+    },
+    {
+      "hanzi": "什么",
+      "pinyin": "shénme",
+      "gloss": "what"
+    },
+    {
+      "hanzi": "风",
+      "pinyin": "fēng",
+      "gloss": "wind"
+    },
+    {
+      "hanzi": "太…了",
+      "pinyin": "tài … le",
+      "gloss": "too …"
+    },
+    {
+      "hanzi": "大",
+      "pinyin": "dà",
+      "gloss": "big, strong"
+    },
+    {
+      "hanzi": "刚刚",
+      "pinyin": "gānggāng",
+      "gloss": "just now"
+    },
+    {
+      "hanzi": "没听清",
+      "pinyin": "méi tīngqīng",
+      "gloss": "didn't hear clearly"
+    }
+  ],
+  "hardest": 7
+}

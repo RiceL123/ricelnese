@@ -1,0 +1,151 @@
+{
+  "id": "lord-of-mysteries-captains-plan",
+  "date": "2027-02-22",
+  "language": "zh-CN",
+  "source": {
+    "title": "Lord of Mysteries",
+    "titleZh": "诡秘之主",
+    "kind": "show",
+    "character": "Klein Moretti",
+    "url": "https://www.youtube.com/watch?v=HAsr8b3VetY",
+    "start": 74.05,
+    "end": 77.6
+  },
+  "context": "In an official chibi short of Lord of Mysteries (2025), Klein bites into a lovely meal only to find it has no taste, and suddenly sees what his boss Dunn Smith is up to.",
+  "hanzi": "所以队长的目的，就是让我在梦里都吃不到夜宵！",
+  "pinyin": "suǒyǐ duìzhǎng de mùdì, jiùshì ràng wǒ zài mèng lǐ dōu chī bu dào yèxiāo!",
+  "translation": "So the captain's goal is to stop me getting a midnight snack even in my dreams!",
+  "chunks": [
+    {
+      "meaning": "the captain's goal",
+      "accept": [
+        "captain",
+        "captains",
+        "team leader",
+        "leader",
+        "squad leader",
+        "boss",
+        "chief",
+        "boss's",
+        "chief's"
+      ]
+    },
+    {
+      "meaning": "I cannot get to eat",
+      "accept": [
+        "not eat",
+        "cannot eat",
+        "not able to eat",
+        "unable to eat",
+        "not get to eat",
+        "never eat",
+        "not have",
+        "cannot have",
+        "never have",
+        "not enjoy",
+        "cannot enjoy",
+        "not get",
+        "cannot get",
+        "never get",
+        "stop",
+        "stops",
+        "stopping",
+        "prevent",
+        "prevents",
+        "preventing",
+        "keep me from",
+        "keeping me from",
+        "deny",
+        "deprive",
+        "not let",
+        "not even eat",
+        "not even have",
+        "not even get",
+        "no midnight",
+        "without",
+        "not be able to eat",
+        "not be able to have",
+        "not be able to get",
+        "starve me",
+        "impossible for me to eat",
+        "impossible for me to have",
+        "impossible for me to get"
+      ]
+    },
+    {
+      "meaning": "even in my dreams",
+      "accept": [
+        "dream",
+        "dreams",
+        "dreaming",
+        "dreamland"
+      ]
+    },
+    {
+      "meaning": "a late-night snack",
+      "accept": [
+        "snack",
+        "snacks",
+        "midnight meal",
+        "night meal",
+        "late meal",
+        "supper",
+        "midnight food",
+        "night food",
+        "midnight feast",
+        "late dinner",
+        "nighttime meal",
+        "food at night",
+        "snacking"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "所以",
+      "pinyin": "suǒyǐ",
+      "gloss": "so"
+    },
+    {
+      "hanzi": "队长",
+      "pinyin": "duìzhǎng",
+      "gloss": "captain, team leader"
+    },
+    {
+      "hanzi": "目的",
+      "pinyin": "mùdì",
+      "gloss": "goal, purpose"
+    },
+    {
+      "hanzi": "就是",
+      "pinyin": "jiùshì",
+      "gloss": "is precisely"
+    },
+    {
+      "hanzi": "让",
+      "pinyin": "ràng",
+      "gloss": "to make, to let"
+    },
+    {
+      "hanzi": "在梦里",
+      "pinyin": "zài mèng lǐ",
+      "gloss": "in dreams"
+    },
+    {
+      "hanzi": "都",
+      "pinyin": "dōu",
+      "gloss": "even"
+    },
+    {
+      "hanzi": "吃不到",
+      "pinyin": "chī bu dào",
+      "gloss": "cannot get to eat"
+    },
+    {
+      "hanzi": "夜宵",
+      "pinyin": "yèxiāo",
+      "gloss": "late-night snack"
+    }
+  ],
+  "hardest": 8
+}

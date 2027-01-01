@@ -1,0 +1,103 @@
+{
+  "id": "to-be-hero-x-masked-thug",
+  "date": "2027-04-25",
+  "language": "zh-CN",
+  "source": {
+    "title": "To Be Hero X",
+    "titleZh": "凸变英雄X",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=j5IEMnrKg_M",
+    "start": 28.6,
+    "end": 30.45
+  },
+  "context": "In a To Be Hero X (2025) character trailer, a masked man in a back alley complains to his partner about the hero who has just attacked him.",
+  "hanzi": "这家伙是不是疯了？",
+  "pinyin": "zhè jiāhuo shì bu shì fēng le?",
+  "translation": "Has this guy gone crazy?",
+  "chunks": [
+    {
+      "meaning": "this guy",
+      "accept": [
+        "guy",
+        "this man",
+        "that man",
+        "dude",
+        "fellow",
+        "bloke",
+        "he",
+        "him",
+        "his",
+        "this person",
+        "that person",
+        "bastard",
+        "chap",
+        "this one",
+        "jerk",
+        "punk",
+        "fella",
+        "this kid",
+        "this fool",
+        "this idiot",
+        "this guys",
+        "that guys",
+        "this dudes",
+        "that dude"
+      ]
+    },
+    {
+      "meaning": "gone crazy",
+      "accept": [
+        "crazy",
+        "mad",
+        "insane",
+        "nuts",
+        "lost his mind",
+        "lost his marbles",
+        "out of his mind",
+        "lost it",
+        "bonkers",
+        "gone mental",
+        "mental",
+        "lunatic",
+        "madman",
+        "psycho",
+        "deranged",
+        "lost their mind",
+        "off his rocker",
+        "cuckoo",
+        "nutjob",
+        "maniac",
+        "losing his mind",
+        "losing it",
+        "lost mind",
+        "wrong in head",
+        "in his right mind",
+        "lose his mind",
+        "lose it"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "这",
+      "pinyin": "zhè",
+      "gloss": "this"
+    },
+    {
+      "hanzi": "家伙",
+      "pinyin": "jiāhuo",
+      "gloss": "guy, fellow"
+    },
+    {
+      "hanzi": "是不是",
+      "pinyin": "shì bu shì",
+      "gloss": "is he or isn't he"
+    },
+    {
+      "hanzi": "疯",
+      "pinyin": "fēng",
+      "gloss": "crazy, mad"
+    }
+  ],
+  "hardest": 1
+}

@@ -1,0 +1,106 @@
+{
+  "id": "false-memory-alley-childhood",
+  "date": "2027-01-28",
+  "language": "zh-CN",
+  "source": {
+    "title": "False Memory",
+    "titleZh": "记忆管理局",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=006F7EQDBAU",
+    "start": 325.15,
+    "end": 328.2
+  },
+  "context": "In the original False Memory short film (2020), a boy with glasses starts telling his story over a dark screen.",
+  "hanzi": "从小起，我就老被欺负。",
+  "pinyin": "cóng xiǎo qǐ, wǒ jiù lǎo bèi qīfu.",
+  "translation": "Ever since I was little, I've always been bullied.",
+  "chunks": [
+    {
+      "meaning": "since I was little",
+      "accept": [
+        "little",
+        "young",
+        "small",
+        "kid",
+        "child",
+        "childhood",
+        "early age",
+        "tiny",
+        "all my life",
+        "whole life",
+        "growing up"
+      ]
+    },
+    {
+      "meaning": "was bullied",
+      "accept": [
+        "been bullied",
+        "be bullied",
+        "being bullied",
+        "was bullied",
+        "were bullied",
+        "am bullied",
+        "get bullied",
+        "gets bullied",
+        "got bullied",
+        "getting bullied",
+        "gotten bullied",
+        "was always bullied",
+        "was constantly bullied",
+        "was often bullied",
+        "bullied me",
+        "bully me",
+        "bullying me",
+        "bullied by",
+        "victim of bullying",
+        "picked on",
+        "pick on me",
+        "picking on me",
+        "pushed around",
+        "push me around",
+        "pushed me around",
+        "tormented",
+        "harassed",
+        "beaten up",
+        "beat me up",
+        "mistreated",
+        "been constantly bullied",
+        "been always bullied",
+        "been often bullied"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "从小",
+      "pinyin": "cóng xiǎo",
+      "gloss": "from childhood"
+    },
+    {
+      "hanzi": "起",
+      "pinyin": "qǐ",
+      "gloss": "starting from"
+    },
+    {
+      "hanzi": "就",
+      "pinyin": "jiù",
+      "gloss": "already, (ever since)"
+    },
+    {
+      "hanzi": "老",
+      "pinyin": "lǎo",
+      "gloss": "always (casual)"
+    },
+    {
+      "hanzi": "被",
+      "pinyin": "bèi",
+      "gloss": "(marks the passive: by)"
+    },
+    {
+      "hanzi": "欺负",
+      "pinyin": "qīfu",
+      "gloss": "to bully"
+    }
+  ],
+  "hardest": 3
+}

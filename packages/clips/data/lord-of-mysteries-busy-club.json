@@ -1,0 +1,130 @@
+{
+  "id": "lord-of-mysteries-busy-club",
+  "date": "2027-05-22",
+  "language": "zh-CN",
+  "source": {
+    "title": "Lord of Mysteries",
+    "titleZh": "诡秘之主",
+    "kind": "show",
+    "character": "Klein Moretti",
+    "url": "https://www.youtube.com/watch?v=tlqHy_PBEy4",
+    "start": 97.9,
+    "end": 100.65
+  },
+  "context": "In an official chibi short of Lord of Mysteries (2025), a prediction that came true has made Klein Moretti the star of the fortune-telling club, and he has a private thought as the crowd mobs him.",
+  "hanzi": "早知道就将占卜费定高点儿了。",
+  "pinyin": "zǎo zhīdào jiù jiāng zhānbǔ fèi dìng gāo diǎnr le.",
+  "translation": "If I'd known, I would have set my fortune-telling fee higher.",
+  "chunks": [
+    {
+      "meaning": "if I had known earlier",
+      "accept": [
+        "had known",
+        "had i known",
+        "have known",
+        "if i knew",
+        "if i would known",
+        "knew earlier",
+        "known earlier",
+        "knew sooner",
+        "known sooner",
+        "knew before",
+        "knew this",
+        "known this",
+        "should have",
+        "should of",
+        "wish i",
+        "wish i had",
+        "shoulda",
+        "regret",
+        "if only",
+        "known",
+        "wish i'd"
+      ]
+    },
+    {
+      "meaning": "the fortune-telling fee",
+      "accept": [
+        "fee",
+        "fees",
+        "price",
+        "prices",
+        "priced",
+        "pricing",
+        "charge",
+        "charged",
+        "charging",
+        "rate",
+        "rates",
+        "cost",
+        "costs",
+        "asked for more money",
+        "made fortune telling more expensive",
+        "made divination more expensive",
+        "made my readings more expensive"
+      ]
+    },
+    {
+      "meaning": "set it higher",
+      "accept": [
+        "higher",
+        "high",
+        "more",
+        "raise",
+        "raised",
+        "increase",
+        "increased",
+        "upped",
+        "up my",
+        "bigger",
+        "expensive",
+        "pricier",
+        "hiked",
+        "a lot"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "早知道",
+      "pinyin": "zǎo zhīdào",
+      "gloss": "if I had known earlier"
+    },
+    {
+      "hanzi": "就",
+      "pinyin": "jiù",
+      "gloss": "then"
+    },
+    {
+      "hanzi": "将",
+      "pinyin": "jiāng",
+      "gloss": "formal 把, marks the object"
+    },
+    {
+      "hanzi": "占卜",
+      "pinyin": "zhānbǔ",
+      "gloss": "fortune-telling, divination"
+    },
+    {
+      "hanzi": "费",
+      "pinyin": "fèi",
+      "gloss": "fee"
+    },
+    {
+      "hanzi": "定",
+      "pinyin": "dìng",
+      "gloss": "to set, to fix"
+    },
+    {
+      "hanzi": "高",
+      "pinyin": "gāo",
+      "gloss": "high"
+    },
+    {
+      "hanzi": "点儿",
+      "pinyin": "diǎnr",
+      "gloss": "a bit"
+    }
+  ],
+  "hardest": 3
+}

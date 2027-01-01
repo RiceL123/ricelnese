@@ -1,0 +1,115 @@
+{
+  "id": "link-click-pale-partner",
+  "date": "2027-05-19",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "character": "Cheng Xiaoshi",
+    "url": "https://www.youtube.com/watch?v=uHEaeSwblG0",
+    "start": 1225.5,
+    "end": 1228.6
+  },
+  "context": "In Link Click season 3 (2026), Cheng Xiaoshi looks with concern at his partner Lu Guang, who has just woken up unwell on the sofa.",
+  "hanzi": "陆光，你要不要去做个体检啊？",
+  "pinyin": "Lù Guāng, nǐ yào bu yào qù zuò ge tǐjiǎn a?",
+  "translation": "Lu Guang, do you want to go get a check-up?",
+  "chunks": [
+    {
+      "meaning": "do you want to / should you go",
+      "accept": [
+        "want to",
+        "wanna",
+        "should",
+        "need to",
+        "had better",
+        "better go",
+        "better get",
+        "better have",
+        "would like",
+        "how about",
+        "why not",
+        "why do not you",
+        "maybe",
+        "do you want",
+        "do you need",
+        "ought to",
+        "consider",
+        "may want",
+        "might want",
+        "perhaps",
+        "you would better",
+        "you better",
+        "must",
+        "have to",
+        "go get",
+        "go for",
+        "going to"
+      ]
+    },
+    {
+      "meaning": "get a medical check-up",
+      "accept": [
+        "check up",
+        "checkup",
+        "check ups",
+        "checkups",
+        "checked",
+        "checked up",
+        "checked out",
+        "physical",
+        "physicals",
+        "medical exam",
+        "medical examination",
+        "physical exam",
+        "physical examination",
+        "health exam",
+        "health examination",
+        "health check",
+        "body check",
+        "medical",
+        "examined",
+        "examination",
+        "exam",
+        "see doctor",
+        "health screening",
+        "medical test",
+        "medical tests"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "陆光",
+      "pinyin": "Lù Guāng",
+      "gloss": "Lu Guang (a name)"
+    },
+    {
+      "hanzi": "要不要",
+      "pinyin": "yào bu yào",
+      "gloss": "do you want to …?"
+    },
+    {
+      "hanzi": "去",
+      "pinyin": "qù",
+      "gloss": "to go"
+    },
+    {
+      "hanzi": "做",
+      "pinyin": "zuò",
+      "gloss": "to do"
+    },
+    {
+      "hanzi": "个",
+      "pinyin": "ge",
+      "gloss": "a (measure word)"
+    },
+    {
+      "hanzi": "体检",
+      "pinyin": "tǐjiǎn",
+      "gloss": "medical check-up"
+    }
+  ],
+  "hardest": 5
+}

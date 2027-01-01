@@ -1,0 +1,154 @@
+{
+  "id": "go-ahead-camera-footage",
+  "date": "2027-02-25",
+  "language": "zh-CN",
+  "source": {
+    "title": "Go Ahead",
+    "titleZh": "以家人之名",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=5s0F-ynoJO8",
+    "start": 61.95,
+    "end": 65.5
+  },
+  "context": "In Go Ahead (2020), a waitress at Li Haichao's noodle restaurant points out He Ziqiu on the security camera.",
+  "hanzi": "我都看到他好几回了，他怎么不回家呀？",
+  "pinyin": "wǒ dōu kàndào tā hǎo jǐ huí le, tā zěnme bù huí jiā ya?",
+  "translation": "I've seen him quite a few times already. Why doesn't he go home?",
+  "chunks": [
+    {
+      "meaning": "I've seen him",
+      "accept": [
+        "seen him",
+        "saw him",
+        "see him",
+        "seeing him",
+        "spotted him",
+        "noticed him",
+        "seen that guy",
+        "seen this guy",
+        "ran into him",
+        "run into him",
+        "seeing that guy"
+      ]
+    },
+    {
+      "meaning": "several times already",
+      "accept": [
+        "several times",
+        "many times",
+        "few times",
+        "quite a few times",
+        "a lot",
+        "lots of times",
+        "lot of times",
+        "so many times",
+        "multiple times",
+        "bunch of times",
+        "number of times",
+        "couple of times",
+        "couple times",
+        "some times",
+        "several occasions",
+        "many occasions",
+        "numerous times",
+        "plenty of times",
+        "often",
+        "repeatedly",
+        "loads of times",
+        "tons of times",
+        "keep seeing him",
+        "kept seeing him",
+        "again and again",
+        "over and over"
+      ]
+    },
+    {
+      "meaning": "why doesn't he go home",
+      "accept": [
+        "not he go home",
+        "not he come home",
+        "not he going home",
+        "not he coming home",
+        "he not go home",
+        "he not come home",
+        "he not going home",
+        "he not coming home",
+        "not he gone home",
+        "not he went home",
+        "not he go back home",
+        "not he come back home",
+        "not he return home",
+        "he never goes home",
+        "he never comes home",
+        "not go home",
+        "not come home",
+        "not going home",
+        "not coming home",
+        "not gone home",
+        "not went home",
+        "not go back home",
+        "not come back home",
+        "not return home",
+        "not returned home",
+        "not returning home",
+        "not gone back home",
+        "not going back home",
+        "not coming back home",
+        "not been home",
+        "not he been home",
+        "he not at home",
+        "not he just go home",
+        "never go home",
+        "not he just go back home",
+        "not he just come home",
+        "not he just come back home",
+        "not he ever go home",
+        "not he ever come home",
+        "go back home"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I, me"
+    },
+    {
+      "hanzi": "都",
+      "pinyin": "dōu",
+      "gloss": "here: already (emphasis)"
+    },
+    {
+      "hanzi": "看到",
+      "pinyin": "kàndào",
+      "gloss": "to see"
+    },
+    {
+      "hanzi": "他",
+      "pinyin": "tā",
+      "gloss": "he, him"
+    },
+    {
+      "hanzi": "好几回",
+      "pinyin": "hǎo jǐ huí",
+      "gloss": "quite a few times"
+    },
+    {
+      "hanzi": "怎么",
+      "pinyin": "zěnme",
+      "gloss": "how come, why"
+    },
+    {
+      "hanzi": "不",
+      "pinyin": "bù",
+      "gloss": "not"
+    },
+    {
+      "hanzi": "回家",
+      "pinyin": "huí jiā",
+      "gloss": "to go home"
+    }
+  ],
+  "hardest": 4
+}

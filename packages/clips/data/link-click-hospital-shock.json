@@ -1,0 +1,94 @@
+{
+  "id": "link-click-hospital-shock",
+  "date": "2027-07-04",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "character": "Cheng Xiaoshi",
+    "url": "https://www.youtube.com/watch?v=VLSSYag_JgE",
+    "start": 39.65,
+    "end": 42.35
+  },
+  "context": "In Link Click season 2 (2023), Cheng Xiaoshi kneels in the doorway of a hospital room, staring at his friend Lu Guang in bed.",
+  "hanzi": "陆光，你怎么还活着？",
+  "pinyin": "lù guāng, nǐ zěnme hái huózhe?",
+  "translation": "Lu Guang, how are you still alive?",
+  "chunks": [
+    {
+      "meaning": "how come, really",
+      "accept": [
+        "how",
+        "why",
+        "you are",
+        "are you",
+        "you still",
+        "you alive",
+        "you did not",
+        "is it possible",
+        "wait",
+        "you survived",
+        "you lived",
+        "you made it",
+        "he is",
+        "what",
+        "youre",
+        "ur",
+        "still alive",
+        "thought you"
+      ]
+    },
+    {
+      "meaning": "you are still alive",
+      "accept": [
+        "alive",
+        "still living",
+        "survived",
+        "survive",
+        "surviving",
+        "not dead",
+        "not die",
+        "not died",
+        "still breathing",
+        "lived",
+        "you made it",
+        "still here with us",
+        "still around",
+        "not you dead",
+        "arent you dead",
+        "you still live",
+        "still be living",
+        "you were dead"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "陆光",
+      "pinyin": "lù guāng",
+      "gloss": "Lu Guang (name)"
+    },
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    },
+    {
+      "hanzi": "怎么",
+      "pinyin": "zěnme",
+      "gloss": "how, how come"
+    },
+    {
+      "hanzi": "还",
+      "pinyin": "hái",
+      "gloss": "still"
+    },
+    {
+      "hanzi": "活着",
+      "pinyin": "huózhe",
+      "gloss": "to be alive"
+    }
+  ],
+  "hardest": 4
+}

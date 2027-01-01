@@ -1,0 +1,111 @@
+{
+  "id": "link-click-boardroom-outburst",
+  "date": "2027-05-14",
+  "language": "zh-CN",
+  "source": {
+    "title": "Link Click",
+    "titleZh": "时光代理人",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=uHEaeSwblG0",
+    "start": 7309.2,
+    "end": 7312.3
+  },
+  "context": "In Link Click season 3 (2026), a red-haired boy at a tense family business meeting has just been scolded by his father for shouting.",
+  "hanzi": "对不起，我中午吃撑了，打嗝。",
+  "pinyin": "duìbuqǐ, wǒ zhōngwǔ chī chēng le, dǎgé.",
+  "translation": "Sorry, I ate too much at lunch and I've got the hiccups.",
+  "chunks": [
+    {
+      "meaning": "I ate too much",
+      "accept": [
+        "ate too much",
+        "eaten too much",
+        "overate",
+        "overeaten",
+        "over ate",
+        "ate so much",
+        "too full",
+        "so full",
+        "stuffed",
+        "too much food",
+        "ate lot",
+        "ate way too much",
+        "too much for lunch",
+        "too much at lunch",
+        "had too much",
+        "too much lunch",
+        "big lunch",
+        "huge lunch",
+        "overfull",
+        "really full",
+        "very full",
+        "ate until i was full",
+        "ate till i was full",
+        "am full",
+        "was full",
+        "got full",
+        "bloated",
+        "heavy lunch"
+      ]
+    },
+    {
+      "meaning": "at lunch / at noon",
+      "accept": [
+        "lunch",
+        "lunchtime",
+        "noon",
+        "midday",
+        "noontime"
+      ]
+    },
+    {
+      "meaning": "hiccups or burping",
+      "accept": [
+        "hiccup",
+        "hiccups",
+        "hiccuping",
+        "hiccupping",
+        "hiccuped",
+        "hiccupped",
+        "hiccough",
+        "hiccoughs",
+        "burp",
+        "burps",
+        "burping",
+        "burped",
+        "belch",
+        "belches",
+        "belching",
+        "belched"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "对不起",
+      "pinyin": "duìbuqǐ",
+      "gloss": "sorry"
+    },
+    {
+      "hanzi": "中午",
+      "pinyin": "zhōngwǔ",
+      "gloss": "noon, lunchtime"
+    },
+    {
+      "hanzi": "吃撑",
+      "pinyin": "chī chēng",
+      "gloss": "to eat until overfull"
+    },
+    {
+      "hanzi": "了",
+      "pinyin": "le",
+      "gloss": "(completed action)"
+    },
+    {
+      "hanzi": "打嗝",
+      "pinyin": "dǎgé",
+      "gloss": "to hiccup, burp"
+    }
+  ],
+  "hardest": 2
+}
