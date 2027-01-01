@@ -1,0 +1,92 @@
+{
+  "id": "joy-of-life-grave-lesson",
+  "date": "2027-04-20",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "Fan Xian",
+    "url": "https://www.youtube.com/watch?v=7bi7OZkFVFQ",
+    "start": 141.4,
+    "end": 144.52
+  },
+  "context": "In Joy of Life (2019), Fei Jie has taken his tiny pupil Fan Xian to an open grave at night to dissect a body, and the boy has just been sick.",
+  "hanzi": "老师，我还是个孩子。",
+  "pinyin": "lǎoshī, wǒ háishi gè háizi.",
+  "translation": "Teacher, I'm still just a kid!",
+  "chunks": [
+    {
+      "meaning": "teacher",
+      "accept": [
+        "teacher",
+        "teach",
+        "master",
+        "sir",
+        "professor",
+        "mentor",
+        "sensei",
+        "tutor",
+        "instructor",
+        "shifu",
+        "laoshi"
+      ]
+    },
+    {
+      "meaning": "I am still / only",
+      "accept": [
+        "still",
+        "only",
+        "just",
+        "yet",
+        "barely",
+        "merely",
+        "even now",
+        "after all",
+        "nothing but"
+      ]
+    },
+    {
+      "meaning": "a child",
+      "accept": [
+        "kid",
+        "child",
+        "little boy",
+        "young boy",
+        "boy",
+        "childhood",
+        "youngster",
+        "little one",
+        "minor"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "老师",
+      "pinyin": "lǎoshī",
+      "gloss": "teacher"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I, me"
+    },
+    {
+      "hanzi": "还是",
+      "pinyin": "háishi",
+      "gloss": "still am"
+    },
+    {
+      "hanzi": "个",
+      "pinyin": "gè",
+      "gloss": "measure word"
+    },
+    {
+      "hanzi": "孩子",
+      "pinyin": "háizi",
+      "gloss": "child"
+    }
+  ],
+  "hardest": 3
+}

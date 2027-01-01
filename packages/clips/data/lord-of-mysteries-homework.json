@@ -1,0 +1,108 @@
+{
+  "id": "lord-of-mysteries-homework",
+  "date": "2027-02-10",
+  "language": "zh-CN",
+  "source": {
+    "title": "Lord of Mysteries",
+    "titleZh": "诡秘之主",
+    "kind": "show",
+    "character": "Old Neil",
+    "url": "https://www.youtube.com/watch?v=Pakhctn6g6A",
+    "start": 211.98,
+    "end": 216.55
+  },
+  "context": "In the official mysticism lessons of Lord of Mysteries (2025), Old Neil has explained how a person's aura shows in colours, and ends the class by giving homework about himself.",
+  "hanzi": "看看我当前的情绪是怎样的。",
+  "pinyin": "kànkan wǒ dāngqián de qíngxù shì zěnyàng de.",
+  "translation": "Take a look at what my current mood is like.",
+  "chunks": [
+    {
+      "meaning": "have a look",
+      "accept": [
+        "look",
+        "looking",
+        "see",
+        "take a look",
+        "have a look",
+        "check",
+        "check out",
+        "observe",
+        "watch",
+        "examine",
+        "find out",
+        "figure out",
+        "tell me",
+        "tell",
+        "guess",
+        "study",
+        "view",
+        "determine",
+        "work out"
+      ]
+    },
+    {
+      "meaning": "my mood or emotions",
+      "accept": [
+        "mood",
+        "moods",
+        "emotion",
+        "emotions",
+        "emotional state",
+        "feeling",
+        "feelings",
+        "feel",
+        "state of mind",
+        "i am feeling",
+        "emotional"
+      ]
+    },
+    {
+      "meaning": "right now, what it is like",
+      "accept": [
+        "current",
+        "currently",
+        "now",
+        "right now",
+        "at moment",
+        "at this moment",
+        "at present",
+        "present",
+        "presently",
+        "how i am feeling",
+        "how i feel",
+        "what i am feeling",
+        "what mood i am in",
+        "this moment",
+        "like today"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "看看",
+      "pinyin": "kànkan",
+      "gloss": "to take a look"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I, me"
+    },
+    {
+      "hanzi": "当前",
+      "pinyin": "dāngqián",
+      "gloss": "current, at present"
+    },
+    {
+      "hanzi": "情绪",
+      "pinyin": "qíngxù",
+      "gloss": "mood, emotion"
+    },
+    {
+      "hanzi": "怎样",
+      "pinyin": "zěnyàng",
+      "gloss": "how, what … like"
+    }
+  ],
+  "hardest": 2
+}

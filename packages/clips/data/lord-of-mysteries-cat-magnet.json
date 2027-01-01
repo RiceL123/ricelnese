@@ -1,0 +1,105 @@
+{
+  "id": "lord-of-mysteries-cat-magnet",
+  "date": "2027-01-31",
+  "language": "zh-CN",
+  "source": {
+    "title": "Lord of Mysteries",
+    "titleZh": "诡秘之主",
+    "kind": "show",
+    "character": "Klein Moretti",
+    "url": "https://www.youtube.com/watch?v=1T3AIQLf4hY",
+    "start": 63.85,
+    "end": 66.84
+  },
+  "context": "In an official chibi short of Lord of Mysteries (2025), Klein Moretti is buried in cats because of a potion's side effect, and has just heard when it will wear off.",
+  "hanzi": "什么？还要一个星期？",
+  "pinyin": "shénme? hái yào yí gè xīngqī?",
+  "translation": "What? It'll take another week?",
+  "chunks": [
+    {
+      "meaning": "what?!",
+      "accept": [
+        "what",
+        "huh",
+        "pardon",
+        "excuse me",
+        "seriously",
+        "really",
+        "you are kidding",
+        "are you kidding",
+        "no way",
+        "wait",
+        "eh",
+        "come again",
+        "say again"
+      ]
+    },
+    {
+      "meaning": "still takes, another",
+      "accept": [
+        "another",
+        "still",
+        "more",
+        "longer",
+        "take",
+        "takes",
+        "need",
+        "needs",
+        "have to wait",
+        "one week left",
+        "week left",
+        "week to go",
+        "lasts",
+        "must wait",
+        "go on for",
+        "left",
+        "further",
+        "wait",
+        "extra",
+        "additional",
+        "will last",
+        "to last"
+      ]
+    },
+    {
+      "meaning": "a week",
+      "accept": [
+        "week",
+        "7 days",
+        "seven days",
+        "7 more days",
+        "seven more days",
+        "another 7 days",
+        "another seven days"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "什么",
+      "pinyin": "shénme",
+      "gloss": "what"
+    },
+    {
+      "hanzi": "还",
+      "pinyin": "hái",
+      "gloss": "still, in addition"
+    },
+    {
+      "hanzi": "要",
+      "pinyin": "yào",
+      "gloss": "to need, to take (time)"
+    },
+    {
+      "hanzi": "一个",
+      "pinyin": "yí gè",
+      "gloss": "one"
+    },
+    {
+      "hanzi": "星期",
+      "pinyin": "xīngqī",
+      "gloss": "week"
+    }
+  ],
+  "hardest": 2
+}

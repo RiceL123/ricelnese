@@ -1,0 +1,154 @@
+{
+  "id": "lord-of-mysteries-daydreaming-student",
+  "date": "2027-02-22",
+  "language": "zh-CN",
+  "source": {
+    "title": "Lord of Mysteries",
+    "titleZh": "诡秘之主",
+    "kind": "show",
+    "character": "Old Neil",
+    "url": "https://www.youtube.com/watch?v=XB9OeXw9vQg",
+    "start": 16.3,
+    "end": 22.12
+  },
+  "context": "In the official mysticism lessons of Lord of Mysteries (2025), Old Neil catches his students with their minds elsewhere just as class begins.",
+  "hanzi": "哎呀，不要去想晚上的大餐啦，你还有很多东西要学！",
+  "pinyin": "āiyā, bù yào qù xiǎng wǎnshang de dàcān la, nǐ hái yǒu hěn duō dōngxi yào xué!",
+  "translation": "Oh, stop thinking about tonight's feast. You still have a lot to learn!",
+  "chunks": [
+    {
+      "meaning": "stop thinking about it",
+      "accept": [
+        "not think",
+        "not thinking",
+        "stop thinking",
+        "quit thinking",
+        "not be thinking",
+        "not keep thinking",
+        "not go thinking",
+        "no thinking",
+        "no more thinking",
+        "stop dreaming",
+        "not dream",
+        "stop daydreaming",
+        "not daydream",
+        "stop imagining",
+        "not worry about",
+        "stop worrying about",
+        "forget about",
+        "just forget",
+        "stop fantasizing",
+        "not fantasize",
+        "get your mind off",
+        "take your mind off",
+        "not focus on",
+        "stop focusing on",
+        "stop obsessing"
+      ]
+    },
+    {
+      "meaning": "the big meal tonight",
+      "accept": [
+        "dinner",
+        "feast",
+        "supper",
+        "big meal",
+        "banquet",
+        "large meal",
+        "meal tonight",
+        "meal this evening",
+        "evening meal",
+        "tonight's meal",
+        "great meal",
+        "fancy meal",
+        "huge meal",
+        "grand meal",
+        "night's meal",
+        "nice meal",
+        "meal in evening",
+        "meal at night"
+      ]
+    },
+    {
+      "meaning": "you still have a lot to learn",
+      "accept": [
+        "lot to learn",
+        "lots to learn",
+        "much to learn",
+        "many things to learn",
+        "lot of things to learn",
+        "lots of things to learn",
+        "plenty to learn",
+        "plenty of things to learn",
+        "more to learn",
+        "lot more to learn",
+        "lot to study",
+        "lots to study",
+        "much to study",
+        "many things to study",
+        "things to study",
+        "plenty to study",
+        "lot of stuff to learn",
+        "stuff to learn",
+        "need to learn",
+        "have to learn",
+        "need to study",
+        "have to study",
+        "must learn",
+        "lot of learning",
+        "lots of learning",
+        "things you have to learn",
+        "a lot left to learn",
+        "left to learn"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "哎呀",
+      "pinyin": "āiyā",
+      "gloss": "oh dear, come on"
+    },
+    {
+      "hanzi": "不要",
+      "pinyin": "bù yào",
+      "gloss": "don't"
+    },
+    {
+      "hanzi": "想",
+      "pinyin": "xiǎng",
+      "gloss": "to think about"
+    },
+    {
+      "hanzi": "晚上",
+      "pinyin": "wǎnshang",
+      "gloss": "evening, night"
+    },
+    {
+      "hanzi": "大餐",
+      "pinyin": "dàcān",
+      "gloss": "big meal, feast"
+    },
+    {
+      "hanzi": "还有",
+      "pinyin": "hái yǒu",
+      "gloss": "still have"
+    },
+    {
+      "hanzi": "很多",
+      "pinyin": "hěn duō",
+      "gloss": "a lot"
+    },
+    {
+      "hanzi": "东西",
+      "pinyin": "dōngxi",
+      "gloss": "thing"
+    },
+    {
+      "hanzi": "学",
+      "pinyin": "xué",
+      "gloss": "to learn"
+    }
+  ],
+  "hardest": 4
+}

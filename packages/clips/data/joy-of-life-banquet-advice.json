@@ -1,0 +1,146 @@
+{
+  "id": "joy-of-life-banquet-advice",
+  "date": "2027-03-16",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "Wang Qinian",
+    "url": "https://www.youtube.com/watch?v=F2FVJwridik",
+    "start": 819.65,
+    "end": 822.4
+  },
+  "context": "In Joy of Life (2019), at a palace banquet, Wang Qinian quietly teaches his colleague Gao Da how to behave around their boss, Fan Xian.",
+  "hanzi": "不能显得比大人还聪明。",
+  "pinyin": "bù néng xiǎnde bǐ dàren hái cōngming.",
+  "translation": "You can't look smarter than the boss.",
+  "chunks": [
+    {
+      "meaning": "must not",
+      "accept": [
+        "can not",
+        "cannot",
+        "cant",
+        "not allowed",
+        "must not",
+        "mustnt",
+        "should not",
+        "shouldnt",
+        "not be",
+        "do not",
+        "dont",
+        "never",
+        "not appear",
+        "not seem",
+        "not look",
+        "not want to",
+        "better not",
+        "avoid",
+        "not let",
+        "not make",
+        "not supposed",
+        "not good to",
+        "no looking",
+        "no appearing",
+        "not act",
+        "not show"
+      ]
+    },
+    {
+      "meaning": "seem smarter",
+      "accept": [
+        "smarter",
+        "cleverer",
+        "more clever",
+        "more intelligent",
+        "wiser",
+        "brighter",
+        "more smart",
+        "brainier",
+        "as smart as",
+        "outsmart",
+        "outshine",
+        "sharper"
+      ]
+    },
+    {
+      "meaning": "than the boss",
+      "accept": [
+        "than boss",
+        "than your boss",
+        "than our boss",
+        "than my boss",
+        "than his lordship",
+        "than your lord",
+        "than our lord",
+        "than my lord",
+        "than lord",
+        "than master",
+        "than your master",
+        "than our master",
+        "than sir",
+        "than his excellency",
+        "than your excellency",
+        "than your superior",
+        "than your superiors",
+        "than our superior",
+        "than superior",
+        "than him",
+        "than he",
+        "than his honor",
+        "than his honour",
+        "than official",
+        "than officials",
+        "than lord fan",
+        "than fan xian",
+        "than master fan",
+        "than sir fan",
+        "than adult",
+        "than adults",
+        "than grown ups",
+        "than grownups",
+        "as boss",
+        "as your boss",
+        "as our boss",
+        "as his lordship",
+        "as him",
+        "outshine",
+        "outsmart",
+        "than leader",
+        "than chief",
+        "than higher ups",
+        "than your excellence",
+        "than people above"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "不能",
+      "pinyin": "bù néng",
+      "gloss": "must not, cannot"
+    },
+    {
+      "hanzi": "显得",
+      "pinyin": "xiǎnde",
+      "gloss": "to appear, to seem"
+    },
+    {
+      "hanzi": "比",
+      "pinyin": "bǐ",
+      "gloss": "than, compared with"
+    },
+    {
+      "hanzi": "大人",
+      "pinyin": "dàren",
+      "gloss": "sir, my lord (an official)"
+    },
+    {
+      "hanzi": "聪明",
+      "pinyin": "cōngming",
+      "gloss": "clever, smart"
+    }
+  ],
+  "hardest": 1
+}

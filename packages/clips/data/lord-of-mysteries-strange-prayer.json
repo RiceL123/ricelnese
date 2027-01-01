@@ -1,0 +1,103 @@
+{
+  "id": "lord-of-mysteries-strange-prayer",
+  "date": "2027-07-12",
+  "language": "zh-CN",
+  "source": {
+    "title": "Lord of Mysteries",
+    "titleZh": "诡秘之主",
+    "kind": "show",
+    "character": "Klein Moretti",
+    "url": "https://www.youtube.com/watch?v=J-yvSiHkKdk",
+    "start": 16.15,
+    "end": 18.9
+  },
+  "context": "In Lord of Mysteries (2025), Klein Moretti expects a solemn magic ritual from Old Neil, then hears what the old man is actually praying for.",
+  "hanzi": "三十磅账单？什么鬼？",
+  "pinyin": "sānshí bàng zhàngdān? shénme guǐ?",
+  "translation": "A thirty-pound bill? What the heck?",
+  "chunks": [
+    {
+      "meaning": "thirty pounds",
+      "accept": [
+        "thirty pound",
+        "thirty pounds",
+        "30 pound",
+        "30 pounds",
+        "30 quid",
+        "thirty quid",
+        "30 pounds worth",
+        "30 gbp",
+        "30 lb",
+        "30 lbs",
+        "30",
+        "£30"
+      ]
+    },
+    {
+      "meaning": "bill",
+      "accept": [
+        "bill",
+        "bills",
+        "debt",
+        "debts",
+        "invoice",
+        "tab",
+        "check",
+        "cheque",
+        "statement",
+        "owed",
+        "owe",
+        "owes",
+        "expense",
+        "expenses",
+        "charge"
+      ]
+    },
+    {
+      "meaning": "what the heck",
+      "accept": [
+        "what the",
+        "wtf",
+        "what on earth",
+        "what in the world",
+        "the hell",
+        "the heck",
+        "what hell",
+        "what heck",
+        "seriously",
+        "what nonsense",
+        "are you kidding",
+        "you kidding",
+        "what is this",
+        "what is that",
+        "what kind of",
+        "what is going on",
+        "huh",
+        "excuse me"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "三十",
+      "pinyin": "sānshí",
+      "gloss": "thirty"
+    },
+    {
+      "hanzi": "磅",
+      "pinyin": "bàng",
+      "gloss": "pound"
+    },
+    {
+      "hanzi": "账单",
+      "pinyin": "zhàngdān",
+      "gloss": "bill"
+    },
+    {
+      "hanzi": "什么鬼",
+      "pinyin": "shénme guǐ",
+      "gloss": "what the heck (literally: what ghost)"
+    }
+  ],
+  "hardest": 2
+}

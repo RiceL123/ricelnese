@@ -1,0 +1,138 @@
+{
+  "id": "lord-of-mysteries-furious-wife",
+  "date": "2027-05-27",
+  "language": "zh-CN",
+  "source": {
+    "title": "Lord of Mysteries",
+    "titleZh": "诡秘之主",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=835CxmsEIpQ",
+    "start": 4.7,
+    "end": 8
+  },
+  "context": "In Lord of Mysteries (2025), Mary Maynard, the wife of an MP, is held back by the men around her as she screams at the police about the elegant Madam Sharon.",
+  "hanzi": "她是杀人凶手，你们为什么不抓捕她？",
+  "pinyin": "tā shì shārén xiōngshǒu, nǐmen wèishénme bù zhuābǔ tā?",
+  "translation": "She's a murderer! Why aren't you arresting her?",
+  "chunks": [
+    {
+      "meaning": "she is a murderer",
+      "accept": [
+        "murderer",
+        "killer",
+        "murderess",
+        "murdered",
+        "killed",
+        "murder",
+        "murders",
+        "assassin",
+        "kills people",
+        "killing people",
+        "homicide"
+      ]
+    },
+    {
+      "meaning": "why do you not",
+      "accept": [
+        "why are not you",
+        "why are you not",
+        "why not",
+        "why do not you",
+        "why do you not",
+        "why did not you",
+        "why did you not",
+        "why have not you",
+        "why have you not",
+        "why will not you",
+        "why will you not",
+        "how come",
+        "why would not you",
+        "why would you not",
+        "why is she not",
+        "why is not she",
+        "why has not she",
+        "why has she not",
+        "what are you waiting for",
+        "why is nobody",
+        "why is no one",
+        "why are not",
+        "why do not",
+        "why arent you",
+        "why arent",
+        "why dont you",
+        "why didnt you",
+        "why havent you",
+        "why wont you",
+        "why isnt she"
+      ]
+    },
+    {
+      "meaning": "arrest her",
+      "accept": [
+        "arrest",
+        "arresting",
+        "arrested",
+        "catch",
+        "catching",
+        "caught",
+        "capture",
+        "capturing",
+        "captured",
+        "seize",
+        "seizing",
+        "detain",
+        "detaining",
+        "apprehend",
+        "apprehending",
+        "grab",
+        "grabbing",
+        "take her in",
+        "taking her in",
+        "lock her up",
+        "locking her up",
+        "nab",
+        "custody",
+        "got her",
+        "get her"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "她",
+      "pinyin": "tā",
+      "gloss": "she, her"
+    },
+    {
+      "hanzi": "杀人",
+      "pinyin": "shārén",
+      "gloss": "to kill someone"
+    },
+    {
+      "hanzi": "凶手",
+      "pinyin": "xiōngshǒu",
+      "gloss": "murderer"
+    },
+    {
+      "hanzi": "你们",
+      "pinyin": "nǐmen",
+      "gloss": "you (plural)"
+    },
+    {
+      "hanzi": "为什么",
+      "pinyin": "wèishénme",
+      "gloss": "why"
+    },
+    {
+      "hanzi": "不",
+      "pinyin": "bù",
+      "gloss": "not"
+    },
+    {
+      "hanzi": "抓捕",
+      "pinyin": "zhuābǔ",
+      "gloss": "to arrest"
+    }
+  ],
+  "hardest": 6
+}

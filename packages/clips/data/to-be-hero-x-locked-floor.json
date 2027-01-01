@@ -1,0 +1,109 @@
+{
+  "id": "to-be-hero-x-locked-floor",
+  "date": "2027-02-07",
+  "language": "zh-CN",
+  "source": {
+    "title": "To Be Hero X",
+    "titleZh": "凸变英雄X",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=r3Gz01_q5I8",
+    "start": 286.85,
+    "end": 290.8
+  },
+  "context": "In To Be Hero X (2025), a manager has just told two stars about her plan for them, one of them wants to quit, and she turns to walk out of the room.",
+  "hanzi": "这样吧，我给你们点时间再考虑考虑。",
+  "pinyin": "zhèyàng ba, wǒ gěi nǐmen diǎn shíjiān zài kǎolǜ kǎolǜ.",
+  "translation": "Tell you what, I'll give you some time to think it over.",
+  "chunks": [
+    {
+      "meaning": "I will give you",
+      "accept": [
+        "give you",
+        "giving you",
+        "let you",
+        "letting you",
+        "allow you",
+        "grant you",
+        "you can have",
+        "you can take",
+        "you have",
+        "take some",
+        "take a bit",
+        "take your",
+        "you get",
+        "you both can",
+        "you two can"
+      ]
+    },
+    {
+      "meaning": "some time",
+      "accept": [
+        "time",
+        "moment",
+        "while",
+        "a bit",
+        "minute",
+        "minutes",
+        "little longer",
+        "days"
+      ]
+    },
+    {
+      "meaning": "to think it over again",
+      "accept": [
+        "think",
+        "thinking",
+        "consider",
+        "reconsider",
+        "rethink",
+        "considering",
+        "reconsidering",
+        "ponder",
+        "mull",
+        "reflect",
+        "contemplate",
+        "sleep on it",
+        "thought",
+        "deliberate"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "这样吧",
+      "pinyin": "zhèyàng ba",
+      "gloss": "how about this, tell you what"
+    },
+    {
+      "hanzi": "给",
+      "pinyin": "gěi",
+      "gloss": "to give"
+    },
+    {
+      "hanzi": "你们",
+      "pinyin": "nǐmen",
+      "gloss": "you (plural)"
+    },
+    {
+      "hanzi": "点",
+      "pinyin": "diǎn",
+      "gloss": "a bit of"
+    },
+    {
+      "hanzi": "时间",
+      "pinyin": "shíjiān",
+      "gloss": "time"
+    },
+    {
+      "hanzi": "再",
+      "pinyin": "zài",
+      "gloss": "again, some more"
+    },
+    {
+      "hanzi": "考虑",
+      "pinyin": "kǎolǜ",
+      "gloss": "to consider"
+    }
+  ],
+  "hardest": 6
+}

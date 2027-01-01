@@ -1,0 +1,93 @@
+{
+  "id": "lord-of-mysteries-rich-dad",
+  "date": "2027-10-14",
+  "language": "zh-CN",
+  "source": {
+    "title": "Lord of Mysteries",
+    "titleZh": "诡秘之主",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=aBPOFBu8Pz0",
+    "start": 135.2,
+    "end": 141.2
+  },
+  "context": "In an official chibi short of Lord of Mysteries (2025), Audrey Hall's delighted father rewards her for a piece of political advice.",
+  "hanzi": "爸爸给你加零花钱，每个月多加一千镑！",
+  "pinyin": "bàba gěi nǐ jiā línghuāqián, měi gè yuè duō jiā yìqiān bàng!",
+  "translation": "Daddy will raise your allowance: an extra thousand pounds every month!",
+  "chunks": [
+    {
+      "meaning": "raise your pocket money",
+      "accept": [
+        "allowance",
+        "pocket money",
+        "spending money",
+        "pin money",
+        "money to spend",
+        "extra money",
+        "more money"
+      ]
+    },
+    {
+      "meaning": "a thousand pounds more",
+      "accept": [
+        "thousand",
+        "1000",
+        "1k",
+        "one thousand",
+        "1 000",
+        "1,000"
+      ]
+    },
+    {
+      "meaning": "every month",
+      "accept": [
+        "month",
+        "monthly",
+        "months"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "爸爸",
+      "pinyin": "bàba",
+      "gloss": "dad"
+    },
+    {
+      "hanzi": "给",
+      "pinyin": "gěi",
+      "gloss": "to give, for"
+    },
+    {
+      "hanzi": "加",
+      "pinyin": "jiā",
+      "gloss": "to add, to raise"
+    },
+    {
+      "hanzi": "零花钱",
+      "pinyin": "línghuāqián",
+      "gloss": "pocket money, allowance"
+    },
+    {
+      "hanzi": "每个月",
+      "pinyin": "měi gè yuè",
+      "gloss": "every month"
+    },
+    {
+      "hanzi": "多",
+      "pinyin": "duō",
+      "gloss": "more, extra"
+    },
+    {
+      "hanzi": "一千",
+      "pinyin": "yìqiān",
+      "gloss": "one thousand"
+    },
+    {
+      "hanzi": "镑",
+      "pinyin": "bàng",
+      "gloss": "pound (money)"
+    }
+  ],
+  "hardest": 3
+}

@@ -1,0 +1,108 @@
+{
+  "id": "to-be-hero-x-field-trip",
+  "date": "2027-10-17",
+  "language": "zh-CN",
+  "source": {
+    "title": "To Be Hero X",
+    "titleZh": "凸变英雄X",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=mbXUNPD7on8",
+    "start": 545.2,
+    "end": 549.15
+  },
+  "context": "In To Be Hero X (2025), a class on a field trip is saying goodbye to a famous hero, but one little girl still has something to ask.",
+  "hanzi": "为什么你的雕像上没有这条红围巾呢？",
+  "pinyin": "wèishénme nǐ de diāoxiàng shàng méiyǒu zhè tiáo hóng wéijīn ne?",
+  "translation": "Why doesn't your statue have this red scarf?",
+  "chunks": [
+    {
+      "meaning": "why",
+      "accept": [
+        "why",
+        "how come",
+        "what is reason",
+        "for what reason",
+        "what reason"
+      ]
+    },
+    {
+      "meaning": "your statue",
+      "accept": [
+        "statue",
+        "sculpture"
+      ]
+    },
+    {
+      "meaning": "does not have",
+      "accept": [
+        "not have",
+        "not has",
+        "no",
+        "not wear",
+        "not wearing",
+        "without",
+        "missing",
+        "lack",
+        "lacks",
+        "lacking",
+        "not there",
+        "not on",
+        "not got",
+        "is not",
+        "does not",
+        "do not",
+        "not your statue",
+        "not include",
+        "not any"
+      ]
+    },
+    {
+      "meaning": "the red scarf",
+      "accept": [
+        "scarf",
+        "red scarf",
+        "red shawl",
+        "muffler",
+        "neckerchief"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "为什么",
+      "pinyin": "wèishénme",
+      "gloss": "why"
+    },
+    {
+      "hanzi": "雕像",
+      "pinyin": "diāoxiàng",
+      "gloss": "statue"
+    },
+    {
+      "hanzi": "没有",
+      "pinyin": "méiyǒu",
+      "gloss": "not have, there is not"
+    },
+    {
+      "hanzi": "条",
+      "pinyin": "tiáo",
+      "gloss": "(measure word for long thin things)"
+    },
+    {
+      "hanzi": "红",
+      "pinyin": "hóng",
+      "gloss": "red"
+    },
+    {
+      "hanzi": "围巾",
+      "pinyin": "wéijīn",
+      "gloss": "scarf"
+    },
+    {
+      "hanzi": "呢",
+      "pinyin": "ne",
+      "gloss": "(softens a question)"
+    }
+  ],
+  "hardest": 1
+}

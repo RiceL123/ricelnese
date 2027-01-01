@@ -1,0 +1,108 @@
+{
+  "id": "lord-of-mysteries-lost-continent",
+  "date": "2027-01-21",
+  "language": "zh-CN",
+  "source": {
+    "title": "Lord of Mysteries",
+    "titleZh": "诡秘之主",
+    "kind": "show",
+    "character": "Old Neil",
+    "url": "https://www.youtube.com/watch?v=ee_ZdyKiToQ",
+    "start": 194.72,
+    "end": 200.75
+  },
+  "context": "In the official mysticism lessons of Lord of Mysteries (2025), Old Neil has to stop his talk about a forsaken land, because hardly any records of it exist.",
+  "hanzi": "幸好你们还年轻，有大把的时间可以自己去探索。",
+  "pinyin": "xìnghǎo nǐmen hái niánqīng, yǒu dàbǎ de shíjiān kěyǐ zìjǐ qù tànsuǒ.",
+  "translation": "Luckily you're still young, with plenty of time to go and explore for yourselves.",
+  "chunks": [
+    {
+      "meaning": "luckily you are still young",
+      "accept": [
+        "young",
+        "youth",
+        "youthful"
+      ]
+    },
+    {
+      "meaning": "plenty of time",
+      "accept": [
+        "time",
+        "years ahead",
+        "years to"
+      ]
+    },
+    {
+      "meaning": "explore it yourselves",
+      "accept": [
+        "explore",
+        "exploring",
+        "exploration",
+        "discover",
+        "discovering",
+        "find out",
+        "investigate",
+        "investigating",
+        "look into",
+        "search for",
+        "research",
+        "figure it out",
+        "go and see",
+        "seek out",
+        "explorations",
+        "learn about it yourself",
+        "learn about it yourselves",
+        "study it yourself",
+        "study it yourselves"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "幸好",
+      "pinyin": "xìnghǎo",
+      "gloss": "luckily, fortunately"
+    },
+    {
+      "hanzi": "你们",
+      "pinyin": "nǐmen",
+      "gloss": "you (plural)"
+    },
+    {
+      "hanzi": "还",
+      "pinyin": "hái",
+      "gloss": "still"
+    },
+    {
+      "hanzi": "年轻",
+      "pinyin": "niánqīng",
+      "gloss": "young"
+    },
+    {
+      "hanzi": "大把",
+      "pinyin": "dàbǎ",
+      "gloss": "plenty of, loads of"
+    },
+    {
+      "hanzi": "时间",
+      "pinyin": "shíjiān",
+      "gloss": "time"
+    },
+    {
+      "hanzi": "可以",
+      "pinyin": "kěyǐ",
+      "gloss": "can"
+    },
+    {
+      "hanzi": "自己",
+      "pinyin": "zìjǐ",
+      "gloss": "oneself"
+    },
+    {
+      "hanzi": "探索",
+      "pinyin": "tànsuǒ",
+      "gloss": "to explore"
+    }
+  ],
+  "hardest": 8
+}

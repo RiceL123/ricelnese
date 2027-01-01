@@ -187,6 +187,41 @@ export const titles: Record<string, Title> = {
     genres: ['Action', 'Adventure', 'Fantasy'], tags: [],
     sources: ['https://en.wikipedia.org/wiki/The_Legend_of_Hei_II'],
   },
+  'Eye for an Eye 2: Blind Vengeance': {
+    year: 2024, form: 'Live action', creators: ['Yang Bingjia'], studios: [],
+    genres: ['Action', 'Drama', 'Wuxia'], tags: [],
+    sources: ['https://www.fareastfilms.com/?p=52731', 'https://www.boxofficemojo.com/title/tt30972810/credits', 'https://pro.imdb.com/title/tt30972810/news', 'https://loudandclearreviews.com/eye-for-an-eye-2-film-review'],
+  },
+  Successor: {
+    year: 2024, form: 'Live action', creators: ['Yan Fei', 'Peng Damo'], studios: ['Zhejiang Kaixin Mahua Film'],
+    genres: ['Comedy'], tags: [],
+    sources: ['https://en.wikipedia.org/wiki/Successor_(2024_film)'],
+  },
+  'Johnny Keep Walking!': {
+    year: 2023, form: 'Live action', creators: ['Dong Runnian'], studios: [],
+    genres: ['Comedy'], tags: ['Office life'],
+    sources: ['https://en.wikipedia.org/wiki/Johnny_Keep_Walking!'],
+  },
+  'The Lychee Road': {
+    year: 2025, form: 'Live action', creators: ['Da Peng'], studios: ['Shanghai Aimmedia Pictures', 'Tianjin Maoyan Weiying Culture Media'],
+    genres: ['Comedy', 'Historical'], tags: ['Based on a novel'],
+    sources: ['https://en.wikipedia.org/wiki/The_Lychee_Road'],
+  },
+  'Hi, Mom': {
+    year: 2021, form: 'Live action', creators: ['Jia Ling'], studios: ['Beijing Jingxi Culture & Tourism'],
+    genres: ['Comedy', 'Fantasy'], tags: ['Time travel'],
+    sources: ['https://en.wikipedia.org/wiki/Hi,_Mom_(2021_film)'],
+  },
+  'Ne Zha': {
+    year: 2019, form: 'Donghua', creators: ['Jiaozi'], studios: ['Chengdu Coco Cartoon', 'Beijing Enlight Pictures'],
+    genres: ['Adventure', 'Fantasy'], tags: ['Based on a novel', 'Chinese mythology'],
+    sources: ['https://en.wikipedia.org/wiki/Ne_Zha_(2019_film)'],
+  },
+  'Tears of Themis': {
+    year: 2020, creators: [], studios: ['miHoYo'],
+    genres: ['Adventure', 'Visual novel'], tags: ['Detectives', 'Free to play', 'Gacha', 'Otome'],
+    sources: ['https://en.wikipedia.org/wiki/Tears_of_Themis'],
+  },
 }
 
 /** A clip's tags by group. */

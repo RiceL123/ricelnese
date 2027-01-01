@@ -1,0 +1,98 @@
+{
+  "id": "lord-of-mysteries-letter-to-daly",
+  "date": "2027-03-12",
+  "language": "zh-CN",
+  "source": {
+    "title": "Lord of Mysteries",
+    "titleZh": "诡秘之主",
+    "kind": "show",
+    "character": "Dunn Smith",
+    "url": "https://www.youtube.com/watch?v=HAsr8b3VetY",
+    "start": 83.95,
+    "end": 87.4
+  },
+  "context": "In an official chibi short of Lord of Mysteries (2025), Captain Dunn Smith sits at his desk in a good mood, writing to his colleague Daly.",
+  "hanzi": "戴莉，你上次说的红酒大餐我没有忘。",
+  "pinyin": "Dàilì, nǐ shàngcì shuō de hóngjiǔ dàcān wǒ méiyǒu wàng.",
+  "translation": "Daly, I haven't forgotten the red wine dinner you mentioned last time.",
+  "chunks": [
+    {
+      "meaning": "the red wine feast",
+      "accept": [
+        "wine"
+      ]
+    },
+    {
+      "meaning": "you mentioned last time",
+      "accept": [
+        "you mentioned",
+        "you talked about",
+        "you told me",
+        "you said",
+        "you spoke of",
+        "you were talking about",
+        "you brought up",
+        "you suggested",
+        "you were telling me",
+        "last time",
+        "you proposed",
+        "you wanted",
+        "you asked for",
+        "you described",
+        "you promised",
+        "we talked about",
+        "we discussed"
+      ]
+    },
+    {
+      "meaning": "I have not forgotten it",
+      "accept": [
+        "not forgotten",
+        "not forgot",
+        "not forget",
+        "never forgot",
+        "never forgotten",
+        "remember",
+        "remembered",
+        "still remember",
+        "not slipped my mind",
+        "did not forget",
+        "in mind",
+        "not forgetting"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "上次",
+      "pinyin": "shàngcì",
+      "gloss": "last time"
+    },
+    {
+      "hanzi": "说",
+      "pinyin": "shuō",
+      "gloss": "to say, to mention"
+    },
+    {
+      "hanzi": "红酒",
+      "pinyin": "hóngjiǔ",
+      "gloss": "red wine"
+    },
+    {
+      "hanzi": "大餐",
+      "pinyin": "dàcān",
+      "gloss": "big meal, feast"
+    },
+    {
+      "hanzi": "没有",
+      "pinyin": "méiyǒu",
+      "gloss": "have not"
+    },
+    {
+      "hanzi": "忘",
+      "pinyin": "wàng",
+      "gloss": "to forget"
+    }
+  ],
+  "hardest": 3
+}

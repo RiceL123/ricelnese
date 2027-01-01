@@ -1,0 +1,133 @@
+{
+  "id": "lord-of-mysteries-mind-readers",
+  "date": "2027-06-24",
+  "language": "zh-CN",
+  "source": {
+    "title": "Lord of Mysteries",
+    "titleZh": "诡秘之主",
+    "kind": "show",
+    "character": "Old Neil",
+    "url": "https://www.youtube.com/watch?v=478f006tAWk",
+    "start": 197.53,
+    "end": 202.45
+  },
+  "context": "In the official mysticism lessons of Lord of Mysteries (2025), Old Neil has just described people with the power to read minds, and ends the class with a warning.",
+  "hanzi": "小心，你的秘密可能都会被他们看穿哦！",
+  "pinyin": "xiǎoxīn, nǐ de mìmì kěnéng dōu huì bèi tāmen kànchuān o!",
+  "translation": "Careful, they might see through all your secrets!",
+  "chunks": [
+    {
+      "meaning": "be careful",
+      "accept": [
+        "careful",
+        "watch out",
+        "beware",
+        "look out",
+        "be cautious",
+        "caution",
+        "take care",
+        "be wary",
+        "mind out",
+        "be on guard",
+        "be warned",
+        "watch yourself",
+        "carefully",
+        "heads up",
+        "be alert"
+      ]
+    },
+    {
+      "meaning": "your secrets",
+      "accept": [
+        "secret",
+        "secrets"
+      ]
+    },
+    {
+      "meaning": "they may see through them",
+      "accept": [
+        "see through",
+        "seen through",
+        "sees through",
+        "seeing through",
+        "saw through",
+        "found out",
+        "find out",
+        "discover",
+        "discovered",
+        "exposed",
+        "expose",
+        "uncover",
+        "uncovered",
+        "reveal",
+        "revealed",
+        "be read",
+        "read by them",
+        "read your",
+        "read all",
+        "know all",
+        "know your",
+        "known by",
+        "known to them",
+        "figure out",
+        "figured out",
+        "detected",
+        "detect",
+        "seen by",
+        "see all",
+        "see your",
+        "learn your",
+        "learn all",
+        "discern",
+        "laid bare",
+        "spotted",
+        "unveiled",
+        "penetrated",
+        "pierced"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "小心",
+      "pinyin": "xiǎoxīn",
+      "gloss": "careful, watch out"
+    },
+    {
+      "hanzi": "秘密",
+      "pinyin": "mìmì",
+      "gloss": "secret"
+    },
+    {
+      "hanzi": "可能",
+      "pinyin": "kěnéng",
+      "gloss": "maybe, might"
+    },
+    {
+      "hanzi": "都",
+      "pinyin": "dōu",
+      "gloss": "all"
+    },
+    {
+      "hanzi": "会",
+      "pinyin": "huì",
+      "gloss": "will"
+    },
+    {
+      "hanzi": "被",
+      "pinyin": "bèi",
+      "gloss": "by (passive)"
+    },
+    {
+      "hanzi": "他们",
+      "pinyin": "tāmen",
+      "gloss": "they, them"
+    },
+    {
+      "hanzi": "看穿",
+      "pinyin": "kànchuān",
+      "gloss": "to see through"
+    }
+  ],
+  "hardest": 7
+}

@@ -1,0 +1,142 @@
+{
+  "id": "lord-of-mysteries-early-errand",
+  "date": "2027-07-21",
+  "language": "zh-CN",
+  "source": {
+    "title": "Lord of Mysteries",
+    "titleZh": "诡秘之主",
+    "kind": "show",
+    "character": "Old Neil",
+    "url": "https://www.youtube.com/watch?v=K1hSpPWQf4U",
+    "start": 17.28,
+    "end": 22.4
+  },
+  "context": "In the official mysticism lessons of Lord of Mysteries (2025), Old Neil complains about what it cost him to prepare today's class.",
+  "hanzi": "为领取相关的历史材料，我甚至错过了可爱的早餐。",
+  "pinyin": "wèi lǐngqǔ xiāngguān de lìshǐ cáiliào, wǒ shènzhì cuòguo le kě'ài de zǎocān.",
+  "translation": "To pick up the relevant historical materials, I even missed my lovely breakfast.",
+  "chunks": [
+    {
+      "meaning": "to get the historical materials",
+      "accept": [
+        "historical material",
+        "historical materials",
+        "history material",
+        "history materials",
+        "historical document",
+        "historical documents",
+        "history documents",
+        "historical records",
+        "history records",
+        "historical data",
+        "historical information",
+        "history information",
+        "historical info",
+        "historical resources",
+        "history resources",
+        "historical texts",
+        "history books",
+        "historical sources",
+        "historical files",
+        "history files",
+        "historical stuff",
+        "history stuff",
+        "materials on history",
+        "materials about history",
+        "material about history",
+        "documents about history",
+        "historical reference",
+        "historical references",
+        "historic materials",
+        "historic documents",
+        "historic material",
+        "historical papers",
+        "historical evidence"
+      ]
+    },
+    {
+      "meaning": "missed",
+      "accept": [
+        "miss",
+        "missed",
+        "missing",
+        "skip",
+        "skipped",
+        "skipping",
+        "went without",
+        "gave up",
+        "sacrificed",
+        "passed up",
+        "not eat",
+        "not eaten",
+        "not have",
+        "not get to eat",
+        "not even get to eat",
+        "not even get",
+        "not even eat",
+        "not even have",
+        "not get",
+        "lost out on",
+        "gone without",
+        "forgo",
+        "forwent"
+      ]
+    },
+    {
+      "meaning": "the lovely breakfast",
+      "accept": [
+        "breakfast",
+        "morning meal",
+        "brekkie"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "为",
+      "pinyin": "wèi",
+      "gloss": "for, in order to"
+    },
+    {
+      "hanzi": "领取",
+      "pinyin": "lǐngqǔ",
+      "gloss": "to collect, to pick up (something issued)"
+    },
+    {
+      "hanzi": "相关",
+      "pinyin": "xiāngguān",
+      "gloss": "related, relevant"
+    },
+    {
+      "hanzi": "历史",
+      "pinyin": "lìshǐ",
+      "gloss": "history"
+    },
+    {
+      "hanzi": "材料",
+      "pinyin": "cáiliào",
+      "gloss": "material"
+    },
+    {
+      "hanzi": "甚至",
+      "pinyin": "shènzhì",
+      "gloss": "even"
+    },
+    {
+      "hanzi": "错过",
+      "pinyin": "cuòguo",
+      "gloss": "to miss (a chance)"
+    },
+    {
+      "hanzi": "可爱",
+      "pinyin": "kě'ài",
+      "gloss": "lovely, cute"
+    },
+    {
+      "hanzi": "早餐",
+      "pinyin": "zǎocān",
+      "gloss": "breakfast"
+    }
+  ],
+  "hardest": 1
+}

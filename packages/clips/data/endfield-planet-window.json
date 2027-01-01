@@ -1,0 +1,92 @@
+{
+  "id": "endfield-planet-window",
+  "date": "2027-03-17",
+  "language": "zh-CN",
+  "source": {
+    "title": "Arknights: Endfield",
+    "titleZh": "明日方舟：终末地",
+    "kind": "game",
+    "character": "Perlica",
+    "url": "https://www.youtube.com/watch?v=KrwqsXtcMVk",
+    "start": 139.7,
+    "end": 146.7
+  },
+  "context": "In a special film for Arknights: Endfield (2026), Perlica of Endfield Industries (终末地) sits by the closed pod of the Endministrator (管理员), high above the planet.",
+  "hanzi": "终末地，需要你。我需要你，管理员。",
+  "pinyin": "Zhōngmòdì, xūyào nǐ. wǒ xūyào nǐ, guǎnlǐyuán.",
+  "translation": "Endfield needs you. I need you, Endministrator.",
+  "chunks": [
+    {
+      "meaning": "Endfield needs you",
+      "accept": [
+        "endfield needs you",
+        "endfield needs your",
+        "endfield need you",
+        "end field needs you",
+        "end field need you",
+        "zhongmodi needs you",
+        "zhong mo di needs you",
+        "endfield requires you",
+        "endfield is in need of you",
+        "endfield industries needs you",
+        "needed by endfield",
+        "endfield could use you",
+        "needed at endfield",
+        "needed in endfield",
+        "endfield wants you",
+        "need you at endfield",
+        "need you in endfield"
+      ]
+    },
+    {
+      "meaning": "I need you",
+      "accept": [
+        "i need you",
+        "i need your",
+        "i am in need of you",
+        "i require you",
+        "i do need you",
+        "i really need you",
+        "so do i",
+        "and me too",
+        "as do i",
+        "i do too",
+        "needed by me",
+        "i also need you",
+        "and i"
+      ]
+    },
+    {
+      "meaning": "Endministrator",
+      "accept": [
+        "endministrator",
+        "administrator",
+        "admin",
+        "endmin",
+        "manager",
+        "supervisor",
+        "guanliyuan",
+        "director",
+        "chief"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "终末地",
+      "pinyin": "Zhōngmòdì",
+      "gloss": "Endfield, the company in the game"
+    },
+    {
+      "hanzi": "需要",
+      "pinyin": "xūyào",
+      "gloss": "to need"
+    },
+    {
+      "hanzi": "管理员",
+      "pinyin": "guǎnlǐyuán",
+      "gloss": "administrator; the player's title, \"Endministrator\""
+    }
+  ],
+  "hardest": 2
+}

@@ -1,0 +1,146 @@
+{
+  "id": "joy-of-life-emperor-fan",
+  "date": "2027-07-04",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "The Northern Qi Emperor",
+    "url": "https://www.youtube.com/watch?v=F2FVJwridik",
+    "start": 1273.5,
+    "end": 1279.05
+  },
+  "context": "In Joy of Life (2019), the young Emperor of Northern Qi, a great fan of Fan Xian's serial novel, says goodbye to him.",
+  "hanzi": "范公子的书，还是要写得勤些，朕还等着后面的章节呢。",
+  "pinyin": "Fàn gōngzǐ de shū, háishi yào xiě de qín xiē, zhèn hái děngzhe hòumiàn de zhāngjié ne.",
+  "translation": "Master Fan, you should write your book more diligently. I'm still waiting for the next chapters.",
+  "chunks": [
+    {
+      "meaning": "write the book more diligently",
+      "accept": [
+        "write more",
+        "writing more",
+        "write faster",
+        "writing faster",
+        "write quicker",
+        "write quickly",
+        "more diligently",
+        "more diligent",
+        "diligently",
+        "diligent",
+        "work harder",
+        "write harder",
+        "write your book more",
+        "write your book faster",
+        "write book more",
+        "write book faster",
+        "write more often",
+        "write regularly",
+        "more frequently",
+        "more often",
+        "more regularly",
+        "hard at work",
+        "keep writing",
+        "continue writing",
+        "keep up writing",
+        "be written faster",
+        "be written more",
+        "write with more",
+        "hurry up",
+        "speed up",
+        "write it faster",
+        "write it more",
+        "hardworking",
+        "not slack",
+        "not be lazy",
+        "update more",
+        "update faster",
+        "pick up pace"
+      ]
+    },
+    {
+      "meaning": "I'm still waiting",
+      "accept": [
+        "wait",
+        "waiting",
+        "awaiting",
+        "await",
+        "waits",
+        "look forward",
+        "looking forward",
+        "can not wait",
+        "eager",
+        "dying to read",
+        "want to read",
+        "anticipating",
+        "anticipate"
+      ]
+    },
+    {
+      "meaning": "the later chapters",
+      "accept": [
+        "chapter",
+        "chapters",
+        "next part",
+        "next parts",
+        "rest of it",
+        "rest of book",
+        "rest of story",
+        "rest of your book",
+        "later parts",
+        "later part",
+        "next installment",
+        "next instalment",
+        "next installments",
+        "what comes next",
+        "what happens next",
+        "what comes after",
+        "continuation",
+        "sequel",
+        "next section",
+        "next sections",
+        "following part",
+        "following parts"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "公子",
+      "pinyin": "gōngzǐ",
+      "gloss": "young master, sir"
+    },
+    {
+      "hanzi": "书",
+      "pinyin": "shū",
+      "gloss": "book"
+    },
+    {
+      "hanzi": "勤",
+      "pinyin": "qín",
+      "gloss": "diligent, often"
+    },
+    {
+      "hanzi": "朕",
+      "pinyin": "zhèn",
+      "gloss": "I (only for an emperor)"
+    },
+    {
+      "hanzi": "等着",
+      "pinyin": "děngzhe",
+      "gloss": "to be waiting for"
+    },
+    {
+      "hanzi": "后面",
+      "pinyin": "hòumiàn",
+      "gloss": "later, after this"
+    },
+    {
+      "hanzi": "章节",
+      "pinyin": "zhāngjié",
+      "gloss": "chapter"
+    }
+  ],
+  "hardest": 6
+}

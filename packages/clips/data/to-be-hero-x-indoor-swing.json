@@ -1,0 +1,101 @@
+{
+  "id": "to-be-hero-x-indoor-swing",
+  "date": "2027-08-02",
+  "language": "zh-CN",
+  "source": {
+    "title": "To Be Hero X",
+    "titleZh": "凸变英雄X",
+    "kind": "show",
+    "character": "Xiao Yueqing",
+    "url": "https://www.youtube.com/watch?v=r3Gz01_q5I8",
+    "start": 571.8,
+    "end": 574.05
+  },
+  "context": "In To Be Hero X (2025), Xiao Yueqing is locked in an apartment with Lin Ling, who has just turned a rope and a plank into a swing for her.",
+  "hanzi": "没想到你点子还挺多。",
+  "pinyin": "méi xiǎngdào nǐ diǎnzi hái tǐng duō.",
+  "translation": "I didn't expect you to have so many ideas.",
+  "chunks": [
+    {
+      "meaning": "I did not expect",
+      "accept": [
+        "not expect",
+        "not expected",
+        "not expecting",
+        "never expected",
+        "not think",
+        "not thought",
+        "never thought",
+        "not know",
+        "never knew",
+        "not realize",
+        "not realise",
+        "never realized",
+        "not imagine",
+        "never imagined",
+        "would have thought",
+        "who knew",
+        "had no idea",
+        "not guess",
+        "never guessed",
+        "never would have",
+        "surprised",
+        "surprising",
+        "surprisingly",
+        "surprise",
+        "unexpected",
+        "unexpectedly",
+        "turns out",
+        "to think",
+        "more than i thought",
+        "than i expected",
+        "than i thought"
+      ]
+    },
+    {
+      "meaning": "you have quite a lot of ideas",
+      "accept": [
+        "ideas",
+        "idea",
+        "creative",
+        "imaginative",
+        "inventive",
+        "resourceful",
+        "full of tricks",
+        "many tricks",
+        "lot of tricks",
+        "ingenious",
+        "imagination",
+        "creativity"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "没想到",
+      "pinyin": "méi xiǎngdào",
+      "gloss": "did not expect"
+    },
+    {
+      "hanzi": "点子",
+      "pinyin": "diǎnzi",
+      "gloss": "idea"
+    },
+    {
+      "hanzi": "还",
+      "pinyin": "hái",
+      "gloss": "still, actually"
+    },
+    {
+      "hanzi": "挺",
+      "pinyin": "tǐng",
+      "gloss": "quite, rather"
+    },
+    {
+      "hanzi": "多",
+      "pinyin": "duō",
+      "gloss": "many"
+    }
+  ],
+  "hardest": 1
+}

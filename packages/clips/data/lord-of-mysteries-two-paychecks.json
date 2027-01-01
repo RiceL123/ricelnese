@@ -1,0 +1,160 @@
+{
+  "id": "lord-of-mysteries-two-paychecks",
+  "date": "2027-09-13",
+  "language": "zh-CN",
+  "source": {
+    "title": "Lord of Mysteries",
+    "titleZh": "诡秘之主",
+    "kind": "show",
+    "character": "Old Neil",
+    "url": "https://www.youtube.com/watch?v=VZNoH3xuuVw",
+    "start": 219.13,
+    "end": 227.93
+  },
+  "context": "In the official mysticism lessons of Lord of Mysteries (2025), Old Neil has just revealed that the Nighthawks and the police each pay him every week, and he is very pleased about it.",
+  "hanzi": "这样的薪水其实足够丰厚，而且不用我们交所得税。",
+  "pinyin": "zhèyàng de xīnshuǐ qíshí zúgòu fēnghòu, érqiě bùyòng wǒmen jiāo suǒdéshuì.",
+  "translation": "A salary like this is actually quite generous, and we don't even have to pay income tax.",
+  "chunks": [
+    {
+      "meaning": "this salary",
+      "accept": [
+        "salary",
+        "salaries",
+        "pay",
+        "paycheck",
+        "paychecks",
+        "paycheque",
+        "wage",
+        "wages",
+        "income like",
+        "compensation",
+        "earnings",
+        "payment",
+        "money",
+        "remuneration"
+      ]
+    },
+    {
+      "meaning": "is really generous",
+      "accept": [
+        "generous",
+        "good",
+        "high",
+        "rich",
+        "enough",
+        "plenty",
+        "substantial",
+        "ample",
+        "sufficient",
+        "handsome",
+        "lucrative",
+        "abundant",
+        "decent",
+        "great",
+        "a lot",
+        "hefty",
+        "excellent",
+        "considerable",
+        "big",
+        "well paid",
+        "large",
+        "nice",
+        "sizable",
+        "adequate",
+        "very well",
+        "plentiful",
+        "more than enough",
+        "pretty nice"
+      ]
+    },
+    {
+      "meaning": "we do not pay income tax",
+      "accept": [
+        "not have to pay",
+        "not need to pay",
+        "not pay",
+        "not paying",
+        "no need to pay",
+        "no income tax",
+        "no tax",
+        "no taxes",
+        "without paying",
+        "without tax",
+        "without taxes",
+        "tax free",
+        "tax exempt",
+        "untaxed",
+        "not taxed",
+        "exempt from",
+        "free of tax",
+        "free from tax",
+        "free of income tax",
+        "not even have to pay",
+        "not even need to pay",
+        "not even pay",
+        "without having to pay",
+        "not owe",
+        "never pay",
+        "not required to pay",
+        "need not pay",
+        "not subject to",
+        "no need for us to pay",
+        "no need to be paying",
+        "not get taxed",
+        "not getting taxed",
+        "not be taxed",
+        "do not get taxed",
+        "we are not taxed"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "这样",
+      "pinyin": "zhèyàng",
+      "gloss": "like this, such"
+    },
+    {
+      "hanzi": "薪水",
+      "pinyin": "xīnshuǐ",
+      "gloss": "salary"
+    },
+    {
+      "hanzi": "其实",
+      "pinyin": "qíshí",
+      "gloss": "actually"
+    },
+    {
+      "hanzi": "足够",
+      "pinyin": "zúgòu",
+      "gloss": "enough, sufficiently"
+    },
+    {
+      "hanzi": "丰厚",
+      "pinyin": "fēnghòu",
+      "gloss": "generous, rich (pay, reward)"
+    },
+    {
+      "hanzi": "而且",
+      "pinyin": "érqiě",
+      "gloss": "and also, moreover"
+    },
+    {
+      "hanzi": "不用",
+      "pinyin": "bùyòng",
+      "gloss": "no need to"
+    },
+    {
+      "hanzi": "交",
+      "pinyin": "jiāo",
+      "gloss": "to pay, to hand in"
+    },
+    {
+      "hanzi": "所得税",
+      "pinyin": "suǒdéshuì",
+      "gloss": "income tax"
+    }
+  ],
+  "hardest": 8
+}

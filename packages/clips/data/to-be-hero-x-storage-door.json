@@ -1,0 +1,128 @@
+{
+  "id": "to-be-hero-x-storage-door",
+  "date": "2027-01-13",
+  "language": "zh-CN",
+  "source": {
+    "title": "To Be Hero X",
+    "titleZh": "凸变英雄X",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=I74DXjgNooY",
+    "start": 28.7,
+    "end": 32.55
+  },
+  "context": "In To Be Hero X (2025), a girl in a cap with big green eyes stands at a locked door in the lab, holding a card up to the reader.",
+  "hanzi": "可恶！实习的临时卡怎么连仓库的门都刷不开？",
+  "pinyin": "kěwù! shíxí de línshí kǎ zěnme lián cāngkù de mén dōu shuā bu kāi?",
+  "translation": "Damn it! How come an intern's temporary card can't even open the storeroom door?",
+  "chunks": [
+    {
+      "meaning": "the intern's temporary card",
+      "accept": [
+        "card",
+        "cards",
+        "pass",
+        "badge",
+        "keycard",
+        "key card",
+        "access card"
+      ]
+    },
+    {
+      "meaning": "can't even open",
+      "accept": [
+        "card even open",
+        "badge even open",
+        "pass even open",
+        "card open",
+        "not my",
+        "not this",
+        "not an intern",
+        "not intern",
+        "not open",
+        "not even open",
+        "not unlock",
+        "not even unlock",
+        "not swipe",
+        "not even swipe",
+        "unable to open",
+        "not get",
+        "not even get",
+        "will not work",
+        "not work",
+        "not even work",
+        "useless",
+        "not let me",
+        "not even let me",
+        "fails to open",
+        "not opening",
+        "not even opening",
+        "not good enough",
+        "pass open",
+        "badge open",
+        "cards open",
+        "interns open",
+        "intern open",
+        "not temporary",
+        "not temp",
+        "not badge",
+        "not card"
+      ]
+    },
+    {
+      "meaning": "the storeroom door",
+      "accept": [
+        "warehouse",
+        "storeroom",
+        "store room",
+        "storage",
+        "stockroom",
+        "stock room",
+        "depot",
+        "storehouse"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "可恶",
+      "pinyin": "kěwù",
+      "gloss": "damn it! (hateful)"
+    },
+    {
+      "hanzi": "实习",
+      "pinyin": "shíxí",
+      "gloss": "internship"
+    },
+    {
+      "hanzi": "临时",
+      "pinyin": "línshí",
+      "gloss": "temporary"
+    },
+    {
+      "hanzi": "卡",
+      "pinyin": "kǎ",
+      "gloss": "card"
+    },
+    {
+      "hanzi": "连…都",
+      "pinyin": "lián … dōu",
+      "gloss": "even …"
+    },
+    {
+      "hanzi": "仓库",
+      "pinyin": "cāngkù",
+      "gloss": "warehouse, storeroom"
+    },
+    {
+      "hanzi": "门",
+      "pinyin": "mén",
+      "gloss": "door"
+    },
+    {
+      "hanzi": "刷不开",
+      "pinyin": "shuā bu kāi",
+      "gloss": "cannot be opened by swiping"
+    }
+  ],
+  "hardest": 7
+}

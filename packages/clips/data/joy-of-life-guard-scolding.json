@@ -1,0 +1,142 @@
+{
+  "id": "joy-of-life-guard-scolding",
+  "date": "2027-06-16",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "Fan Xian",
+    "url": "https://www.youtube.com/watch?v=F2FVJwridik",
+    "start": 1466.75,
+    "end": 1468.8
+  },
+  "context": "In Joy of Life (2019), Fan Xian sends his guard Gao Da on an errand, and Gao Da answers with the kind of cheeky warning that their colleague Wang Qinian would give.",
+  "hanzi": "少跟王启年混一块儿！",
+  "pinyin": "shǎo gēn Wáng Qǐnián hùn yīkuàir!",
+  "translation": "Stop hanging around with Wang Qinian!",
+  "chunks": [
+    {
+      "meaning": "do it less / stop",
+      "accept": [
+        "less",
+        "stop",
+        "do not",
+        "dont",
+        "not hang",
+        "not spend",
+        "not be",
+        "quit",
+        "avoid",
+        "stay away",
+        "keep away",
+        "keep your distance",
+        "too much",
+        "so much",
+        "not mix",
+        "never",
+        "should not",
+        "shouldnt",
+        "cut down",
+        "fewer",
+        "steer clear",
+        "not get",
+        "not go",
+        "not mess",
+        "no more",
+        "not associate",
+        "not follow",
+        "enough"
+      ]
+    },
+    {
+      "meaning": "hang around with",
+      "accept": [
+        "hang",
+        "hanging",
+        "hang out",
+        "hanging out",
+        "hang around",
+        "hanging around",
+        "mix with",
+        "mixing with",
+        "mixing",
+        "spend time",
+        "spending time",
+        "time with",
+        "be with",
+        "being with",
+        "around",
+        "together",
+        "associate",
+        "associating",
+        "mingle",
+        "mingling",
+        "mess around",
+        "messing around",
+        "messing with",
+        "mess with",
+        "socialize",
+        "socialise",
+        "socializing",
+        "fool around",
+        "fooling around",
+        "get involved with",
+        "getting involved with",
+        "stay away",
+        "keep away",
+        "keep your distance",
+        "steer clear",
+        "company",
+        "run with",
+        "running with",
+        "go around with",
+        "going around with",
+        "be friends",
+        "being friends",
+        "stick with",
+        "sticking with",
+        "playing with",
+        "play with",
+        "hangout"
+      ]
+    },
+    {
+      "meaning": "Wang Qinian",
+      "accept": [
+        "wang",
+        "qinian",
+        "qi nian",
+        "wong"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "少",
+      "pinyin": "shǎo",
+      "gloss": "less (as an order: do it less, stop)"
+    },
+    {
+      "hanzi": "跟",
+      "pinyin": "gēn",
+      "gloss": "with"
+    },
+    {
+      "hanzi": "王启年",
+      "pinyin": "Wáng Qǐnián",
+      "gloss": "Wang Qinian (a name)"
+    },
+    {
+      "hanzi": "混",
+      "pinyin": "hùn",
+      "gloss": "to hang around, to muddle along"
+    },
+    {
+      "hanzi": "一块儿",
+      "pinyin": "yīkuàir",
+      "gloss": "together"
+    }
+  ],
+  "hardest": 3
+}

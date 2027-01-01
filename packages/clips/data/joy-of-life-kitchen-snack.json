@@ -1,0 +1,106 @@
+{
+  "id": "joy-of-life-kitchen-snack",
+  "date": "2027-08-09",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "Wu Zhu",
+    "url": "https://www.youtube.com/watch?v=7bi7OZkFVFQ",
+    "start": 380.6,
+    "end": 384.5
+  },
+  "context": "In Joy of Life (2019), little Fan Xian has come to Wu Zhu for help, and blindfolded Wu Zhu answers in as few words as he can.",
+  "hanzi": "吃完萝卜，跟我来。",
+  "pinyin": "chī wán luóbo, gēn wǒ lái.",
+  "translation": "Finish your radish, then come with me.",
+  "chunks": [
+    {
+      "meaning": "finish eating",
+      "accept": [
+        "finish",
+        "finished",
+        "finishing",
+        "done eating",
+        "done with",
+        "eat up",
+        "eat all",
+        "eat rest",
+        "eat your",
+        "eat that",
+        "eat this",
+        "eat radish",
+        "eat radishes",
+        "eat carrot",
+        "eat turnip",
+        "eat daikon",
+        "after eating",
+        "after you eat",
+        "after you have eaten",
+        "after you ate",
+        "when you have eaten",
+        "once you have eaten",
+        "once you eat",
+        "when you are done",
+        "once you are done",
+        "have eaten",
+        "eat it all",
+        "eaten your",
+        "polish off",
+        "are through with"
+      ]
+    },
+    {
+      "meaning": "the radish",
+      "accept": [
+        "radish",
+        "radishes",
+        "daikon",
+        "daikons",
+        "turnip",
+        "turnips",
+        "carrot",
+        "carrots",
+        "white radish"
+      ]
+    },
+    {
+      "meaning": "come with me",
+      "accept": [
+        "come with me",
+        "come along",
+        "follow me",
+        "follow",
+        "come with",
+        "go with me",
+        "come after me",
+        "come to me",
+        "join me"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "吃完",
+      "pinyin": "chī wán",
+      "gloss": "to finish eating"
+    },
+    {
+      "hanzi": "萝卜",
+      "pinyin": "luóbo",
+      "gloss": "radish, daikon"
+    },
+    {
+      "hanzi": "跟",
+      "pinyin": "gēn",
+      "gloss": "with, to follow"
+    },
+    {
+      "hanzi": "来",
+      "pinyin": "lái",
+      "gloss": "to come"
+    }
+  ],
+  "hardest": 1
+}

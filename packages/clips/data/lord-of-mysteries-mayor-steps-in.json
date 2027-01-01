@@ -1,0 +1,104 @@
+{
+  "id": "lord-of-mysteries-mayor-steps-in",
+  "date": "2027-06-15",
+  "language": "zh-CN",
+  "source": {
+    "title": "Lord of Mysteries",
+    "titleZh": "诡秘之主",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=835CxmsEIpQ",
+    "start": 53.03,
+    "end": 56.1
+  },
+  "context": "In Lord of Mysteries (2025), a furious wife accuses Madam Sharon, until the powerful man who sent Sharon to see her husband steps in and coldly shuts her up.",
+  "hanzi": "你是对我有意见吗？",
+  "pinyin": "nǐ shì duì wǒ yǒu yìjiàn ma?",
+  "translation": "Do you have a problem with me?",
+  "chunks": [
+    {
+      "meaning": "do you have",
+      "accept": [
+        "do you",
+        "have you",
+        "you have",
+        "you got",
+        "are you",
+        "is it that you",
+        "you have got",
+        "you",
+        "any",
+        "is there",
+        "got",
+        "have",
+        "problem with me",
+        "issue with me"
+      ]
+    },
+    {
+      "meaning": "a complaint, an issue",
+      "accept": [
+        "problem",
+        "problems",
+        "issue",
+        "issues",
+        "complaint",
+        "complaints",
+        "objection",
+        "objections",
+        "object to",
+        "objecting to",
+        "complaining",
+        "complain",
+        "something against",
+        "anything against",
+        "grievance",
+        "opinion",
+        "opinions",
+        "unhappy with",
+        "dissatisfied with",
+        "not happy with",
+        "beef",
+        "something to say about",
+        "anything to say about",
+        "mad at",
+        "upset with",
+        "criticism",
+        "criticisms",
+        "take issue",
+        "dislike",
+        "grudge"
+      ]
+    },
+    {
+      "meaning": "with me",
+      "accept": [
+        "with me",
+        "about me",
+        "against me",
+        "me",
+        "of me",
+        "to me",
+        "towards me",
+        "toward me"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "是…吗",
+      "pinyin": "shì … ma",
+      "gloss": "is it that …?"
+    },
+    {
+      "hanzi": "对我",
+      "pinyin": "duì wǒ",
+      "gloss": "towards me"
+    },
+    {
+      "hanzi": "有意见",
+      "pinyin": "yǒu yìjiàn",
+      "gloss": "to have a complaint (literally: have an opinion)"
+    }
+  ],
+  "hardest": 2
+}

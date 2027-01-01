@@ -1,0 +1,98 @@
+{
+  "id": "joy-of-life-wheelchair-taunt",
+  "date": "2027-04-25",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "Li Yunrui",
+    "url": "https://www.youtube.com/watch?v=54qDKwywgNg",
+    "start": 402.85,
+    "end": 407.05
+  },
+  "context": "In Joy of Life (2019), Princess Li Yunrui mocks Chen Pingping, the director of the Overwatch Council, who sits in a wheelchair.",
+  "hanzi": "院长，有没有搬起石头砸了自己的脚的感觉？",
+  "pinyin": "yuànzhǎng, yǒu méiyǒu bān qǐ shítou zá le zìjǐ de jiǎo de gǎnjué?",
+  "translation": "Director, do you feel like you've lifted a rock only to drop it on your own foot?",
+  "chunks": [
+    {
+      "meaning": "do you feel",
+      "accept": [
+        "feel",
+        "feels",
+        "feeling",
+        "felt",
+        "sense",
+        "sensation",
+        "seem",
+        "know what it is like"
+      ]
+    },
+    {
+      "meaning": "lifted a rock onto your own foot / backfired",
+      "accept": [
+        "own foot",
+        "own feet",
+        "your foot",
+        "your feet",
+        "own toe",
+        "own toes",
+        "your toe",
+        "your toes",
+        "backfire",
+        "backfired",
+        "backfiring",
+        "own trap",
+        "own petard",
+        "own grave",
+        "shooting yourself",
+        "shot yourself",
+        "shoot yourself",
+        "own goal",
+        "own doing",
+        "own undoing",
+        "own medicine",
+        "brought this on yourself",
+        "brought it on yourself",
+        "hurt yourself",
+        "harmed yourself",
+        "own leg",
+        "own legs"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "院长",
+      "pinyin": "yuànzhǎng",
+      "gloss": "director (of an institute)"
+    },
+    {
+      "hanzi": "搬起",
+      "pinyin": "bān qǐ",
+      "gloss": "to lift up"
+    },
+    {
+      "hanzi": "石头",
+      "pinyin": "shítou",
+      "gloss": "stone, rock"
+    },
+    {
+      "hanzi": "砸",
+      "pinyin": "zá",
+      "gloss": "to smash, to drop something heavy on"
+    },
+    {
+      "hanzi": "自己的脚",
+      "pinyin": "zìjǐ de jiǎo",
+      "gloss": "one's own foot"
+    },
+    {
+      "hanzi": "感觉",
+      "pinyin": "gǎnjué",
+      "gloss": "feeling"
+    }
+  ],
+  "hardest": 3
+}

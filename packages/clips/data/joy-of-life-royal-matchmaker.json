@@ -1,0 +1,82 @@
+{
+  "id": "joy-of-life-royal-matchmaker",
+  "date": "2027-06-25",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "Haitang Duoduo",
+    "url": "https://www.youtube.com/watch?v=S6WdKufImMU",
+    "start": 246.55,
+    "end": 248.5
+  },
+  "context": "In Joy of Life (2019), the Northern Qi Emperor has just told Haitang Duoduo that she and Fan Xian would suit each other.",
+  "hanzi": "陛下睡糊涂了吧？",
+  "pinyin": "bìxià shuì hútu le ba?",
+  "translation": "Your Majesty must still be half asleep.",
+  "chunks": [
+    {
+      "meaning": "Your Majesty",
+      "accept": [
+        "majesty",
+        "emperor",
+        "highness",
+        "sire",
+        "my lord",
+        "my liege",
+        "my king",
+        "king",
+        "your grace",
+        "his majesty"
+      ]
+    },
+    {
+      "meaning": "muddled from sleep",
+      "accept": [
+        "half asleep",
+        "asleep",
+        "sleep",
+        "sleepy",
+        "slept",
+        "sleeping",
+        "nap",
+        "napping",
+        "woke up",
+        "wake up",
+        "waking up",
+        "dreaming",
+        "dream",
+        "groggy",
+        "awake",
+        "drowsy",
+        "woken up",
+        "just woken",
+        "bed"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "陛下",
+      "pinyin": "bìxià",
+      "gloss": "Your Majesty"
+    },
+    {
+      "hanzi": "睡",
+      "pinyin": "shuì",
+      "gloss": "to sleep"
+    },
+    {
+      "hanzi": "糊涂",
+      "pinyin": "hútu",
+      "gloss": "confused, muddled"
+    },
+    {
+      "hanzi": "吧",
+      "pinyin": "ba",
+      "gloss": "…I suppose? (a guess)"
+    }
+  ],
+  "hardest": 2
+}

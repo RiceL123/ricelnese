@@ -1,0 +1,91 @@
+{
+  "id": "joy-of-life-dungeon-chatter",
+  "date": "2027-04-10",
+  "language": "zh-CN",
+  "source": {
+    "title": "Joy of Life",
+    "titleZh": "庆余年",
+    "kind": "show",
+    "character": "Fan Xian",
+    "url": "https://www.youtube.com/watch?v=oFCTKzwzzjM",
+    "start": 683.65,
+    "end": 686.25
+  },
+  "context": "In Joy of Life (2019), Fan Xian is trapped in a dungeon with killers outside, and has just been asked what the use of his talk is.",
+  "hanzi": "我紧张，总得说点什么。",
+  "pinyin": "wǒ jǐnzhāng, zǒng děi shuō diǎn shénme.",
+  "translation": "I'm nervous, I have to say something.",
+  "chunks": [
+    {
+      "meaning": "I'm nervous",
+      "accept": [
+        "nervous",
+        "anxious",
+        "stressed",
+        "tense",
+        "on edge",
+        "scared",
+        "afraid",
+        "worried",
+        "freaking out",
+        "jittery",
+        "uptight",
+        "nerves",
+        "panicking",
+        "frightened",
+        "uneasy"
+      ]
+    },
+    {
+      "meaning": "I have to say something",
+      "accept": [
+        "say something",
+        "saying something",
+        "talk about something",
+        "talk",
+        "talking",
+        "speak",
+        "speaking",
+        "say anything",
+        "chat",
+        "say stuff",
+        "say things",
+        "say some things",
+        "chatting",
+        "said something",
+        "something to say",
+        "keep talking",
+        "find something to say",
+        "make conversation"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "紧张",
+      "pinyin": "jǐnzhāng",
+      "gloss": "nervous, tense"
+    },
+    {
+      "hanzi": "总得",
+      "pinyin": "zǒng děi",
+      "gloss": "just have to, must in any case"
+    },
+    {
+      "hanzi": "说",
+      "pinyin": "shuō",
+      "gloss": "to say"
+    },
+    {
+      "hanzi": "点",
+      "pinyin": "diǎn",
+      "gloss": "a bit, some"
+    },
+    {
+      "hanzi": "什么",
+      "pinyin": "shénme",
+      "gloss": "something (here)"
+    }
+  ],
+  "hardest": 1
+}

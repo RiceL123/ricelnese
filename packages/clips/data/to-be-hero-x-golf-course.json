@@ -1,0 +1,114 @@
+{
+  "id": "to-be-hero-x-golf-course",
+  "date": "2027-08-20",
+  "language": "zh-CN",
+  "source": {
+    "title": "To Be Hero X",
+    "titleZh": "凸变英雄X",
+    "kind": "show",
+    "url": "https://www.youtube.com/watch?v=ArJrYnbP_Mw",
+    "start": 166.85,
+    "end": 171.35
+  },
+  "context": "In To Be Hero X (2025), a man in a suit throws up his arms and cheers on the golf course.",
+  "hanzi": "老板厉害啊！一杆进洞，是不是掌握了什么新技巧？",
+  "pinyin": "lǎobǎn lìhai a! yī gān jìn dòng, shì bu shì zhǎngwò le shénme xīn jìqiǎo?",
+  "translation": "Amazing, boss! A hole in one! Have you mastered some new technique?",
+  "chunks": [
+    {
+      "meaning": "great, boss",
+      "accept": [
+        "boss",
+        "chief",
+        "sir",
+        "boss man"
+      ]
+    },
+    {
+      "meaning": "a hole in one",
+      "accept": [
+        "hole in one",
+        "holed in one",
+        "holes in one",
+        "hole in 1",
+        "ace",
+        "in one shot",
+        "in one stroke",
+        "in one swing",
+        "in one hit",
+        "in one go",
+        "one shot",
+        "one stroke",
+        "one swing",
+        "one hit",
+        "single stroke",
+        "single shot",
+        "single swing",
+        "first try",
+        "first shot",
+        "in one"
+      ]
+    },
+    {
+      "meaning": "mastered some new technique",
+      "accept": [
+        "technique",
+        "techniques",
+        "skill",
+        "skills",
+        "trick",
+        "tricks",
+        "move",
+        "moves",
+        "method",
+        "methods",
+        "tactic",
+        "tactics",
+        "know how",
+        "tip",
+        "tips",
+        "secret",
+        "way",
+        "something new"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "老板",
+      "pinyin": "lǎobǎn",
+      "gloss": "boss"
+    },
+    {
+      "hanzi": "厉害",
+      "pinyin": "lìhai",
+      "gloss": "impressive, amazing"
+    },
+    {
+      "hanzi": "一杆进洞",
+      "pinyin": "yī gān jìn dòng",
+      "gloss": "hole in one (one club stroke, into the hole)"
+    },
+    {
+      "hanzi": "是不是",
+      "pinyin": "shì bu shì",
+      "gloss": "is it that …?"
+    },
+    {
+      "hanzi": "掌握",
+      "pinyin": "zhǎngwò",
+      "gloss": "to master, to grasp"
+    },
+    {
+      "hanzi": "新",
+      "pinyin": "xīn",
+      "gloss": "new"
+    },
+    {
+      "hanzi": "技巧",
+      "pinyin": "jìqiǎo",
+      "gloss": "technique, skill"
+    }
+  ],
+  "hardest": 2
+}
