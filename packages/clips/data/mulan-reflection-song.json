@@ -1,0 +1,127 @@
+{
+  "id": "mulan-reflection-song",
+  "date": "2027-04-13",
+  "language": "zh-CN",
+  "source": {
+    "title": "Mulan",
+    "titleZh": "花木兰",
+    "kind": "movie",
+    "song": true,
+    "url": "https://www.youtube.com/watch?v=lcqWFDh_3es",
+    "start": 99.6,
+    "end": 108.7
+  },
+  "context": "CoCo Lee sings the Mandarin version of \"Reflection\", newly recorded for Disney's live-action Mulan (2020).",
+  "hanzi": "活得越来越像我爱的自己。",
+  "pinyin": "huó de yuè lái yuè xiàng wǒ ài de zìjǐ.",
+  "translation": "Living more and more like the self I love.",
+  "chunks": [
+    {
+      "meaning": "living",
+      "accept": [
+        "live",
+        "lives",
+        "living",
+        "lived",
+        "life",
+        "become",
+        "becoming",
+        "became",
+        "becomes",
+        "being",
+        "grow",
+        "growing",
+        "turning into",
+        "turn into",
+        "getting",
+        "existing",
+        "get",
+        "be"
+      ]
+    },
+    {
+      "meaning": "more and more like",
+      "accept": [
+        "more and more",
+        "more like",
+        "more as",
+        "increasingly",
+        "ever more",
+        "closer to",
+        "closer and closer",
+        "more each day",
+        "more every day",
+        "more closely",
+        "more similar to",
+        "resemble more",
+        "gradually"
+      ]
+    },
+    {
+      "meaning": "the self I love",
+      "accept": [
+        "self i love",
+        "self that i love",
+        "self who i love",
+        "self whom i love",
+        "me i love",
+        "me that i love",
+        "me who i love",
+        "me whom i love",
+        "myself i love",
+        "myself that i love",
+        "myself who i love",
+        "myself whom i love",
+        "i i love",
+        "i love to be",
+        "i love being",
+        "i love in myself",
+        "self i want to love",
+        "self i like",
+        "self that i like",
+        "me i like",
+        "me that i like",
+        "myself i like",
+        "myself that i like",
+        "self i adore",
+        "me i adore",
+        "beloved self",
+        "favorite self",
+        "favourite self"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "活",
+      "pinyin": "huó",
+      "gloss": "to live"
+    },
+    {
+      "hanzi": "得",
+      "pinyin": "de",
+      "gloss": "links a verb to how it is done"
+    },
+    {
+      "hanzi": "越来越",
+      "pinyin": "yuè lái yuè",
+      "gloss": "more and more"
+    },
+    {
+      "hanzi": "像",
+      "pinyin": "xiàng",
+      "gloss": "to be like, to resemble"
+    },
+    {
+      "hanzi": "爱",
+      "pinyin": "ài",
+      "gloss": "to love"
+    },
+    {
+      "hanzi": "自己",
+      "pinyin": "zìjǐ",
+      "gloss": "oneself, self"
+    }
+  ],
+  "hardest": 2
+}

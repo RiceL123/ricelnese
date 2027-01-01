@@ -1,0 +1,197 @@
+{
+  "id": "subject-three-song",
+  "date": "2027-02-22",
+  "language": "zh-CN",
+  "source": {
+    "title": "Subject Three",
+    "titleZh": "科目三",
+    "kind": "meme",
+    "song": true,
+    "url": "https://www.youtube.com/watch?v=1qxnHhz0ySA",
+    "start": 107.4,
+    "end": 111.92
+  },
+  "context": "Two dancers by a Taipei sign do Subject Three, the dance that went viral in 2023 after waiters at the hot pot chain Haidilao performed it, to a song by Wen Ren Ting Shu.",
+  "hanzi": "江湖一笑浪滔滔，红尘尽忘了。",
+  "pinyin": "jiānghú yí xiào làng tāotāo, hóngchén jìn wàng le.",
+  "translation": "The rivers and lakes laugh as the waves surge, and the mortal world is all forgotten.",
+  "chunks": [
+    {
+      "meaning": "a laugh",
+      "accept": [
+        "laugh",
+        "laughs",
+        "laughed",
+        "laughing",
+        "laughter",
+        "smile",
+        "smiles",
+        "smiled",
+        "smiling",
+        "grin",
+        "grins",
+        "chuckle",
+        "chuckles"
+      ]
+    },
+    {
+      "meaning": "the waves surge",
+      "accept": [
+        "wave",
+        "waves",
+        "tide",
+        "tides",
+        "surge",
+        "surges",
+        "surging",
+        "billows",
+        "billow",
+        "billowing",
+        "torrent",
+        "torrents",
+        "swell",
+        "swells",
+        "surf",
+        "sea rages",
+        "water roars",
+        "waters roar",
+        "water surges",
+        "waters surge",
+        "roaring water",
+        "roaring waters",
+        "rushing water",
+        "rushing waters",
+        "rolling water",
+        "rolling waters"
+      ]
+    },
+    {
+      "meaning": "is forgotten",
+      "accept": [
+        "forgotten",
+        "forgot",
+        "forget",
+        "forgets",
+        "forgetting",
+        "not remember",
+        "not remembered",
+        "no longer remember",
+        "no longer remembered",
+        "out of mind",
+        "left behind",
+        "leave behind",
+        "leaving behind",
+        "lost to memory",
+        "gone from memory",
+        "gone from my mind",
+        "faded from memory",
+        "slips my mind",
+        "oblivion"
+      ]
+    },
+    {
+      "meaning": "the mortal world, all of it",
+      "accept": [
+        "mortal world",
+        "mortal life",
+        "mortal realm",
+        "mortal affairs",
+        "mortal things",
+        "mortal dust",
+        "human world",
+        "human affairs",
+        "earthly",
+        "worldly",
+        "secular",
+        "mundane",
+        "material world",
+        "this world",
+        "whole world",
+        "world is",
+        "world are",
+        "world has",
+        "world was",
+        "world all",
+        "world completely",
+        "world entirely",
+        "forget world",
+        "forgot world",
+        "forgotten world",
+        "forgetting world",
+        "forget about world",
+        "forgot about world",
+        "forgotten about world",
+        "world behind",
+        "world forgotten",
+        "world of mortals",
+        "red dust",
+        "dust",
+        "society",
+        "everything",
+        "it all",
+        "them all",
+        "all is",
+        "all of it",
+        "all forgotten",
+        "all else",
+        "all my",
+        "all your",
+        "all of",
+        "all things",
+        "all troubles",
+        "all cares",
+        "cares",
+        "troubles",
+        "worries",
+        "about world",
+        "human realm",
+        "world of men",
+        "forget life",
+        "forgot life",
+        "forgotten life",
+        "life is forgotten",
+        "life forgotten",
+        "life is all forgotten",
+        "life all forgotten"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "江湖",
+      "pinyin": "jiānghú",
+      "gloss": "rivers and lakes; the wandering world of martial heroes"
+    },
+    {
+      "hanzi": "一笑",
+      "pinyin": "yí xiào",
+      "gloss": "a laugh, a smile"
+    },
+    {
+      "hanzi": "浪",
+      "pinyin": "làng",
+      "gloss": "wave"
+    },
+    {
+      "hanzi": "滔滔",
+      "pinyin": "tāotāo",
+      "gloss": "surging, rolling on"
+    },
+    {
+      "hanzi": "红尘",
+      "pinyin": "hóngchén",
+      "gloss": "the mortal world (literally red dust)"
+    },
+    {
+      "hanzi": "尽",
+      "pinyin": "jìn",
+      "gloss": "entirely, all"
+    },
+    {
+      "hanzi": "忘了",
+      "pinyin": "wàng le",
+      "gloss": "forgot, forgotten"
+    }
+  ],
+  "hardest": 4
+}

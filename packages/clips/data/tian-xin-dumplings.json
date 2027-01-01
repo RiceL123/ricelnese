@@ -1,0 +1,180 @@
+{
+  "id": "tian-xin-dumplings",
+  "date": "2028-01-03",
+  "language": "zh-CN",
+  "source": {
+    "title": "Wang Tianxin Eats Dumplings",
+    "titleZh": "王甜心吃饺子",
+    "kind": "meme",
+    "character": "Wang Tianxin",
+    "url": "https://www.bilibili.com/video/BV14a411M7gG",
+    "start": 11.58,
+    "end": 15.2
+  },
+  "context": "In Wang Tianxin Eats Dumplings, a video that set off a wave of imitations online in 2022, the creator reacts to a bite of food beside a big white dog.",
+  "hanzi": "忍不住想要舞蹈起来，就是那种充满活力的饺子。",
+  "pinyin": "rěnbuzhù xiǎngyào wǔdǎo qǐlái, jiùshì nà zhǒng chōngmǎn huólì de jiǎozi.",
+  "translation": "I can't help wanting to break into dance! It's just one of those dumplings that's full of energy.",
+  "chunks": [
+    {
+      "meaning": "can't help it",
+      "accept": [
+        "cannot help",
+        "can not help",
+        "could not help",
+        "cannot resist",
+        "can not resist",
+        "could not resist",
+        "cannot stop",
+        "can not stop",
+        "could not stop",
+        "cannot hold back",
+        "can not hold back",
+        "could not hold back",
+        "cannot hold myself back",
+        "cannot hold it in",
+        "cannot hold it back",
+        "cannot contain",
+        "can not contain",
+        "could not contain",
+        "cannot control",
+        "can not control",
+        "could not control",
+        "cannot restrain",
+        "can not restrain",
+        "cannot stand not",
+        "cannot not",
+        "cannot keep myself from",
+        "cannot keep from",
+        "irresistible",
+        "irresistibly",
+        "uncontrollable",
+        "uncontrollably",
+        "involuntarily",
+        "helplessly",
+        "have to dance",
+        "need to dance",
+        "got to dance",
+        "gotta dance",
+        "must dance",
+        "urge to",
+        "makes me want",
+        "make me want",
+        "makes you want",
+        "make you want",
+        "made me want",
+        "making me want",
+        "makes me wanna",
+        "make me wanna",
+        "makes you wanna",
+        "makes me feel like",
+        "compelled to",
+        "makes me dance",
+        "make me dance"
+      ]
+    },
+    {
+      "meaning": "want to dance",
+      "accept": [
+        "dance",
+        "dances",
+        "dancing",
+        "danced",
+        "bust a move",
+        "boogie"
+      ]
+    },
+    {
+      "meaning": "full of energy",
+      "accept": [
+        "energy",
+        "energetic",
+        "energized",
+        "energizing",
+        "energised",
+        "energising",
+        "vitality",
+        "lively",
+        "liveliness",
+        "vigor",
+        "vigour",
+        "vigorous",
+        "full of life",
+        "life filled",
+        "bursting with life",
+        "vibrant",
+        "vibrance",
+        "vibrancy",
+        "vivacious",
+        "spirited",
+        "vital",
+        "dynamic",
+        "bouncy",
+        "zest",
+        "zesty",
+        "pep",
+        "peppy",
+        "invigorating"
+      ]
+    },
+    {
+      "meaning": "dumplings",
+      "accept": [
+        "dumpling",
+        "dumplings",
+        "jiaozi",
+        "gyoza",
+        "potsticker",
+        "potstickers"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "忍不住",
+      "pinyin": "rěnbuzhù",
+      "gloss": "can't help (doing)"
+    },
+    {
+      "hanzi": "想要",
+      "pinyin": "xiǎngyào",
+      "gloss": "to want to"
+    },
+    {
+      "hanzi": "舞蹈",
+      "pinyin": "wǔdǎo",
+      "gloss": "to dance; dance"
+    },
+    {
+      "hanzi": "起来",
+      "pinyin": "qǐlái",
+      "gloss": "(start to do)"
+    },
+    {
+      "hanzi": "就是",
+      "pinyin": "jiùshì",
+      "gloss": "is just, is exactly"
+    },
+    {
+      "hanzi": "那种",
+      "pinyin": "nà zhǒng",
+      "gloss": "that kind of"
+    },
+    {
+      "hanzi": "充满",
+      "pinyin": "chōngmǎn",
+      "gloss": "to be full of"
+    },
+    {
+      "hanzi": "活力",
+      "pinyin": "huólì",
+      "gloss": "energy, vitality"
+    },
+    {
+      "hanzi": "饺子",
+      "pinyin": "jiǎozi",
+      "gloss": "dumpling"
+    }
+  ],
+  "hardest": 7
+}

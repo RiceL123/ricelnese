@@ -1,0 +1,140 @@
+{
+  "id": "speed-shaolin",
+  "date": "2027-03-16",
+  "language": "zh-CN",
+  "source": {
+    "title": "IShowSpeed in China",
+    "titleZh": "甲亢哥中国行",
+    "kind": "meme",
+    "url": "https://www.youtube.com/watch?v=89S6eHinDks",
+    "start": 191.15,
+    "end": 195.1
+  },
+  "context": "In the livestreams of IShowSpeed in China (2025), the streamer, who came to Henan hoping to learn kung fu, kneels before a master.",
+  "hanzi": "意思就是说，在心里要记着师父，不能忘了师父。",
+  "pinyin": "yìsi jiù shì shuō, zài xīnli yào jìzhe shīfu, bù néng wàng le shīfu.",
+  "translation": "It means you must remember your master in your heart, and never forget your master.",
+  "chunks": [
+    {
+      "meaning": "remember in your heart",
+      "accept": [
+        "remember",
+        "remembering",
+        "in your heart",
+        "in your hearts",
+        "in heart",
+        "in my heart",
+        "in our hearts",
+        "in ones heart",
+        "in mind",
+        "in your mind",
+        "at heart",
+        "to heart",
+        "by heart",
+        "keep your master",
+        "keep master",
+        "hold your master",
+        "think of your master",
+        "think about your master"
+      ]
+    },
+    {
+      "meaning": "your master",
+      "accept": [
+        "master",
+        "masters",
+        "teacher",
+        "teachers",
+        "shifu",
+        "sifu",
+        "mentor",
+        "instructor"
+      ]
+    },
+    {
+      "meaning": "never forget them",
+      "accept": [
+        "not forget",
+        "never forget",
+        "not ever forget",
+        "cannot forget",
+        "without forgetting",
+        "not forgetting",
+        "never forgetting",
+        "not to forget your master",
+        "not to forget master",
+        "not to forget your teacher",
+        "not to forget teacher",
+        "not to forget your shifu",
+        "not to forget shifu",
+        "not to forget your sifu",
+        "not to forget sifu",
+        "not to forget him",
+        "not to forget them",
+        "not to forget your mentor",
+        "not to forget mentor",
+        "never to forget your master",
+        "never to forget master",
+        "never to forget your teacher",
+        "never to forget teacher",
+        "never to forget your shifu",
+        "never to forget shifu",
+        "never to forget your sifu",
+        "never to forget sifu",
+        "never to forget him",
+        "never to forget them",
+        "never to forget your mentor",
+        "never to forget mentor",
+        "not to forget",
+        "never to forget",
+        "forgetting is not allowed",
+        "not be forgotten",
+        "never be forgotten",
+        "must not be forgotten"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "意思",
+      "pinyin": "yìsi",
+      "gloss": "meaning"
+    },
+    {
+      "hanzi": "就是说",
+      "pinyin": "jiù shì shuō",
+      "gloss": "that is to say"
+    },
+    {
+      "hanzi": "心里",
+      "pinyin": "xīnli",
+      "gloss": "in one's heart"
+    },
+    {
+      "hanzi": "要",
+      "pinyin": "yào",
+      "gloss": "must, need to"
+    },
+    {
+      "hanzi": "记着",
+      "pinyin": "jìzhe",
+      "gloss": "to keep in mind"
+    },
+    {
+      "hanzi": "师父",
+      "pinyin": "shīfu",
+      "gloss": "master, teacher"
+    },
+    {
+      "hanzi": "不能",
+      "pinyin": "bù néng",
+      "gloss": "must not"
+    },
+    {
+      "hanzi": "忘",
+      "pinyin": "wàng",
+      "gloss": "to forget"
+    }
+  ],
+  "hardest": 4
+}

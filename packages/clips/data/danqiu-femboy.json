@@ -1,0 +1,119 @@
+{
+  "id": "danqiu-femboy",
+  "date": "2027-03-08",
+  "language": "zh-CN",
+  "source": {
+    "title": "Danqiu Chinese",
+    "titleZh": "丹丘中文",
+    "kind": "meme",
+    "url": "https://www.instagram.com/p/Dct-R5wy6g6/",
+    "start": 8.2,
+    "end": 10.8
+  },
+  "context": "Danqiu of Danqiu Chinese, known for \"How to say … in Chinese?\" lessons, pays the viewer an unusual compliment (2026).",
+  "hanzi": "你有男娘潜质。",
+  "pinyin": "nǐ yǒu nánniáng qiánzhì.",
+  "translation": "You have femboy potential.",
+  "chunks": [
+    {
+      "meaning": "you have",
+      "accept": [
+        "you have",
+        "you ve",
+        "youve",
+        "you got",
+        "you ve got",
+        "u have",
+        "u got",
+        "you possess",
+        "you could",
+        "you can",
+        "you would",
+        "youd",
+        "you d",
+        "you might",
+        "you may",
+        "you show",
+        "you are",
+        "your"
+      ]
+    },
+    {
+      "meaning": "femboy",
+      "accept": [
+        "femboy",
+        "femboys",
+        "fem boy",
+        "fem boys",
+        "femboi",
+        "feminine boy",
+        "feminine man",
+        "feminine guy",
+        "feminine male",
+        "girly boy",
+        "girly man",
+        "girly guy",
+        "girlish boy",
+        "effeminate boy",
+        "effeminate man",
+        "crossdresser",
+        "cross dresser",
+        "crossdressing",
+        "cross dressing",
+        "crossdress",
+        "cross dress",
+        "otokonoko"
+      ]
+    },
+    {
+      "meaning": "potential",
+      "accept": [
+        "potential",
+        "potentially",
+        "potentials",
+        "the makings",
+        "makings",
+        "what it takes",
+        "talent",
+        "aptitude",
+        "promise",
+        "qualities",
+        "the qualities",
+        "could be",
+        "could become",
+        "could make",
+        "can be",
+        "can become",
+        "would make",
+        "would be good",
+        "might be",
+        "might become",
+        "make a good",
+        "make a great"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    },
+    {
+      "hanzi": "有",
+      "pinyin": "yǒu",
+      "gloss": "to have"
+    },
+    {
+      "hanzi": "男娘",
+      "pinyin": "nánniáng",
+      "gloss": "femboy (internet slang)"
+    },
+    {
+      "hanzi": "潜质",
+      "pinyin": "qiánzhì",
+      "gloss": "potential, latent quality"
+    }
+  ],
+  "hardest": 2
+}

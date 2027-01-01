@@ -1,0 +1,156 @@
+{
+  "id": "everything-everywhere",
+  "date": "2027-12-08",
+  "language": "zh-CN",
+  "source": {
+    "title": "Everything Everywhere All at Once",
+    "titleZh": "瞬息全宇宙",
+    "kind": "movie",
+    "character": "Waymond",
+    "url": "https://www.youtube.com/watch?v=DXT75VBulRI",
+    "start": 70.4,
+    "end": 73.75
+  },
+  "context": "In Everything Everywhere All at Once (2022), Waymond stands beside his wife Evelyn at a cluttered table.",
+  "hanzi": "我知道你没在听，等你有空的时候再说吧。",
+  "pinyin": "wǒ zhīdào nǐ méi zài tīng, děng nǐ yǒu kòng de shíhou zài shuō ba.",
+  "translation": "I know you're not listening. Let's talk when you have time.",
+  "chunks": [
+    {
+      "meaning": "I know",
+      "accept": [
+        "i know",
+        "i can tell",
+        "i can see",
+        "i knew",
+        "i realize",
+        "i realise",
+        "i am aware",
+        "i see",
+        "clearly",
+        "obviously",
+        "i understand",
+        "i get it"
+      ]
+    },
+    {
+      "meaning": "you aren't listening",
+      "accept": [
+        "not listening",
+        "not listen",
+        "not hearing",
+        "not hear",
+        "not paying attention",
+        "not pay attention",
+        "were not listening",
+        "never listen",
+        "never listening",
+        "not even listening",
+        "not really listening",
+        "ignoring me",
+        "not heard",
+        "not listened",
+        "tuning me out",
+        "not really paying attention",
+        "not even paying attention",
+        "not actually listening"
+      ]
+    },
+    {
+      "meaning": "when you are free",
+      "accept": [
+        "you are free",
+        "you have time",
+        "you have some time",
+        "you have more time",
+        "you have free time",
+        "you have some free time",
+        "you have spare time",
+        "you have moment",
+        "you have minute",
+        "you have chance",
+        "you have got time",
+        "you have got some time",
+        "you have got minute",
+        "you have got moment",
+        "you got time",
+        "you get time",
+        "you get chance",
+        "you get minute",
+        "you get moment",
+        "you find time",
+        "you are available",
+        "you are not busy",
+        "you are not so busy",
+        "you are not too busy",
+        "you are not as busy",
+        "you are less busy",
+        "you are no longer busy",
+        "you free up",
+        "we have time",
+        "when free"
+      ]
+    },
+    {
+      "meaning": "we'll talk then",
+      "accept": [
+        "talk",
+        "talking",
+        "speak",
+        "say",
+        "tell",
+        "discuss",
+        "chat",
+        "bring it up",
+        "bring this up",
+        "continue",
+        "conversation",
+        "mention it",
+        "until you",
+        "wait until",
+        "wait till",
+        "wait for when",
+        "do this later",
+        "later"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "知道",
+      "pinyin": "zhīdào",
+      "gloss": "to know"
+    },
+    {
+      "hanzi": "没在",
+      "pinyin": "méi zài",
+      "gloss": "isn't / aren't (doing)"
+    },
+    {
+      "hanzi": "听",
+      "pinyin": "tīng",
+      "gloss": "to listen"
+    },
+    {
+      "hanzi": "等…的时候",
+      "pinyin": "děng … de shíhou",
+      "gloss": "wait until when …"
+    },
+    {
+      "hanzi": "有空",
+      "pinyin": "yǒu kòng",
+      "gloss": "to have free time"
+    },
+    {
+      "hanzi": "再说",
+      "pinyin": "zài shuō",
+      "gloss": "to talk about it later"
+    },
+    {
+      "hanzi": "吧",
+      "pinyin": "ba",
+      "gloss": "softens a suggestion"
+    }
+  ],
+  "hardest": 5
+}

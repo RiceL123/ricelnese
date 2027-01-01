@@ -1,0 +1,126 @@
+{
+  "id": "chin-cheng-hanji-song",
+  "date": "2027-03-27",
+  "language": "zh-CN",
+  "source": {
+    "title": "The Case of Chen Shimei",
+    "titleZh": "铡美案",
+    "kind": "meme",
+    "character": "Kang Wansheng",
+    "song": true,
+    "url": "https://www.bilibili.com/video/BV1qS4y197sp",
+    "start": 4.75,
+    "end": 9.88
+  },
+  "context": "Peking opera singer Kang Wansheng teaches a girl a passage known online as \"Chin Cheng Hanji\", in a 2021 video later remixed by The Kiffness. In the opera The Case of Chen Shimei, Judge Bao is holding up a written complaint to Chen Shimei, who has married a princess.",
+  "hanzi": "驸马爷近前看端详。",
+  "pinyin": "fùmǎyé jìnqián kàn duānxiáng.",
+  "translation": "Son-in-law of the emperor, come closer and look carefully!",
+  "chunks": [
+    {
+      "meaning": "the emperor's son-in-law (prince consort)",
+      "accept": [
+        "prince",
+        "consort",
+        "son in law",
+        "royal husband",
+        "imperial husband",
+        "princess husband",
+        "princess's husband",
+        "husband of princess",
+        "fuma",
+        "fu ma",
+        "lord fuma",
+        "royal groom",
+        "your highness",
+        "imperial groom",
+        "emperors son",
+        "royal in law",
+        "imperial in law"
+      ]
+    },
+    {
+      "meaning": "come closer",
+      "accept": [
+        "closer",
+        "close",
+        "near",
+        "nearer",
+        "forward",
+        "forwards",
+        "approach",
+        "approaches",
+        "step up",
+        "come up",
+        "come here",
+        "come over",
+        "come over here",
+        "step over",
+        "come to front",
+        "come in front",
+        "step in front",
+        "move up",
+        "step in",
+        "come and",
+        "come look",
+        "come see",
+        "over here",
+        "to front",
+        "up front",
+        "come take",
+        "come have",
+        "up here",
+        "nearby",
+        "come on up"
+      ]
+    },
+    {
+      "meaning": "look carefully",
+      "accept": [
+        "look",
+        "looks",
+        "looking",
+        "see",
+        "examine",
+        "examines",
+        "inspect",
+        "inspects",
+        "observe",
+        "observes",
+        "watch",
+        "scrutinize",
+        "scrutinise",
+        "study",
+        "read",
+        "view",
+        "gaze",
+        "check",
+        "behold",
+        "peruse"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "驸马爷",
+      "pinyin": "fùmǎyé",
+      "gloss": "the emperor's son-in-law (polite)"
+    },
+    {
+      "hanzi": "近前",
+      "pinyin": "jìnqián",
+      "gloss": "to come up close"
+    },
+    {
+      "hanzi": "看",
+      "pinyin": "kàn",
+      "gloss": "to look"
+    },
+    {
+      "hanzi": "端详",
+      "pinyin": "duānxiáng",
+      "gloss": "closely, in detail; to look over carefully"
+    }
+  ],
+  "hardest": 0
+}

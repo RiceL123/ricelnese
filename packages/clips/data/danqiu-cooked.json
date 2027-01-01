@@ -1,0 +1,97 @@
+{
+  "id": "danqiu-cooked",
+  "date": "2027-09-05",
+  "language": "zh-CN",
+  "source": {
+    "title": "Danqiu Chinese",
+    "titleZh": "丹丘中文",
+    "kind": "meme",
+    "url": "https://www.youtube.com/watch?v=zmiRkdAXnLk",
+    "start": 4.45,
+    "end": 8.48
+  },
+  "context": "Danqiu of Danqiu Chinese, known for \"How to say … in Chinese?\" lessons, puts English internet slang into word-for-word Chinese (2026).",
+  "hanzi": "你被煮了！你被煮了！",
+  "pinyin": "nǐ bèi zhǔ le! nǐ bèi zhǔ le!",
+  "translation": "You're cooked! You're cooked!",
+  "chunks": [
+    {
+      "meaning": "you",
+      "accept": [
+        "you",
+        "your",
+        "youre",
+        "u",
+        "ur"
+      ]
+    },
+    {
+      "meaning": "are cooked (boiled; in big trouble)",
+      "accept": [
+        "are cooked",
+        "are so cooked",
+        "are totally cooked",
+        "are absolutely cooked",
+        "are completely cooked",
+        "are fully cooked",
+        "are all cooked",
+        "are being cooked",
+        "are getting cooked",
+        "are now cooked",
+        "is cooked",
+        "youre cooked",
+        "ur cooked",
+        "u cooked",
+        "been cooked",
+        "got cooked",
+        "get cooked",
+        "were cooked",
+        "was cooked",
+        "are boiled",
+        "been boiled",
+        "got boiled",
+        "get boiled",
+        "were boiled",
+        "was boiled",
+        "are being boiled",
+        "are getting boiled",
+        "your cooked",
+        "r cooked",
+        "are fried",
+        "been stewed",
+        "are stewed",
+        "are done for",
+        "are done",
+        "are finished",
+        "are doomed",
+        "are screwed",
+        "are toast",
+        "in trouble",
+        "in big trouble"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    },
+    {
+      "hanzi": "被",
+      "pinyin": "bèi",
+      "gloss": "(passive) to be …-ed"
+    },
+    {
+      "hanzi": "煮",
+      "pinyin": "zhǔ",
+      "gloss": "to boil, to cook"
+    },
+    {
+      "hanzi": "了",
+      "pinyin": "le",
+      "gloss": "(completed action or change)"
+    }
+  ],
+  "hardest": 1
+}

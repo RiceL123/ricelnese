@@ -1,0 +1,132 @@
+{
+  "id": "yellow-mandarin-song",
+  "date": "2028-01-17",
+  "language": "zh-CN",
+  "source": {
+    "title": "Crazy Rich Asians",
+    "titleZh": "摘金奇缘",
+    "kind": "movie",
+    "song": true,
+    "url": "https://www.youtube.com/watch?v=-6NQZHyJYO8",
+    "start": 5.95,
+    "end": 11.9
+  },
+  "context": "Katherine Ho opens her Mandarin cover of Coldplay's \"Yellow\", recorded for the Crazy Rich Asians soundtrack (2018).",
+  "hanzi": "我想知道流星能飞多久。",
+  "pinyin": "wǒ xiǎng zhīdào liúxīng néng fēi duō jiǔ.",
+  "translation": "I want to know how long a shooting star can fly.",
+  "chunks": [
+    {
+      "meaning": "I want to know",
+      "accept": [
+        "i want to know",
+        "i wanna know",
+        "wanting to know",
+        "wants to know",
+        "i wanted to know",
+        "wonder",
+        "wondering",
+        "wondered",
+        "would like to know",
+        "like to know",
+        "wish i knew",
+        "wish to know",
+        "curious",
+        "i would love to know",
+        "love to know",
+        "tell me",
+        "i need to know",
+        "wish to find out",
+        "i want to find out",
+        "i really want to know",
+        "i just want to know",
+        "i do want to know",
+        "i also want to know"
+      ]
+    },
+    {
+      "meaning": "a shooting star",
+      "accept": [
+        "shooting star",
+        "shooting stars",
+        "falling star",
+        "falling stars",
+        "meteor",
+        "meteors",
+        "meteorite",
+        "meteorites",
+        "comet",
+        "comets",
+        "star",
+        "stars"
+      ]
+    },
+    {
+      "meaning": "how long",
+      "accept": [
+        "how long",
+        "how much time",
+        "how much longer",
+        "for how long",
+        "what length of time",
+        "how many hours",
+        "length of time"
+      ]
+    },
+    {
+      "meaning": "it can fly",
+      "accept": [
+        "fly",
+        "flies",
+        "flying",
+        "flight",
+        "soar",
+        "soars",
+        "soaring",
+        "last",
+        "lasts",
+        "travel",
+        "travels",
+        "glide",
+        "stay in sky",
+        "stay up",
+        "streak",
+        "shoot across",
+        "in air"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I"
+    },
+    {
+      "hanzi": "想知道",
+      "pinyin": "xiǎng zhīdào",
+      "gloss": "to want to know, to wonder"
+    },
+    {
+      "hanzi": "流星",
+      "pinyin": "liúxīng",
+      "gloss": "shooting star, meteor"
+    },
+    {
+      "hanzi": "能",
+      "pinyin": "néng",
+      "gloss": "can, to be able to"
+    },
+    {
+      "hanzi": "飞",
+      "pinyin": "fēi",
+      "gloss": "to fly"
+    },
+    {
+      "hanzi": "多久",
+      "pinyin": "duō jiǔ",
+      "gloss": "how long (time)"
+    }
+  ],
+  "hardest": 2
+}

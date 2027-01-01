@@ -1,0 +1,139 @@
+{
+  "id": "fresh-off-the-boat-only-mandarin",
+  "date": "2027-10-14",
+  "language": "zh-CN",
+  "source": {
+    "title": "Fresh Off the Boat",
+    "titleZh": "初来乍到",
+    "kind": "show",
+    "character": "Evan Huang",
+    "url": "https://www.youtube.com/watch?v=9TzZNdqSohU",
+    "start": 17.05,
+    "end": 19.85
+  },
+  "context": "In an episode of the American sitcom Fresh Off the Boat (2018), youngest son Evan explains a rule of the game his family is playing at their Chinese New Year dinner.",
+  "hanzi": "如果你说英文，你就出局。",
+  "pinyin": "rúguǒ nǐ shuō yīngwén, nǐ jiù chūjú.",
+  "translation": "If you speak English, you're out.",
+  "chunks": [
+    {
+      "meaning": "if you speak",
+      "accept": [
+        "if you speak",
+        "if you say",
+        "if you talk",
+        "if you use",
+        "if you are speaking",
+        "if you are talking",
+        "if you spoke",
+        "if you start speaking",
+        "if you switch to",
+        "if anyone speaks",
+        "if anybody speaks",
+        "if someone speaks",
+        "if we speak",
+        "if they speak",
+        "when you speak",
+        "once you speak",
+        "whenever you speak",
+        "as soon as you speak",
+        "the moment you speak",
+        "should you speak",
+        "whoever speaks",
+        "anyone who speaks",
+        "anybody who speaks",
+        "anyone speaking",
+        "speaking",
+        "speak english",
+        "say english",
+        "use english",
+        "you speak",
+        "you say",
+        "say anything in",
+        "say something in",
+        "say word in",
+        "say any",
+        "speak any"
+      ]
+    },
+    {
+      "meaning": "English",
+      "accept": [
+        "english"
+      ]
+    },
+    {
+      "meaning": "you're out of the game",
+      "accept": [
+        "you are out",
+        "you will be out",
+        "are out",
+        "is out",
+        "then out",
+        "will be out",
+        "you would be out",
+        "go out",
+        "gets you out",
+        "you lose",
+        "you have lost",
+        "you will lose",
+        "loses",
+        "lose game",
+        "you are eliminated",
+        "will be eliminated",
+        "are eliminated",
+        "is eliminated",
+        "get eliminated",
+        "gets eliminated",
+        "eliminated",
+        "disqualified",
+        "knocked out",
+        "kicked out",
+        "out of game",
+        "you are done",
+        "you are off",
+        "game over",
+        "out of it",
+        "you are gone",
+        "be out",
+        "you get out",
+        "automatically out",
+        "out you go",
+        "immediately out"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "如果",
+      "pinyin": "rúguǒ",
+      "gloss": "if"
+    },
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "gloss": "you"
+    },
+    {
+      "hanzi": "说",
+      "pinyin": "shuō",
+      "gloss": "to speak, to say"
+    },
+    {
+      "hanzi": "英文",
+      "pinyin": "yīngwén",
+      "gloss": "English (language)"
+    },
+    {
+      "hanzi": "就",
+      "pinyin": "jiù",
+      "gloss": "then (result)"
+    },
+    {
+      "hanzi": "出局",
+      "pinyin": "chūjú",
+      "gloss": "to be out of a game, eliminated"
+    }
+  ],
+  "hardest": 5
+}

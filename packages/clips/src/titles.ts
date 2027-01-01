@@ -294,6 +294,39 @@ export const titles: Record<string, Title> = {
     creators: ['Danqiu'], studios: [], genres: [], tags: [],
     sources: ['https://www.youtube.com/channel/UCMPHtkIEpaPOHrmP-ILhM6g/about', 'https://www.instagram.com/danqiu2024/'],
   },
+  'Crazy Rich Asians': {
+    year: 2018, form: 'Live action', creators: ['Jon M. Chu'], studios: ['SK Global', 'Starlight Culture', 'Color Force', 'Ivanhoe Pictures', 'Electric Somewhere', 'Warner Bros. Pictures'],
+    genres: ['Comedy', 'Drama', 'Romance'], tags: ['Based on a novel', 'Non-Chinese studio'],
+    sources: ['https://en.wikipedia.org/wiki/Crazy_Rich_Asians_(film)'],
+  },
+  'Everything Everywhere All at Once': {
+    year: 2022, form: 'Live action', creators: ['Daniel Kwan', 'Daniel Scheinert'], studios: ['A24', 'Gozie AGBO', 'Ley Line Entertainment', 'Year of the Rat', 'IAC Films'],
+    genres: ['Comedy', 'Drama', 'Science fiction', 'Fantasy', 'Martial arts'], tags: ['Non-Chinese studio'],
+    sources: ['https://en.wikipedia.org/wiki/Everything_Everywhere_All_at_Once'],
+  },
+  Mulan: {
+    year: 2020, form: 'Live action', creators: ['Niki Caro'], studios: ['Walt Disney Pictures', 'Jason T. Reed Productions', 'Good Fear Content'],
+    genres: ['Action', 'Drama', 'Fantasy'], tags: ['Non-Chinese studio'],
+    sources: ['https://en.wikipedia.org/wiki/Mulan_(2020_film)'],
+  },
+  'The Farewell': {
+    year: 2019, form: 'Live action', creators: ['Lulu Wang'], studios: ['Ray Productions', 'Big Beach', 'Depth of Field', 'Kindred Spirit', 'A24'],
+    genres: ['Comedy', 'Drama'], tags: ['Non-Chinese studio'],
+    sources: ['https://en.wikipedia.org/wiki/The_Farewell_(2019_film)'],
+  },
+  Sifu: {
+    year: 2022, creators: [], studios: ['Sloclap'],
+    genres: ["Beat 'em up"], tags: ['Kung fu', 'Non-Chinese studio'],
+    sources: ['https://en.wikipedia.org/wiki/Sifu_(video_game)', 'https://en.wikipedia.org/wiki/Sloclap'],
+  },
+  'Chinese Beaver': {
+    year: 2022, creators: ['Yang Zikuang'], studios: [], genres: [], tags: [],
+    sources: ['https://www.sixthtone.com/news/1015067', 'https://www.bilibili.com/video/BV1Z8411j7Jy/'],
+  },
+  'Subject Three': {
+    year: 2023, creators: ['白菜Diva', '闻人听書_'], studios: [], genres: ['Folk'], tags: [],
+    sources: ['https://en.wikipedia.org/wiki/Ke_Mu_San', 'https://www.youtube.com/watch?v=1qxnHhz0ySA'],
+  },
   'IShowSpeed in China': {
     year: 2025, creators: ['IShowSpeed'], studios: [], genres: [], tags: [],
     sources: ['https://www.sixthtone.com/news/1017050', 'https://m.gmw.cn/2025-04/15/content_1304015706.htm'],

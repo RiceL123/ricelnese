@@ -1,0 +1,139 @@
+{
+  "id": "fresh-off-the-boat-mahjong",
+  "date": "2027-08-10",
+  "language": "zh-CN",
+  "source": {
+    "title": "Fresh Off the Boat",
+    "titleZh": "初来乍到",
+    "kind": "show",
+    "character": "Grandma Huang",
+    "url": "https://www.youtube.com/watch?v=4OVAKyXlH2o",
+    "start": 68.6,
+    "end": 73.85
+  },
+  "context": "In the American sitcom Fresh Off the Boat (2015), Grandma Huang is playing mahjong with her daughter-in-law Jessica and two other women.",
+  "hanzi": "你看，Jessica，你的金发女朋友都比你打得好。",
+  "pinyin": "nǐ kàn, Jessica, nǐ de jīnfà nǚpéngyou dōu bǐ nǐ dǎ de hǎo.",
+  "translation": "See, Jessica? Even your blonde friend plays better than you.",
+  "chunks": [
+    {
+      "meaning": "your blonde friend",
+      "accept": [
+        "blonde friend",
+        "blond friend",
+        "blonde girlfriend",
+        "blond girlfriend",
+        "blonde girl friend",
+        "blond girl friend",
+        "blonde female friend",
+        "blonde lady friend",
+        "blonde haired friend",
+        "blond haired friend",
+        "blonde haired girlfriend",
+        "blond haired girlfriend",
+        "blonde hair friend",
+        "blonde hair girlfriend",
+        "golden haired friend",
+        "golden haired girlfriend",
+        "golden hair friend",
+        "golden hair girlfriend",
+        "gold haired friend",
+        "yellow haired friend",
+        "friend with blonde hair",
+        "friend with blond hair",
+        "friend with golden hair",
+        "girlfriend with blonde hair",
+        "girlfriend with blond hair",
+        "friend who is blonde",
+        "blonde friends",
+        "blonde girlfriends",
+        "blonde bestie",
+        "blonde buddy",
+        "blonde pal",
+        "blondie friend"
+      ]
+    },
+    {
+      "meaning": "plays better than you",
+      "accept": [
+        "better than you",
+        "better than yours",
+        "better at it than you",
+        "better at this than you",
+        "better at mahjong than you",
+        "better at playing than you",
+        "better at game than you",
+        "better player than you",
+        "better mahjong player than you",
+        "better mahjong than you",
+        "plays mahjong better than you",
+        "plays it better than you",
+        "plays this better than you",
+        "play better compared to you",
+        "better compared to you",
+        "plays better",
+        "playing better",
+        "can play better",
+        "played better",
+        "is better",
+        "outplays you",
+        "outplaying you",
+        "beats you",
+        "beat you",
+        "beating you",
+        "you are worse than",
+        "you play worse than",
+        "you are playing worse than",
+        "you are not as good as",
+        "you not as good as",
+        "you are not even as good as",
+        "you do not play as well as",
+        "you can not play as well as",
+        "you are not playing as well as"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "你看",
+      "pinyin": "nǐ kàn",
+      "gloss": "look, see"
+    },
+    {
+      "hanzi": "金发",
+      "pinyin": "jīnfà",
+      "gloss": "blonde hair"
+    },
+    {
+      "hanzi": "女朋友",
+      "pinyin": "nǚpéngyou",
+      "gloss": "girlfriend; here, a female friend"
+    },
+    {
+      "hanzi": "都",
+      "pinyin": "dōu",
+      "gloss": "even"
+    },
+    {
+      "hanzi": "比",
+      "pinyin": "bǐ",
+      "gloss": "than, compared to"
+    },
+    {
+      "hanzi": "打",
+      "pinyin": "dǎ",
+      "gloss": "to play (mahjong, cards, ball)"
+    },
+    {
+      "hanzi": "得",
+      "pinyin": "de",
+      "gloss": "links a verb to how well it is done"
+    },
+    {
+      "hanzi": "好",
+      "pinyin": "hǎo",
+      "gloss": "well, good"
+    }
+  ],
+  "hardest": 1
+}

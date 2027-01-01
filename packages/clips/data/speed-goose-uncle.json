@@ -1,0 +1,178 @@
+{
+  "id": "speed-goose-uncle",
+  "date": "2027-11-14",
+  "language": "zh-CN",
+  "source": {
+    "title": "IShowSpeed in China",
+    "titleZh": "甲亢哥中国行",
+    "kind": "meme",
+    "character": "Lin Jiang (Uncle Goose)",
+    "url": "https://www.youtube.com/watch?v=Mr1vgXjNiio",
+    "start": 38.3,
+    "end": 43.6
+  },
+  "context": "Lin Jiang, known as Uncle Goose for bringing braised goose to IShowSpeed in five cities of the streamer's China tour (2025), gives a speech at a car event in his hometown.",
+  "hanzi": "这是我人生当中的高光时刻，我非常激动！",
+  "pinyin": "zhè shì wǒ rénshēng dāngzhōng de gāoguāng shíkè, wǒ fēicháng jīdòng!",
+  "translation": "This is a highlight of my life, and I'm so excited!",
+  "chunks": [
+    {
+      "meaning": "a highlight moment",
+      "accept": [
+        "highlight",
+        "highlights",
+        "high point",
+        "high points",
+        "highest point",
+        "highest moment",
+        "high moment",
+        "peak",
+        "pinnacle",
+        "greatest",
+        "great moment",
+        "best",
+        "proudest",
+        "proud moment",
+        "finest",
+        "brightest",
+        "bright moment",
+        "shining",
+        "shiniest",
+        "shine",
+        "glory",
+        "glorious",
+        "glorious moment",
+        "biggest",
+        "big moment",
+        "top moment",
+        "top moments",
+        "golden",
+        "crowning",
+        "spotlight",
+        "limelight",
+        "climax",
+        "zenith",
+        "apex",
+        "most amazing",
+        "most important",
+        "most memorable",
+        "most exciting",
+        "most brilliant",
+        "most glorious",
+        "most wonderful",
+        "most beautiful",
+        "most incredible",
+        "most special",
+        "milestone",
+        "memorable moment",
+        "special moment",
+        "amazing moment",
+        "brilliant moment",
+        "defining moment",
+        "career high",
+        "happiest",
+        "radiant",
+        "prime"
+      ]
+    },
+    {
+      "meaning": "of my life",
+      "accept": [
+        "my life",
+        "my life's",
+        "my whole life",
+        "my entire life",
+        "my lifetime",
+        "my human life",
+        "my existence",
+        "life of mine",
+        "i have lived",
+        "i have ever had",
+        "i ever had",
+        "i have had",
+        "i have ever experienced",
+        "life is",
+        "life highlight",
+        "life highlights",
+        "in life",
+        "of life"
+      ]
+    },
+    {
+      "meaning": "I'm very excited",
+      "accept": [
+        "excited",
+        "exciting",
+        "so excited",
+        "thrilled",
+        "emotional",
+        "moved",
+        "overwhelmed",
+        "touched",
+        "pumped",
+        "stoked",
+        "ecstatic",
+        "overjoyed",
+        "hyped",
+        "elated",
+        "exhilarated",
+        "fired up",
+        "psyched",
+        "worked up",
+        "agitated",
+        "stirred",
+        "excitement",
+        "super happy",
+        "so happy",
+        "very happy",
+        "really happy",
+        "extremely happy",
+        "incredibly happy",
+        "delighted"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "这",
+      "pinyin": "zhè",
+      "gloss": "this"
+    },
+    {
+      "hanzi": "是",
+      "pinyin": "shì",
+      "gloss": "to be"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "gloss": "I, my"
+    },
+    {
+      "hanzi": "人生",
+      "pinyin": "rénshēng",
+      "gloss": "life"
+    },
+    {
+      "hanzi": "当中",
+      "pinyin": "dāngzhōng",
+      "gloss": "in, among"
+    },
+    {
+      "hanzi": "高光时刻",
+      "pinyin": "gāoguāng shíkè",
+      "gloss": "highlight, shining moment"
+    },
+    {
+      "hanzi": "非常",
+      "pinyin": "fēicháng",
+      "gloss": "very, extremely"
+    },
+    {
+      "hanzi": "激动",
+      "pinyin": "jīdòng",
+      "gloss": "excited, moved"
+    }
+  ],
+  "hardest": 5
+}

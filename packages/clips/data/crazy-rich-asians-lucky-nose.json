@@ -1,0 +1,136 @@
+{
+  "id": "crazy-rich-asians-lucky-nose",
+  "date": "2027-06-01",
+  "language": "zh-CN",
+  "source": {
+    "title": "Crazy Rich Asians",
+    "titleZh": "摘金奇缘",
+    "kind": "movie",
+    "character": "Ah Ma",
+    "url": "https://www.youtube.com/watch?v=tZAp8COoEic",
+    "start": 70.28,
+    "end": 73.4
+  },
+  "context": "In Crazy Rich Asians (2018), Nick's grandmother Ah Ma greets his girlfriend Rachel and takes a good look at her.",
+  "hanzi": "你的鼻子长得很好，很有福气。",
+  "pinyin": "nǐ de bízi zhǎng de hěn hǎo, hěn yǒu fúqi.",
+  "translation": "Your nose has a very nice shape. It's very lucky.",
+  "chunks": [
+    {
+      "meaning": "your nose",
+      "accept": [
+        "nose",
+        "noses"
+      ]
+    },
+    {
+      "meaning": "is nicely shaped",
+      "accept": [
+        "good",
+        "nice",
+        "nicely",
+        "well",
+        "great",
+        "lovely",
+        "beautiful",
+        "beautifully",
+        "pretty",
+        "fine",
+        "perfect",
+        "wonderful",
+        "excellent",
+        "attractive",
+        "cute",
+        "gorgeous",
+        "good looking",
+        "shape of your nose",
+        "nose shape",
+        "your nose is shaped"
+      ]
+    },
+    {
+      "meaning": "it is very lucky",
+      "accept": [
+        "lucky",
+        "fortunate",
+        "auspicious",
+        "blessed",
+        "blessing",
+        "blessings",
+        "good omen",
+        "good sign",
+        "prosperous",
+        "prosperity",
+        "propitious",
+        "good luck",
+        "good fortune",
+        "great luck",
+        "great fortune",
+        "much luck",
+        "much fortune",
+        "lots of luck",
+        "lots of fortune",
+        "lot of luck",
+        "lot of fortune",
+        "so much luck",
+        "so much fortune",
+        "very good luck",
+        "very good fortune",
+        "full of luck",
+        "full of fortune",
+        "brings luck",
+        "brings fortune",
+        "bring luck",
+        "bring fortune",
+        "bringing luck",
+        "bringing fortune",
+        "brings you luck",
+        "brings you fortune",
+        "bring you luck",
+        "bring you fortune",
+        "of luck",
+        "of fortune",
+        "have luck",
+        "have fortune",
+        "has luck",
+        "has fortune",
+        "means luck",
+        "means fortune",
+        "real luck",
+        "real fortune",
+        "some luck",
+        "some fortune",
+        "really good luck",
+        "really good fortune"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "你的",
+      "pinyin": "nǐ de",
+      "gloss": "your"
+    },
+    {
+      "hanzi": "鼻子",
+      "pinyin": "bízi",
+      "gloss": "nose"
+    },
+    {
+      "hanzi": "长得",
+      "pinyin": "zhǎng de",
+      "gloss": "to have grown, to look (a certain way)"
+    },
+    {
+      "hanzi": "很好",
+      "pinyin": "hěn hǎo",
+      "gloss": "very good"
+    },
+    {
+      "hanzi": "有福气",
+      "pinyin": "yǒu fúqi",
+      "gloss": "to be blessed, to have good fortune"
+    }
+  ],
+  "hardest": 4
+}

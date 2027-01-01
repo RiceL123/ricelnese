@@ -1,0 +1,124 @@
+{
+  "id": "danqiu-lock-in",
+  "date": "2027-12-26",
+  "language": "zh-CN",
+  "source": {
+    "title": "Danqiu Chinese",
+    "titleZh": "丹丘中文",
+    "kind": "meme",
+    "url": "https://www.youtube.com/watch?v=cj_M6nqNNdg",
+    "start": 6.55,
+    "end": 10
+  },
+  "context": "Danqiu of Danqiu Chinese, known for \"How to say … in Chinese?\" lessons, gives the camera a stern pep talk (2026).",
+  "hanzi": "兄弟，我们要专注！",
+  "pinyin": "xiōngdì, wǒmen yào zhuānzhù!",
+  "translation": "Bro, we've got to lock in!",
+  "chunks": [
+    {
+      "meaning": "bro (calling a friend)",
+      "accept": [
+        "bro",
+        "bros",
+        "brother",
+        "brothers",
+        "bruh",
+        "brah",
+        "twin",
+        "man",
+        "dude",
+        "dudes",
+        "buddy",
+        "mate",
+        "my friend",
+        "my guy",
+        "my dude",
+        "fam",
+        "homie",
+        "pal",
+        "guys",
+        "boys",
+        "lads",
+        "my man"
+      ]
+    },
+    {
+      "meaning": "we have to",
+      "accept": [
+        "we have to",
+        "we have got to",
+        "we ve got to",
+        "weve got to",
+        "weve gotta",
+        "weve to",
+        "we got to",
+        "we gotta",
+        "we need",
+        "we must",
+        "we should",
+        "we ought to",
+        "let us",
+        "lets",
+        "we are going to",
+        "we are gonna",
+        "we gonna",
+        "we better",
+        "we had better",
+        "we will",
+        "us to",
+        "time to"
+      ]
+    },
+    {
+      "meaning": "focus",
+      "accept": [
+        "focus",
+        "focused",
+        "focusing",
+        "focussed",
+        "stay focused",
+        "lock in",
+        "locked in",
+        "lock tf in",
+        "concentrate",
+        "concentrated",
+        "concentrating",
+        "concentration",
+        "pay attention",
+        "be attentive",
+        "devote ourselves",
+        "dedicate ourselves",
+        "be dedicated",
+        "keep our eyes on",
+        "put our minds",
+        "get serious",
+        "zone in",
+        "dial in",
+        "be absorbed"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "hanzi": "兄弟",
+      "pinyin": "xiōngdì",
+      "gloss": "brother; bro"
+    },
+    {
+      "hanzi": "我们",
+      "pinyin": "wǒmen",
+      "gloss": "we"
+    },
+    {
+      "hanzi": "要",
+      "pinyin": "yào",
+      "gloss": "must, need to"
+    },
+    {
+      "hanzi": "专注",
+      "pinyin": "zhuānzhù",
+      "gloss": "to focus, to concentrate fully"
+    }
+  ],
+  "hardest": 3
+}
